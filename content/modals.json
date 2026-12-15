@@ -1,0 +1,4505 @@
+{
+ "meta": {
+  "topic": "modals",
+  "title": {
+   "en": "English modal verbs: content bank",
+   "fr": "Les verbes modaux en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "ability": {
+    "en": "Ability and permission",
+    "fr": "Capacité et permission"
+   },
+   "obligation": {
+    "en": "Obligation, advice and necessity",
+    "fr": "Obligation, conseil et nécessité"
+   },
+   "possibility": {
+    "en": "Possibility and deduction",
+    "fr": "Possibilité et déduction"
+   },
+   "past": {
+    "en": "Modals in the past",
+    "fr": "Les modaux au passé"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "scaleKinds": {
+   "certainty": {
+    "en": "How sure?",
+    "fr": "Quel degré de certitude ?"
+   },
+   "obligation": {
+    "en": "How strong?",
+    "fr": "Quelle force ?"
+   },
+   "ability": {
+    "en": "Ability",
+    "fr": "Capacité"
+   },
+   "politeness": {
+    "en": "How polite?",
+    "fr": "Quel degré de politesse ?"
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_modal' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 9,
+   "items": 96,
+   "mistakes": 41,
+   "byLevel": {
+    "A1": 6,
+    "A2": 19,
+    "B1": 29,
+    "B2": 31,
+    "C1": 11
+   },
+   "byType": {
+    "gap": 28,
+    "mcq": 39,
+    "transform": 10,
+    "fix": 19
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_modal": {
+   "en": "This modal doesn't fit the meaning here. Ask yourself what you want to express: ability, permission, obligation, advice, possibility or a deduction?",
+   "fr": "Ce modal ne correspond pas au sens ici. Demandez-vous ce que vous voulez exprimer : capacité, permission, obligation, conseil, possibilité ou déduction ?"
+  },
+  "modal_plus_to": {
+   "en": "After can, could, must, should, may, might, will and would, use the base verb with no 'to': I can swim, you should call. (Have to, need to, ought to and be able to are different: they keep 'to'.)",
+   "fr": "Après can, could, must, should, may, might, will et would, on emploie la base verbale sans « to » : I can swim, you should call. (Have to, need to, ought to et be able to sont différents : ils gardent « to ».)"
+  },
+  "modal_plus_s": {
+   "en": "Modals never change with he, she or it, and the verb after them takes no -s: she can drive, he must leave (not 'she cans', 'he must leaves').",
+   "fr": "Les modaux ne changent jamais avec he, she ou it, et le verbe qui suit ne prend pas de -s : she can drive, he must leave (et non « she cans », « he must leaves »)."
+  },
+  "modal_plus_form": {
+   "en": "After a modal, the verb stays in the base form: no -ing and no past form. She could go (not 'could went'), you should try (not 'should trying').",
+   "fr": "Après un modal, le verbe reste à la base verbale : pas de -ing ni de forme passée. She could go (et non « could went »), you should try (et non « should trying »)."
+  },
+  "modal_with_do": {
+   "en": "Modals make their own questions and negatives, without do/does/did: Can you help? I can't come. (not 'Do you can...?', 'I don't can').",
+   "fr": "Les modaux forment seuls leurs questions et négations, sans do/does/did : Can you help? I can't come. (et non « Do you can...? », « I don't can »)."
+  },
+  "double_modal": {
+   "en": "You can't put two modals together (will can, must can, might can). Use a replacement form for the second one: I'll be able to come, you'll have to wait.",
+   "fr": "On ne peut pas mettre deux modaux à la suite (will can, must can, might can). On utilise une forme de remplacement pour le second : I'll be able to come, you'll have to wait."
+  },
+  "modal_question_order": {
+   "en": "In questions, the modal comes before the subject: Can you..., Should I..., Could we..., Would you...",
+   "fr": "Dans une question, le modal se place avant le sujet : Can you..., Should I..., Could we..., Would you..."
+  },
+  "of_for_have": {
+   "en": "In speech, 'should've', 'could've' and 'must've' sound like 'should of', but the word is HAVE: should have, could have, must have.",
+   "fr": "À l'oral, « should've », « could've » et « must've » ressemblent à « should of », mais le mot est HAVE : should have, could have, must have."
+  },
+  "past_of_can": {
+   "en": "The past of can (ability) is could or was/were able to: When I was ten, I could swim. Don't use can for the past.",
+   "fr": "Le passé de can (capacité) est could ou was/were able to : When I was ten, I could swim. N'utilisez pas can pour le passé."
+  },
+  "could_single_success": {
+   "en": "For one specific success in the past, use managed to or was/were able to, not could: I managed to fix it, she was able to get a ticket. Could is for general ability (I could read at four). Couldn't is fine for both.",
+   "fr": "Pour une réussite ponctuelle dans le passé, on utilise managed to ou was/were able to, pas could : I managed to fix it, she was able to get a ticket. Could s'emploie pour une capacité générale (I could read at four). Couldn't convient dans les deux cas."
+  },
+  "be_able_form": {
+   "en": "Be able to changes like BE and keeps 'to': I am able to, she was able to, I'll be able to, I've been able to. Use it where can has no form (future, perfect, after another verb).",
+   "fr": "Be able to se conjugue comme BE et garde « to » : I am able to, she was able to, I'll be able to, I've been able to. On l'emploie là où can n'a pas de forme (futur, present perfect, après un autre verbe)."
+  },
+  "allowed_form": {
+   "en": "To talk about rules and permission, use be allowed to: I'm (not) allowed to, we were allowed to, you'll be allowed to. Keep 'allowed' with -ed and keep 'to'.",
+   "fr": "Pour parler de règles et de permission, on utilise be allowed to : I'm (not) allowed to, we were allowed to, you'll be allowed to. Gardez le -ed de « allowed » et le « to »."
+  },
+  "may_you": {
+   "en": "May is used to ask permission with I or we (May I come in?), not to ask someone to do something. For requests, use Can you / Could you / Would you...?",
+   "fr": "May sert à demander la permission avec I ou we (May I come in?), pas à demander à quelqu'un de faire quelque chose. Pour une demande, on utilise Can you / Could you / Would you...?"
+  },
+  "would_mind_ing": {
+   "en": "Mind is followed by the -ing form: Would you mind opening the window? Do you mind waiting?",
+   "fr": "Mind est suivi de la forme en -ing : Would you mind opening the window? Do you mind waiting?"
+  },
+  "mind_answer": {
+   "en": "'Would you mind...?' means 'Is it a problem for you?', so to say yes politely, you answer No: 'Would you mind waiting?' 'No, not at all.'",
+   "fr": "« Would you mind...? » signifie « Est-ce que ça vous dérange ? » : pour accepter poliment, on répond donc No : « Would you mind waiting? » « No, not at all. »"
+  },
+  "shall_offer": {
+   "en": "To offer to do something or make a suggestion, use Shall I / Shall we...? (or Can I / Should I), not 'Do I...?': Shall I open the window? Shall we start?",
+   "fr": "Pour proposer de faire quelque chose ou faire une suggestion, on utilise Shall I / Shall we...? (ou Can I / Should I), pas « Do I...? » : Shall I open the window? Shall we start?"
+  },
+  "too_direct": {
+   "en": "This is grammatically possible but sounds too direct or even rude. With people you don't know well, or at work, soften it: Could you..., Would you..., Could I..., I was wondering if...",
+   "fr": "C'est grammaticalement possible mais trop direct, voire impoli. Avec des inconnus ou au travail, adoucissez : Could you..., Would you..., Could I..., I was wondering if..."
+  },
+  "mustnt_vs_dont_have_to": {
+   "en": "Mustn't means 'it is forbidden' (don't do it). Don't have to means 'it isn't necessary' (you can if you want). You don't have to come = you're free to choose. You mustn't come = you are not allowed to.",
+   "fr": "Mustn't signifie « c'est interdit » (ne le faites pas). Don't have to signifie « ce n'est pas nécessaire » (vous pouvez si vous voulez). You don't have to come = vous êtes libre. You mustn't come = vous n'avez pas le droit de venir."
+  },
+  "dont_have_to_for_ban": {
+   "en": "For something forbidden, use mustn't or can't / aren't allowed to, not don't have to: You mustn't smoke here.",
+   "fr": "Pour une interdiction, on utilise mustn't ou can't / aren't allowed to, pas don't have to : You mustn't smoke here."
+  },
+  "must_past": {
+   "en": "Must has no past form. For a past obligation, use had to: I had to work late yesterday (not 'I must work' or 'I musted').",
+   "fr": "Must n'a pas de forme passée. Pour une obligation passée, on utilise had to : I had to work late yesterday (et non « I must work » ou « I musted »)."
+  },
+  "have_to_form": {
+   "en": "Have to is an ordinary verb: she has to, does she have to?, he doesn't have to, we had to, did you have to? Use do/does/did for questions and negatives.",
+   "fr": "Have to se conjugue comme un verbe ordinaire : she has to, does she have to?, he doesn't have to, we had to, did you have to? On utilise do/does/did pour les questions et négations."
+  },
+  "must_vs_have_to": {
+   "en": "Both express obligation. Must often shows the speaker's own feeling or a written rule (I must call my mum, Passengers must wear seat belts). Have to often shows an outside obligation (I have to wear a uniform at work). In questions about obligations, have to is more natural: Do I have to sign?",
+   "fr": "Les deux expriment l'obligation. Must traduit souvent l'avis de celui qui parle ou une règle écrite (I must call my mum, Passengers must wear seat belts). Have to traduit souvent une obligation extérieure (I have to wear a uniform at work). Pour poser une question sur une obligation, have to est plus naturel : Do I have to sign?"
+  },
+  "advice_too_strong": {
+   "en": "Must and have to are very strong. For advice or an opinion, use should, ought to or had better: You should take a break.",
+   "fr": "Must et have to sont très forts. Pour un conseil ou une opinion, on utilise should, ought to ou had better : You should take a break."
+  },
+  "rule_too_weak": {
+   "en": "Should is only advice. For a law, a rule or something really necessary, use must, have to or mustn't: You must have a visa to enter.",
+   "fr": "Should n'est qu'un conseil. Pour une loi, une règle ou une vraie nécessité, on utilise must, have to ou mustn't : You must have a visa to enter."
+  },
+  "ought_to_form": {
+   "en": "Ought keeps 'to': you ought to rest. The negative is ought not to (rare); in everyday English, shouldn't is more common.",
+   "fr": "Ought garde « to » : you ought to rest. La négation est ought not to (rare) ; en anglais courant, on préfère shouldn't."
+  },
+  "had_better_form": {
+   "en": "Had better ('d better) is followed by the base verb without 'to', and the negative is had better not: You'd better leave now. You'd better not be late. It refers to now or the future, not the past.",
+   "fr": "Had better ('d better) est suivi de la base verbale sans « to », et la négation est had better not : You'd better leave now. You'd better not be late. Il concerne le présent ou le futur, pas le passé."
+  },
+  "need_form": {
+   "en": "Need is usually an ordinary verb: she needs to go, she doesn't need to go, do I need to...? The modal form needn't (with no 'to') exists only in the negative: You needn't worry.",
+   "fr": "Need est généralement un verbe ordinaire : she needs to go, she doesn't need to go, do I need to...? La forme modale needn't (sans « to ») n'existe qu'à la négation : You needn't worry."
+  },
+  "neednt_have_vs_didnt_need": {
+   "en": "Needn't have + past participle = you did it, but it wasn't necessary: I needn't have taken a taxi (I took one; it was a waste). Didn't need to = it wasn't necessary, and usually you didn't do it: I didn't need to take a taxi (so I walked).",
+   "fr": "Needn't have + participe passé = vous l'avez fait, mais ce n'était pas nécessaire : I needn't have taken a taxi (j'en ai pris un pour rien). Didn't need to = ce n'était pas nécessaire, et en général vous ne l'avez pas fait : I didn't need to take a taxi (donc j'ai marché)."
+  },
+  "too_certain": {
+   "en": "Will, is and are present things as certain. If you aren't sure, use may, might or could: It might rain this afternoon.",
+   "fr": "Will, is et are présentent les choses comme certaines. Si vous n'êtes pas sûr, utilisez may, might ou could : It might rain this afternoon."
+  },
+  "can_for_chance": {
+   "en": "Can is for general possibility (It can be cold in March = it sometimes is). For a particular future possibility, use may, might or could: It could be cold tomorrow.",
+   "fr": "Can exprime une possibilité générale (It can be cold in March = c'est parfois le cas). Pour une possibilité précise dans le futur, on utilise may, might ou could : It could be cold tomorrow."
+  },
+  "might_not_vs_cant": {
+   "en": "Might not / may not = maybe not (it's possible that it isn't). Can't = it's impossible, I'm sure it isn't. 'He might not be at home' is very different from 'He can't be at home'.",
+   "fr": "Might not / may not = peut-être pas (il est possible que non). Can't = c'est impossible, je suis sûr que non. « He might not be at home » est très différent de « He can't be at home »."
+  },
+  "mustnt_deduction": {
+   "en": "The opposite of must (= I'm sure it's true) is can't (= I'm sure it isn't true), not mustn't: He can't be serious! Mustn't is only for prohibition.",
+   "fr": "Le contraire de must (= je suis sûr que c'est vrai) est can't (= je suis sûr que ce n'est pas vrai), et non mustn't : He can't be serious! Mustn't ne sert qu'à interdire."
+  },
+  "deduction_continuous": {
+   "en": "For a deduction about an action in progress now, use modal + be + -ing: She must be working from home. They might be having lunch.",
+   "fr": "Pour une déduction sur une action en cours, on utilise modal + be + -ing : She must be working from home. They might be having lunch."
+  },
+  "past_deduction_form": {
+   "en": "For a deduction about the past, use modal + have + past participle: He must have forgotten. She can't have seen it. They might have left. Don't use the modal + base verb, and don't use the past simple after have.",
+   "fr": "Pour une déduction sur le passé, on utilise modal + have + participe passé : He must have forgotten. She can't have seen it. They might have left. N'employez ni le modal + base verbale, ni le prétérit après have."
+  },
+  "deduction_participle": {
+   "en": "After 'have', use the past participle (3rd column), not the past simple: must have gone (not 'went'), should have written (not 'wrote'), could have taken (not 'took').",
+   "fr": "Après « have », on utilise le participe passé (3e colonne), pas le prétérit : must have gone (et non « went »), should have written (et non « wrote »), could have taken (et non « took »)."
+  },
+  "certainty_mismatch": {
+   "en": "Choose the modal that matches how sure you are: must = I'm sure it's true; may/might/could = it's possible; can't/couldn't = I'm sure it's not true.",
+   "fr": "Choisissez le modal selon votre degré de certitude : must = je suis sûr que c'est vrai ; may/might/could = c'est possible ; can't/couldn't = je suis sûr que ce n'est pas vrai."
+  },
+  "should_have_needed": {
+   "en": "To talk about a past mistake or regret (it didn't happen, but it was a good idea), use should have + past participle: I should have saved the file. You shouldn't have said that.",
+   "fr": "Pour parler d'une erreur ou d'un regret passé (ce n'est pas arrivé, mais c'était une bonne idée), on utilise should have + participe passé : I should have saved the file. You shouldn't have said that."
+  },
+  "could_have_needed": {
+   "en": "For a past possibility that didn't happen (a chance you missed, or a danger you avoided), use could have + past participle: You could have asked me! Someone could have been hurt.",
+   "fr": "Pour une possibilité passée qui ne s'est pas réalisée (une occasion manquée, un danger évité), on utilise could have + participe passé : You could have asked me! Someone could have been hurt."
+  },
+  "would_have_needed": {
+   "en": "For what you would have done in a different past situation, use would have + past participle: I would have called, but I didn't have your number.",
+   "fr": "Pour ce que vous auriez fait dans une situation passée différente, on utilise would have + participe passé : I would have called, but I didn't have your number."
+  },
+  "devoir_transfer": {
+   "en": "French 'devoir' covers several English modals. Je dois = I must / I have to (obligation). Tu devrais = you should (advice). Il doit être malade = he must be ill (deduction). Il a dû partir = he had to leave OR he must have left. J'aurais dû = I should have.",
+   "fr": "« Devoir » en français couvre plusieurs modaux anglais. Je dois = I must / I have to (obligation). Tu devrais = you should (conseil). Il doit être malade = he must be ill (déduction). Il a dû partir = he had to leave OU he must have left. J'aurais dû = I should have."
+  },
+  "pouvoir_transfer": {
+   "en": "French 'pouvoir' covers several English forms. Je peux = I can. J'ai pu = I was able to / I managed to. Je pourrais = I could. J'aurais pu = I could have. Il se peut que / il peut... = he may / he might.",
+   "fr": "« Pouvoir » en français couvre plusieurs formes anglaises. Je peux = I can. J'ai pu = I was able to / I managed to. Je pourrais = I could. J'aurais pu = I could have. Il se peut que / il peut... = he may / he might."
+  }
+ },
+ "units": [
+  {
+   "id": "ability",
+   "name": {
+    "en": "Ability: can, could, be able to",
+    "fr": "Capacité : can, could, be able to"
+   },
+   "group": "ability",
+   "levels": [
+    "A1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "ability",
+    "points": [
+     {
+      "word": "can",
+      "value": 100
+     },
+     {
+      "word": "could (past)",
+      "value": 100
+     },
+     {
+      "word": "be able to",
+      "value": 100
+     },
+     {
+      "word": "managed to",
+      "value": 90
+     },
+     {
+      "word": "can't / couldn't",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "Can for present ability, could for general past ability, and be able to for every other form (future, perfect, after another verb) and for one past success.",
+    "fr": "Can pour la capacité au présent, could pour une capacité générale dans le passé, et be able to pour toutes les autres formes (futur, present perfect, après un autre verbe) et pour une réussite ponctuelle passée."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + can / could + base verb",
+      "fr": "sujet + can / could + base verbale"
+     },
+     "examples": [
+      "I can speak three languages.",
+      "She could read when she was four."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + can't (cannot) / couldn't + base verb",
+      "fr": "sujet + can't (cannot) / couldn't + base verbale"
+     },
+     "examples": [
+      "I can't open this file.",
+      "We couldn't find a parking space."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Can / Could + subject + base verb?",
+      "fr": "Can / Could + sujet + base verbale?"
+     },
+     "examples": [
+      "Can you use Excel?",
+      "Could you swim as a child?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Can is the same for every person (she can, not 'she cans') and takes no 'to' and no do/does. Cannot is written as one word. Be able to changes like BE: I'm able to, she was able to, I'll be able to, I've been able to.",
+    "fr": "Can est identique à toutes les personnes (she can, et non « she cans ») et ne prend ni « to » ni do/does. Cannot s'écrit en un seul mot. Be able to se conjugue comme BE : I'm able to, she was able to, I'll be able to, I've been able to."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Present ability",
+      "fr": "Capacité au présent"
+     },
+     "example": "She can explain things very clearly."
+    },
+    {
+     "label": {
+      "en": "General ability in the past (could)",
+      "fr": "Capacité générale dans le passé (could)"
+     },
+     "example": "I could ski when I was six."
+    },
+    {
+     "label": {
+      "en": "One past success (managed to / was able to)",
+      "fr": "Réussite ponctuelle passée (managed to / was able to)"
+     },
+     "example": "The fire spread fast, but everyone was able to get out."
+    },
+    {
+     "label": {
+      "en": "Future and perfect (be able to)",
+      "fr": "Futur et present perfect (be able to)"
+     },
+     "example": "I'll be able to send it tomorrow. I haven't been able to call him."
+    },
+    {
+     "label": {
+      "en": "Can with verbs of senses",
+      "fr": "Can avec les verbes de perception"
+     },
+     "example": "I can hear you, but I can't see you."
+    }
+   ],
+   "signalWords": [
+    "when I was...",
+    "now",
+    "tomorrow",
+    "yet",
+    "finally",
+    "in the end",
+    "since"
+   ],
+   "frenchTip": {
+    "en": "French 'pouvoir' and 'savoir' both become can: je sais nager = I can swim. 'J'ai pu' is usually 'I was able to' or 'I managed to', not 'I could'. And with see, hear, smell, English often adds can where French doesn't: I can hear music = j'entends de la musique.",
+    "fr": "« Pouvoir » et « savoir » se traduisent tous deux par can : je sais nager = I can swim. « J'ai pu » se dit en général « I was able to » ou « I managed to », et non « I could ». Avec see, hear, smell, l'anglais ajoute souvent can : I can hear music = j'entends de la musique."
+   },
+   "commonMistakes": [
+    "modal_plus_to",
+    "modal_plus_s",
+    "modal_with_do",
+    "past_of_can",
+    "could_single_success",
+    "double_modal",
+    "be_able_form"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Past of can (general ability)?",
+       "fr": "Passé de can (capacité générale) ?"
+      },
+      "back": "could: I could swim when I was five."
+     },
+     {
+      "front": {
+       "en": "Future of can?",
+       "fr": "Futur de can ?"
+      },
+      "back": "will be able to: I'll be able to help tomorrow."
+     },
+     {
+      "front": {
+       "en": "'J'ai pu le joindre' in English?",
+       "fr": "« J'ai pu le joindre » en anglais ?"
+      },
+      "back": "I managed to / was able to reach him."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you can do now and one thing you couldn't do as a child.",
+      "fr": "Écrivez deux choses que vous savez faire aujourd'hui et une chose que vous ne saviez pas faire enfant."
+     },
+     {
+      "en": "Write a card about a difficult task you finally managed to do.",
+      "fr": "Créez une carte sur une tâche difficile que vous avez finalement réussi à faire."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ab01",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "My daughter ___ (can / swim) very well.",
+     "answers": [
+      "can swim"
+     ],
+     "commonWrong": [
+      {
+       "text": "cans swim",
+       "mistake": "modal_plus_s"
+      },
+      {
+       "text": "can swims",
+       "mistake": "modal_plus_s"
+      },
+      {
+       "text": "can to swim",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Can doesn't change with he/she, and the verb after it is the base form: can swim.",
+      "fr": "Can ne change pas avec he/she, et le verbe qui suit est à la base verbale : can swim."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab02",
+     "type": "mcq",
+     "level": "A1",
+     "context": "work",
+     "prompt": "___ speak Spanish?",
+     "options": [
+      {
+       "text": "Can you",
+       "correct": true
+      },
+      {
+       "text": "Do you can",
+       "correct": false,
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "You can",
+       "correct": false,
+       "mistake": "modal_question_order"
+      },
+      {
+       "text": "Are you can",
+       "correct": false,
+       "mistake": "modal_with_do"
+      }
+     ],
+     "explanation": {
+      "en": "Questions with can: Can + subject + base verb. No do.",
+      "fr": "Question avec can : Can + sujet + base verbale. Pas de do."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab03",
+     "type": "transform",
+     "level": "A1",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "I can open the attachment.",
+     "answers": [
+      "I can't open the attachment.",
+      "I cannot open the attachment."
+     ],
+     "commonWrong": [
+      {
+       "text": "I don't can open the attachment.",
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "I can not to open the attachment.",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Negative of can: can't or cannot (one word). No don't.",
+      "fr": "Négation de can : can't ou cannot (en un mot). Pas de don't."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab04",
+     "type": "fix",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "He can to play the guitar.",
+     "answers": [
+      "He can play the guitar."
+     ],
+     "mistake": "modal_plus_to",
+     "explanation": {
+      "en": "No 'to' after can: he can play.",
+      "fr": "Pas de « to » après can : he can play."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab05",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "When I was five, I ___ (can / read) already.",
+     "answers": [
+      "could read"
+     ],
+     "commonWrong": [
+      {
+       "text": "can read",
+       "mistake": "past_of_can"
+      },
+      {
+       "text": "could to read",
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "was able read",
+       "mistake": "be_able_form"
+      }
+     ],
+     "explanation": {
+      "en": "A general ability in the past ('when I was five'): could + base verb.",
+      "fr": "Une capacité générale dans le passé (« when I was five ») : could + base verbale."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I'm sorry, I ___ come to the meeting yesterday. My train was cancelled.",
+     "options": [
+      {
+       "text": "couldn't",
+       "correct": true
+      },
+      {
+       "text": "can't",
+       "correct": false,
+       "mistake": "past_of_can"
+      },
+      {
+       "text": "don't can",
+       "correct": false,
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Past ('yesterday'): couldn't. Couldn't is fine for one occasion in the negative.",
+      "fr": "Passé (« yesterday ») : couldn't. Au négatif, couldn't convient aussi pour une occasion précise."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab07",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I will can send you the figures tomorrow.",
+     "answers": [
+      "I will be able to send you the figures tomorrow.",
+      "I'll be able to send you the figures tomorrow.",
+      "I can send you the figures tomorrow."
+     ],
+     "mistake": "double_modal",
+     "explanation": {
+      "en": "Two modals can't go together: will be able to (or simply 'I can send... tomorrow').",
+      "fr": "Deux modaux ne peuvent pas se suivre : will be able to (ou simplement « I can send... tomorrow »)."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab08",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I've tried all morning, but I ___ (not / be able to) reach him so far.",
+     "answers": [
+      "haven't been able to",
+      "have not been able to"
+     ],
+     "commonWrong": [
+      {
+       "text": "couldn't",
+       "mistake": "be_able_form"
+      },
+      {
+       "text": "can't",
+       "mistake": "be_able_form"
+      },
+      {
+       "text": "haven't could",
+       "mistake": "double_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Present perfect ('so far'): can has no perfect form, so use haven't been able to.",
+      "fr": "Present perfect (« so far ») : can n'a pas de forme au present perfect, on utilise donc haven't been able to."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab09",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The road was blocked, but in the end we ___ find another way to the airport.",
+     "options": [
+      {
+       "text": "managed to",
+       "correct": true
+      },
+      {
+       "text": "could",
+       "correct": false,
+       "mistake": "could_single_success"
+      },
+      {
+       "text": "can",
+       "correct": false,
+       "mistake": "past_of_can"
+      },
+      {
+       "text": "could to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "One specific success in the past: managed to (or were able to), not could.",
+      "fr": "Une réussite ponctuelle dans le passé : managed to (ou were able to), et non could."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab10",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "After three hours, she could finally fix the bug.",
+     "answers": [
+      "After three hours, she was finally able to fix the bug.",
+      "After three hours, she finally managed to fix the bug.",
+      "After three hours, she managed to fix the bug.",
+      "After three hours, she was able to fix the bug.",
+      "After three hours, she finally was able to fix the bug."
+     ],
+     "mistake": "could_single_success",
+     "explanation": {
+      "en": "'Finally' = one success on one occasion: was able to or managed to.",
+      "fr": "« Finally » = une réussite à une occasion précise : was able to ou managed to."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab11",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'd love ___ (be able to) work from home two days a week.",
+     "answers": [
+      "to be able to"
+     ],
+     "commonWrong": [
+      {
+       "text": "to can",
+       "mistake": "be_able_form"
+      },
+      {
+       "text": "can",
+       "mistake": "be_able_form"
+      },
+      {
+       "text": "being able to",
+       "mistake": "be_able_form"
+      }
+     ],
+     "explanation": {
+      "en": "After 'I'd love' you need a to-infinitive, and can has none: to be able to.",
+      "fr": "Après « I'd love » il faut un infinitif avec to, et can n'en a pas : to be able to."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab12",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Open the window, please. I ___ smell gas.",
+     "options": [
+      {
+       "text": "can",
+       "correct": true
+      },
+      {
+       "text": "am smelling",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "could",
+       "correct": false,
+       "mistake": "past_of_can"
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "With see, hear, smell, taste and feel, English often uses can for what you perceive now: I can smell gas.",
+      "fr": "Avec see, hear, smell, taste et feel, l'anglais emploie souvent can pour ce qu'on perçoit maintenant : I can smell gas."
+     },
+     "unit": "ability"
+    },
+    {
+     "id": "ab13",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'J'ai pu parler au directeur.' In English: I ___ to the director.",
+     "options": [
+      {
+       "text": "was able to speak",
+       "correct": true
+      },
+      {
+       "text": "could speak",
+       "correct": false,
+       "mistake": "pouvoir_transfer"
+      },
+      {
+       "text": "have could speak",
+       "correct": false,
+       "mistake": "double_modal"
+      },
+      {
+       "text": "can spoke",
+       "correct": false,
+       "mistake": "modal_plus_form"
+      }
+     ],
+     "explanation": {
+      "en": "'J'ai pu' for one occasion = was able to (or managed to).",
+      "fr": "« J'ai pu » pour une occasion précise = was able to (ou managed to)."
+     },
+     "unit": "ability"
+    }
+   ]
+  },
+  {
+   "id": "requests_permission",
+   "name": {
+    "en": "Requests, offers and permission",
+    "fr": "Demandes, offres et permission"
+   },
+   "group": "ability",
+   "levels": [
+    "A1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "politeness",
+    "points": [
+     {
+      "word": "Can you...?",
+      "value": 40
+     },
+     {
+      "word": "Will you...?",
+      "value": 35
+     },
+     {
+      "word": "Could you...?",
+      "value": 65
+     },
+     {
+      "word": "Would you...?",
+      "value": 70
+     },
+     {
+      "word": "Would you mind -ing?",
+      "value": 85
+     },
+     {
+      "word": "May I...?",
+      "value": 85
+     },
+     {
+      "word": "I was wondering if...",
+      "value": 95
+     }
+    ]
+   },
+   "summary": {
+    "en": "Can, could, may and would to ask for things, ask permission and offer help, and be allowed to for rules. The more indirect the form, the more polite.",
+    "fr": "Can, could, may et would pour demander quelque chose, demander la permission et proposer son aide, et be allowed to pour les règles. Plus la forme est indirecte, plus elle est polie."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "You can / may + base verb (permission)",
+      "fr": "You can / may + base verbale (permission)"
+     },
+     "examples": [
+      "You can leave your coat here.",
+      "Visitors may park in zone B."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "You can't / may not / aren't allowed to + base verb",
+      "fr": "You can't / may not / aren't allowed to + base verbale"
+     },
+     "examples": [
+      "You can't use your phone during the exam."
+     ]
+    },
+    "question": {
+     "pattern": "Can / Could / May I...? · Can / Could / Would you...? · Shall I...? · Would you mind + -ing?",
+     "examples": [
+      "Could I borrow your charger?",
+      "Would you mind closing the door?",
+      "Shall I book a table?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Asking permission: Can I (informal) → Could I → May I (formal). Asking someone to do something: Can you → Could you / Would you → Would you mind + -ing. Offering: Shall I / Can I / Would you like me to...? Rules: be allowed to.",
+    "fr": "Demander la permission : Can I (familier) → Could I → May I (soutenu). Demander à quelqu'un de faire quelque chose : Can you → Could you / Would you → Would you mind + -ing. Proposer : Shall I / Can I / Would you like me to...? Règles : be allowed to."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Asking permission",
+      "fr": "Demander la permission"
+     },
+     "example": "Could I leave a bit early today?"
+    },
+    {
+     "label": {
+      "en": "Asking someone to do something",
+      "fr": "Demander à quelqu'un de faire quelque chose"
+     },
+     "example": "Could you send me the agenda?"
+    },
+    {
+     "label": {
+      "en": "Offers and suggestions",
+      "fr": "Offres et suggestions"
+     },
+     "example": "Shall I print the slides? Shall we take a break?"
+    },
+    {
+     "label": {
+      "en": "Giving or refusing permission",
+      "fr": "Accorder ou refuser la permission"
+     },
+     "example": "Of course you can. / I'm afraid you can't."
+    },
+    {
+     "label": {
+      "en": "Rules (be allowed to)",
+      "fr": "Règles (be allowed to)"
+     },
+     "example": "We aren't allowed to use personal email at work."
+    }
+   ],
+   "signalWords": [
+    "please",
+    "Do you think...",
+    "I was wondering if...",
+    "Of course",
+    "Sure",
+    "I'm afraid not",
+    "Not at all"
+   ],
+   "frenchTip": {
+    "en": "'Est-ce que je peux...?' = Can I...? or Could I...? (could is not past here, just more polite). 'Voulez-vous que je...?' = Shall I...? or Would you like me to...? 'Ça vous dérangerait de...?' = Would you mind + -ing? And answer No to say it's fine!",
+    "fr": "« Est-ce que je peux...? » = Can I...? ou Could I...? (could n'est pas un passé ici, juste plus poli). « Voulez-vous que je...? » = Shall I...? ou Would you like me to...? « Ça vous dérangerait de...? » = Would you mind + -ing? Et répondez No pour dire que ça ne pose pas de problème !"
+   },
+   "commonMistakes": [
+    "may_you",
+    "would_mind_ing",
+    "mind_answer",
+    "shall_offer",
+    "too_direct",
+    "allowed_form"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Most polite way to ask someone to do something?",
+       "fr": "Façon la plus polie de demander à quelqu'un de faire quelque chose ?"
+      },
+      "back": "Would you mind + -ing...? / Could you possibly...?"
+     },
+     {
+      "front": {
+       "en": "Offer to open the window?",
+       "fr": "Proposer d'ouvrir la fenêtre ?"
+      },
+      "back": "Shall I open the window?"
+     },
+     {
+      "front": {
+       "en": "'Would you mind...?' Yes, that's fine = ?",
+       "fr": "« Would you mind...? » Oui, pas de problème = ?"
+      },
+      "back": "No, not at all. / No, go ahead."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a polite request you could send to a colleague you don't know well.",
+      "fr": "Écrivez une demande polie que vous pourriez envoyer à un collègue que vous connaissez peu."
+     },
+     {
+      "en": "Write one rule at your workplace or school with 'allowed to'.",
+      "fr": "Écrivez une règle de votre lieu de travail ou d'études avec « allowed to »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rq01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ I open the window? It's hot in here.",
+     "options": [
+      {
+       "text": "Can",
+       "correct": true
+      },
+      {
+       "text": "Do",
+       "correct": false,
+       "mistake": "shall_offer"
+      },
+      {
+       "text": "Must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "Am",
+       "correct": false,
+       "mistake": "modal_with_do"
+      }
+     ],
+     "explanation": {
+      "en": "Asking permission: Can I...?",
+      "fr": "Demander la permission : Can I...?"
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq02",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "___ you ___ (could / help) me with this printer, please?",
+     "answers": [
+      "Could / help",
+      "Could help"
+     ],
+     "commonWrong": [
+      {
+       "text": "Could / to help",
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "Do / could help",
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "Could / helping",
+       "mistake": "modal_plus_form"
+      }
+     ],
+     "explanation": {
+      "en": "Request: Could + you + base verb.",
+      "fr": "Demande : Could + you + base verbale."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "'This box is heavy.' '___ carry it for you?'",
+     "options": [
+      {
+       "text": "Shall I",
+       "correct": true
+      },
+      {
+       "text": "Do I",
+       "correct": false,
+       "mistake": "shall_offer"
+      },
+      {
+       "text": "Will I",
+       "correct": false,
+       "mistake": "shall_offer"
+      },
+      {
+       "text": "Must I",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "An offer to help: Shall I...? (or Can I / Should I).",
+      "fr": "Une offre d'aide : Shall I...? (ou Can I / Should I)."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq04",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "May you send me the report by Friday?",
+     "answers": [
+      "Could you send me the report by Friday?",
+      "Can you send me the report by Friday?",
+      "Would you send me the report by Friday?"
+     ],
+     "mistake": "may_you",
+     "explanation": {
+      "en": "May is for asking permission (May I...?), not for asking someone to do something: Could you...?",
+      "fr": "May sert à demander la permission (May I...?), pas à demander à quelqu'un de faire quelque chose : Could you...?"
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq05",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We ___ (not / allow) to use our phones in the lab.",
+     "answers": [
+      "aren't allowed",
+      "are not allowed",
+      "'re not allowed"
+     ],
+     "commonWrong": [
+      {
+       "text": "don't allow",
+       "mistake": "allowed_form"
+      },
+      {
+       "text": "aren't allow",
+       "mistake": "allowed_form"
+      },
+      {
+       "text": "mustn't allowed",
+       "mistake": "allowed_form"
+      }
+     ],
+     "explanation": {
+      "en": "Rules: be (not) allowed to. Here: we aren't allowed to.",
+      "fr": "Règles : be (not) allowed to. Ici : we aren't allowed to."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq06",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Would you mind ___ (close) the door? It's a bit noisy.",
+     "answers": [
+      "closing"
+     ],
+     "commonWrong": [
+      {
+       "text": "to close",
+       "mistake": "would_mind_ing"
+      },
+      {
+       "text": "close",
+       "mistake": "would_mind_ing"
+      }
+     ],
+     "explanation": {
+      "en": "Mind + -ing: Would you mind closing...?",
+      "fr": "Mind + -ing : Would you mind closing...?"
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Would you mind if I sat here?' (= You can sit here.) '___'",
+     "options": [
+      {
+       "text": "No, not at all.",
+       "correct": true
+      },
+      {
+       "text": "Yes, I would.",
+       "correct": false,
+       "mistake": "mind_answer"
+      },
+      {
+       "text": "Yes, of course.",
+       "correct": false,
+       "mistake": "mind_answer"
+      },
+      {
+       "text": "No, you mustn't.",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "'Would you mind' = is it a problem? 'No, not at all' means it's fine.",
+      "fr": "« Would you mind » = est-ce que ça vous dérange ? « No, not at all » veut dire que c'est d'accord."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Email to a client you've never met: '___ send us your updated address?'",
+     "options": [
+      {
+       "text": "Could you please",
+       "correct": true
+      },
+      {
+       "text": "Send",
+       "correct": false,
+       "mistake": "too_direct"
+      },
+      {
+       "text": "You must",
+       "correct": false,
+       "mistake": "too_direct"
+      },
+      {
+       "text": "May you",
+       "correct": false,
+       "mistake": "may_you"
+      }
+     ],
+     "explanation": {
+      "en": "With a client, soften the request: Could you please...?",
+      "fr": "Avec un client, on adoucit la demande : Could you please...?"
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq09",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "When I was a teenager, I wasn't allow to go out after ten.",
+     "answers": [
+      "When I was a teenager, I wasn't allowed to go out after ten.",
+      "When I was a teenager, I was not allowed to go out after ten."
+     ],
+     "mistake": "allowed_form",
+     "explanation": {
+      "en": "Be allowed to: keep the -ed. I wasn't allowed to.",
+      "fr": "Be allowed to : gardez le -ed. I wasn't allowed to."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq10",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this request more polite with 'Would you mind'.",
+      "fr": "Rendez cette demande plus polie avec « Would you mind »."
+     },
+     "prompt": "Turn off your camera.",
+     "answers": [
+      "Would you mind turning off your camera?",
+      "Would you mind turning your camera off?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Would you mind to turn off your camera?",
+       "mistake": "would_mind_ing"
+      },
+      {
+       "text": "Would you mind turn off your camera?",
+       "mistake": "would_mind_ing"
+      }
+     ],
+     "explanation": {
+      "en": "Would you mind + -ing form: turning.",
+      "fr": "Would you mind + forme en -ing : turning."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq11",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'___ I could have Friday off?' — very polite request to your manager.",
+     "options": [
+      {
+       "text": "I was wondering if",
+       "correct": true
+      },
+      {
+       "text": "Can",
+       "correct": false,
+       "mistake": "too_direct"
+      },
+      {
+       "text": "Do you mind if",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "May",
+       "correct": false,
+       "mistake": "may_you"
+      }
+     ],
+     "explanation": {
+      "en": "'I was wondering if I could...' is a very polite, indirect way to ask for something.",
+      "fr": "« I was wondering if I could... » est une façon très polie et indirecte de demander quelque chose."
+     },
+     "unit": "requests_permission"
+    },
+    {
+     "id": "rq12",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Next year, staff ___ (allow) to work from abroad for up to a month.",
+     "answers": [
+      "will be allowed",
+      "'ll be allowed"
+     ],
+     "commonWrong": [
+      {
+       "text": "will can",
+       "mistake": "double_modal"
+      },
+      {
+       "text": "will allowed",
+       "mistake": "allowed_form"
+      },
+      {
+       "text": "can",
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Future permission: will be allowed to (can has no future form).",
+      "fr": "Permission future : will be allowed to (can n'a pas de forme au futur)."
+     },
+     "unit": "requests_permission"
+    }
+   ]
+  },
+  {
+   "id": "must_have_to",
+   "name": {
+    "en": "Obligation: must, have to, mustn't, don't have to",
+    "fr": "Obligation : must, have to, mustn't, don't have to"
+   },
+   "group": "obligation",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "obligation",
+    "points": [
+     {
+      "word": "must / have to",
+      "value": 100
+     },
+     {
+      "word": "need to",
+      "value": 85
+     },
+     {
+      "word": "should",
+      "value": 60
+     },
+     {
+      "word": "don't have to / needn't",
+      "value": 20
+     },
+     {
+      "word": "mustn't / can't",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "Must and have to for obligation and necessity. Mustn't for prohibition, don't have to for no obligation. Had to for the past, will have to for the future.",
+    "fr": "Must et have to pour l'obligation et la nécessité. Mustn't pour l'interdiction, don't have to pour l'absence d'obligation. Had to pour le passé, will have to pour le futur."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + must + base verb · subject + have/has to + base verb",
+      "fr": "sujet + must + base verbale · sujet + have/has to + base verbale"
+     },
+     "examples": [
+      "You must wear a helmet on site.",
+      "She has to start at 7 on Mondays."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + mustn't + base verb (forbidden) · subject + don't/doesn't have to (not necessary)",
+      "fr": "sujet + mustn't + base verbale (interdit) · sujet + don't/doesn't have to (pas nécessaire)"
+     },
+     "examples": [
+      "You mustn't share your password.",
+      "You don't have to print it; a PDF is fine."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do/Does + subject + have to + base verb? (Must I...? is formal)",
+      "fr": "Do/Does + sujet + have to + base verbale ? (Must I...? est soutenu)"
+     },
+     "examples": [
+      "Do I have to sign both copies?",
+      "Does he have to travel a lot?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Must never changes and has no past or future: use had to and will have to. Have to is an ordinary verb: has to with he/she/it, and do/does/did in questions and negatives.",
+    "fr": "Must est invariable et n'a ni passé ni futur : on utilise had to et will have to. Have to se conjugue comme un verbe ordinaire : has to avec he/she/it, et do/does/did aux questions et négations."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Rules and laws",
+      "fr": "Règles et lois"
+     },
+     "example": "All visitors must sign in at reception."
+    },
+    {
+     "label": {
+      "en": "Obligations from outside (job, situation)",
+      "fr": "Obligations extérieures (travail, situation)"
+     },
+     "example": "I have to wear a suit for work."
+    },
+    {
+     "label": {
+      "en": "Personal necessity (speaker's feeling)",
+      "fr": "Nécessité personnelle (avis de celui qui parle)"
+     },
+     "example": "I must remember to call the bank."
+    },
+    {
+     "label": {
+      "en": "Prohibition: mustn't",
+      "fr": "Interdiction : mustn't"
+     },
+     "example": "You mustn't park in front of the gate."
+    },
+    {
+     "label": {
+      "en": "No obligation: don't have to",
+      "fr": "Absence d'obligation : don't have to"
+     },
+     "example": "You don't have to come, but you're welcome."
+    },
+    {
+     "label": {
+      "en": "Past and future obligation",
+      "fr": "Obligation passée et future"
+     },
+     "example": "We had to cancel the trip. You'll have to wait."
+    }
+   ],
+   "signalWords": [
+    "it's compulsory",
+    "it's the law",
+    "it's forbidden",
+    "it's optional",
+    "yesterday (had to)",
+    "tomorrow (will have to)"
+   ],
+   "frenchTip": {
+    "en": "The biggest trap: 'Tu ne dois pas venir' (forbidden) = You mustn't come, but 'Tu n'es pas obligé de venir' = You don't have to come. Never use mustn't for 'not necessary'. And 'J'ai dû partir' (obligation) = I had to leave.",
+    "fr": "Le piège principal : « Tu ne dois pas venir » (interdit) = You mustn't come, mais « Tu n'es pas obligé de venir » = You don't have to come. N'employez jamais mustn't pour « pas nécessaire ». Et « J'ai dû partir » (obligation) = I had to leave."
+   },
+   "commonMistakes": [
+    "mustnt_vs_dont_have_to",
+    "dont_have_to_for_ban",
+    "must_past",
+    "have_to_form",
+    "must_vs_have_to",
+    "double_modal",
+    "devoir_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "You mustn't vs you don't have to?",
+       "fr": "You mustn't ou you don't have to ?"
+      },
+      "back": "mustn't = forbidden · don't have to = not necessary"
+     },
+     {
+      "front": {
+       "en": "Past of must?",
+       "fr": "Passé de must ?"
+      },
+      "back": "had to: I had to work late yesterday."
+     },
+     {
+      "front": {
+       "en": "'Tu n'es pas obligé de répondre' in English?",
+       "fr": "« Tu n'es pas obligé de répondre » en anglais ?"
+      },
+      "back": "You don't have to answer."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you have to do at work or school, and one thing you don't have to do.",
+      "fr": "Écrivez deux choses que vous devez faire au travail ou en cours, et une chose que vous n'êtes pas obligé de faire."
+     },
+     {
+      "en": "Write one rule with mustn't from a place you know (a gym, an office, a plane).",
+      "fr": "Écrivez une règle avec mustn't pour un lieu que vous connaissez (salle de sport, bureau, avion)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "mh01",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "In this job, you ___ (have to / wear) a uniform.",
+     "answers": [
+      "have to wear"
+     ],
+     "commonWrong": [
+      {
+       "text": "have wear",
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "have to wearing",
+       "mistake": "modal_plus_form"
+      },
+      {
+       "text": "must to wear",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Have to + base verb: have to wear.",
+      "fr": "Have to + base verbale : have to wear."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "My boss ___ (have to / travel) to Brussels every month.",
+     "answers": [
+      "has to travel"
+     ],
+     "commonWrong": [
+      {
+       "text": "have to travel",
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "has to travels",
+       "mistake": "modal_plus_s"
+      },
+      {
+       "text": "must to travel",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "'My boss' = he/she: has to + base verb.",
+      "fr": "« My boss » = he/she : has to + base verbale."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "You ___ smoke in the hospital. It's forbidden.",
+     "options": [
+      {
+       "text": "mustn't",
+       "correct": true
+      },
+      {
+       "text": "don't have to",
+       "correct": false,
+       "mistake": "dont_have_to_for_ban"
+      },
+      {
+       "text": "don't must",
+       "correct": false,
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "needn't",
+       "correct": false,
+       "mistake": "dont_have_to_for_ban"
+      }
+     ],
+     "explanation": {
+      "en": "Forbidden = mustn't.",
+      "fr": "Interdit = mustn't."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Tomorrow is a holiday, so we ___ go to work.",
+     "options": [
+      {
+       "text": "don't have to",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_vs_dont_have_to"
+      },
+      {
+       "text": "don't must",
+       "correct": false,
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "haven't to",
+       "correct": false,
+       "mistake": "have_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "Not necessary (we can stay home) = don't have to.",
+      "fr": "Pas nécessaire (on peut rester chez soi) = don't have to."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh05",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Yesterday I must stay at the office until 9 pm.",
+     "answers": [
+      "Yesterday I had to stay at the office until 9 pm.",
+      "Yesterday I had to stay at the office until 9pm."
+     ],
+     "mistake": "must_past",
+     "explanation": {
+      "en": "Must has no past: had to.",
+      "fr": "Must n'a pas de passé : had to."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh06",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "She has to work on Saturdays.",
+     "answers": [
+      "Does she have to work on Saturdays?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Has she to work on Saturdays?",
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "Does she has to work on Saturdays?",
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "Must she to work on Saturdays?",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Have to is an ordinary verb: Does she have to...?",
+      "fr": "Have to est un verbe ordinaire : Does she have to...?"
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You mustn't bring a laptop. We'll give you one.",
+     "answers": [
+      "You don't have to bring a laptop. We'll give you one.",
+      "You needn't bring a laptop. We'll give you one.",
+      "You don't need to bring a laptop. We'll give you one."
+     ],
+     "mistake": "mustnt_vs_dont_have_to",
+     "explanation": {
+      "en": "It isn't forbidden, it just isn't necessary: don't have to (or needn't).",
+      "fr": "Ce n'est pas interdit, simplement pas nécessaire : don't have to (ou needn't)."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh08",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If the client doesn't pay, we ___ (have to / take) legal action.",
+     "answers": [
+      "will have to take",
+      "'ll have to take"
+     ],
+     "commonWrong": [
+      {
+       "text": "will must take",
+       "mistake": "double_modal"
+      },
+      {
+       "text": "must take",
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "will have take",
+       "mistake": "have_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "Future obligation: will have to (must has no future form).",
+      "fr": "Obligation future : will have to (must n'a pas de forme au futur)."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh09",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Sign on the notice: 'Passengers ___ keep their seat belts fastened.'",
+     "options": [
+      {
+       "text": "must",
+       "correct": true
+      },
+      {
+       "text": "should",
+       "correct": false,
+       "mistake": "rule_too_weak"
+      },
+      {
+       "text": "have",
+       "correct": false,
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "can",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "A written rule: must.",
+      "fr": "Une règle écrite : must."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh10",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I really ___ call my grandmother. I haven't spoken to her for weeks.",
+     "options": [
+      {
+       "text": "must",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "had to",
+       "correct": false,
+       "mistake": "must_past"
+      },
+      {
+       "text": "don't have to",
+       "correct": false,
+       "mistake": "mustnt_vs_dont_have_to"
+      }
+     ],
+     "explanation": {
+      "en": "A personal feeling of necessity (the speaker decides): must.",
+      "fr": "Un sentiment personnel de nécessité (c'est celui qui parle qui décide) : must."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh11",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ you ___ (have to / show) your passport at the border last time?",
+     "answers": [
+      "Did / have to show",
+      "Did have to show"
+     ],
+     "commonWrong": [
+      {
+       "text": "Must / show",
+       "mistake": "must_past"
+      },
+      {
+       "text": "Had / to show",
+       "mistake": "have_to_form"
+      },
+      {
+       "text": "Did / had to show",
+       "mistake": "have_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "Past question with have to: Did + subject + have to + base verb.",
+      "fr": "Question au passé avec have to : Did + sujet + have to + base verbale."
+     },
+     "unit": "must_have_to"
+    },
+    {
+     "id": "mh12",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Il a dû annuler la réunion' (he was obliged to). In English: He ___ the meeting.",
+     "options": [
+      {
+       "text": "had to cancel",
+       "correct": true
+      },
+      {
+       "text": "must cancel",
+       "correct": false,
+       "mistake": "must_past"
+      },
+      {
+       "text": "must have cancelled",
+       "correct": false,
+       "mistake": "devoir_transfer"
+      },
+      {
+       "text": "has must cancel",
+       "correct": false,
+       "mistake": "must_past"
+      }
+     ],
+     "explanation": {
+      "en": "Here 'a dû' means an obligation in the past: had to. (Must have cancelled would be a guess.)",
+      "fr": "Ici « a dû » exprime une obligation passée : had to. (Must have cancelled serait une supposition.)"
+     },
+     "unit": "must_have_to"
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "name": {
+    "en": "Advice: should, ought to, had better",
+    "fr": "Conseil : should, ought to, had better"
+   },
+   "group": "obligation",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "obligation",
+    "points": [
+     {
+      "word": "must",
+      "value": 100
+     },
+     {
+      "word": "had better",
+      "value": 80
+     },
+     {
+      "word": "should / ought to",
+      "value": 60
+     },
+     {
+      "word": "could (suggestion)",
+      "value": 30
+     }
+    ]
+   },
+   "summary": {
+    "en": "Should and ought to for advice and opinions, had better for strong advice with a warning, and could for a softer suggestion.",
+    "fr": "Should et ought to pour donner un conseil ou un avis, had better pour un conseil appuyé avec une mise en garde, et could pour une suggestion plus douce."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + should / ought to / had better ('d better) + base verb",
+      "fr": "sujet + should / ought to / had better ('d better) + base verbale"
+     },
+     "examples": [
+      "You should update your CV.",
+      "You'd better hurry, the train leaves in five minutes."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + shouldn't / had better not + base verb",
+      "fr": "sujet + shouldn't / had better not + base verbale"
+     },
+     "examples": [
+      "You shouldn't work so late.",
+      "We'd better not be late."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Should + subject + base verb?",
+      "fr": "Should + sujet + base verbale?"
+     },
+     "examples": [
+      "Should I accept the offer?",
+      "What should we do?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Should never changes and takes no 'to'. Ought keeps 'to' (ought to), but in questions and negatives should is far more common. Had better has no 'to' and is about now or the future, despite 'had'.",
+    "fr": "Should est invariable et ne prend pas « to ». Ought garde « to » (ought to), mais pour les questions et négations should est bien plus courant. Had better ne prend pas « to » et concerne le présent ou le futur, malgré « had »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Advice and recommendations",
+      "fr": "Conseils et recommandations"
+     },
+     "example": "You should talk to HR about it."
+    },
+    {
+     "label": {
+      "en": "Asking for advice",
+      "fr": "Demander un conseil"
+     },
+     "example": "Should I call him or send an email?"
+    },
+    {
+     "label": {
+      "en": "Opinion about what is right",
+      "fr": "Avis sur ce qui est juste"
+     },
+     "example": "Companies ought to pay interns."
+    },
+    {
+     "label": {
+      "en": "Strong advice with a warning (had better)",
+      "fr": "Conseil appuyé avec mise en garde (had better)"
+     },
+     "example": "You'd better save your work or you'll lose it."
+    },
+    {
+     "label": {
+      "en": "Expectation (should = probably)",
+      "fr": "Attente (should = probablement)"
+     },
+     "example": "The parcel should arrive tomorrow."
+    }
+   ],
+   "signalWords": [
+    "I think...",
+    "I don't think you should...",
+    "If I were you...",
+    "It's a good idea to...",
+    "or else..."
+   ],
+   "frenchTip": {
+    "en": "'Tu devrais' = you should. 'Tu ferais mieux de' = you'd better. Careful: 'Tu dois' as advice between friends often sounds too strong with must in English; should is safer.",
+    "fr": "« Tu devrais » = you should. « Tu ferais mieux de » = you'd better. Attention : « Tu dois » employé comme conseil entre amis sonne souvent trop fort avec must en anglais ; should est plus sûr."
+   },
+   "commonMistakes": [
+    "modal_plus_to",
+    "modal_plus_s",
+    "ought_to_form",
+    "had_better_form",
+    "advice_too_strong",
+    "rule_too_weak"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Giving advice?",
+       "fr": "Donner un conseil ?"
+      },
+      "back": "You should / ought to + base verb"
+     },
+     {
+      "front": {
+       "en": "Negative of had better?",
+       "fr": "Négation de had better ?"
+      },
+      "back": "had better not + base verb: You'd better not tell him."
+     },
+     {
+      "front": {
+       "en": "'Tu ferais mieux de partir' in English?",
+       "fr": "« Tu ferais mieux de partir » en anglais ?"
+      },
+      "back": "You'd better leave."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three pieces of advice for someone starting your job or your course.",
+      "fr": "Écrivez trois conseils pour quelqu'un qui commence votre travail ou votre formation."
+     },
+     {
+      "en": "Write a warning with 'had better' that you could give a friend.",
+      "fr": "Écrivez une mise en garde avec « had better » que vous pourriez donner à un ami."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sh01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "You look tired. You ___ (should / go) to bed early.",
+     "answers": [
+      "should go"
+     ],
+     "commonWrong": [
+      {
+       "text": "should to go",
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "should going",
+       "mistake": "modal_plus_form"
+      },
+      {
+       "text": "must go",
+       "mistake": "advice_too_strong"
+      }
+     ],
+     "explanation": {
+      "en": "Advice: should + base verb.",
+      "fr": "Conseil : should + base verbale."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh02",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "He shoulds ask his manager for help.",
+     "answers": [
+      "He should ask his manager for help."
+     ],
+     "mistake": "modal_plus_s",
+     "explanation": {
+      "en": "Should never takes -s: he should ask.",
+      "fr": "Should ne prend jamais de -s : he should ask."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh03",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "I should call the client back.",
+     "answers": [
+      "Should I call the client back?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Do I should call the client back?",
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "I should call the client back?",
+       "mistake": "modal_question_order"
+      }
+     ],
+     "explanation": {
+      "en": "Should + subject + base verb.",
+      "fr": "Should + sujet + base verbale."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "'I've had a headache for three days.' 'You ___ see a doctor.'",
+     "options": [
+      {
+       "text": "should",
+       "correct": true
+      },
+      {
+       "text": "should to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "had better to",
+       "correct": false,
+       "mistake": "had_better_form"
+      },
+      {
+       "text": "don't have to",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Advice: should + base verb.",
+      "fr": "Conseil : should + base verbale."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We ___ (ought / check) the figures again before we send them.",
+     "answers": [
+      "ought to check"
+     ],
+     "commonWrong": [
+      {
+       "text": "ought check",
+       "mistake": "ought_to_form"
+      },
+      {
+       "text": "ought to checking",
+       "mistake": "modal_plus_form"
+      },
+      {
+       "text": "should to check",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Ought keeps 'to': ought to check.",
+      "fr": "Ought garde « to » : ought to check."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You had better to back up your files tonight.",
+     "answers": [
+      "You had better back up your files tonight.",
+      "You'd better back up your files tonight."
+     ],
+     "mistake": "had_better_form",
+     "explanation": {
+      "en": "No 'to' after had better: you'd better back up.",
+      "fr": "Pas de « to » après had better : you'd better back up."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh07",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's icy outside. You ___ (had better / not / drive) tonight.",
+     "answers": [
+      "'d better not drive",
+      "had better not drive"
+     ],
+     "commonWrong": [
+      {
+       "text": "had better don't drive",
+       "mistake": "had_better_form"
+      },
+      {
+       "text": "hadn't better drive",
+       "mistake": "had_better_form"
+      },
+      {
+       "text": "had better not to drive",
+       "mistake": "had_better_form"
+      }
+     ],
+     "explanation": {
+      "en": "Negative: had better not + base verb.",
+      "fr": "Négation : had better not + base verbale."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "A friend asks your opinion about a new phone. You say: 'You ___ wait for the sales. It'll be cheaper.'",
+     "options": [
+      {
+       "text": "should",
+       "correct": true
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "advice_too_strong"
+      },
+      {
+       "text": "have to",
+       "correct": false,
+       "mistake": "advice_too_strong"
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Friendly advice: should. Must and have to sound like an order.",
+      "fr": "Conseil amical : should. Must et have to sonnent comme un ordre."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh09",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Notice at reception: 'All visitors ___ wear a badge at all times.'",
+     "options": [
+      {
+       "text": "must",
+       "correct": true
+      },
+      {
+       "text": "should",
+       "correct": false,
+       "mistake": "rule_too_weak"
+      },
+      {
+       "text": "had better",
+       "correct": false,
+       "mistake": "rule_too_weak"
+      },
+      {
+       "text": "ought",
+       "correct": false,
+       "mistake": "ought_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "A rule, not advice: must.",
+      "fr": "Une règle, pas un conseil : must."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh10",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I sent it by express post, so it ___ arrive by Thursday.",
+     "options": [
+      {
+       "text": "should",
+       "correct": true
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "had better",
+       "correct": false,
+       "mistake": "had_better_form"
+      },
+      {
+       "text": "has to",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "Should can mean 'it's probably going to happen': it should arrive by Thursday.",
+      "fr": "Should peut signifier « cela devrait normalement arriver » : it should arrive by Thursday."
+     },
+     "unit": "advice"
+    },
+    {
+     "id": "sh11",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'If I were you, I...'.",
+      "fr": "Réécrivez avec « If I were you, I... »."
+     },
+     "prompt": "You should negotiate your salary.",
+     "answers": [
+      "If I were you, I would negotiate my salary.",
+      "If I were you, I'd negotiate my salary."
+     ],
+     "commonWrong": [
+      {
+       "text": "If I were you, I will negotiate my salary.",
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "If I were you, I should to negotiate my salary.",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "If I were you, I'd + base verb: another way to give advice (and 'your' becomes 'my').",
+      "fr": "If I were you, I'd + base verbale : une autre façon de conseiller (et « your » devient « my »)."
+     },
+     "unit": "advice"
+    }
+   ]
+  },
+  {
+   "id": "need",
+   "name": {
+    "en": "Necessity: need to, needn't, didn't need to",
+    "fr": "Nécessité : need to, needn't, didn't need to"
+   },
+   "group": "obligation",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "obligation",
+    "points": [
+     {
+      "word": "need to",
+      "value": 85
+     },
+     {
+      "word": "don't need to / needn't",
+      "value": 20
+     },
+     {
+      "word": "didn't need to",
+      "value": 15
+     },
+     {
+      "word": "needn't have done",
+      "value": 10
+     }
+    ]
+   },
+   "summary": {
+    "en": "Need to for necessity, don't need to or needn't for no necessity, and the C1 difference between didn't need to (not necessary) and needn't have done (done, but unnecessary).",
+    "fr": "Need to pour la nécessité, don't need to ou needn't pour l'absence de nécessité, et la nuance C1 entre didn't need to (pas nécessaire) et needn't have done (fait, mais inutilement)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + need(s) to + base verb",
+      "fr": "sujet + need(s) to + base verbale"
+     },
+     "examples": [
+      "I need to renew my passport.",
+      "She needs to finish by six."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + don't/doesn't need to · needn't + base verb",
+      "fr": "sujet + don't/doesn't need to · needn't + base verbale"
+     },
+     "examples": [
+      "You don't need to bring anything.",
+      "You needn't worry."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do/Does + subject + need to + base verb?",
+      "fr": "Do/Does + sujet + need to + base verbale?"
+     },
+     "examples": [
+      "Do we need to book in advance?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Need to is an ordinary verb (needs with he/she/it, do/does in questions). Needn't is a modal: no 'to', no -s. Past: didn't need to + base verb, or needn't have + past participle.",
+    "fr": "Need to est un verbe ordinaire (needs avec he/she/it, do/does à la question). Needn't est un modal : pas de « to », pas de -s. Passé : didn't need to + base verbale, ou needn't have + participe passé."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Necessity",
+      "fr": "Nécessité"
+     },
+     "example": "We need to talk about the budget."
+    },
+    {
+     "label": {
+      "en": "No necessity",
+      "fr": "Absence de nécessité"
+     },
+     "example": "You don't need to print it. / You needn't print it."
+    },
+    {
+     "label": {
+      "en": "Past: wasn't necessary (so not done)",
+      "fr": "Passé : pas nécessaire (donc pas fait)"
+     },
+     "example": "I didn't need to take a taxi; Tom drove me."
+    },
+    {
+     "label": {
+      "en": "Past: done, but unnecessary",
+      "fr": "Passé : fait, mais inutile"
+     },
+     "example": "I needn't have taken a taxi; the office was five minutes away."
+    }
+   ],
+   "signalWords": [
+    "it's necessary",
+    "it isn't necessary",
+    "in the end",
+    "after all",
+    "for nothing"
+   ],
+   "frenchTip": {
+    "en": "'Avoir besoin de' + verb = need to. 'Ce n'est pas la peine de' = you don't need to / you needn't. 'Ce n'était pas la peine que je prenne un taxi (mais je l'ai pris)' = I needn't have taken a taxi.",
+    "fr": "« Avoir besoin de » + verbe = need to. « Ce n'est pas la peine de » = you don't need to / you needn't. « Ce n'était pas la peine que je prenne un taxi (mais je l'ai pris) » = I needn't have taken a taxi."
+   },
+   "commonMistakes": [
+    "need_form",
+    "neednt_have_vs_didnt_need",
+    "mustnt_vs_dont_have_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Two ways to say 'not necessary'?",
+       "fr": "Deux façons de dire « pas nécessaire » ?"
+      },
+      "back": "You don't need to come. / You needn't come."
+     },
+     {
+      "front": {
+       "en": "didn't need to vs needn't have done?",
+       "fr": "didn't need to ou needn't have done ?"
+      },
+      "back": "didn't need to = not necessary (not done) · needn't have done = done, but unnecessary"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write something you did recently that, in the end, you needn't have done.",
+      "fr": "Écrivez une chose que vous avez faite récemment et qui, finalement, n'était pas nécessaire."
+     },
+     {
+      "en": "Write one thing a new colleague doesn't need to worry about.",
+      "fr": "Écrivez une chose dont un nouveau collègue n'a pas besoin de s'inquiéter."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "nd01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She ___ (need / finish) the report before Friday.",
+     "answers": [
+      "needs to finish"
+     ],
+     "commonWrong": [
+      {
+       "text": "need to finish",
+       "mistake": "need_form"
+      },
+      {
+       "text": "needs finish",
+       "mistake": "need_form"
+      },
+      {
+       "text": "needs finishing",
+       "mistake": "need_form"
+      }
+     ],
+     "explanation": {
+      "en": "'She': needs to + base verb.",
+      "fr": "« She » : needs to + base verbale."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd02",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You needn't to come early tomorrow.",
+     "answers": [
+      "You needn't come early tomorrow.",
+      "You don't need to come early tomorrow."
+     ],
+     "mistake": "need_form",
+     "explanation": {
+      "en": "Needn't is a modal: no 'to'. Or use don't need to.",
+      "fr": "Needn't est un modal : pas de « to ». Ou bien don't need to."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd03",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "We need to book a table.",
+     "answers": [
+      "Do we need to book a table?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Need we to book a table?",
+       "mistake": "need_form"
+      },
+      {
+       "text": "Do we need book a table?",
+       "mistake": "need_form"
+      }
+     ],
+     "explanation": {
+      "en": "Need to is an ordinary verb: Do we need to...?",
+      "fr": "Need to est un verbe ordinaire : Do we need to...?"
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The meeting is online, so you ___ come to the office.",
+     "options": [
+      {
+       "text": "don't need to",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_vs_dont_have_to"
+      },
+      {
+       "text": "needn't to",
+       "correct": false,
+       "mistake": "need_form"
+      },
+      {
+       "text": "don't need",
+       "correct": false,
+       "mistake": "need_form"
+      }
+     ],
+     "explanation": {
+      "en": "Not necessary: don't need to (or needn't).",
+      "fr": "Pas nécessaire : don't need to (ou needn't)."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I ___ cook last night because my sister brought dinner. (I didn't cook.)",
+     "options": [
+      {
+       "text": "didn't need to",
+       "correct": true
+      },
+      {
+       "text": "needn't have cooked",
+       "correct": false,
+       "mistake": "neednt_have_vs_didnt_need"
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_vs_dont_have_to"
+      },
+      {
+       "text": "needn't to",
+       "correct": false,
+       "mistake": "need_form"
+      }
+     ],
+     "explanation": {
+      "en": "It wasn't necessary, so I didn't do it: didn't need to.",
+      "fr": "Ce n'était pas nécessaire, donc je ne l'ai pas fait : didn't need to."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "I spent hours preparing slides, but the client cancelled. I ___ so much effort.",
+     "options": [
+      {
+       "text": "needn't have put in",
+       "correct": true
+      },
+      {
+       "text": "didn't need to put in",
+       "correct": false,
+       "mistake": "neednt_have_vs_didnt_need"
+      },
+      {
+       "text": "needn't put in",
+       "correct": false,
+       "mistake": "neednt_have_vs_didnt_need"
+      },
+      {
+       "text": "mustn't have put in",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "I did it, but it turned out unnecessary: needn't have + past participle.",
+      "fr": "Je l'ai fait, mais c'était inutile : needn't have + participe passé."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd07",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "We ___ (need / buy) so much food; half of it is still in the fridge.",
+     "answers": [
+      "needn't have bought",
+      "need not have bought"
+     ],
+     "commonWrong": [
+      {
+       "text": "didn't need to buy",
+       "mistake": "neednt_have_vs_didnt_need"
+      },
+      {
+       "text": "needn't have buy",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "mustn't have bought",
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "We bought it, but it wasn't necessary: needn't have bought.",
+      "fr": "On l'a acheté, mais ce n'était pas nécessaire : needn't have bought."
+     },
+     "unit": "need"
+    },
+    {
+     "id": "nd08",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Luckily, I needn't have paid for parking: it was free on Sundays, so I kept my money.",
+     "answers": [
+      "Luckily, I didn't need to pay for parking: it was free on Sundays, so I kept my money.",
+      "Luckily, I didn't have to pay for parking: it was free on Sundays, so I kept my money."
+     ],
+     "mistake": "neednt_have_vs_didnt_need",
+     "explanation": {
+      "en": "I didn't pay ('I kept my money'), so it's didn't need to, not needn't have paid.",
+      "fr": "Je n'ai pas payé (« I kept my money ») : c'est donc didn't need to, et non needn't have paid."
+     },
+     "unit": "need"
+    }
+   ]
+  },
+  {
+   "id": "possibility",
+   "name": {
+    "en": "Possibility: may, might, could",
+    "fr": "Possibilité : may, might, could"
+   },
+   "group": "possibility",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "certainty",
+    "points": [
+     {
+      "word": "will",
+      "value": 100
+     },
+     {
+      "word": "will probably",
+      "value": 80
+     },
+     {
+      "word": "may",
+      "value": 50
+     },
+     {
+      "word": "might / could",
+      "value": 40
+     },
+     {
+      "word": "might not / may not",
+      "value": 35
+     },
+     {
+      "word": "probably won't",
+      "value": 20
+     },
+     {
+      "word": "won't",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "May, might and could when something is possible but not certain, now or in the future. Can only for general possibility (things that are sometimes true).",
+    "fr": "May, might et could quand quelque chose est possible mais pas certain, maintenant ou dans le futur. Can seulement pour une possibilité générale (ce qui est parfois vrai)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + may / might / could + base verb",
+      "fr": "sujet + may / might / could + base verbale"
+     },
+     "examples": [
+      "It might rain later.",
+      "The delivery could be late."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + may not / might not (mightn't) + base verb",
+      "fr": "sujet + may not / might not (mightn't) + base verbale"
+     },
+     "examples": [
+      "She might not come to the party.",
+      "We may not have enough time."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do you think + subject + will / might...? · Could it be...?",
+      "fr": "Do you think + sujet + will / might...? · Could it be...?"
+     },
+     "examples": [
+      "Do you think it might rain?",
+      "Could it be a virus?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "May, might and could are almost the same here (may is slightly more formal and certain). No 'to', no -s, no do. Couldn't is not the negative of could for possibility: use might not or may not.",
+    "fr": "May, might et could ont ici presque le même sens (may est un peu plus soutenu et plus probable). Pas de « to », pas de -s, pas de do. Couldn't n'est pas la négation de could pour la possibilité : on utilise might not ou may not."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Future possibility",
+      "fr": "Possibilité future"
+     },
+     "example": "I might change jobs next year."
+    },
+    {
+     "label": {
+      "en": "Present possibility",
+      "fr": "Possibilité présente"
+     },
+     "example": "He may be in a meeting. Try later."
+    },
+    {
+     "label": {
+      "en": "Possibly not (might not / may not)",
+      "fr": "Peut-être pas (might not / may not)"
+     },
+     "example": "The shop might not be open on Sunday."
+    },
+    {
+     "label": {
+      "en": "General possibility (can)",
+      "fr": "Possibilité générale (can)"
+     },
+     "example": "Driving in Paris can be stressful."
+    },
+    {
+     "label": {
+      "en": "Possibility in progress (might be + -ing)",
+      "fr": "Possibilité en cours (might be + -ing)"
+     },
+     "example": "Don't call now; they might be having dinner."
+    }
+   ],
+   "signalWords": [
+    "maybe",
+    "perhaps",
+    "possibly",
+    "I'm not sure",
+    "it depends",
+    "probably"
+   ],
+   "frenchTip": {
+    "en": "'Il se peut que', 'peut-être que', 'il pourrait' = may, might or could + base verb: Il se peut qu'il pleuve = It might rain. Avoid 'Maybe it will...' in every sentence; might is shorter and more natural.",
+    "fr": "« Il se peut que », « peut-être que », « il pourrait » = may, might ou could + base verbale : Il se peut qu'il pleuve = It might rain. Évitez « Maybe it will... » à chaque phrase ; might est plus court et plus naturel."
+   },
+   "commonMistakes": [
+    "too_certain",
+    "can_for_chance",
+    "modal_plus_to",
+    "modal_plus_s",
+    "might_not_vs_cant",
+    "pouvoir_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Three modals for 'maybe'?",
+       "fr": "Trois modaux pour « peut-être » ?"
+      },
+      "back": "may, might, could + base verb: It might rain."
+     },
+     {
+      "front": {
+       "en": "'Il se peut qu'elle soit en retard' in English?",
+       "fr": "« Il se peut qu'elle soit en retard » en anglais ?"
+      },
+      "back": "She might be late."
+     },
+     {
+      "front": {
+       "en": "can vs might for possibility?",
+       "fr": "can ou might pour la possibilité ?"
+      },
+      "back": "can = sometimes true in general · might = possible in this situation"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you might do next weekend.",
+      "fr": "Écrivez deux choses que vous ferez peut-être le week-end prochain."
+     },
+     {
+      "en": "Write a sentence about something that may not happen this year at work.",
+      "fr": "Écrivez une phrase sur quelque chose qui n'arrivera peut-être pas cette année au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "po01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Take an umbrella. It ___ (might / rain) this afternoon.",
+     "answers": [
+      "might rain"
+     ],
+     "commonWrong": [
+      {
+       "text": "might to rain",
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "might rains",
+       "mistake": "modal_plus_s"
+      },
+      {
+       "text": "will rain",
+       "mistake": "too_certain"
+      }
+     ],
+     "explanation": {
+      "en": "Not certain: might + base verb.",
+      "fr": "Pas certain : might + base verbale."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I'm not sure, but I ___ be a bit late tomorrow.",
+     "options": [
+      {
+       "text": "may",
+       "correct": true
+      },
+      {
+       "text": "will",
+       "correct": false,
+       "mistake": "too_certain"
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "may to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "'I'm not sure' = possibility: may (or might).",
+      "fr": "« I'm not sure » = possibilité : may (ou might)."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "She mights come with us to the concert.",
+     "answers": [
+      "She might come with us to the concert."
+     ],
+     "mistake": "modal_plus_s",
+     "explanation": {
+      "en": "Might never takes -s.",
+      "fr": "Might ne prend jamais de -s."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po04",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "The CEO might come to the presentation.",
+     "answers": [
+      "The CEO might not come to the presentation.",
+      "The CEO mightn't come to the presentation.",
+      "The CEO may not come to the presentation."
+     ],
+     "commonWrong": [
+      {
+       "text": "The CEO doesn't might come to the presentation.",
+       "mistake": "modal_with_do"
+      },
+      {
+       "text": "The CEO can't come to the presentation.",
+       "mistake": "might_not_vs_cant"
+      }
+     ],
+     "explanation": {
+      "en": "Negative of might: might not + base verb.",
+      "fr": "Négation de might : might not + base verbale."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Pack a jumper: it ___ get cold in the mountains at night, even in summer.",
+     "options": [
+      {
+       "text": "can",
+       "correct": true
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "too_certain"
+      },
+      {
+       "text": "might to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "A general truth that is sometimes true: can.",
+      "fr": "Une vérité générale qui est parfois vraie : can."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po06",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Check the forecast: it can snow tomorrow.",
+     "answers": [
+      "Check the forecast: it might snow tomorrow.",
+      "Check the forecast: it may snow tomorrow.",
+      "Check the forecast: it could snow tomorrow."
+     ],
+     "mistake": "can_for_chance",
+     "explanation": {
+      "en": "A particular future possibility: might, may or could, not can.",
+      "fr": "Une possibilité précise dans le futur : might, may ou could, et non can."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po07",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Don't call him now. He ___ (might / have) lunch with a client.",
+     "answers": [
+      "might be having"
+     ],
+     "commonWrong": [
+      {
+       "text": "might have",
+       "mistake": "deduction_continuous"
+      },
+      {
+       "text": "might having",
+       "mistake": "deduction_continuous"
+      },
+      {
+       "text": "might is having",
+       "mistake": "modal_plus_form"
+      }
+     ],
+     "explanation": {
+      "en": "Possible action in progress now: might be + -ing.",
+      "fr": "Action peut-être en cours maintenant : might be + -ing."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We ___ not have enough budget for the new hire, so let's plan for both options.",
+     "options": [
+      {
+       "text": "may",
+       "correct": true
+      },
+      {
+       "text": "can",
+       "correct": false,
+       "mistake": "might_not_vs_cant"
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "couldn't",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "'Possibly not': may not / might not. Can't would mean it's impossible.",
+      "fr": "« Peut-être pas » : may not / might not. Can't voudrait dire que c'est impossible."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po09",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Il se pourrait que le projet soit reporté.' In English: The project ___ postponed.",
+     "options": [
+      {
+       "text": "could be",
+       "correct": true
+      },
+      {
+       "text": "can be",
+       "correct": false,
+       "mistake": "can_for_chance"
+      },
+      {
+       "text": "will be",
+       "correct": false,
+       "mistake": "too_certain"
+      },
+      {
+       "text": "could being",
+       "correct": false,
+       "mistake": "modal_plus_form"
+      }
+     ],
+     "explanation": {
+      "en": "A possibility in this situation: could (or might/may) be.",
+      "fr": "Une possibilité dans cette situation : could (ou might/may) be."
+     },
+     "unit": "possibility"
+    },
+    {
+     "id": "po10",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Don't touch that wire. You ___ (could / get) an electric shock.",
+     "answers": [
+      "could get"
+     ],
+     "commonWrong": [
+      {
+       "text": "can get",
+       "mistake": "can_for_chance"
+      },
+      {
+       "text": "could to get",
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "will get",
+       "mistake": "too_certain"
+      }
+     ],
+     "explanation": {
+      "en": "A possible danger: could + base verb.",
+      "fr": "Un danger possible : could + base verbale."
+     },
+     "unit": "possibility"
+    }
+   ]
+  },
+  {
+   "id": "deduction_present",
+   "name": {
+    "en": "Deduction now: must, can't, might be",
+    "fr": "Déduction au présent : must, can't, might be"
+   },
+   "group": "possibility",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "certainty",
+    "points": [
+     {
+      "word": "must",
+      "value": 95
+     },
+     {
+      "word": "should (expected)",
+      "value": 75
+     },
+     {
+      "word": "may / might / could",
+      "value": 50
+     },
+     {
+      "word": "can't / couldn't",
+      "value": 5
+     }
+    ]
+   },
+   "summary": {
+    "en": "Must when you're sure something is true, can't when you're sure it isn't, and may, might or could when it's possible. Use the evidence you have.",
+    "fr": "Must quand on est sûr que c'est vrai, can't quand on est sûr que ce n'est pas vrai, et may, might ou could quand c'est possible. On s'appuie sur les indices dont on dispose."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + must / might / could + be / base verb · + be + -ing",
+      "fr": "sujet + must / might / could + be / base verbale · + be + -ing"
+     },
+     "examples": [
+      "She must be exhausted.",
+      "They must be working late."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + can't / couldn't + be / base verb",
+      "fr": "sujet + can't / couldn't + be / base verbale"
+     },
+     "examples": [
+      "That can't be right.",
+      "He can't be listening."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Could / Can + subject + be...?",
+      "fr": "Could / Can + sujet + be...?"
+     },
+     "examples": [
+      "Could it be a mistake?",
+      "Can that be true?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The opposite of must here is can't, not mustn't. For an action in progress, use modal + be + -ing: He must be joking.",
+    "fr": "Le contraire de must ici est can't, et non mustn't. Pour une action en cours : modal + be + -ing : He must be joking."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Sure it's true (must)",
+      "fr": "Sûr que c'est vrai (must)"
+     },
+     "example": "The lights are off. They must be out."
+    },
+    {
+     "label": {
+      "en": "Sure it's not true (can't)",
+      "fr": "Sûr que ce n'est pas vrai (can't)"
+     },
+     "example": "You've just eaten! You can't be hungry."
+    },
+    {
+     "label": {
+      "en": "Possible (may / might / could)",
+      "fr": "Possible (may / might / could)"
+     },
+     "example": "That could be the courier at the door."
+    },
+    {
+     "label": {
+      "en": "Action in progress (must be + -ing)",
+      "fr": "Action en cours (must be + -ing)"
+     },
+     "example": "Listen! Someone must be practising the piano."
+    }
+   ],
+   "signalWords": [
+    "I'm sure",
+    "I bet",
+    "obviously",
+    "there's no way",
+    "it's impossible",
+    "maybe",
+    "it looks like"
+   ],
+   "frenchTip": {
+    "en": "'Il doit être fatigué' (I'm sure) = He must be tired. 'Ce n'est pas possible que' / 'il ne peut pas être' = can't be. Don't translate 'il ne doit pas être' as mustn't: in deduction it's can't (or probably isn't).",
+    "fr": "« Il doit être fatigué » (j'en suis sûr) = He must be tired. « Ce n'est pas possible que » / « il ne peut pas être » = can't be. Ne traduisez pas « il ne doit pas être » par mustn't : pour une déduction, on dit can't (ou probably isn't)."
+   },
+   "commonMistakes": [
+    "mustnt_deduction",
+    "certainty_mismatch",
+    "deduction_continuous",
+    "devoir_transfer",
+    "modal_plus_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Opposite of 'He must be at home'?",
+       "fr": "Contraire de « He must be at home » ?"
+      },
+      "back": "He can't be at home."
+     },
+     {
+      "front": {
+       "en": "'Il doit plaisanter' in English?",
+       "fr": "« Il doit plaisanter » en anglais ?"
+      },
+      "back": "He must be joking."
+     },
+     {
+      "front": {
+       "en": "I'm 50% sure?",
+       "fr": "Sûr à 50 % ?"
+      },
+      "back": "may / might / could: It might be John."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Look around you and write three deductions with must, might and can't.",
+      "fr": "Regardez autour de vous et écrivez trois déductions avec must, might et can't."
+     },
+     {
+      "en": "Write a card for the French sentence that confuses you most with 'devoir'.",
+      "fr": "Créez une carte pour la phrase française avec « devoir » qui vous pose le plus de problèmes."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "dp01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She's been travelling for 20 hours. She ___ be exhausted.",
+     "options": [
+      {
+       "text": "must",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "can't",
+       "correct": false,
+       "mistake": "certainty_mismatch"
+      },
+      {
+       "text": "should to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Strong evidence, so you're sure: must.",
+      "fr": "Indices forts, on est sûr : must."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "That ___ be the right figure. Our sales didn't double in a month!",
+     "options": [
+      {
+       "text": "can't",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "must",
+       "correct": false,
+       "mistake": "certainty_mismatch"
+      },
+      {
+       "text": "might",
+       "correct": false,
+       "mistake": "certainty_mismatch"
+      }
+     ],
+     "explanation": {
+      "en": "You're sure it's not true: can't.",
+      "fr": "On est sûr que ce n'est pas vrai : can't."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "He mustn't be French: he doesn't speak a word of it.",
+     "answers": [
+      "He can't be French: he doesn't speak a word of it.",
+      "He cannot be French: he doesn't speak a word of it.",
+      "He couldn't be French: he doesn't speak a word of it."
+     ],
+     "mistake": "mustnt_deduction",
+     "explanation": {
+      "en": "Sure it's not true: can't, not mustn't.",
+      "fr": "Sûr que ce n'est pas vrai : can't, et non mustn't."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp04",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Someone's knocking. It ___ (might / be) the neighbour, or it ___ (could / be) the postman.",
+     "answers": [
+      "might be / could be"
+     ],
+     "commonWrong": [
+      {
+       "text": "might is / could is",
+       "mistake": "modal_plus_form"
+      },
+      {
+       "text": "must be / must be",
+       "mistake": "certainty_mismatch"
+      }
+     ],
+     "explanation": {
+      "en": "Two possibilities, not sure: might be / could be.",
+      "fr": "Deux possibilités, pas de certitude : might be / could be."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Nobody's answering in the office. They ___ (must / have) a meeting.",
+     "answers": [
+      "must be having"
+     ],
+     "commonWrong": [
+      {
+       "text": "must have",
+       "mistake": "deduction_continuous"
+      },
+      {
+       "text": "must having",
+       "mistake": "deduction_continuous"
+      },
+      {
+       "text": "must to have",
+       "mistake": "modal_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Deduction about an action in progress now: must be + -ing.",
+      "fr": "Déduction sur une action en cours : must be + -ing."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp06",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "You must joking! The tickets cost €500?",
+     "answers": [
+      "You must be joking! The tickets cost €500?"
+     ],
+     "mistake": "deduction_continuous",
+     "explanation": {
+      "en": "Action in progress now: must be joking.",
+      "fr": "Action en cours : must be joking."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Elle doit être en réunion.' In English: She ___ in a meeting.",
+     "options": [
+      {
+       "text": "must be",
+       "correct": true
+      },
+      {
+       "text": "has to be",
+       "correct": false,
+       "mistake": "devoir_transfer"
+      },
+      {
+       "text": "should to be",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "must being",
+       "correct": false,
+       "mistake": "modal_plus_form"
+      }
+     ],
+     "explanation": {
+      "en": "Deduction ('I'm sure'), not obligation: must be. 'Has to be' sounds like a rule.",
+      "fr": "Déduction (« j'en suis sûr »), pas obligation : must be. « Has to be » ressemble à une règle."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with a modal verb.",
+      "fr": "Réécrivez avec un verbe modal."
+     },
+     "prompt": "I'm sure he isn't at home: his car isn't here.",
+     "answers": [
+      "He can't be at home: his car isn't here.",
+      "He cannot be at home: his car isn't here.",
+      "He can't be at home, his car isn't here."
+     ],
+     "commonWrong": [
+      {
+       "text": "He mustn't be at home: his car isn't here.",
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "He might not be at home: his car isn't here.",
+       "mistake": "might_not_vs_cant"
+      }
+     ],
+     "explanation": {
+      "en": "I'm sure it's not true = can't be.",
+      "fr": "Je suis sûr que ce n'est pas vrai = can't be."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp09",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'There's no way she's still working at this hour.' = She ___ still be working.",
+     "options": [
+      {
+       "text": "can't",
+       "correct": true
+      },
+      {
+       "text": "might not",
+       "correct": false,
+       "mistake": "might_not_vs_cant"
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "shouldn't",
+       "correct": false,
+       "mistake": "certainty_mismatch"
+      }
+     ],
+     "explanation": {
+      "en": "'No way' = you're sure it's not true: can't.",
+      "fr": "« No way » = on est sûr que ce n'est pas vrai : can't."
+     },
+     "unit": "deduction_present"
+    },
+    {
+     "id": "dp10",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The meeting started at 9, so they ___ be finishing about now. It usually lasts an hour.",
+     "options": [
+      {
+       "text": "should",
+       "correct": true
+      },
+      {
+       "text": "must to",
+       "correct": false,
+       "mistake": "modal_plus_to"
+      },
+      {
+       "text": "can",
+       "correct": false,
+       "mistake": "can_for_chance"
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      }
+     ],
+     "explanation": {
+      "en": "A reasonable expectation based on what usually happens: should.",
+      "fr": "Une attente raisonnable fondée sur ce qui se passe d'habitude : should."
+     },
+     "unit": "deduction_present"
+    }
+   ]
+  },
+  {
+   "id": "deduction_past",
+   "name": {
+    "en": "Deduction about the past: must have, can't have, might have",
+    "fr": "Déduction sur le passé : must have, can't have, might have"
+   },
+   "group": "past",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "certainty",
+    "points": [
+     {
+      "word": "must have done",
+      "value": 95
+     },
+     {
+      "word": "may / might / could have done",
+      "value": 50
+     },
+     {
+      "word": "might not have done",
+      "value": 35
+     },
+     {
+      "word": "can't / couldn't have done",
+      "value": 5
+     }
+    ]
+   },
+   "summary": {
+    "en": "Modal + have + past participle to guess about the past: must have (sure), may / might / could have (possible), can't / couldn't have (sure it didn't happen).",
+    "fr": "Modal + have + participe passé pour faire une supposition sur le passé : must have (sûr), may / might / could have (possible), can't / couldn't have (sûr que non)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + must / may / might / could + have + past participle",
+      "fr": "sujet + must / may / might / could + have + participe passé"
+     },
+     "examples": [
+      "He must have missed the train.",
+      "She might have forgotten."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + can't / couldn't / might not + have + past participle",
+      "fr": "sujet + can't / couldn't / might not + have + participe passé"
+     },
+     "examples": [
+      "They can't have finished already.",
+      "He might not have received it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Could / Can + subject + have + past participle?",
+      "fr": "Could / Can + sujet + have + participe passé?"
+     },
+     "examples": [
+      "Could she have taken the wrong road?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Always have (never has, never had) + the past participle (3rd column). In speech, must have sounds like 'must've', not 'must of'. Continuous: must have been + -ing.",
+    "fr": "Toujours have (jamais has, jamais had) + participe passé (3e colonne). À l'oral, must have se prononce « must've », et non « must of ». Forme continue : must have been + -ing."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Sure it happened",
+      "fr": "Sûr que c'est arrivé"
+     },
+     "example": "The floor is wet. It must have rained."
+    },
+    {
+     "label": {
+      "en": "Possible it happened",
+      "fr": "Possible que ce soit arrivé"
+     },
+     "example": "I can't find my keys. I might have left them at work."
+    },
+    {
+     "label": {
+      "en": "Sure it didn't happen",
+      "fr": "Sûr que ce n'est pas arrivé"
+     },
+     "example": "She can't have seen my message; she's been offline all day."
+    },
+    {
+     "label": {
+      "en": "Activity in progress in the past",
+      "fr": "Activité en cours dans le passé"
+     },
+     "example": "He looked exhausted. He must have been working all night."
+    }
+   ],
+   "signalWords": [
+    "I'm sure",
+    "I bet",
+    "maybe",
+    "perhaps",
+    "there's no way",
+    "it's impossible"
+   ],
+   "frenchTip": {
+    "en": "'Il a dû oublier' (I suppose) = He must have forgotten. 'Il a peut-être oublié' = He might have forgotten. 'Il n'a pas pu oublier' = He can't have forgotten. But 'il a dû partir' as an obligation = he had to leave.",
+    "fr": "« Il a dû oublier » (je suppose) = He must have forgotten. « Il a peut-être oublié » = He might have forgotten. « Il n'a pas pu oublier » = He can't have forgotten. Mais « il a dû partir » au sens d'obligation = he had to leave."
+   },
+   "commonMistakes": [
+    "past_deduction_form",
+    "deduction_participle",
+    "mustnt_deduction",
+    "of_for_have",
+    "devoir_transfer",
+    "certainty_mismatch"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Form of a past deduction?",
+       "fr": "Forme d'une déduction au passé ?"
+      },
+      "back": "modal + have + past participle: must have gone"
+     },
+     {
+      "front": {
+       "en": "'Il n'a pas pu le voir' (impossible) in English?",
+       "fr": "« Il n'a pas pu le voir » (impossible) en anglais ?"
+      },
+      "back": "He can't have seen it."
+     },
+     {
+      "front": {
+       "en": "'Il a dû se tromper' in English?",
+       "fr": "« Il a dû se tromper » en anglais ?"
+      },
+      "back": "He must have made a mistake."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Think of something strange that happened recently and write two explanations with might have and must have.",
+      "fr": "Pensez à quelque chose d'étrange qui est arrivé récemment et écrivez deux explications avec might have et must have."
+     },
+     {
+      "en": "Write a card for an irregular past participle you often get wrong.",
+      "fr": "Créez une carte pour un participe passé irrégulier sur lequel vous vous trompez souvent."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "dd01",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The streets are wet. It ___ (must / rain) in the night.",
+     "answers": [
+      "must have rained"
+     ],
+     "commonWrong": [
+      {
+       "text": "must rain",
+       "mistake": "past_deduction_form"
+      },
+      {
+       "text": "must have rain",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "must rained",
+       "mistake": "past_deduction_form"
+      }
+     ],
+     "explanation": {
+      "en": "Sure, about the past: must have + past participle.",
+      "fr": "Sûr, au sujet du passé : must have + participe passé."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She must have went home early; her coat isn't here.",
+     "answers": [
+      "She must have gone home early; her coat isn't here."
+     ],
+     "mistake": "deduction_participle",
+     "explanation": {
+      "en": "Past participle of go: gone.",
+      "fr": "Participe passé de go : gone."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He ___ my email. I sent it to the wrong address.",
+     "options": [
+      {
+       "text": "can't have read",
+       "correct": true
+      },
+      {
+       "text": "mustn't have read",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "can't read",
+       "correct": false,
+       "mistake": "past_deduction_form"
+      },
+      {
+       "text": "might have read",
+       "correct": false,
+       "mistake": "certainty_mismatch"
+      }
+     ],
+     "explanation": {
+      "en": "Sure it didn't happen, in the past: can't have + past participle.",
+      "fr": "Sûr que ce n'est pas arrivé, dans le passé : can't have + participe passé."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd04",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I can't find my wallet. I ___ (might / leave) it in the taxi.",
+     "answers": [
+      "might have left",
+      "may have left",
+      "could have left"
+     ],
+     "commonWrong": [
+      {
+       "text": "might leave",
+       "mistake": "past_deduction_form"
+      },
+      {
+       "text": "might have leaved",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "must have left",
+       "mistake": "certainty_mismatch"
+      }
+     ],
+     "explanation": {
+      "en": "Possible, in the past: might have + past participle.",
+      "fr": "Possible, dans le passé : might have + participe passé."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd05",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "They must of missed the bus.",
+     "answers": [
+      "They must have missed the bus."
+     ],
+     "mistake": "of_for_have",
+     "explanation": {
+      "en": "'Must've' sounds like 'must of', but you write must have.",
+      "fr": "« Must've » ressemble à « must of » à l'oral, mais on écrit must have."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with a modal verb.",
+      "fr": "Réécrivez avec un verbe modal."
+     },
+     "prompt": "I'm sure they forgot about the meeting.",
+     "answers": [
+      "They must have forgotten about the meeting."
+     ],
+     "commonWrong": [
+      {
+       "text": "They must have forgot about the meeting.",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "They must forget about the meeting.",
+       "mistake": "past_deduction_form"
+      },
+      {
+       "text": "They must had forgotten about the meeting.",
+       "mistake": "past_deduction_form"
+      }
+     ],
+     "explanation": {
+      "en": "I'm sure + past = must have + past participle (forgotten).",
+      "fr": "Je suis sûr + passé = must have + participe passé (forgotten)."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Il a dû se tromper de salle' (I suppose). In English: He ___ the wrong room.",
+     "options": [
+      {
+       "text": "must have gone to",
+       "correct": true
+      },
+      {
+       "text": "had to go to",
+       "correct": false,
+       "mistake": "devoir_transfer"
+      },
+      {
+       "text": "must go to",
+       "correct": false,
+       "mistake": "past_deduction_form"
+      },
+      {
+       "text": "must have went to",
+       "correct": false,
+       "mistake": "deduction_participle"
+      }
+     ],
+     "explanation": {
+      "en": "A guess about the past, not an obligation: must have gone.",
+      "fr": "Une supposition sur le passé, pas une obligation : must have gone."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd08",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "His eyes were red. He ___ (must / cry), or he ___ (might / work) on the screen all night.",
+     "answers": [
+      "must have been crying / might have been working"
+     ],
+     "commonWrong": [
+      {
+       "text": "must have cried / might have worked",
+       "mistake": "deduction_continuous"
+      },
+      {
+       "text": "must cry / might work",
+       "mistake": "past_deduction_form"
+      }
+     ],
+     "explanation": {
+      "en": "An activity in progress before a past moment: must / might have been + -ing.",
+      "fr": "Une activité en cours avant un moment du passé : must / might have been + -ing."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd09",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "She ___ the keys: there are only two copies and I've got both!",
+     "options": [
+      {
+       "text": "couldn't have taken",
+       "correct": true
+      },
+      {
+       "text": "mustn't have taken",
+       "correct": false,
+       "mistake": "mustnt_deduction"
+      },
+      {
+       "text": "might not have taken",
+       "correct": false,
+       "mistake": "might_not_vs_cant"
+      },
+      {
+       "text": "couldn't take",
+       "correct": false,
+       "mistake": "past_deduction_form"
+      }
+     ],
+     "explanation": {
+      "en": "Impossible in the past: couldn't (or can't) have taken.",
+      "fr": "Impossible dans le passé : couldn't (ou can't) have taken."
+     },
+     "unit": "deduction_past"
+    },
+    {
+     "id": "dd10",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The package hasn't arrived. It might has got lost in the post.",
+     "answers": [
+      "The package hasn't arrived. It might have got lost in the post.",
+      "The package hasn't arrived. It might have gotten lost in the post.",
+      "The package hasn't arrived. It may have got lost in the post."
+     ],
+     "mistake": "past_deduction_form",
+     "explanation": {
+      "en": "After a modal, always have, never has: might have got lost.",
+      "fr": "Après un modal, toujours have, jamais has : might have got lost."
+     },
+     "unit": "deduction_past"
+    }
+   ]
+  },
+  {
+   "id": "past_regret",
+   "name": {
+    "en": "Regrets and missed chances: should have, could have, would have",
+    "fr": "Regrets et occasions manquées : should have, could have, would have"
+   },
+   "group": "past",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Should have / shouldn't have to criticise or regret the past, could have for a possibility that didn't happen, and would have for what you'd have done in a different situation.",
+    "fr": "Should have / shouldn't have pour critiquer ou regretter le passé, could have pour une possibilité qui ne s'est pas réalisée, et would have pour ce qu'on aurait fait dans une autre situation."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + should / could / would + have + past participle",
+      "fr": "sujet + should / could / would + have + participe passé"
+     },
+     "examples": [
+      "I should have left earlier.",
+      "You could have told me!"
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + shouldn't / couldn't / wouldn't + have + past participle",
+      "fr": "sujet + shouldn't / couldn't / wouldn't + have + participe passé"
+     },
+     "examples": [
+      "You shouldn't have said that.",
+      "I couldn't have done it without you."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Should / Could + subject + have + past participle?",
+      "fr": "Should / Could + sujet + have + participe passé?"
+     },
+     "examples": [
+      "Should I have called first?",
+      "Could we have done more?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Same form as past deduction: modal + have + past participle. Should have = it was a good idea but it didn't happen. Shouldn't have = it happened but it was a bad idea.",
+    "fr": "Même forme que la déduction au passé : modal + have + participe passé. Should have = c'était une bonne idée mais ça ne s'est pas fait. Shouldn't have = ça s'est fait mais c'était une mauvaise idée."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Regret (should have)",
+      "fr": "Regret (should have)"
+     },
+     "example": "I should have backed up my files."
+    },
+    {
+     "label": {
+      "en": "Criticism (shouldn't have)",
+      "fr": "Reproche (shouldn't have)"
+     },
+     "example": "You shouldn't have shared that document."
+    },
+    {
+     "label": {
+      "en": "Missed chance or avoided danger (could have)",
+      "fr": "Occasion manquée ou danger évité (could have)"
+     },
+     "example": "We could have won. / You could have been killed!"
+    },
+    {
+     "label": {
+      "en": "Annoyed reproach (could have)",
+      "fr": "Reproche agacé (could have)"
+     },
+     "example": "You could have warned me!"
+    },
+    {
+     "label": {
+      "en": "Different past situation (would have)",
+      "fr": "Autre situation passée (would have)"
+     },
+     "example": "I would have come, but nobody invited me."
+    }
+   ],
+   "signalWords": [
+    "I wish...",
+    "If only...",
+    "but I didn't",
+    "too late",
+    "luckily",
+    "it's a pity"
+   ],
+   "frenchTip": {
+    "en": "J'aurais dû = I should have. J'aurais pu = I could have. Je serais venu / j'aurais fait = I would have come / done. Tu n'aurais pas dû = You shouldn't have. Always have + past participle after the modal.",
+    "fr": "J'aurais dû = I should have. J'aurais pu = I could have. Je serais venu / j'aurais fait = I would have come / done. Tu n'aurais pas dû = You shouldn't have. Toujours have + participe passé après le modal."
+   },
+   "commonMistakes": [
+    "should_have_needed",
+    "could_have_needed",
+    "would_have_needed",
+    "deduction_participle",
+    "of_for_have",
+    "devoir_transfer",
+    "pouvoir_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'aurais dû partir plus tôt' in English?",
+       "fr": "« J'aurais dû partir plus tôt » en anglais ?"
+      },
+      "back": "I should have left earlier."
+     },
+     {
+      "front": {
+       "en": "'Tu aurais pu me prévenir !' in English?",
+       "fr": "« Tu aurais pu me prévenir ! » en anglais ?"
+      },
+      "back": "You could have told me! / You could have warned me!"
+     },
+     {
+      "front": {
+       "en": "should have vs shouldn't have?",
+       "fr": "should have ou shouldn't have ?"
+      },
+      "back": "should have = didn't happen, good idea · shouldn't have = happened, bad idea"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one thing you should have done differently last week.",
+      "fr": "Écrivez une chose que vous auriez dû faire autrement la semaine dernière."
+     },
+     {
+      "en": "Write one thing that could have gone wrong but didn't.",
+      "fr": "Écrivez une chose qui aurait pu mal tourner mais qui s'est bien passée."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pr01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I missed the deadline. I ___ (should / start) earlier.",
+     "answers": [
+      "should have started",
+      "should've started"
+     ],
+     "commonWrong": [
+      {
+       "text": "should start",
+       "mistake": "should_have_needed"
+      },
+      {
+       "text": "should have start",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "should started",
+       "mistake": "should_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "Past regret: should have + past participle.",
+      "fr": "Regret passé : should have + participe passé."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "You ___ eaten so much cake. Now you feel sick!",
+     "options": [
+      {
+       "text": "shouldn't have",
+       "correct": true
+      },
+      {
+       "text": "mustn't have",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "shouldn't",
+       "correct": false,
+       "mistake": "should_have_needed"
+      },
+      {
+       "text": "should have",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "It happened and it was a bad idea: shouldn't have + past participle.",
+      "fr": "C'est arrivé et c'était une mauvaise idée : shouldn't have + participe passé."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We should of booked the hotel earlier.",
+     "answers": [
+      "We should have booked the hotel earlier."
+     ],
+     "mistake": "of_for_have",
+     "explanation": {
+      "en": "'Should've' sounds like 'should of', but you write should have.",
+      "fr": "« Should've » ressemble à « should of », mais on écrit should have."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Why didn't you ask me? I ___ you with the move.",
+     "options": [
+      {
+       "text": "could have helped",
+       "correct": true
+      },
+      {
+       "text": "could help",
+       "correct": false,
+       "mistake": "could_have_needed"
+      },
+      {
+       "text": "could have help",
+       "correct": false,
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "must have helped",
+       "correct": false,
+       "mistake": "wrong_modal"
+      }
+     ],
+     "explanation": {
+      "en": "A possibility that didn't happen: could have + past participle.",
+      "fr": "Une possibilité qui ne s'est pas réalisée : could have + participe passé."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'J'aurais dû vérifier les chiffres.' In English: I ___ the figures.",
+     "options": [
+      {
+       "text": "should have checked",
+       "correct": true
+      },
+      {
+       "text": "had to check",
+       "correct": false,
+       "mistake": "devoir_transfer"
+      },
+      {
+       "text": "must have checked",
+       "correct": false,
+       "mistake": "devoir_transfer"
+      },
+      {
+       "text": "should check",
+       "correct": false,
+       "mistake": "should_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "J'aurais dû = should have + past participle (a regret).",
+      "fr": "J'aurais dû = should have + participe passé (un regret)."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr06",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Be careful! You ___ (could / break) your leg jumping off that wall.",
+     "answers": [
+      "could have broken",
+      "could've broken"
+     ],
+     "commonWrong": [
+      {
+       "text": "could have broke",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "could break",
+       "mistake": "could_have_needed"
+      },
+      {
+       "text": "might break",
+       "mistake": "could_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "A danger that didn't happen: could have + past participle (broken).",
+      "fr": "Un danger évité : could have + participe passé (broken)."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr07",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I ___ (would / come) to your presentation, but I was in Lyon that day.",
+     "answers": [
+      "would have come",
+      "'d have come",
+      "would've come"
+     ],
+     "commonWrong": [
+      {
+       "text": "would come",
+       "mistake": "would_have_needed"
+      },
+      {
+       "text": "would have came",
+       "mistake": "deduction_participle"
+      },
+      {
+       "text": "will have come",
+       "mistake": "would_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "What you'd have done in a different past situation: would have + past participle (come).",
+      "fr": "Ce qu'on aurait fait dans une autre situation passée : would have + participe passé (come)."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite as a criticism with 'should have'.",
+      "fr": "Réécrivez sous forme de reproche avec « should have »."
+     },
+     "prompt": "You didn't tell the client about the delay.",
+     "answers": [
+      "You should have told the client about the delay.",
+      "You should've told the client about the delay."
+     ],
+     "commonWrong": [
+      {
+       "text": "You should tell the client about the delay.",
+       "mistake": "should_have_needed"
+      },
+      {
+       "text": "You should have tell the client about the delay.",
+       "mistake": "deduction_participle"
+      }
+     ],
+     "explanation": {
+      "en": "It didn't happen but it was necessary: should have told.",
+      "fr": "Ça ne s'est pas fait mais c'était nécessaire : should have told."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr09",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Tu aurais pu me prévenir !' (annoyed) In English: You ___ me!",
+     "options": [
+      {
+       "text": "could have warned",
+       "correct": true
+      },
+      {
+       "text": "could warn",
+       "correct": false,
+       "mistake": "could_have_needed"
+      },
+      {
+       "text": "can have warned",
+       "correct": false,
+       "mistake": "pouvoir_transfer"
+      },
+      {
+       "text": "might warn",
+       "correct": false,
+       "mistake": "could_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "An annoyed reproach about the past: could have + past participle.",
+      "fr": "Un reproche agacé sur le passé : could have + participe passé."
+     },
+     "unit": "past_regret"
+    },
+    {
+     "id": "pr10",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Thanks for the flowers, but you really ___! (Polite: you didn't need to.)",
+     "options": [
+      {
+       "text": "shouldn't have",
+       "correct": true
+      },
+      {
+       "text": "mustn't have",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "couldn't have",
+       "correct": false,
+       "mistake": "wrong_modal"
+      },
+      {
+       "text": "shouldn't",
+       "correct": false,
+       "mistake": "should_have_needed"
+      }
+     ],
+     "explanation": {
+      "en": "'You shouldn't have!' is a polite way to thank someone for a gift.",
+      "fr": "« You shouldn't have! » est une façon polie de remercier quelqu'un pour un cadeau."
+     },
+     "unit": "past_regret"
+    }
+   ]
+  }
+ ]
+}

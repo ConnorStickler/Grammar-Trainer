@@ -1,0 +1,2689 @@
+{
+ "meta": {
+  "topic": "emphasis",
+  "title": {
+   "en": "English inversion and emphasis: content bank",
+   "fr": "L'inversion et l'insistance en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "inv": {
+    "en": "Inversion",
+    "fr": "L'inversion"
+   },
+   "emph": {
+    "en": "Emphasis",
+    "fr": "L'insistance"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_emphasis' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 15,
+   "byLevel": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 7,
+    "B2": 19,
+    "C1": 30
+   },
+   "byType": {
+    "mcq": 21,
+    "fix": 14,
+    "gap": 14,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_emphasis": {
+   "en": "Check the structure: after a negative or limiting word at the start (never, rarely, only then), use question order (auxiliary + subject). For a cleft, use What ... is / It is ... that.",
+   "fr": "Vérifiez la structure : après un mot négatif ou restrictif en tête (never, rarely, only then), on emploie l'ordre de la question (auxiliaire + sujet). Pour une phrase clivée : What ... is / It is ... that."
+  },
+  "inversion_aux": {
+   "en": "After never, rarely, seldom, little, not only, hardly at the start, put the auxiliary before the subject, as in a question: Never have I seen... Rarely does she call. If there is no auxiliary, add do / does / did.",
+   "fr": "Après never, rarely, seldom, little, not only, hardly en tête de phrase, on place l'auxiliaire avant le sujet, comme dans une question : Never have I seen... Rarely does she call. S'il n'y a pas d'auxiliaire, on ajoute do / does / did."
+  },
+  "inversion_verb_form": {
+   "en": "After do / does / did, use the base verb: Rarely did we see him (not 'did we saw'). After have, the past participle: Never have I seen.",
+   "fr": "Après do / does / did, on emploie la base verbale : Rarely did we see him (et non « did we saw »). Après have, le participe passé : Never have I seen."
+  },
+  "no_sooner": {
+   "en": "No sooner ... than, but hardly / scarcely / barely ... when, usually with the past perfect: No sooner had I sat down than the phone rang. Hardly had we arrived when it started to rain.",
+   "fr": "No sooner ... than, mais hardly / scarcely / barely ... when, en général avec le past perfect : No sooner had I sat down than the phone rang. Hardly had we arrived when it started to rain."
+  },
+  "not_only": {
+   "en": "Not only + inversion ... but (also) + normal order: Not only did she finish early, but she (also) helped the others. Only the first part is inverted.",
+   "fr": "Not only + inversion ... but (also) + ordre normal : Not only did she finish early, but she (also) helped the others. Seule la première partie est inversée."
+  },
+  "only_inversion": {
+   "en": "With only when / only after / only if / not until, the inversion is in the MAIN clause, not in the only clause: Only when I got home did I realise. Not until Friday will we know.",
+   "fr": "Avec only when / only after / only if / not until, l'inversion se fait dans la proposition PRINCIPALE, pas après only : Only when I got home did I realise. Not until Friday will we know."
+  },
+  "no_circumstances": {
+   "en": "Under no circumstances, on no account, at no time, in no way are followed by inversion: Under no circumstances should you open this door. They already contain the negative, so no extra not.",
+   "fr": "Under no circumstances, on no account, at no time, in no way sont suivis d'une inversion : Under no circumstances should you open this door. Ils contiennent déjà la négation : pas de not en plus."
+  },
+  "conditional_inversion": {
+   "en": "In formal English you can drop if and invert: Had I known (= If I had known), Should you need (= If you need), Were I you / Were they to leave (= If I were / If they left). The negative is Had I not known, never 'Hadn't I known'.",
+   "fr": "En anglais soutenu, on peut supprimer if et inverser : Had I known (= If I had known), Should you need (= If you need), Were I you / Were they to leave (= If I were / If they left). La négation : Had I not known, jamais « Hadn't I known »."
+  },
+  "so_such_inversion": {
+   "en": "So + adjective / Such + be at the start take inversion: So tired was she that she fell asleep. Such was the noise that we left. Formal and literary.",
+   "fr": "So + adjectif / Such + be en tête de phrase entraînent l'inversion : So tired was she that she fell asleep. Such was the noise that we left. Registre soutenu et littéraire."
+  },
+  "place_inversion": {
+   "en": "After here, there or a place / direction at the start, a full verb can come before a NOUN subject: Here comes the bus. Down came the rain. With a pronoun, no inversion: Here it comes.",
+   "fr": "Après here, there ou un lieu / une direction en tête, le verbe peut précéder un sujet NOM : Here comes the bus. Down came the rain. Avec un pronom, pas d'inversion : Here it comes."
+  },
+  "what_cleft": {
+   "en": "What-clefts put the focus at the end: What I need is a holiday. The verb is is / was (singular). After What ... do, use the base verb or to: What we did was (to) call the client.",
+   "fr": "La phrase clivée en What met l'accent à la fin : What I need is a holiday. Le verbe est is / was (singulier). Après What ... do, on emploie la base verbale ou to : What we did was (to) call the client."
+  },
+  "it_cleft": {
+   "en": "It-clefts focus on one part: It was Sara who found the mistake. It's the price that worries me. Use who for people, that for both. Be agrees with the time: It is / It was.",
+   "fr": "La phrase clivée en It met l'accent sur un élément : It was Sara who found the mistake. It's the price that worries me. Who pour les personnes, that dans tous les cas. Be s'accorde avec le temps : It is / It was."
+  },
+  "french_cest_qui": {
+   "en": "C'est ... qui / que = It is (It was) ... who / that: C'est Paul qui a appelé = It was Paul who called (past). Ce que je veux, c'est... = What I want is... (no 'it is' after).",
+   "fr": "C'est ... qui / que = It is (It was) ... who / that : C'est Paul qui a appelé = It was Paul who called (au passé). Ce que je veux, c'est... = What I want is... (sans « it is » ensuite)."
+  },
+  "emphatic_do": {
+   "en": "For emphasis or contrast, stress do / does / did + base verb: I did tell you! She does like you. Not 'I did told you'. Do also makes polite imperatives warmer: Do sit down.",
+   "fr": "Pour insister ou contredire, on accentue do / does / did + base verbale : I did tell you! She does like you. Pas « I did told you ». Do rend aussi l'impératif plus chaleureux : Do sit down."
+  },
+  "intensifiers": {
+   "en": "Other ways to add emphasis: the very (the very best, at the very end), itself / myself (the manager himself called), on earth / ever after question words (What on earth...? Whatever happened?), at all in negatives (not at all).",
+   "fr": "Autres moyens d'insister : the very (the very best, at the very end), itself / myself (the manager himself called), on earth / ever après un mot interrogatif (What on earth...? Whatever happened?), at all dans les négations (not at all)."
+  }
+ },
+ "units": [
+  {
+   "id": "negative_inversion",
+   "name": {
+    "en": "Never have I...: negative inversion",
+    "fr": "Never have I... : l'inversion après une négation"
+   },
+   "group": "inv",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "In formal or dramatic English, a negative or limiting adverb can start the sentence. Then use question order: auxiliary + subject. Never have I seen such a mess.",
+    "fr": "En anglais soutenu ou pour un effet dramatique, un adverbe négatif ou restrictif peut ouvrir la phrase. On emploie alors l'ordre de la question : auxiliaire + sujet. Never have I seen such a mess."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Negative adverb + inversion",
+      "fr": "Adverbe négatif + inversion"
+     },
+     "pattern": {
+      "en": "Never / Rarely / Seldom / Little + auxiliary + subject + verb",
+      "fr": "Never / Rarely / Seldom / Little + auxiliaire + sujet + verbe"
+     },
+     "examples": [
+      "Never have I seen such a mess.",
+      "Rarely does she complain."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "As soon as",
+      "fr": "Dès que"
+     },
+     "pattern": {
+      "en": "No sooner had + S + p.p. ... than · Hardly had + S + p.p. ... when",
+      "fr": "No sooner had + S + p.p. ... than · Hardly had + S + p.p. ... when"
+     },
+     "examples": [
+      "No sooner had I sat down than the phone rang."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Not only",
+      "fr": "Not only"
+     },
+     "pattern": {
+      "en": "Not only + auxiliary + subject ..., but (also) ...",
+      "fr": "Not only + auxiliaire + sujet ..., but (also) ..."
+     },
+     "examples": [
+      "Not only did she finish early, but she also helped the others."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No auxiliary in the normal sentence? Add do / does / did and use the base verb: She rarely complains → Rarely does she complain.",
+    "fr": "Pas d'auxiliaire dans la phrase normale ? Ajoutez do / does / did et employez la base verbale : She rarely complains → Rarely does she complain."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Formal writing and speeches",
+      "fr": "Écrits soutenus et discours"
+     },
+     "example": "Seldom have we faced such a challenge."
+    },
+    {
+     "label": {
+      "en": "Telling a story",
+      "fr": "Raconter"
+     },
+     "example": "Hardly had we left when it began to snow."
+    },
+    {
+     "label": {
+      "en": "Adding a strong second point",
+      "fr": "Ajouter un argument fort"
+     },
+     "example": "Not only is it cheaper, but it's also faster."
+    },
+    {
+     "label": {
+      "en": "Surprise",
+      "fr": "Surprise"
+     },
+     "example": "Little did he know what was coming."
+    }
+   ],
+   "signalWords": [
+    "never",
+    "rarely",
+    "seldom",
+    "little",
+    "no sooner",
+    "hardly",
+    "not only"
+   ],
+   "frenchTip": {
+    "en": "French has nothing similar: jamais je n'ai vu = Never have I seen. Use it sparingly: it is formal. In everyday English, say I've never seen.",
+    "fr": "Le français n'a pas d'équivalent : jamais je n'ai vu = Never have I seen. À employer avec modération : c'est soutenu. Au quotidien, on dit I've never seen."
+   },
+   "commonMistakes": [
+    "inversion_aux",
+    "inversion_verb_form",
+    "no_sooner",
+    "not_only"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Jamais je n'ai vu ça.' (soutenu)",
+       "fr": "« Jamais je n'ai vu ça. » (soutenu)"
+      },
+      "back": "Never have I seen that."
+     },
+     {
+      "front": {
+       "en": "'À peine étions-nous arrivés que...'",
+       "fr": "« À peine étions-nous arrivés que... »"
+      },
+      "back": "Hardly had we arrived when..."
+     },
+     {
+      "front": {
+       "en": "'Non seulement c'est moins cher, mais...'",
+       "fr": "« Non seulement c'est moins cher, mais... »"
+      },
+      "back": "Not only is it cheaper, but..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three dramatic sentences about a bad trip, starting with Never, No sooner and Not only.",
+      "fr": "Écrivez trois phrases dramatiques sur un voyage raté, qui commencent par Never, No sooner et Not only."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ni01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Never ___ such a beautiful view.",
+     "options": [
+      {
+       "text": "have I seen",
+       "correct": true
+      },
+      {
+       "text": "I have seen",
+       "correct": false,
+       "mistake": "inversion_aux"
+      },
+      {
+       "text": "I saw",
+       "correct": false,
+       "mistake": "inversion_aux"
+      },
+      {
+       "text": "have I saw",
+       "correct": false,
+       "mistake": "inversion_verb_form"
+      }
+     ],
+     "explanation": {
+      "en": "Never + auxiliary + subject: have I seen.",
+      "fr": "Never + auxiliaire + sujet : have I seen."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Rarely she complains about her workload.",
+     "answers": [
+      "Rarely does she complain about her workload."
+     ],
+     "mistake": "inversion_aux",
+     "explanation": {
+      "en": "No auxiliary: add does, base verb.",
+      "fr": "Pas d'auxiliaire : on ajoute does, base verbale."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "No sooner had I sat down ___ (than / when) the phone rang.",
+     "answers": [
+      "than"
+     ],
+     "commonWrong": [
+      {
+       "text": "when",
+       "mistake": "no_sooner"
+      },
+      {
+       "text": "that",
+       "mistake": "no_sooner"
+      },
+      {
+       "text": "then",
+       "mistake": "no_sooner"
+      }
+     ],
+     "explanation": {
+      "en": "No sooner ... than.",
+      "fr": "No sooner ... than."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Not only ___ cheaper, but it's also faster.",
+     "options": [
+      {
+       "text": "is it",
+       "correct": true
+      },
+      {
+       "text": "it is",
+       "correct": false,
+       "mistake": "not_only"
+      },
+      {
+       "text": "does it",
+       "correct": false,
+       "mistake": "inversion_aux"
+      },
+      {
+       "text": "it's",
+       "correct": false,
+       "mistake": "not_only"
+      }
+     ],
+     "explanation": {
+      "en": "Not only + inversion: is it.",
+      "fr": "Not only + inversion : is it."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni05",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Seldom did we saw him after he moved abroad.",
+     "answers": [
+      "Seldom did we see him after he moved abroad."
+     ],
+     "mistake": "inversion_verb_form",
+     "explanation": {
+      "en": "did + base verb: see.",
+      "fr": "did + base verbale : see."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni06",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Hardly had we arrived ___ (when / than) it started to rain.",
+     "answers": [
+      "when"
+     ],
+     "commonWrong": [
+      {
+       "text": "than",
+       "mistake": "no_sooner"
+      },
+      {
+       "text": "that",
+       "mistake": "no_sooner"
+      },
+      {
+       "text": "then",
+       "mistake": "no_sooner"
+      }
+     ],
+     "explanation": {
+      "en": "Hardly ... when.",
+      "fr": "Hardly ... when."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Little ___ that the company was about to close.",
+     "options": [
+      {
+       "text": "did they know",
+       "correct": true
+      },
+      {
+       "text": "they knew",
+       "correct": false,
+       "mistake": "inversion_aux"
+      },
+      {
+       "text": "knew they",
+       "correct": false,
+       "mistake": "inversion_aux"
+      },
+      {
+       "text": "did they knew",
+       "correct": false,
+       "mistake": "inversion_verb_form"
+      }
+     ],
+     "explanation": {
+      "en": "Little + did + subject + base verb.",
+      "fr": "Little + did + sujet + base verbale."
+     },
+     "unit": "negative_inversion"
+    },
+    {
+     "id": "ni08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Start with 'Not only'.",
+      "fr": "Commencez par « Not only »."
+     },
+     "prompt": "She finished the report early and she also helped her colleagues.",
+     "answers": [
+      "Not only did she finish the report early, but she also helped her colleagues.",
+      "Not only did she finish the report early, but she helped her colleagues too.",
+      "Not only did she finish the report early, she also helped her colleagues.",
+      "Not only did she finish the report early but she also helped her colleagues."
+     ],
+     "commonWrong": [
+      {
+       "text": "Not only she finished the report early, but she also helped her colleagues.",
+       "mistake": "not_only"
+      },
+      {
+       "text": "Not only did she finished the report early, but she also helped her colleagues.",
+       "mistake": "inversion_verb_form"
+      }
+     ],
+     "explanation": {
+      "en": "Not only did + subject + base verb, but ...",
+      "fr": "Not only did + sujet + base verbale, but ..."
+     },
+     "unit": "negative_inversion"
+    }
+   ]
+  },
+  {
+   "id": "only_inversion",
+   "name": {
+    "en": "Only then, not until, under no circumstances",
+    "fr": "Only then, not until, under no circumstances"
+   },
+   "group": "inv",
+   "levels": [
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Expressions with only, not until and no (under no circumstances, at no time) also take inversion. With only when / not until + clause, the inversion is in the main clause.",
+    "fr": "Les expressions avec only, not until et no (under no circumstances, at no time) entraînent aussi l'inversion. Avec only when / not until + proposition, l'inversion se fait dans la principale."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Only + time",
+      "fr": "Only + temps"
+     },
+     "pattern": {
+      "en": "Only then / Only later / Only recently + auxiliary + subject",
+      "fr": "Only then / Only later / Only recently + auxiliaire + sujet"
+     },
+     "examples": [
+      "Only then did I understand.",
+      "Only recently have prices fallen."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Only when, not until + clause",
+      "fr": "Only when, not until + proposition"
+     },
+     "pattern": {
+      "en": "Only when / Not until + S + V, + auxiliary + subject + verb",
+      "fr": "Only when / Not until + S + V, + auxiliaire + sujet + verbe"
+     },
+     "examples": [
+      "Only when I got home did I realise.",
+      "Not until Friday will we know."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "No + noun",
+      "fr": "No + nom"
+     },
+     "pattern": {
+      "en": "Under no circumstances / At no time / On no account + auxiliary + subject",
+      "fr": "Under no circumstances / At no time / On no account + auxiliaire + sujet"
+     },
+     "examples": [
+      "Under no circumstances should you share your password."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Don't invert in the only / until part: Only when I got home (normal order) did I realise (inverted).",
+    "fr": "On n'inverse pas après only / until : Only when I got home (ordre normal) did I realise (inversé)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Rules and warnings",
+      "fr": "Règles et avertissements"
+     },
+     "example": "On no account must this door be left open."
+    },
+    {
+     "label": {
+      "en": "Realising something",
+      "fr": "Prendre conscience"
+     },
+     "example": "Only later did we find out the truth."
+    },
+    {
+     "label": {
+      "en": "Formal statements",
+      "fr": "Déclarations officielles"
+     },
+     "example": "At no time was the data at risk."
+    },
+    {
+     "label": {
+      "en": "Waiting for news",
+      "fr": "Attendre une nouvelle"
+     },
+     "example": "Not until the results are in will we decide."
+    }
+   ],
+   "signalWords": [
+    "only then",
+    "only when",
+    "not until",
+    "under no circumstances",
+    "at no time",
+    "on no account"
+   ],
+   "frenchTip": {
+    "en": "Ce n'est qu'en rentrant que j'ai compris = Only when I got home did I understand. En aucun cas = under no circumstances, with inversion and no extra not.",
+    "fr": "Ce n'est qu'en rentrant que j'ai compris = Only when I got home did I understand. En aucun cas = under no circumstances, avec inversion et sans not supplémentaire."
+   },
+   "commonMistakes": [
+    "only_inversion",
+    "no_circumstances",
+    "inversion_aux"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ce n'est qu'alors que j'ai compris.'",
+       "fr": "« Ce n'est qu'alors que j'ai compris. »"
+      },
+      "back": "Only then did I understand."
+     },
+     {
+      "front": {
+       "en": "'En aucun cas vous ne devez...'",
+       "fr": "« En aucun cas vous ne devez... »"
+      },
+      "back": "Under no circumstances should you..."
+     },
+     {
+      "front": {
+       "en": "'Pas avant vendredi.'",
+       "fr": "« Pas avant vendredi. »"
+      },
+      "back": "Not until Friday will we know."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three office rules or warnings starting with Under no circumstances, At no time and On no account.",
+      "fr": "Écrivez trois règles ou avertissements de bureau qui commencent par Under no circumstances, At no time et On no account."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "oi01",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Only when I got home ___ that I had lost my keys.",
+     "options": [
+      {
+       "text": "did I realise",
+       "correct": true
+      },
+      {
+       "text": "I realised",
+       "correct": false,
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "I did realise",
+       "correct": false,
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "did I realised",
+       "correct": false,
+       "mistake": "inversion_verb_form"
+      }
+     ],
+     "explanation": {
+      "en": "Inversion in the main clause: did I realise.",
+      "fr": "Inversion dans la principale : did I realise."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi02",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Under no circumstances you should share your password.",
+     "answers": [
+      "Under no circumstances should you share your password."
+     ],
+     "mistake": "no_circumstances",
+     "explanation": {
+      "en": "Under no circumstances + should you.",
+      "fr": "Under no circumstances + should you."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi03",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Not until Friday ___ (we / will / know) the results.",
+     "answers": [
+      "will we know"
+     ],
+     "commonWrong": [
+      {
+       "text": "we will know",
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "we know",
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "will we knew",
+       "mistake": "inversion_verb_form"
+      }
+     ],
+     "explanation": {
+      "en": "Not until + inversion: will we know.",
+      "fr": "Not until + inversion : will we know."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "At no time ___ in danger.",
+     "options": [
+      {
+       "text": "was the data",
+       "correct": true
+      },
+      {
+       "text": "the data was",
+       "correct": false,
+       "mistake": "no_circumstances"
+      },
+      {
+       "text": "the data wasn't",
+       "correct": false,
+       "mistake": "no_circumstances"
+      },
+      {
+       "text": "wasn't the data",
+       "correct": false,
+       "mistake": "no_circumstances"
+      }
+     ],
+     "explanation": {
+      "en": "At no time + was + subject, no extra not.",
+      "fr": "At no time + was + sujet, sans not supplémentaire."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi05",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Only when did I read the email I understood the problem.",
+     "answers": [
+      "Only when I read the email did I understand the problem."
+     ],
+     "mistake": "only_inversion",
+     "explanation": {
+      "en": "Normal order after only when, inversion after the comma.",
+      "fr": "Ordre normal après only when, inversion ensuite."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi06",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Only later ___ (we / find out) what had happened.",
+     "answers": [
+      "did we find out"
+     ],
+     "commonWrong": [
+      {
+       "text": "we found out",
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "did we found out",
+       "mistake": "inversion_verb_form"
+      },
+      {
+       "text": "we did find out",
+       "mistake": "only_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Only later + did + subject + base verb.",
+      "fr": "Only later + did + sujet + base verbale."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "On no account ___ the door be left unlocked.",
+     "options": [
+      {
+       "text": "must",
+       "correct": true
+      },
+      {
+       "text": "mustn't",
+       "correct": false,
+       "mistake": "no_circumstances"
+      },
+      {
+       "text": "you must",
+       "correct": false,
+       "mistake": "no_circumstances"
+      },
+      {
+       "text": "don't",
+       "correct": false,
+       "mistake": "no_circumstances"
+      }
+     ],
+     "explanation": {
+      "en": "On no account + must (already negative).",
+      "fr": "On no account + must (déjà négatif)."
+     },
+     "unit": "only_inversion"
+    },
+    {
+     "id": "oi08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Start with 'Not until'.",
+      "fr": "Commencez par « Not until »."
+     },
+     "prompt": "I didn't understand the problem until I spoke to the engineer.",
+     "answers": [
+      "Not until I spoke to the engineer did I understand the problem."
+     ],
+     "commonWrong": [
+      {
+       "text": "Not until I spoke to the engineer I understood the problem.",
+       "mistake": "only_inversion"
+      },
+      {
+       "text": "Not until did I speak to the engineer I understood the problem.",
+       "mistake": "only_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Not until + clause, then did + subject.",
+      "fr": "Not until + proposition, puis did + sujet."
+     },
+     "unit": "only_inversion"
+    }
+   ]
+  },
+  {
+   "id": "conditional_inversion",
+   "name": {
+    "en": "Had I known, should you need: conditionals without if",
+    "fr": "Had I known, should you need : la condition sans if"
+   },
+   "group": "inv",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "In formal English, if can disappear and the auxiliary moves to the front: Had I known (if I had known), Should you need help (if you need help), Were I you (if I were you).",
+    "fr": "En anglais soutenu, if peut disparaître et l'auxiliaire passe en tête : Had I known (if I had known), Should you need help (if you need help), Were I you (if I were you)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Third conditional",
+      "fr": "Troisième conditionnel"
+     },
+     "pattern": {
+      "en": "Had + subject + past participle, ... would have + p.p.",
+      "fr": "Had + sujet + participe passé, ... would have + p.p."
+     },
+     "examples": [
+      "Had I known, I would have called you."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Future possibility",
+      "fr": "Possibilité future"
+     },
+     "pattern": {
+      "en": "Should + subject + base verb, ... (polite, formal)",
+      "fr": "Should + sujet + base verbale, ... (poli, soutenu)"
+     },
+     "examples": [
+      "Should you need any help, please contact us."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Imaginary present",
+      "fr": "Présent imaginaire"
+     },
+     "pattern": {
+      "en": "Were + subject + adjective / to + verb, ... would + verb",
+      "fr": "Were + sujet + adjectif / to + verbe, ... would + verbe"
+     },
+     "examples": [
+      "Were I in your position, I would accept.",
+      "Were they to leave, we'd be in trouble."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Negative: Had I not known / Should you not wish, never 'Hadn't I known'. No if together with the inversion.",
+    "fr": "Négation : Had I not known / Should you not wish, jamais « Hadn't I known ». Jamais if avec l'inversion."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Formal emails",
+      "fr": "E-mails soutenus"
+     },
+     "example": "Should you have any questions, do not hesitate to contact me."
+    },
+    {
+     "label": {
+      "en": "Regrets",
+      "fr": "Regrets"
+     },
+     "example": "Had we left earlier, we wouldn't have missed the train."
+    },
+    {
+     "label": {
+      "en": "Advice",
+      "fr": "Conseils"
+     },
+     "example": "Were I you, I'd take the job."
+    },
+    {
+     "label": {
+      "en": "Contracts",
+      "fr": "Contrats"
+     },
+     "example": "Should the client cancel, the deposit will be kept."
+    }
+   ],
+   "signalWords": [
+    "had",
+    "should",
+    "were",
+    "were ... to"
+   ],
+   "frenchTip": {
+    "en": "Si vous avez des questions (formule d'e-mail) = Should you have any questions. Si j'avais su = Had I known (formal) / If I'd known (normal).",
+    "fr": "Si vous avez des questions (formule d'e-mail) = Should you have any questions. Si j'avais su = Had I known (soutenu) / If I'd known (courant)."
+   },
+   "commonMistakes": [
+    "conditional_inversion"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Si vous avez des questions...'",
+       "fr": "« Si vous avez des questions... »"
+      },
+      "back": "Should you have any questions..."
+     },
+     {
+      "front": {
+       "en": "'Si j'avais su...'",
+       "fr": "« Si j'avais su... »"
+      },
+      "back": "Had I known..."
+     },
+     {
+      "front": {
+       "en": "'À votre place...'",
+       "fr": "« À votre place... »"
+      },
+      "back": "Were I you... / If I were you..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Rewrite the closing line of a formal email with Should, and a regret about your last project with Had.",
+      "fr": "Réécrivez la formule finale d'un e-mail soutenu avec Should, et un regret sur votre dernier projet avec Had."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ci01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ you have any questions, please contact me.",
+     "options": [
+      {
+       "text": "Should",
+       "correct": true
+      },
+      {
+       "text": "If should",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "Would",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "Had",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Formal future condition: Should you have.",
+      "fr": "Condition future soutenue : Should you have."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci02",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ (had / I / know) about the strike, I would have taken the car.",
+     "answers": [
+      "Had I known"
+     ],
+     "commonWrong": [
+      {
+       "text": "If had I known",
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "Had I knew",
+       "mistake": "inversion_verb_form"
+      },
+      {
+       "text": "I had known",
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Had + subject + past participle.",
+      "fr": "Had + sujet + participe passé."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci03",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Hadn't we checked the figures, we would have lost the contract.",
+     "answers": [
+      "Had we not checked the figures, we would have lost the contract."
+     ],
+     "mistake": "conditional_inversion",
+     "explanation": {
+      "en": "Negative: Had we not.",
+      "fr": "Négation : Had we not."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "___ in your position, I would accept the offer.",
+     "options": [
+      {
+       "text": "Were I",
+       "correct": true
+      },
+      {
+       "text": "Was I",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "If were I",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "Would I be",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Were I = If I were.",
+      "fr": "Were I = If I were."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Were the client ___ (cancel), we would lose the deposit.",
+     "answers": [
+      "to cancel"
+     ],
+     "commonWrong": [
+      {
+       "text": "cancel",
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "cancelled",
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "cancelling",
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Were + subject + to + verb.",
+      "fr": "Were + sujet + to + verbe."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci06",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "If should you need help, call this number.",
+     "answers": [
+      "Should you need help, call this number.",
+      "If you need help, call this number."
+     ],
+     "mistake": "conditional_inversion",
+     "explanation": {
+      "en": "Either if OR inversion, not both.",
+      "fr": "Soit if, soit l'inversion, pas les deux."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "___ earlier, we wouldn't have missed the train.",
+     "options": [
+      {
+       "text": "Had we left",
+       "correct": true
+      },
+      {
+       "text": "Had we leave",
+       "correct": false,
+       "mistake": "inversion_verb_form"
+      },
+      {
+       "text": "Did we leave",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      },
+      {
+       "text": "We had left",
+       "correct": false,
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Had + subject + past participle.",
+      "fr": "Had + sujet + participe passé."
+     },
+     "unit": "conditional_inversion"
+    },
+    {
+     "id": "ci08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite without 'if'.",
+      "fr": "Réécrivez sans « if »."
+     },
+     "prompt": "If you require further information, please let me know.",
+     "answers": [
+      "Should you require further information, please let me know."
+     ],
+     "commonWrong": [
+      {
+       "text": "Should you required further information, please let me know.",
+       "mistake": "inversion_verb_form"
+      },
+      {
+       "text": "If should you require further information, please let me know.",
+       "mistake": "conditional_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "If you + verb → Should you + verb.",
+      "fr": "If you + verbe → Should you + verbe."
+     },
+     "unit": "conditional_inversion"
+    }
+   ]
+  },
+  {
+   "id": "so_place_inversion",
+   "name": {
+    "en": "Here comes the bus, so tired was she",
+    "fr": "Here comes the bus, so tired was she"
+   },
+   "group": "inv",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "After here, there or a place at the start, the verb can come before a noun subject (Here comes the bus), but not before a pronoun (Here it comes). So + adjective and such at the start take inversion in formal style.",
+    "fr": "Après here, there ou un lieu en tête, le verbe peut précéder un sujet nom (Here comes the bus), mais pas un pronom (Here it comes). So + adjectif et such en tête entraînent l'inversion en style soutenu."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Here and there",
+      "fr": "Here et there"
+     },
+     "pattern": {
+      "en": "Here / There + verb + noun · Here / There + pronoun + verb",
+      "fr": "Here / There + verbe + nom · Here / There + pronom + verbe"
+     },
+     "examples": [
+      "Here comes the bus.",
+      "Here it comes."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Place first",
+      "fr": "Le lieu en tête"
+     },
+     "pattern": {
+      "en": "place / direction + verb + noun subject",
+      "fr": "lieu / direction + verbe + sujet nom"
+     },
+     "examples": [
+      "Down came the rain.",
+      "On the table stood a large box."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "So and such",
+      "fr": "So et such"
+     },
+     "pattern": {
+      "en": "So + adjective + be + subject + that ... · Such + be + noun + that ...",
+      "fr": "So + adjectif + be + sujet + that ... · Such + be + nom + that ..."
+     },
+     "examples": [
+      "So tired was she that she fell asleep.",
+      "Such was the noise that we left."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Here's / There's + noun is very common in speech: Here's your coffee. There goes our train! With pronouns: Here you are. There she is.",
+    "fr": "Here's / There's + nom est très courant à l'oral : Here's your coffee. There goes our train! Avec un pronom : Here you are. There she is."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Pointing something out",
+      "fr": "Montrer quelque chose"
+     },
+     "example": "Here's the report you asked for."
+    },
+    {
+     "label": {
+      "en": "Stories",
+      "fr": "Récits"
+     },
+     "example": "Into the room walked the director."
+    },
+    {
+     "label": {
+      "en": "Strong effect",
+      "fr": "Effet fort"
+     },
+     "example": "So successful was the launch that we sold out."
+    },
+    {
+     "label": {
+      "en": "Giving things",
+      "fr": "Donner"
+     },
+     "example": "Here you are."
+    }
+   ],
+   "signalWords": [
+    "here comes",
+    "there goes",
+    "here you are",
+    "so ... that",
+    "such was"
+   ],
+   "frenchTip": {
+    "en": "Voici le bus = Here comes the bus / Here's the bus. Le voilà = Here it is / There it is (pronoun before the verb). Tellement fatiguée qu'elle... = So tired was she that... (formal).",
+    "fr": "Voici le bus = Here comes the bus / Here's the bus. Le voilà = Here it is / There it is (pronom avant le verbe). Tellement fatiguée qu'elle... = So tired was she that... (soutenu)."
+   },
+   "commonMistakes": [
+    "place_inversion",
+    "so_such_inversion"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Voilà le bus !'",
+       "fr": "« Voilà le bus ! »"
+      },
+      "back": "Here comes the bus!"
+     },
+     {
+      "front": {
+       "en": "'Tenez, voilà.'",
+       "fr": "« Tenez, voilà. »"
+      },
+      "back": "Here you are."
+     },
+     {
+      "front": {
+       "en": "'Le voilà.'",
+       "fr": "« Le voilà. »"
+      },
+      "back": "Here it is. / There it is."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two sentences you'd say when handing things to someone (Here's..., Here you are) and one dramatic sentence with So ... that.",
+      "fr": "Écrivez deux phrases pour tendre quelque chose à quelqu'un (Here's..., Here you are) et une phrase dramatique avec So ... that."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sl01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Look! Here ___!",
+     "options": [
+      {
+       "text": "comes the bus",
+       "correct": true
+      },
+      {
+       "text": "the bus comes",
+       "correct": false,
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "does the bus come",
+       "correct": false,
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "come the bus",
+       "correct": false,
+       "mistake": "place_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Here + verb + noun subject.",
+      "fr": "Here + verbe + sujet nom."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Where's my phone? Ah, here is it.",
+     "answers": [
+      "Where's my phone? Ah, here it is."
+     ],
+     "mistake": "place_inversion",
+     "explanation": {
+      "en": "Pronoun: no inversion, here it is.",
+      "fr": "Pronom : pas d'inversion, here it is."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl03",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Here ___ (be) the report you asked for.",
+     "answers": [
+      "is",
+      "'s"
+     ],
+     "commonWrong": [
+      {
+       "text": "are",
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "it is",
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "be",
+       "mistake": "place_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Here + is + singular noun.",
+      "fr": "Here + is + nom singulier."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "There ___! We've missed it again.",
+     "options": [
+      {
+       "text": "goes our train",
+       "correct": true
+      },
+      {
+       "text": "our train goes",
+       "correct": false,
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "go our train",
+       "correct": false,
+       "mistake": "place_inversion"
+      },
+      {
+       "text": "does our train go",
+       "correct": false,
+       "mistake": "place_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "There + verb + noun.",
+      "fr": "There + verbe + nom."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl05",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "So tired ___ (she / be) that she fell asleep at her desk.",
+     "answers": [
+      "was she"
+     ],
+     "commonWrong": [
+      {
+       "text": "she was",
+       "mistake": "so_such_inversion"
+      },
+      {
+       "text": "did she be",
+       "mistake": "so_such_inversion"
+      },
+      {
+       "text": "she is",
+       "mistake": "so_such_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "So + adjective + was + subject.",
+      "fr": "So + adjectif + was + sujet."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "___ the demand that the tickets sold out in an hour.",
+     "options": [
+      {
+       "text": "Such was",
+       "correct": true
+      },
+      {
+       "text": "Such",
+       "correct": false,
+       "mistake": "so_such_inversion"
+      },
+      {
+       "text": "So was",
+       "correct": false,
+       "mistake": "so_such_inversion"
+      },
+      {
+       "text": "Such it was",
+       "correct": false,
+       "mistake": "so_such_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "Such + be + noun + that.",
+      "fr": "Such + be + nom + that."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Into the room the director walked, and everyone stood up.",
+     "answers": [
+      "Into the room walked the director, and everyone stood up.",
+      "The director walked into the room, and everyone stood up."
+     ],
+     "mistake": "place_inversion",
+     "explanation": {
+      "en": "Place first + verb + noun subject.",
+      "fr": "Lieu en tête + verbe + sujet nom."
+     },
+     "unit": "so_place_inversion"
+    },
+    {
+     "id": "sl08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Start with 'So'.",
+      "fr": "Commencez par « So »."
+     },
+     "prompt": "The launch was so successful that we doubled our sales.",
+     "answers": [
+      "So successful was the launch that we doubled our sales."
+     ],
+     "commonWrong": [
+      {
+       "text": "So successful the launch was that we doubled our sales.",
+       "mistake": "so_such_inversion"
+      },
+      {
+       "text": "So the launch was successful that we doubled our sales.",
+       "mistake": "so_such_inversion"
+      }
+     ],
+     "explanation": {
+      "en": "So + adjective + was + subject + that.",
+      "fr": "So + adjectif + was + sujet + that."
+     },
+     "unit": "so_place_inversion"
+    }
+   ]
+  },
+  {
+   "id": "what_clefts",
+   "name": {
+    "en": "What I need is...: what-clefts",
+    "fr": "What I need is... : la phrase clivée en what"
+   },
+   "group": "emph",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To put the focus on the end of a sentence, start with What (or All, The thing): What I need is a holiday. All I want is some peace. The verb in the middle is is or was.",
+    "fr": "Pour mettre l'accent sur la fin de la phrase, on commence par What (ou All, The thing) : What I need is a holiday. All I want is some peace. Le verbe central est is ou was."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "What + clause + be",
+      "fr": "What + proposition + be"
+     },
+     "pattern": {
+      "en": "What + subject + verb + is / was + focus",
+      "fr": "What + sujet + verbe + is / was + élément mis en valeur"
+     },
+     "examples": [
+      "What I need is a holiday.",
+      "What worries me is the cost."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Actions",
+      "fr": "Actions"
+     },
+     "pattern": {
+      "en": "What + subject + did / do + was / is + (to) base verb",
+      "fr": "What + sujet + did / do + was / is + (to) base verbale"
+     },
+     "examples": [
+      "What we did was (to) call the client.",
+      "What you should do is ask for help."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "All, the thing",
+      "fr": "All, the thing"
+     },
+     "pattern": {
+      "en": "All / The thing / The reason + (that) + clause + is ...",
+      "fr": "All / The thing / The reason + (that) + proposition + is ..."
+     },
+     "examples": [
+      "All I want is some sleep.",
+      "The thing is, we're out of time."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The be verb is singular even before a plural: What we need is more staff. What happened was that... introduces an explanation.",
+    "fr": "Be reste au singulier même devant un pluriel : What we need is more staff. What happened was that... introduit une explication."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Saying what you want",
+      "fr": "Dire ce qu'on veut"
+     },
+     "example": "What I'd really like is a quieter office."
+    },
+    {
+     "label": {
+      "en": "Explaining",
+      "fr": "Expliquer"
+     },
+     "example": "What happened was that the server crashed."
+    },
+    {
+     "label": {
+      "en": "Advice",
+      "fr": "Conseiller"
+     },
+     "example": "What you need to do is talk to her."
+    },
+    {
+     "label": {
+      "en": "Focus in presentations",
+      "fr": "Accent dans une présentation"
+     },
+     "example": "What matters most is the customer."
+    }
+   ],
+   "signalWords": [
+    "what",
+    "all",
+    "the thing is",
+    "what happened was"
+   ],
+   "frenchTip": {
+    "en": "Ce dont j'ai besoin, c'est... = What I need is... (no 'it is' after). Tout ce que je veux, c'est... = All I want is... (not 'All what').",
+    "fr": "Ce dont j'ai besoin, c'est... = What I need is... (sans « it is » ensuite). Tout ce que je veux, c'est... = All I want is... (et non « All what »)."
+   },
+   "commonMistakes": [
+    "what_cleft",
+    "french_cest_qui"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ce dont j'ai besoin, c'est de vacances.'",
+       "fr": "« Ce dont j'ai besoin, c'est de vacances. »"
+      },
+      "back": "What I need is a holiday."
+     },
+     {
+      "front": {
+       "en": "'Tout ce que je veux, c'est dormir.'",
+       "fr": "« Tout ce que je veux, c'est dormir. »"
+      },
+      "back": "All I want is to sleep."
+     },
+     {
+      "front": {
+       "en": "'Ce qui s'est passé, c'est que...'",
+       "fr": "« Ce qui s'est passé, c'est que... »"
+      },
+      "back": "What happened was that..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about your job starting with What I like is, What annoys me is and All I want is.",
+      "fr": "Écrivez trois phrases sur votre travail qui commencent par What I like is, What annoys me is et All I want is."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wc01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "___ I need is a long holiday.",
+     "options": [
+      {
+       "text": "What",
+       "correct": true
+      },
+      {
+       "text": "That",
+       "correct": false,
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "Which",
+       "correct": false,
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "It",
+       "correct": false,
+       "mistake": "french_cest_qui"
+      }
+     ],
+     "explanation": {
+      "en": "Focus on the end: What I need is...",
+      "fr": "Accent sur la fin : What I need is..."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc02",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "What I need, it is a holiday.",
+     "answers": [
+      "What I need is a holiday."
+     ],
+     "mistake": "french_cest_qui",
+     "explanation": {
+      "en": "No it is after the what-clause.",
+      "fr": "Pas de it is après la proposition en what."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc03",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "What we need ___ (be) more staff, not more meetings.",
+     "answers": [
+      "is"
+     ],
+     "commonWrong": [
+      {
+       "text": "are",
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "be",
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "it is",
+       "mistake": "french_cest_qui"
+      }
+     ],
+     "explanation": {
+      "en": "Singular: What we need is...",
+      "fr": "Singulier : What we need is..."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "All ___ is a bit of peace and quiet.",
+     "options": [
+      {
+       "text": "I want",
+       "correct": true
+      },
+      {
+       "text": "what I want",
+       "correct": false,
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "that I want it",
+       "correct": false,
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "I want it",
+       "correct": false,
+       "mistake": "what_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "All I want is... (not all what).",
+      "fr": "All I want is... (et non all what)."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "What we did ___ (be / call) the client immediately.",
+     "answers": [
+      "was call",
+      "was to call"
+     ],
+     "commonWrong": [
+      {
+       "text": "was calling",
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "was called",
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "were call",
+       "mistake": "what_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "What we did was (to) + base verb.",
+      "fr": "What we did was (to) + base verbale."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ happened was that the server crashed overnight.",
+     "options": [
+      {
+       "text": "What",
+       "correct": true
+      },
+      {
+       "text": "That",
+       "correct": false,
+       "mistake": "what_cleft"
+      },
+      {
+       "text": "It",
+       "correct": false,
+       "mistake": "french_cest_qui"
+      },
+      {
+       "text": "Which",
+       "correct": false,
+       "mistake": "what_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "What happened was that...",
+      "fr": "What happened was that..."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "What worries me are the deadline.",
+     "answers": [
+      "What worries me is the deadline."
+     ],
+     "mistake": "what_cleft",
+     "explanation": {
+      "en": "Singular verb: is.",
+      "fr": "Verbe au singulier : is."
+     },
+     "unit": "what_clefts"
+    },
+    {
+     "id": "wc08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Start with 'What'.",
+      "fr": "Commencez par « What »."
+     },
+     "prompt": "The cost of the project worries me.",
+     "answers": [
+      "What worries me is the cost of the project."
+     ],
+     "commonWrong": [
+      {
+       "text": "What worries me it is the cost of the project.",
+       "mistake": "french_cest_qui"
+      },
+      {
+       "text": "What it worries me is the cost of the project.",
+       "mistake": "what_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "What + verb + me + is + focus.",
+      "fr": "What + verbe + me + is + élément mis en valeur."
+     },
+     "unit": "what_clefts"
+    }
+   ]
+  },
+  {
+   "id": "it_clefts",
+   "name": {
+    "en": "It was Sara who...: it-clefts",
+    "fr": "It was Sara who... : la phrase clivée en it"
+   },
+   "group": "emph",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "It is / It was + focus + who / that + rest picks out one part of the sentence: It was Sara who found the mistake (not Tom). It's the price that worries me.",
+    "fr": "It is / It was + élément mis en valeur + who / that + reste de la phrase isole un élément : It was Sara who found the mistake (pas Tom). It's the price that worries me."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Person",
+      "fr": "Personne"
+     },
+     "pattern": {
+      "en": "It is / was + person + who / that + verb",
+      "fr": "It is / was + personne + who / that + verbe"
+     },
+     "examples": [
+      "It was Sara who found the mistake."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Thing, time, place",
+      "fr": "Chose, moment, lieu"
+     },
+     "pattern": {
+      "en": "It is / was + thing / time / place + that + clause",
+      "fr": "It is / was + chose / moment / lieu + that + proposition"
+     },
+     "examples": [
+      "It was in 2019 that we opened the office.",
+      "It's the price that worries me."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Contrast",
+      "fr": "Contraste"
+     },
+     "pattern": {
+      "en": "It isn't X that ..., it's Y · It was not until ... that ...",
+      "fr": "It isn't X that ..., it's Y · It was not until ... that ..."
+     },
+     "examples": [
+      "It isn't the money that matters, it's the time.",
+      "It wasn't until 10 pm that we finished."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Be follows the time of the event: It was Paul who called (past). The verb after who agrees with the focus: It's you who are right.",
+    "fr": "Be suit le temps de l'action : It was Paul who called (passé). Le verbe après who s'accorde avec l'élément mis en valeur : It's you who are right."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Correcting someone",
+      "fr": "Corriger quelqu'un"
+     },
+     "example": "It was Tom who sent it, not me."
+    },
+    {
+     "label": {
+      "en": "Dates and places",
+      "fr": "Dates et lieux"
+     },
+     "example": "It was in Lyon that we first met."
+    },
+    {
+     "label": {
+      "en": "Explaining the real problem",
+      "fr": "Expliquer le vrai problème"
+     },
+     "example": "It's not the work that tires me, it's the commute."
+    },
+    {
+     "label": {
+      "en": "Formal writing",
+      "fr": "Écrit soutenu"
+     },
+     "example": "It was not until 1990 that the law changed."
+    }
+   ],
+   "signalWords": [
+    "it is ... who",
+    "it was ... that",
+    "it wasn't until"
+   ],
+   "frenchTip": {
+    "en": "C'est Paul qui a appelé = It was Paul who called (past, not 'It is Paul who called'). Ce n'est qu'à 22 h que... = It wasn't until 10 pm that...",
+    "fr": "C'est Paul qui a appelé = It was Paul who called (au passé, et non « It is Paul who called »). Ce n'est qu'à 22 h que... = It wasn't until 10 pm that..."
+   },
+   "commonMistakes": [
+    "it_cleft",
+    "french_cest_qui"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'C'est Sara qui a trouvé l'erreur.'",
+       "fr": "« C'est Sara qui a trouvé l'erreur. »"
+      },
+      "back": "It was Sara who found the mistake."
+     },
+     {
+      "front": {
+       "en": "'C'est le prix qui m'inquiète.'",
+       "fr": "« C'est le prix qui m'inquiète. »"
+      },
+      "back": "It's the price that worries me."
+     },
+     {
+      "front": {
+       "en": "'Ce n'est qu'à minuit que...'",
+       "fr": "« Ce n'est qu'à minuit que... »"
+      },
+      "back": "It wasn't until midnight that..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences correcting a misunderstanding at work with It was ... who and It isn't ... that ..., it's ....",
+      "fr": "Écrivez trois phrases qui corrigent un malentendu au travail avec It was ... who et It isn't ... that ..., it's ...."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ic01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "It was Sara ___ found the mistake, not Tom.",
+     "options": [
+      {
+       "text": "who",
+       "correct": true
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "whom",
+       "correct": false,
+       "mistake": "it_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "A person: who (or that).",
+      "fr": "Une personne : who (ou that)."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It is Paul who called you yesterday.",
+     "answers": [
+      "It was Paul who called you yesterday.",
+      "It was Paul that called you yesterday."
+     ],
+     "mistake": "french_cest_qui",
+     "explanation": {
+      "en": "Past event: It was.",
+      "fr": "Action passée : It was."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's the noise ___ (that / what) bothers me most.",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "commonWrong": [
+      {
+       "text": "what",
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "who",
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "it",
+       "mistake": "it_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "A thing: that.",
+      "fr": "Une chose : that."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It wasn't until midnight ___ we finished the report.",
+     "options": [
+      {
+       "text": "that",
+       "correct": true
+      },
+      {
+       "text": "when",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "than",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "it_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "It wasn't until ... that.",
+      "fr": "It wasn't until ... that."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It was in Lyon ___ (that) we first met.",
+     "answers": [
+      "that"
+     ],
+     "commonWrong": [
+      {
+       "text": "where",
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "when",
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "which",
+       "mistake": "it_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "Place focus: It was in Lyon that...",
+      "fr": "Accent sur le lieu : It was in Lyon that..."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "It isn't the salary that matters, ___ the people.",
+     "options": [
+      {
+       "text": "it's",
+       "correct": true
+      },
+      {
+       "text": "but",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "that's",
+       "correct": false,
+       "mistake": "it_cleft"
+      }
+     ],
+     "explanation": {
+      "en": "It isn't X that ..., it's Y.",
+      "fr": "It isn't X that ..., it's Y."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "It's you who is right, and I was wrong.",
+     "answers": [
+      "It's you who are right, and I was wrong.",
+      "It is you who are right, and I was wrong."
+     ],
+     "mistake": "it_cleft",
+     "explanation": {
+      "en": "Agrees with you: who are.",
+      "fr": "Accord avec you : who are."
+     },
+     "unit": "it_clefts"
+    },
+    {
+     "id": "ic08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Start with 'It was'.",
+      "fr": "Commencez par « It was »."
+     },
+     "prompt": "The marketing team suggested the new name.",
+     "answers": [
+      "It was the marketing team that suggested the new name.",
+      "It was the marketing team who suggested the new name."
+     ],
+     "commonWrong": [
+      {
+       "text": "It was the marketing team what suggested the new name.",
+       "mistake": "it_cleft"
+      },
+      {
+       "text": "It is the marketing team who suggested the new name.",
+       "mistake": "french_cest_qui"
+      }
+     ],
+     "explanation": {
+      "en": "It was + focus + that / who + rest.",
+      "fr": "It was + élément + that / who + reste."
+     },
+     "unit": "it_clefts"
+    }
+   ]
+  },
+  {
+   "id": "emphatic_do",
+   "name": {
+    "en": "I did tell you! Emphatic do and intensifiers",
+    "fr": "I did tell you! Le do d'insistance et les intensifs"
+   },
+   "group": "emph",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Stress do / does / did + base verb to insist or contradict: I did tell you! Other ways to add emphasis: the very, himself / itself, on earth, at all.",
+    "fr": "On accentue do / does / did + base verbale pour insister ou contredire : I did tell you! Autres moyens d'insister : the very, himself / itself, on earth, at all."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Emphatic do",
+      "fr": "Le do d'insistance"
+     },
+     "pattern": {
+      "en": "subject + do / does / did (stressed) + base verb",
+      "fr": "sujet + do / does / did (accentué) + base verbale"
+     },
+     "examples": [
+      "I did tell you!",
+      "She does like you, really."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Polite imperative",
+      "fr": "Impératif chaleureux"
+     },
+     "pattern": {
+      "en": "Do + base verb (warm invitation)",
+      "fr": "Do + base verbale (invitation chaleureuse)"
+     },
+     "examples": [
+      "Do sit down.",
+      "Do help yourself to coffee."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Intensifiers",
+      "fr": "Intensifs"
+     },
+     "pattern": {
+      "en": "the very + noun · noun + himself / itself · what / why on earth · not ... at all",
+      "fr": "the very + nom · nom + himself / itself · what / why on earth · not ... at all"
+     },
+     "examples": [
+      "This is the very last chance.",
+      "Why on earth did you do that?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Do + base verb only: I did call (not 'I did called'). With be and modals, stress the verb itself: I AM listening. You CAN do it.",
+    "fr": "Do + base verbale uniquement : I did call (et non « I did called »). Avec be et les modaux, on accentue le verbe lui-même : I AM listening. You CAN do it."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Contradicting",
+      "fr": "Contredire"
+     },
+     "example": "I did send the email, check your spam."
+    },
+    {
+     "label": {
+      "en": "Warm hospitality",
+      "fr": "Accueil chaleureux"
+     },
+     "example": "Do come in!"
+    },
+    {
+     "label": {
+      "en": "Surprise or anger",
+      "fr": "Surprise ou agacement"
+     },
+     "example": "What on earth is that noise?"
+    },
+    {
+     "label": {
+      "en": "Exactness",
+      "fr": "Précision"
+     },
+     "example": "The CEO himself replied."
+    }
+   ],
+   "signalWords": [
+    "do",
+    "does",
+    "did",
+    "the very",
+    "himself",
+    "on earth",
+    "at all"
+   ],
+   "frenchTip": {
+    "en": "Je te l'ai bien dit ! = I did tell you! Mais si, elle t'aime bien = She does like you. Le PDG lui-même = the CEO himself. Pas du tout = not at all.",
+    "fr": "Je te l'ai bien dit ! = I did tell you! Mais si, elle t'aime bien = She does like you. Le PDG lui-même = the CEO himself. Pas du tout = not at all."
+   },
+   "commonMistakes": [
+    "emphatic_do",
+    "intensifiers"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je te l'avais bien dit !'",
+       "fr": "« Je te l'avais bien dit ! »"
+      },
+      "back": "I did tell you!"
+     },
+     {
+      "front": {
+       "en": "'Entrez donc !'",
+       "fr": "« Entrez donc ! »"
+      },
+      "back": "Do come in!"
+     },
+     {
+      "front": {
+       "en": "'Mais qu'est-ce que tu fais ?'",
+       "fr": "« Mais qu'est-ce que tu fais ? »"
+      },
+      "back": "What on earth are you doing?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Imagine a colleague says you forgot something you actually did. Write three replies with did, and one with the very or on earth.",
+      "fr": "Imaginez qu'un collègue vous reproche un oubli alors que vous l'avez fait. Écrivez trois réponses avec did, et une avec the very ou on earth."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ed01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You didn't send the file! – I ___ it, check your spam.",
+     "options": [
+      {
+       "text": "did send",
+       "correct": true
+      },
+      {
+       "text": "did sent",
+       "correct": false,
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "do sent",
+       "correct": false,
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "sended",
+       "correct": false,
+       "mistake": "emphatic_do"
+      }
+     ],
+     "explanation": {
+      "en": "did + base verb: did send.",
+      "fr": "did + base verbale : did send."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I did told you about the party!",
+     "answers": [
+      "I did tell you about the party!"
+     ],
+     "mistake": "emphatic_do",
+     "explanation": {
+      "en": "did + base verb: tell.",
+      "fr": "did + base verbale : tell."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "She ___ (do / like) you, she's just shy.",
+     "answers": [
+      "does like"
+     ],
+     "commonWrong": [
+      {
+       "text": "do like",
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "does likes",
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "is like",
+       "mistake": "emphatic_do"
+      }
+     ],
+     "explanation": {
+      "en": "she + does + base verb.",
+      "fr": "she + does + base verbale."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Please, ___ sit down and make yourself at home.",
+     "options": [
+      {
+       "text": "do",
+       "correct": true
+      },
+      {
+       "text": "does",
+       "correct": false,
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "did",
+       "correct": false,
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "be",
+       "correct": false,
+       "mistake": "emphatic_do"
+      }
+     ],
+     "explanation": {
+      "en": "Warm imperative: Do sit down.",
+      "fr": "Impératif chaleureux : Do sit down."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Why on ___ (earth) did you buy that?",
+     "answers": [
+      "earth"
+     ],
+     "commonWrong": [
+      {
+       "text": "world",
+       "mistake": "intensifiers"
+      },
+      {
+       "text": "hell of",
+       "mistake": "intensifiers"
+      },
+      {
+       "text": "the earth",
+       "mistake": "intensifiers"
+      }
+     ],
+     "explanation": {
+      "en": "Why on earth...?",
+      "fr": "Why on earth...?"
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "This is ___ last chance to apply.",
+     "options": [
+      {
+       "text": "the very",
+       "correct": true
+      },
+      {
+       "text": "the much",
+       "correct": false,
+       "mistake": "intensifiers"
+      },
+      {
+       "text": "very the",
+       "correct": false,
+       "mistake": "intensifiers"
+      },
+      {
+       "text": "so the",
+       "correct": false,
+       "mistake": "intensifiers"
+      }
+     ],
+     "explanation": {
+      "en": "Emphasis: the very last.",
+      "fr": "Insistance : the very last."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The CEO himself he replied to my email.",
+     "answers": [
+      "The CEO himself replied to my email.",
+      "The CEO replied to my email himself."
+     ],
+     "mistake": "intensifiers",
+     "explanation": {
+      "en": "noun + himself, no extra he.",
+      "fr": "nom + himself, sans he en plus."
+     },
+     "unit": "emphatic_do"
+    },
+    {
+     "id": "ed08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Add emphasis with 'did'.",
+      "fr": "Insistez avec « did »."
+     },
+     "prompt": "I locked the door, I'm sure of it.",
+     "answers": [
+      "I did lock the door, I'm sure of it.",
+      "I did lock the door, I am sure of it."
+     ],
+     "commonWrong": [
+      {
+       "text": "I did locked the door, I'm sure of it.",
+       "mistake": "emphatic_do"
+      },
+      {
+       "text": "I do locked the door, I'm sure of it.",
+       "mistake": "emphatic_do"
+      }
+     ],
+     "explanation": {
+      "en": "did + base verb: did lock.",
+      "fr": "did + base verbale : did lock."
+     },
+     "unit": "emphatic_do"
+    }
+   ]
+  }
+ ]
+}

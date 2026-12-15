@@ -1,0 +1,2832 @@
+{
+ "meta": {
+  "topic": "linking",
+  "title": {
+   "en": "English linking words: content bank",
+   "fr": "Les mots de liaison en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "ideas": {
+    "en": "Contrast, cause and result",
+    "fr": "Opposition, cause et conséquence"
+   },
+   "other": {
+    "en": "Adding, conditions and order",
+    "fr": "Ajout, condition et ordre"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_linker' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 0,
+    "A2": 5,
+    "B1": 21,
+    "B2": 24,
+    "C1": 6
+   },
+   "byType": {
+    "mcq": 29,
+    "gap": 9,
+    "fix": 11,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_linker": {
+   "en": "Ask what the link means: contrast (but, although, however), cause (because, because of), result (so, therefore), purpose (to, so that), addition (and, also, as well as), condition (if, unless, in case) or sequence (first, then, finally).",
+   "fr": "Demandez-vous quel est le sens du lien : opposition (but, although, however), cause (because, because of), conséquence (so, therefore), but (to, so that), ajout (and, also, as well as), condition (if, unless, in case) ou succession (first, then, finally)."
+  },
+  "although_but": {
+   "en": "Use although OR but, not both: Although she was tired, she finished the report. / She was tired, but she finished the report. (Not 'Although ..., but ...'.)",
+   "fr": "On emploie although OU but, pas les deux : Although she was tired, she finished the report. / She was tired, but she finished the report. (Pas « Although ..., but ... ».)"
+  },
+  "even_though_if": {
+   "en": "Even though = although, stronger, for a fact (Even though I've lived here for years, I still get lost). Even if = for a possibility (Even if it rains, we'll go).",
+   "fr": "Even though = although, en plus fort, pour un fait réel (Even though I've lived here for years, I still get lost). Even if = pour une hypothèse (Even if it rains, we'll go : même s'il pleut)."
+  },
+  "despite_noun": {
+   "en": "Despite and in spite of are followed by a noun or -ing, not by subject + verb: despite the rain, despite having experience. With a clause, use although: although it was raining (or despite the fact that it was raining).",
+   "fr": "Despite et in spite of sont suivis d'un nom ou de -ing, pas de sujet + verbe : despite the rain, despite having experience. Avec une proposition, on emploie although : although it was raining (ou despite the fact that it was raining)."
+  },
+  "however_punct": {
+   "en": "However starts a new sentence (or follows a semicolon) and takes a comma: The hotel was expensive. However, the service was excellent. It can't join two clauses like but or although.",
+   "fr": "However commence une nouvelle phrase (ou suit un point-virgule) et prend une virgule : The hotel was expensive. However, the service was excellent. Il ne relie pas deux propositions comme but ou although."
+  },
+  "whereas_contrast": {
+   "en": "Whereas (and while) compare two different facts side by side: My sister loves cities, whereas I prefer the countryside. For a surprising result, use although; for a new sentence, nevertheless or however.",
+   "fr": "Whereas (et while) mettent en parallèle deux faits différents : My sister loves cities, whereas I prefer the countryside. Pour un résultat inattendu, on emploie although ; en début de phrase, nevertheless ou however."
+  },
+  "on_the_contrary": {
+   "en": "On the other hand = another side of the same question (The job is well paid. On the other hand, the hours are long). On the contrary = 'no, the opposite is true', after a negative idea (He isn't shy. On the contrary, ...).",
+   "fr": "On the other hand = un autre aspect de la question (The job is well paid. On the other hand, the hours are long). On the contrary = « au contraire », pour corriger une idée négative (He isn't shy. On the contrary, ...)."
+  },
+  "because_of": {
+   "en": "Because + subject + verb (because it was raining). Because of / due to + a noun (because of the rain, due to a technical problem). Not 'because of it was raining'.",
+   "fr": "Because + sujet + verbe (because it was raining). Because of / due to + un nom (because of the rain, due to a technical problem). Pas « because of it was raining »."
+  },
+  "so_therefore": {
+   "en": "Because introduces the cause, so the result: I was ill, so I stayed at home. Therefore and as a result are more formal and usually start a new sentence or follow a semicolon.",
+   "fr": "Because introduit la cause, so la conséquence : I was ill, so I stayed at home. Therefore et as a result sont plus soutenus et commencent en général une nouvelle phrase ou suivent un point-virgule."
+  },
+  "so_that_purpose": {
+   "en": "Purpose: to / in order to + base verb (I'm saving to buy a car), or so that + subject + verb, often with can / will (I'll send it now so that you can read it). So that is purpose, not result.",
+   "fr": "Le but : to / in order to + base verbale (I'm saving to buy a car), ou so that + sujet + verbe, souvent avec can / will (I'll send it now so that you can read it). So that exprime le but, pas la conséquence."
+  },
+  "so_such": {
+   "en": "So + adjective / adverb (so noisy, so quickly). Such + (a) + adjective + noun (such a good film, such nice people). Both can be followed by that: It was so noisy that I couldn't sleep.",
+   "fr": "So + adjectif / adverbe (so noisy, so quickly). Such + (a) + adjectif + nom (such a good film, such nice people). Les deux peuvent être suivis de that : It was so noisy that I couldn't sleep."
+  },
+  "also_position": {
+   "en": "Also goes before the main verb and after be: She also speaks German. I'm also tired. Too and as well go at the end: I like coffee too. In negatives, use either at the end: I don't like tea either.",
+   "fr": "Also se place devant le verbe principal et après be : She also speaks German. I'm also tired. Too et as well se placent en fin de phrase : I like coffee too. À la forme négative, on emploie either en fin de phrase : I don't like tea either."
+  },
+  "as_well_as": {
+   "en": "As well as and in addition to are followed by a noun or -ing: As well as being cheaper, it's faster. In addition to the salary, ... (not 'in addition of').",
+   "fr": "As well as et in addition to sont suivis d'un nom ou de -ing : As well as being cheaper, it's faster. In addition to the salary, ... (et non « in addition of »)."
+  },
+  "moreover_formal": {
+   "en": "Moreover, furthermore and in addition add a further point in formal writing, at the start of a sentence with a comma. They don't show contrast (that's however).",
+   "fr": "Moreover, furthermore et in addition ajoutent un argument dans un écrit soutenu, en début de phrase avec une virgule. Ils n'expriment pas l'opposition (c'est le rôle de however)."
+  },
+  "unless_form": {
+   "en": "Unless = if ... not, so don't add another not: Unless you hurry = If you don't hurry. As long as = only if (You can borrow it as long as you're careful). Otherwise = if not, at the start of a new clause.",
+   "fr": "Unless = if ... not : n'ajoutez pas de deuxième not. Unless you hurry = If you don't hurry. As long as = à condition que (You can borrow it as long as you're careful). Otherwise = sinon, en tête de proposition."
+  },
+  "in_case": {
+   "en": "In case = because it might happen, as a precaution: Take an umbrella in case it rains (take it now, whatever happens). If = only when it happens. In case of + noun is formal, on signs: in case of fire.",
+   "fr": "In case = au cas où, par précaution : Take an umbrella in case it rains (on le prend maintenant, quoi qu'il arrive). If = seulement si cela arrive. In case of + nom est soutenu, sur les panneaux : in case of fire."
+  },
+  "future_after_when": {
+   "en": "After when, as soon as, before, after, until, unless, if and in case, use the present (or present perfect) for the future, not will: I'll call you as soon as I arrive. When I've finished, I'll send it.",
+   "fr": "Après when, as soon as, before, after, until, unless, if et in case, on emploie le présent (ou le present perfect) pour parler du futur, pas will : I'll call you as soon as I arrive. When I've finished, I'll send it."
+  },
+  "at_last_finally": {
+   "en": "First / firstly = the first step. At first = in the beginning, before a change (At first I didn't like it, but...). Finally / in the end / eventually = after a long time. Lastly = the last item in a list. At the end (of) = at the last point of something.",
+   "fr": "First / firstly = la première étape. At first = au début, avant un changement (At first I didn't like it, but...). Finally / in the end / eventually = finalement, après longtemps. Lastly = le dernier point d'une liste. At the end (of) = à la fin de quelque chose."
+  },
+  "examples": {
+   "en": "For example / for instance can start a sentence: For example, you can cook at home. Such as and like come before a list of nouns, inside the sentence: fruit such as apples and pears.",
+   "fr": "For example / for instance peuvent commencer une phrase : For example, you can cook at home. Such as et like précèdent une liste de noms, à l'intérieur de la phrase : fruit such as apples and pears."
+  },
+  "false_friends": {
+   "en": "False friends: actually = in fact (actuellement = currently, at the moment). Eventually = in the end (éventuellement = possibly, maybe). Finally = at last.",
+   "fr": "Faux amis : actually = en fait (actuellement = currently, at the moment). Eventually = finalement (éventuellement = possibly, maybe). Finally = enfin."
+  },
+  "french_malgre": {
+   "en": "Malgré = despite or in spite of, with no of after despite: despite the traffic (not 'despite of'). Bien que / même si + fact = although / even though.",
+   "fr": "Malgré = despite ou in spite of, sans of après despite : despite the traffic (et non « despite of »). Bien que / même si + fait réel = although / even though."
+  },
+  "french_pour": {
+   "en": "Pour + infinitive = to + base verb (I called to ask), never 'for to' or 'for + verb'. Pour que = so that (so that you can read it).",
+   "fr": "Pour + infinitif = to + base verbale (I called to ask), jamais « for to » ni « for + verbe ». Pour que = so that (so that you can read it)."
+  }
+ },
+ "units": [
+  {
+   "id": "contrast",
+   "name": {
+    "en": "But, although, despite, however",
+    "fr": "But, although, despite, however"
+   },
+   "group": "ideas",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "All four show contrast, but they are built differently: although + clause, despite + noun or -ing, however at the start of a new sentence, but between two clauses.",
+    "fr": "Les quatre expriment l'opposition, mais se construisent différemment : although + proposition, despite + nom ou -ing, however en début de nouvelle phrase, but entre deux propositions."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "although + clause",
+      "fr": "although + proposition"
+     },
+     "pattern": {
+      "en": "although / though / even though + subject + verb, ...",
+      "fr": "although / though / even though + sujet + verbe, ..."
+     },
+     "examples": [
+      "Although it was raining, we went for a walk.",
+      "Even though I've lived here for years, I still get lost."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "despite + noun / -ing",
+      "fr": "despite + nom / -ing"
+     },
+     "pattern": {
+      "en": "despite / in spite of + noun / -ing, ...",
+      "fr": "despite / in spite of + nom / -ing, ..."
+     },
+     "examples": [
+      "We went for a walk despite the rain.",
+      "Despite having a lot of experience, he didn't get the job."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "however: new sentence",
+      "fr": "however : nouvelle phrase"
+     },
+     "pattern": {
+      "en": "Sentence. However, sentence. · clause, but clause",
+      "fr": "Phrase. However, phrase. · proposition, but proposition"
+     },
+     "examples": [
+      "The hotel was expensive. However, the service was excellent.",
+      "She was tired, but she finished the report."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Never although ... but in the same sentence. Never despite of. With a full clause after despite, add the fact that: despite the fact that it was raining.",
+    "fr": "Jamais although ... but dans la même phrase. Jamais despite of. Pour une proposition complète après despite, ajoutez the fact that : despite the fact that it was raining."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Surprising results",
+      "fr": "Résultats inattendus"
+     },
+     "example": "Although he had experience, he didn't get the job."
+    },
+    {
+     "label": {
+      "en": "Formal emails and reports",
+      "fr": "E-mails et rapports soutenus"
+     },
+     "example": "The plan is good. However, it is expensive."
+    },
+    {
+     "label": {
+      "en": "Short and spoken",
+      "fr": "Court, à l'oral"
+     },
+     "example": "It's expensive, but it's worth it."
+    },
+    {
+     "label": {
+      "en": "With a noun",
+      "fr": "Avec un nom"
+     },
+     "example": "Despite the traffic, we arrived on time."
+    }
+   ],
+   "signalWords": [
+    "but",
+    "although",
+    "even though",
+    "despite",
+    "in spite of",
+    "however"
+   ],
+   "frenchTip": {
+    "en": "Bien que / même si (+ fact) = although / even though, with no but after it. Malgré = despite (no of). Cependant / pourtant = however, at the start of a sentence with a comma.",
+    "fr": "Bien que / même si (+ fait réel) = although / even though, sans but ensuite. Malgré = despite (sans of). Cependant / pourtant = however, en début de phrase avec une virgule."
+   },
+   "commonMistakes": [
+    "although_but",
+    "despite_noun",
+    "however_punct",
+    "even_though_if",
+    "french_malgre"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Bien qu'il pleuve, ...'",
+       "fr": "« Bien qu'il pleuve, ... »"
+      },
+      "back": "Although it's raining, ..."
+     },
+     {
+      "front": {
+       "en": "'malgré la pluie'",
+       "fr": "« malgré la pluie »"
+      },
+      "back": "despite the rain / in spite of the rain"
+     },
+     {
+      "front": {
+       "en": "'Cependant, ...'",
+       "fr": "« Cependant, ... »"
+      },
+      "back": "However, ... (new sentence, comma)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Think of a difficult day. Write one sentence each with although, despite, however and but about it.",
+      "fr": "Pensez à une journée difficile. Écrivez une phrase avec although, despite, however et but à son sujet."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ct01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "___ it was raining, we went for a walk.",
+     "options": [
+      {
+       "text": "Although",
+       "correct": true
+      },
+      {
+       "text": "Despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "However",
+       "correct": false,
+       "mistake": "however_punct"
+      },
+      {
+       "text": "But",
+       "correct": false,
+       "mistake": "although_but"
+      }
+     ],
+     "explanation": {
+      "en": "Subject + verb (it was raining): although.",
+      "fr": "Sujet + verbe (it was raining) : although."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We went for a walk ___ (despite / although) the rain.",
+     "answers": [
+      "despite",
+      "in spite of"
+     ],
+     "commonWrong": [
+      {
+       "text": "although",
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "despite of",
+       "mistake": "french_malgre"
+      },
+      {
+       "text": "however",
+       "mistake": "however_punct"
+      }
+     ],
+     "explanation": {
+      "en": "A noun (the rain): despite.",
+      "fr": "Un nom (the rain) : despite."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Although she was tired, but she finished the report.",
+     "answers": [
+      "Although she was tired, she finished the report.",
+      "She was tired, but she finished the report."
+     ],
+     "mistake": "although_but",
+     "explanation": {
+      "en": "although OR but, not both.",
+      "fr": "although OU but, pas les deux."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The hotel was expensive. ___, the service was excellent.",
+     "options": [
+      {
+       "text": "However",
+       "correct": true
+      },
+      {
+       "text": "Although",
+       "correct": false,
+       "mistake": "however_punct"
+      },
+      {
+       "text": "Despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "But although",
+       "correct": false,
+       "mistake": "although_but"
+      }
+     ],
+     "explanation": {
+      "en": "New sentence + comma: However.",
+      "fr": "Nouvelle phrase + virgule : However."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct05",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Despite of the traffic, we arrived on time.",
+     "answers": [
+      "Despite the traffic, we arrived on time.",
+      "In spite of the traffic, we arrived on time."
+     ],
+     "mistake": "french_malgre",
+     "explanation": {
+      "en": "despite, or in spite of, never despite of.",
+      "fr": "despite, ou in spite of, jamais despite of."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'despite'.",
+      "fr": "Réécrivez avec « despite »."
+     },
+     "prompt": "Although he has a lot of experience, he didn't get the job.",
+     "answers": [
+      "Despite having a lot of experience, he didn't get the job.",
+      "Despite his experience, he didn't get the job.",
+      "Despite the fact that he has a lot of experience, he didn't get the job.",
+      "He didn't get the job despite having a lot of experience.",
+      "He didn't get the job despite his experience.",
+      "Despite his long experience, he didn't get the job."
+     ],
+     "commonWrong": [
+      {
+       "text": "Despite he has a lot of experience, he didn't get the job.",
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "Despite of having a lot of experience, he didn't get the job.",
+       "mistake": "french_malgre"
+      }
+     ],
+     "explanation": {
+      "en": "despite + -ing (having) or a noun (his experience).",
+      "fr": "despite + -ing (having) ou un nom (his experience)."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's a good idea; ___, it's too expensive for us.",
+     "options": [
+      {
+       "text": "however",
+       "correct": true
+      },
+      {
+       "text": "although",
+       "correct": false,
+       "mistake": "however_punct"
+      },
+      {
+       "text": "despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "even",
+       "correct": false,
+       "mistake": "wrong_linker"
+      }
+     ],
+     "explanation": {
+      "en": "After a semicolon + comma: however.",
+      "fr": "Après un point-virgule + virgule : however."
+     },
+     "unit": "contrast"
+    },
+    {
+     "id": "ct08",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ (even though / even if) I've lived here for years, I still get lost.",
+     "answers": [
+      "Even though",
+      "Although",
+      "Though"
+     ],
+     "commonWrong": [
+      {
+       "text": "Even if",
+       "mistake": "even_though_if"
+      },
+      {
+       "text": "Despite",
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "However",
+       "mistake": "however_punct"
+      }
+     ],
+     "explanation": {
+      "en": "A fact (I have lived here): even though.",
+      "fr": "Un fait réel (j'habite ici) : even though."
+     },
+     "unit": "contrast"
+    }
+   ]
+  },
+  {
+   "id": "whereas",
+   "name": {
+    "en": "Whereas, on the other hand, nevertheless",
+    "fr": "Whereas, on the other hand, nevertheless"
+   },
+   "group": "ideas",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Whereas and while compare two different facts. On the other hand gives another side of the question. On the contrary says 'no, the opposite is true'. Nevertheless = however, more formal.",
+    "fr": "Whereas et while comparent deux faits différents. On the other hand présente un autre aspect de la question. On the contrary signifie « au contraire, c'est l'inverse ». Nevertheless = however, plus soutenu."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Two different facts",
+      "fr": "Deux faits différents"
+     },
+     "pattern": {
+      "en": "clause, whereas / while + clause",
+      "fr": "proposition, whereas / while + proposition"
+     },
+     "examples": [
+      "My sister loves cities, whereas I prefer the countryside.",
+      "Paul likes tea, while Anna likes coffee."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Two sides",
+      "fr": "Deux aspects"
+     },
+     "pattern": {
+      "en": "Sentence. On the other hand, sentence.",
+      "fr": "Phrase. On the other hand, phrase."
+     },
+     "examples": [
+      "The job is well paid. On the other hand, the hours are very long."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Correcting, and nevertheless",
+      "fr": "Corriger, et nevertheless"
+     },
+     "pattern": {
+      "en": "Negative sentence. On the contrary, ... · Sentence. Nevertheless, ...",
+      "fr": "Phrase négative. On the contrary, ... · Phrase. Nevertheless, ..."
+     },
+     "examples": [
+      "He isn't shy. On the contrary, he talks to everyone.",
+      "The plan was risky. Nevertheless, they went ahead."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "On the contrary is not the same as on the other hand: au contraire = on the contrary; d'un autre côté / en revanche = on the other hand. Whereas is for comparing, not for a surprise (that's although).",
+    "fr": "On the contrary n'est pas on the other hand : au contraire = on the contrary ; d'un autre côté / en revanche = on the other hand. Whereas sert à comparer, pas à exprimer une surprise (c'est although)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Comparing people or options",
+      "fr": "Comparer des personnes ou options"
+     },
+     "example": "Some people work best in the morning, whereas others prefer the evening."
+    },
+    {
+     "label": {
+      "en": "Pros and cons",
+      "fr": "Avantages et inconvénients"
+     },
+     "example": "On the other hand, it's very expensive."
+    },
+    {
+     "label": {
+      "en": "Correcting a wrong idea",
+      "fr": "Corriger une idée fausse"
+     },
+     "example": "On the contrary, I loved it."
+    },
+    {
+     "label": {
+      "en": "Formal writing",
+      "fr": "Écrit soutenu"
+     },
+     "example": "Nevertheless, the project was a success."
+    }
+   ],
+   "signalWords": [
+    "whereas",
+    "while",
+    "on the other hand",
+    "on the contrary",
+    "nevertheless"
+   ],
+   "frenchTip": {
+    "en": "Alors que (comparison) = whereas / while. En revanche / d'un autre côté = on the other hand. Au contraire = on the contrary. Néanmoins / toutefois = nevertheless.",
+    "fr": "Alors que (comparaison) = whereas / while. En revanche / d'un autre côté = on the other hand. Au contraire = on the contrary. Néanmoins / toutefois = nevertheless."
+   },
+   "commonMistakes": [
+    "whereas_contrast",
+    "on_the_contrary",
+    "however_punct",
+    "despite_noun"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'alors que moi, je préfère...'",
+       "fr": "« alors que moi, je préfère... »"
+      },
+      "back": "whereas I prefer..."
+     },
+     {
+      "front": {
+       "en": "'en revanche'",
+       "fr": "« en revanche »"
+      },
+      "back": "on the other hand"
+     },
+     {
+      "front": {
+       "en": "'au contraire'",
+       "fr": "« au contraire »"
+      },
+      "back": "on the contrary"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare two jobs, cities or colleagues: one sentence with whereas, one with on the other hand, and one with nevertheless.",
+      "fr": "Comparez deux métiers, villes ou collègues : une phrase avec whereas, une avec on the other hand, et une avec nevertheless."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wr01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "My sister loves cities, ___ I prefer the countryside.",
+     "options": [
+      {
+       "text": "whereas",
+       "correct": true
+      },
+      {
+       "text": "however",
+       "correct": false,
+       "mistake": "however_punct"
+      },
+      {
+       "text": "despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "on the contrary",
+       "correct": false,
+       "mistake": "on_the_contrary"
+      }
+     ],
+     "explanation": {
+      "en": "Two different facts in one sentence: whereas.",
+      "fr": "Deux faits différents dans une phrase : whereas."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr02",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The job is well paid. ___, the hours are very long.",
+     "options": [
+      {
+       "text": "On the other hand",
+       "correct": true
+      },
+      {
+       "text": "On the contrary",
+       "correct": false,
+       "mistake": "on_the_contrary"
+      },
+      {
+       "text": "In the other hand",
+       "correct": false,
+       "mistake": "on_the_contrary"
+      },
+      {
+       "text": "Whereas",
+       "correct": false,
+       "mistake": "whereas_contrast"
+      }
+     ],
+     "explanation": {
+      "en": "Another side of the question: On the other hand.",
+      "fr": "Un autre aspect : On the other hand."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr03",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The first candidate had more experience. On the contrary, the second one was more creative.",
+     "answers": [
+      "The first candidate had more experience. On the other hand, the second one was more creative.",
+      "The first candidate had more experience. However, the second one was more creative."
+     ],
+     "mistake": "on_the_contrary",
+     "explanation": {
+      "en": "Two sides, not a correction: on the other hand.",
+      "fr": "Deux aspects, pas une correction : on the other hand."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr04",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Some people work best in the morning, ___ (whereas / however) others prefer the evening.",
+     "answers": [
+      "whereas",
+      "while"
+     ],
+     "commonWrong": [
+      {
+       "text": "however",
+       "mistake": "however_punct"
+      },
+      {
+       "text": "despite",
+       "mistake": "despite_noun"
+      }
+     ],
+     "explanation": {
+      "en": "Comparing inside one sentence: whereas.",
+      "fr": "Comparaison dans une même phrase : whereas."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The plan was risky. ___, they decided to go ahead.",
+     "options": [
+      {
+       "text": "Nevertheless",
+       "correct": true
+      },
+      {
+       "text": "Whereas",
+       "correct": false,
+       "mistake": "whereas_contrast"
+      },
+      {
+       "text": "Despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      },
+      {
+       "text": "Although",
+       "correct": false,
+       "mistake": "however_punct"
+      }
+     ],
+     "explanation": {
+      "en": "New sentence, formal contrast: Nevertheless.",
+      "fr": "Nouvelle phrase, opposition soutenue : Nevertheless."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr06",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Whereas the weather was bad, the event was a success.",
+     "answers": [
+      "Although the weather was bad, the event was a success.",
+      "Though the weather was bad, the event was a success.",
+      "Even though the weather was bad, the event was a success.",
+      "Despite the bad weather, the event was a success."
+     ],
+     "mistake": "whereas_contrast",
+     "explanation": {
+      "en": "A surprising result: although.",
+      "fr": "Un résultat inattendu : although."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr07",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Join with 'whereas'.",
+      "fr": "Reliez avec « whereas »."
+     },
+     "prompt": "Paul likes tea. Anna likes coffee.",
+     "answers": [
+      "Paul likes tea, whereas Anna likes coffee.",
+      "Paul likes tea whereas Anna likes coffee.",
+      "Whereas Paul likes tea, Anna likes coffee."
+     ],
+     "commonWrong": [
+      {
+       "text": "Paul likes tea, however Anna likes coffee.",
+       "mistake": "however_punct"
+      },
+      {
+       "text": "Paul likes tea, despite Anna likes coffee.",
+       "mistake": "despite_noun"
+      }
+     ],
+     "explanation": {
+      "en": "clause, whereas + clause.",
+      "fr": "proposition, whereas + proposition."
+     },
+     "unit": "whereas"
+    },
+    {
+     "id": "wr08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Il n'est pas timide. Au contraire, il parle à tout le monde.' In English: He isn't shy. ___, he talks to everyone.",
+     "options": [
+      {
+       "text": "On the contrary",
+       "correct": true
+      },
+      {
+       "text": "On the other hand",
+       "correct": false,
+       "mistake": "on_the_contrary"
+      },
+      {
+       "text": "In contrary",
+       "correct": false,
+       "mistake": "on_the_contrary"
+      },
+      {
+       "text": "Whereas",
+       "correct": false,
+       "mistake": "whereas_contrast"
+      }
+     ],
+     "explanation": {
+      "en": "Au contraire = On the contrary.",
+      "fr": "Au contraire = On the contrary."
+     },
+     "unit": "whereas"
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "name": {
+    "en": "Because, because of, as, so",
+    "fr": "Because, because of, as, so"
+   },
+   "group": "ideas",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Because + subject + verb, because of / due to + noun. As and since also give a reason, often at the start. So gives the result.",
+    "fr": "Because + sujet + verbe, because of / due to + nom. As et since donnent aussi une raison, souvent en début de phrase. So introduit la conséquence."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "because + clause",
+      "fr": "because + proposition"
+     },
+     "pattern": {
+      "en": "... because + subject + verb",
+      "fr": "... because + sujet + verbe"
+     },
+     "examples": [
+      "I stayed at home because I was ill.",
+      "We stayed inside because it was raining."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "because of + noun",
+      "fr": "because of + nom"
+     },
+     "pattern": {
+      "en": "because of / due to + noun",
+      "fr": "because of / due to + nom"
+     },
+     "examples": [
+      "The flight was cancelled because of the storm.",
+      "The delay was due to a technical problem."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "as, since, so",
+      "fr": "as, since, so"
+     },
+     "pattern": {
+      "en": "As / Since + reason, result · cause, so + result",
+      "fr": "As / Since + raison, conséquence · cause, so + conséquence"
+     },
+     "examples": [
+      "As it's late, let's take a taxi.",
+      "It was raining, so we stayed inside."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "À cause de / en raison de = because of / due to + noun. Parce que / car = because + clause. Comme (at the start) = as. Donc / alors = so.",
+    "fr": "À cause de / en raison de = because of / due to + nom. Parce que / car = because + proposition. Comme (en début de phrase) = as. Donc / alors = so."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Giving a reason",
+      "fr": "Donner une raison"
+     },
+     "example": "I'm late because I missed the bus."
+    },
+    {
+     "label": {
+      "en": "Reason as a noun",
+      "fr": "Raison sous forme de nom"
+     },
+     "example": "The match was cancelled because of the rain."
+    },
+    {
+     "label": {
+      "en": "Known reason first",
+      "fr": "Raison connue en tête"
+     },
+     "example": "As you're here, let's start."
+    },
+    {
+     "label": {
+      "en": "Result",
+      "fr": "Conséquence"
+     },
+     "example": "I was tired, so I went to bed."
+    }
+   ],
+   "signalWords": [
+    "because",
+    "because of",
+    "due to",
+    "as",
+    "since",
+    "so"
+   ],
+   "frenchTip": {
+    "en": "French separates parce que (+ clause) and à cause de (+ noun) too: because it was raining / because of the rain. Never 'because of it was raining'.",
+    "fr": "Le français distingue aussi parce que (+ proposition) et à cause de (+ nom) : because it was raining / because of the rain. Jamais « because of it was raining »."
+   },
+   "commonMistakes": [
+    "because_of",
+    "so_therefore",
+    "so_that_purpose"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'à cause de la grève'",
+       "fr": "« à cause de la grève »"
+      },
+      "back": "because of the strike"
+     },
+     {
+      "front": {
+       "en": "'parce qu'il pleuvait'",
+       "fr": "« parce qu'il pleuvait »"
+      },
+      "back": "because it was raining"
+     },
+     {
+      "front": {
+       "en": "'Comme il est tard, ...'",
+       "fr": "« Comme il est tard, ... »"
+      },
+      "back": "As it's late, ..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Explain why you were late or absent once: use because, because of, as and so.",
+      "fr": "Expliquez pourquoi vous avez été en retard ou absent une fois : employez because, because of, as et so."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cs01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I stayed at home ___ I was ill.",
+     "options": [
+      {
+       "text": "because",
+       "correct": true
+      },
+      {
+       "text": "because of",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "so",
+       "correct": false,
+       "mistake": "so_therefore"
+      },
+      {
+       "text": "due to",
+       "correct": false,
+       "mistake": "because_of"
+      }
+     ],
+     "explanation": {
+      "en": "Subject + verb (I was ill): because.",
+      "fr": "Sujet + verbe (I was ill) : because."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The flight was cancelled ___ (because / because of) the storm.",
+     "answers": [
+      "because of",
+      "due to"
+     ],
+     "commonWrong": [
+      {
+       "text": "because",
+       "mistake": "because_of"
+      },
+      {
+       "text": "for",
+       "mistake": "because_of"
+      },
+      {
+       "text": "cause of",
+       "mistake": "because_of"
+      }
+     ],
+     "explanation": {
+      "en": "A noun (the storm): because of.",
+      "fr": "Un nom (the storm) : because of."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We stayed inside because of it was raining.",
+     "answers": [
+      "We stayed inside because it was raining."
+     ],
+     "mistake": "because_of",
+     "explanation": {
+      "en": "Subject + verb: because, without of.",
+      "fr": "Sujet + verbe : because, sans of."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "___ it's late, let's take a taxi.",
+     "options": [
+      {
+       "text": "As",
+       "correct": true
+      },
+      {
+       "text": "Because of",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "Due to",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "So",
+       "correct": false,
+       "mistake": "so_therefore"
+      }
+     ],
+     "explanation": {
+      "en": "A reason at the start: As (or Since).",
+      "fr": "Une raison en début de phrase : As (ou Since)."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It was raining, ___ we stayed inside.",
+     "options": [
+      {
+       "text": "so",
+       "correct": true
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "mistake": "so_therefore"
+      },
+      {
+       "text": "because of",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "so that",
+       "correct": false,
+       "mistake": "so_that_purpose"
+      }
+     ],
+     "explanation": {
+      "en": "The result: so.",
+      "fr": "La conséquence : so."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs06",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'because of'.",
+      "fr": "Réécrivez avec « because of »."
+     },
+     "prompt": "We were late because the traffic was heavy.",
+     "answers": [
+      "We were late because of the heavy traffic.",
+      "We were late because of the traffic.",
+      "We were late because of heavy traffic."
+     ],
+     "commonWrong": [
+      {
+       "text": "We were late because of the traffic was heavy.",
+       "mistake": "because_of"
+      },
+      {
+       "text": "We were late because the heavy traffic.",
+       "mistake": "because_of"
+      }
+     ],
+     "explanation": {
+      "en": "because of + noun (the heavy traffic).",
+      "fr": "because of + nom (the heavy traffic)."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'à cause de la grève' In English: ___ the strike",
+     "options": [
+      {
+       "text": "because of",
+       "correct": true
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "cause of",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "for",
+       "correct": false,
+       "mistake": "because_of"
+      }
+     ],
+     "explanation": {
+      "en": "À cause de + noun = because of.",
+      "fr": "À cause de + nom = because of."
+     },
+     "unit": "cause"
+    },
+    {
+     "id": "cs08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The delay was ___ a technical problem.",
+     "options": [
+      {
+       "text": "due to",
+       "correct": true
+      },
+      {
+       "text": "due of",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "mistake": "because_of"
+      },
+      {
+       "text": "owing",
+       "correct": false,
+       "mistake": "because_of"
+      }
+     ],
+     "explanation": {
+      "en": "be due to + noun.",
+      "fr": "be due to + nom."
+     },
+     "unit": "cause"
+    }
+   ]
+  },
+  {
+   "id": "result_purpose",
+   "name": {
+    "en": "So that, to, therefore, so ... that",
+    "fr": "So that, to, therefore, so ... that"
+   },
+   "group": "ideas",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Purpose: to / in order to + verb, so that + clause. Result: so, therefore, as a result. Strong result: so + adjective + that, such (a) + noun + that.",
+    "fr": "Le but : to / in order to + verbe, so that + proposition. La conséquence : so, therefore, as a result. Conséquence forte : so + adjectif + that, such (a) + nom + that."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Purpose",
+      "fr": "But"
+     },
+     "pattern": {
+      "en": "to / in order to + base verb · so that + subject + can / will + verb",
+      "fr": "to / in order to + base verbale · so that + sujet + can / will + verbe"
+     },
+     "examples": [
+      "I'm saving money to buy a car.",
+      "I'll send it now so that you can read it tonight."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Result",
+      "fr": "Conséquence"
+     },
+     "pattern": {
+      "en": "..., so ... · Sentence. Therefore / As a result, ...",
+      "fr": "..., so ... · Phrase. Therefore / As a result, ..."
+     },
+     "examples": [
+      "Sales fell by 20%. As a result, the company cut costs.",
+      "The results were poor; therefore, the project was cancelled."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "so ... that / such ... that",
+      "fr": "so ... that / such ... that"
+     },
+     "pattern": {
+      "en": "so + adjective + that · such (a) + adjective + noun + that",
+      "fr": "so + adjectif + that · such (a) + adjectif + nom + that"
+     },
+     "examples": [
+      "The room was so noisy that I couldn't sleep.",
+      "It was such a good film that I watched it twice."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Pour + verb = to + verb (never 'for to'). Pour que = so that. Si ... que = so ... that; un(e) si ... que = such a ... that.",
+    "fr": "Pour + verbe = to + verbe (jamais « for to »). Pour que = so that. Si ... que = so ... that ; un(e) si ... que = such a ... that."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Why you do something",
+      "fr": "Pourquoi on fait quelque chose"
+     },
+     "example": "I called to ask about the meeting."
+    },
+    {
+     "label": {
+      "en": "Making something possible",
+      "fr": "Rendre quelque chose possible"
+     },
+     "example": "Speak slowly so that everyone can understand."
+    },
+    {
+     "label": {
+      "en": "Results in reports",
+      "fr": "Conséquences dans un rapport"
+     },
+     "example": "As a result, prices went up."
+    },
+    {
+     "label": {
+      "en": "Strong results",
+      "fr": "Conséquences fortes"
+     },
+     "example": "It was so cold that the lake froze."
+    }
+   ],
+   "signalWords": [
+    "to",
+    "in order to",
+    "so that",
+    "therefore",
+    "as a result",
+    "so ... that",
+    "such ... that"
+   ],
+   "frenchTip": {
+    "en": "Pour + infinitif = to (I called to ask, not 'for ask'). Pour que + subjonctif = so that + present or can (so that you can read it). Donc in a formal text = therefore.",
+    "fr": "Pour + infinitif = to (I called to ask, et non « for ask »). Pour que + subjonctif = so that + présent ou can (so that you can read it). Donc dans un texte soutenu = therefore."
+   },
+   "commonMistakes": [
+    "so_that_purpose",
+    "french_pour",
+    "so_such",
+    "so_therefore"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'ai appelé pour demander...'",
+       "fr": "« J'ai appelé pour demander... »"
+      },
+      "back": "I called to ask..."
+     },
+     {
+      "front": {
+       "en": "'pour que tu puisses le lire'",
+       "fr": "« pour que tu puisses le lire »"
+      },
+      "back": "so that you can read it"
+     },
+     {
+      "front": {
+       "en": "'un si bon film que...'",
+       "fr": "« un si bon film que... »"
+      },
+      "back": "such a good film that..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three goals you have this year with to or so that, and one sentence with so ... that.",
+      "fr": "Écrivez trois objectifs de cette année avec to ou so that, et une phrase avec so ... that."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rs01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm saving money ___ buy a car.",
+     "options": [
+      {
+       "text": "to",
+       "correct": true
+      },
+      {
+       "text": "for",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "for to",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "so that",
+       "correct": false,
+       "mistake": "so_that_purpose"
+      }
+     ],
+     "explanation": {
+      "en": "Purpose + base verb: to.",
+      "fr": "But + base verbale : to."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'll send you the file now ___ (so that / to) you can read it tonight.",
+     "answers": [
+      "so that",
+      "so"
+     ],
+     "commonWrong": [
+      {
+       "text": "to",
+       "mistake": "so_that_purpose"
+      },
+      {
+       "text": "for",
+       "mistake": "french_pour"
+      },
+      {
+       "text": "for that",
+       "mistake": "french_pour"
+      }
+     ],
+     "explanation": {
+      "en": "Purpose + subject + can: so that.",
+      "fr": "But + sujet + can : so that."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I called him for to ask about the meeting.",
+     "answers": [
+      "I called him to ask about the meeting.",
+      "I called him in order to ask about the meeting."
+     ],
+     "mistake": "french_pour",
+     "explanation": {
+      "en": "Pour + verb = to.",
+      "fr": "Pour + verbe = to."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Sales fell by 20%. ___, the company had to cut costs.",
+     "options": [
+      {
+       "text": "As a result",
+       "correct": true
+      },
+      {
+       "text": "So that",
+       "correct": false,
+       "mistake": "so_that_purpose"
+      },
+      {
+       "text": "Because",
+       "correct": false,
+       "mistake": "so_therefore"
+      },
+      {
+       "text": "Despite",
+       "correct": false,
+       "mistake": "despite_noun"
+      }
+     ],
+     "explanation": {
+      "en": "A result, new sentence: As a result.",
+      "fr": "Une conséquence, nouvelle phrase : As a result."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It was ___ a good film that I watched it twice.",
+     "options": [
+      {
+       "text": "such",
+       "correct": true
+      },
+      {
+       "text": "so",
+       "correct": false,
+       "mistake": "so_such"
+      },
+      {
+       "text": "so much",
+       "correct": false,
+       "mistake": "so_such"
+      },
+      {
+       "text": "very",
+       "correct": false,
+       "mistake": "so_such"
+      }
+     ],
+     "explanation": {
+      "en": "a + adjective + noun: such.",
+      "fr": "a + adjectif + nom : such."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs06",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The room was ___ (so / such) noisy that I couldn't sleep.",
+     "answers": [
+      "so"
+     ],
+     "commonWrong": [
+      {
+       "text": "such",
+       "mistake": "so_such"
+      },
+      {
+       "text": "such a",
+       "mistake": "so_such"
+      },
+      {
+       "text": "very",
+       "mistake": "so_such"
+      }
+     ],
+     "explanation": {
+      "en": "Adjective alone: so.",
+      "fr": "Adjectif seul : so."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs07",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Join with 'so that'.",
+      "fr": "Reliez avec « so that »."
+     },
+     "prompt": "Speak slowly. Then everyone will understand.",
+     "answers": [
+      "Speak slowly so that everyone understands.",
+      "Speak slowly so that everyone will understand.",
+      "Speak slowly so that everyone can understand.",
+      "Speak slowly so everyone can understand.",
+      "Speak slowly so everyone understands."
+     ],
+     "commonWrong": [
+      {
+       "text": "Speak slowly for that everyone understands.",
+       "mistake": "french_pour"
+      },
+      {
+       "text": "Speak slowly so that everyone to understand.",
+       "mistake": "so_that_purpose"
+      }
+     ],
+     "explanation": {
+      "en": "so that + subject + verb.",
+      "fr": "so that + sujet + verbe."
+     },
+     "unit": "result_purpose"
+    },
+    {
+     "id": "rs08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The results were poor; ___, the project was cancelled.",
+     "options": [
+      {
+       "text": "therefore",
+       "correct": true
+      },
+      {
+       "text": "so that",
+       "correct": false,
+       "mistake": "so_that_purpose"
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "mistake": "so_therefore"
+      },
+      {
+       "text": "whereas",
+       "correct": false,
+       "mistake": "whereas_contrast"
+      }
+     ],
+     "explanation": {
+      "en": "Formal result after a semicolon: therefore.",
+      "fr": "Conséquence soutenue après un point-virgule : therefore."
+     },
+     "unit": "result_purpose"
+    }
+   ]
+  },
+  {
+   "id": "addition",
+   "name": {
+    "en": "Also, too, as well as, moreover",
+    "fr": "Also, too, as well as, moreover"
+   },
+   "group": "other",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Also goes before the main verb, too and as well at the end, either in negatives. As well as + noun or -ing. Moreover, furthermore and in addition add a point in formal writing.",
+    "fr": "Also se place devant le verbe principal, too et as well en fin de phrase, either à la forme négative. As well as + nom ou -ing. Moreover, furthermore et in addition ajoutent un argument dans un écrit soutenu."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "also, too, as well",
+      "fr": "also, too, as well"
+     },
+     "pattern": {
+      "en": "subject + also + verb · be + also · ... too / as well",
+      "fr": "sujet + also + verbe · be + also · ... too / as well"
+     },
+     "examples": [
+      "She also speaks German.",
+      "I like coffee too."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "either in negatives",
+      "fr": "either à la forme négative"
+     },
+     "pattern": {
+      "en": "negative sentence + either",
+      "fr": "phrase négative + either"
+     },
+     "examples": [
+      "I don't like tea either.",
+      "He can't come either."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "as well as, moreover",
+      "fr": "as well as, moreover"
+     },
+     "pattern": {
+      "en": "As well as / In addition to + noun / -ing, ... · Sentence. Moreover, ...",
+      "fr": "As well as / In addition to + nom / -ing, ... · Phrase. Moreover, ..."
+     },
+     "examples": [
+      "As well as being cheaper, it's faster.",
+      "It's too expensive. Moreover, it would take years."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Aussi has several translations: also (before the verb), too / as well (at the end). Non plus = either. En plus de = as well as / in addition to (+ -ing). De plus = moreover / in addition.",
+    "fr": "« Aussi » a plusieurs traductions : also (devant le verbe), too / as well (en fin de phrase). Non plus = either. En plus de = as well as / in addition to (+ -ing). De plus = moreover / in addition."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Adding information",
+      "fr": "Ajouter une information"
+     },
+     "example": "She also handles the budget."
+    },
+    {
+     "label": {
+      "en": "Agreeing in a negative",
+      "fr": "Être d'accord au négatif"
+     },
+     "example": "I don't eat meat either."
+    },
+    {
+     "label": {
+      "en": "Two things at once",
+      "fr": "Deux choses à la fois"
+     },
+     "example": "As well as managing the team, she handles the budget."
+    },
+    {
+     "label": {
+      "en": "Arguments in writing",
+      "fr": "Arguments à l'écrit"
+     },
+     "example": "Furthermore, the cost is too high."
+    }
+   ],
+   "signalWords": [
+    "also",
+    "too",
+    "as well",
+    "either",
+    "as well as",
+    "moreover",
+    "in addition"
+   ],
+   "frenchTip": {
+    "en": "Je suis aussi fatigué = I'm also tired / I'm tired too (not 'I also am'). Moi non plus = me neither / I don't either. En plus de travailler = as well as working.",
+    "fr": "Je suis aussi fatigué = I'm also tired / I'm tired too (et non « I also am »). Moi non plus = me neither / I don't either. En plus de travailler = as well as working."
+   },
+   "commonMistakes": [
+    "also_position",
+    "as_well_as",
+    "moreover_formal"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Elle parle aussi allemand.'",
+       "fr": "« Elle parle aussi allemand. »"
+      },
+      "back": "She also speaks German. / She speaks German too."
+     },
+     {
+      "front": {
+       "en": "'Je n'aime pas le thé non plus.'",
+       "fr": "« Je n'aime pas le thé non plus. »"
+      },
+      "back": "I don't like tea either."
+     },
+     {
+      "front": {
+       "en": "'En plus d'être moins cher, ...'",
+       "fr": "« En plus d'être moins cher, ... »"
+      },
+      "back": "As well as being cheaper, ..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your job in four sentences: use also, too, as well as and in addition.",
+      "fr": "Décrivez votre travail en quatre phrases : employez also, too, as well as et in addition."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ad01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "She speaks English. She ___ speaks German.",
+     "options": [
+      {
+       "text": "also",
+       "correct": true
+      },
+      {
+       "text": "too",
+       "correct": false,
+       "mistake": "also_position"
+      },
+      {
+       "text": "as well",
+       "correct": false,
+       "mistake": "also_position"
+      },
+      {
+       "text": "either",
+       "correct": false,
+       "mistake": "also_position"
+      }
+     ],
+     "explanation": {
+      "en": "Before the main verb: also.",
+      "fr": "Devant le verbe principal : also."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad02",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I also am tired.",
+     "answers": [
+      "I am also tired.",
+      "I'm also tired.",
+      "I'm tired too.",
+      "I am tired too."
+     ],
+     "mistake": "also_position",
+     "explanation": {
+      "en": "After be: I'm also tired.",
+      "fr": "Après be : I'm also tired."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad03",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I like tea, and I like coffee ___.",
+     "answers": [
+      "too",
+      "as well"
+     ],
+     "commonWrong": [
+      {
+       "text": "also",
+       "mistake": "also_position"
+      },
+      {
+       "text": "either",
+       "mistake": "also_position"
+      }
+     ],
+     "explanation": {
+      "en": "At the end of a positive sentence: too / as well.",
+      "fr": "En fin de phrase affirmative : too / as well."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ being cheaper, the new system is faster.",
+     "options": [
+      {
+       "text": "As well as",
+       "correct": true
+      },
+      {
+       "text": "As well",
+       "correct": false,
+       "mistake": "as_well_as"
+      },
+      {
+       "text": "Also",
+       "correct": false,
+       "mistake": "also_position"
+      },
+      {
+       "text": "Moreover",
+       "correct": false,
+       "mistake": "moreover_formal"
+      }
+     ],
+     "explanation": {
+      "en": "+ -ing (being): As well as.",
+      "fr": "+ -ing (being) : As well as."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The plan is too expensive. ___, it would take years to complete.",
+     "options": [
+      {
+       "text": "Moreover",
+       "correct": true
+      },
+      {
+       "text": "However",
+       "correct": false,
+       "mistake": "moreover_formal"
+      },
+      {
+       "text": "Whereas",
+       "correct": false,
+       "mistake": "whereas_contrast"
+      },
+      {
+       "text": "As well as",
+       "correct": false,
+       "mistake": "as_well_as"
+      }
+     ],
+     "explanation": {
+      "en": "Another argument: Moreover.",
+      "fr": "Un argument de plus : Moreover."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "In addition of the salary, you get a company car.",
+     "answers": [
+      "In addition to the salary, you get a company car."
+     ],
+     "mistake": "as_well_as",
+     "explanation": {
+      "en": "in addition to.",
+      "fr": "in addition to."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad07",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Join with 'as well as'.",
+      "fr": "Reliez avec « as well as »."
+     },
+     "prompt": "She manages the team. She also handles the budget.",
+     "answers": [
+      "As well as managing the team, she handles the budget.",
+      "She handles the budget as well as managing the team.",
+      "She manages the team as well as handling the budget.",
+      "As well as managing the team, she also handles the budget."
+     ],
+     "commonWrong": [
+      {
+       "text": "As well as she manages the team, she handles the budget.",
+       "mistake": "as_well_as"
+      },
+      {
+       "text": "As well as manage the team, she handles the budget.",
+       "mistake": "as_well_as"
+      }
+     ],
+     "explanation": {
+      "en": "as well as + -ing.",
+      "fr": "as well as + -ing."
+     },
+     "unit": "addition"
+    },
+    {
+     "id": "ad08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I don't like coffee, and I don't like tea ___.",
+     "options": [
+      {
+       "text": "either",
+       "correct": true
+      },
+      {
+       "text": "too",
+       "correct": false,
+       "mistake": "also_position"
+      },
+      {
+       "text": "also",
+       "correct": false,
+       "mistake": "also_position"
+      },
+      {
+       "text": "as well",
+       "correct": false,
+       "mistake": "also_position"
+      }
+     ],
+     "explanation": {
+      "en": "Negative sentence: either.",
+      "fr": "Phrase négative : either."
+     },
+     "unit": "addition"
+    }
+   ]
+  },
+  {
+   "id": "condition_time",
+   "name": {
+    "en": "Unless, in case, as long as, as soon as",
+    "fr": "Unless, in case, as long as, as soon as"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Unless = if not. In case = as a precaution. As long as = only if. Otherwise = if not. After these words and after when / as soon as, use the present for the future, not will.",
+    "fr": "Unless = si ... ne ... pas. In case = au cas où, par précaution. As long as = à condition que. Otherwise = sinon. Après ces mots et après when / as soon as, on emploie le présent pour le futur, pas will."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Conditions",
+      "fr": "Conditions"
+     },
+     "pattern": {
+      "en": "unless / as long as + present, will ... · ..., otherwise + clause",
+      "fr": "unless / as long as + présent, will ... · ..., otherwise + proposition"
+     },
+     "examples": [
+      "We'll miss the train unless we leave now.",
+      "You can borrow my car as long as you drive carefully."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Precautions",
+      "fr": "Précautions"
+     },
+     "pattern": {
+      "en": "... in case + present",
+      "fr": "... in case + présent"
+     },
+     "examples": [
+      "Take an umbrella in case it rains.",
+      "I'll write it down in case I forget."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Time clauses",
+      "fr": "Propositions de temps"
+     },
+     "pattern": {
+      "en": "when / as soon as / before / until + present (no will), will ...",
+      "fr": "when / as soon as / before / until + présent (sans will), will ..."
+     },
+     "examples": [
+      "I'll call you as soon as I arrive.",
+      "When I've finished the report, I'll send it to you."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "French uses the future after quand and dès que (Je t'appellerai quand j'arriverai). English uses the present: I'll call you when I arrive. À moins que = unless, with no ne / not after it.",
+    "fr": "Le français emploie le futur après quand et dès que (Je t'appellerai quand j'arriverai). L'anglais emploie le présent : I'll call you when I arrive. À moins que = unless, sans négation après."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Warnings",
+      "fr": "Avertissements"
+     },
+     "example": "Hurry up, otherwise we'll be late."
+    },
+    {
+     "label": {
+      "en": "Precautions",
+      "fr": "Précautions"
+     },
+     "example": "Keep the receipt in case it doesn't work."
+    },
+    {
+     "label": {
+      "en": "Conditions and permission",
+      "fr": "Conditions et permission"
+     },
+     "example": "You can leave early as long as you finish the report."
+    },
+    {
+     "label": {
+      "en": "Plans and promises",
+      "fr": "Projets et promesses"
+     },
+     "example": "I'll email you as soon as I know."
+    }
+   ],
+   "signalWords": [
+    "unless",
+    "in case",
+    "as long as",
+    "otherwise",
+    "as soon as",
+    "when"
+   ],
+   "frenchTip": {
+    "en": "Quand / dès que + futur in French = when / as soon as + present in English. Au cas où = in case. Sinon = otherwise. À condition que = as long as / provided that.",
+    "fr": "Quand / dès que + futur en français = when / as soon as + présent en anglais. Au cas où = in case. Sinon = otherwise. À condition que = as long as / provided that."
+   },
+   "commonMistakes": [
+    "unless_form",
+    "in_case",
+    "future_after_when"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je t'appellerai dès que j'arriverai.'",
+       "fr": "« Je t'appellerai dès que j'arriverai. »"
+      },
+      "back": "I'll call you as soon as I arrive."
+     },
+     {
+      "front": {
+       "en": "'au cas où il pleuvrait'",
+       "fr": "« au cas où il pleuvrait »"
+      },
+      "back": "in case it rains"
+     },
+     {
+      "front": {
+       "en": "'à moins que tu te dépêches'",
+       "fr": "« à moins que tu te dépêches »"
+      },
+      "back": "unless you hurry"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write instructions for a new colleague: one with unless, one with in case, one with as long as and one with as soon as.",
+      "fr": "Écrivez des consignes pour un nouveau collègue : une avec unless, une avec in case, une avec as long as et une avec as soon as."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cd01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We'll miss the train ___ we leave now.",
+     "options": [
+      {
+       "text": "unless",
+       "correct": true
+      },
+      {
+       "text": "if",
+       "correct": false,
+       "mistake": "unless_form"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case"
+      },
+      {
+       "text": "as long as",
+       "correct": false,
+       "mistake": "unless_form"
+      }
+     ],
+     "explanation": {
+      "en": "If we don't leave now = unless we leave now.",
+      "fr": "If we don't leave now = unless we leave now."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Unless you don't hurry, you'll be late.",
+     "answers": [
+      "Unless you hurry, you'll be late.",
+      "If you don't hurry, you'll be late.",
+      "Unless you hurry, you will be late.",
+      "If you don't hurry, you will be late."
+     ],
+     "mistake": "unless_form",
+     "explanation": {
+      "en": "unless already means 'if not'.",
+      "fr": "unless veut déjà dire « si ... ne ... pas »."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Take an umbrella ___ it rains.",
+     "options": [
+      {
+       "text": "in case",
+       "correct": true
+      },
+      {
+       "text": "if",
+       "correct": false,
+       "mistake": "in_case"
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_form"
+      },
+      {
+       "text": "in case of",
+       "correct": false,
+       "mistake": "in_case"
+      }
+     ],
+     "explanation": {
+      "en": "A precaution: in case + clause.",
+      "fr": "Une précaution : in case + proposition."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd04",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'll call you as soon as I ___ (arrive).",
+     "answers": [
+      "arrive"
+     ],
+     "commonWrong": [
+      {
+       "text": "will arrive",
+       "mistake": "future_after_when"
+      },
+      {
+       "text": "arrived",
+       "mistake": "future_after_when"
+      },
+      {
+       "text": "'ll arrive",
+       "mistake": "future_after_when"
+      }
+     ],
+     "explanation": {
+      "en": "After as soon as: present, not will.",
+      "fr": "Après as soon as : présent, pas will."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "You can borrow my car ___ you drive carefully.",
+     "options": [
+      {
+       "text": "as long as",
+       "correct": true
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_form"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case"
+      },
+      {
+       "text": "as soon as",
+       "correct": false,
+       "mistake": "wrong_linker"
+      }
+     ],
+     "explanation": {
+      "en": "Only if: as long as.",
+      "fr": "À condition que : as long as."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Hurry up, ___ we'll miss the start.",
+     "options": [
+      {
+       "text": "otherwise",
+       "correct": true
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_form"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case"
+      },
+      {
+       "text": "however",
+       "correct": false,
+       "mistake": "however_punct"
+      }
+     ],
+     "explanation": {
+      "en": "If not, at the start of a clause: otherwise.",
+      "fr": "Sinon, en tête de proposition : otherwise."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "When I will finish the report, I'll send it to you.",
+     "answers": [
+      "When I finish the report, I'll send it to you.",
+      "When I have finished the report, I'll send it to you.",
+      "When I've finished the report, I'll send it to you.",
+      "When I finish the report, I will send it to you."
+     ],
+     "mistake": "future_after_when",
+     "explanation": {
+      "en": "After when: present (or present perfect).",
+      "fr": "Après when : présent (ou present perfect)."
+     },
+     "unit": "condition_time"
+    },
+    {
+     "id": "cd08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'unless'.",
+      "fr": "Réécrivez avec « unless »."
+     },
+     "prompt": "If we don't get more funding, we'll have to stop the project.",
+     "answers": [
+      "Unless we get more funding, we'll have to stop the project.",
+      "Unless we get more funding, we will have to stop the project.",
+      "We'll have to stop the project unless we get more funding.",
+      "We will have to stop the project unless we get more funding."
+     ],
+     "commonWrong": [
+      {
+       "text": "Unless we don't get more funding, we'll have to stop the project.",
+       "mistake": "unless_form"
+      },
+      {
+       "text": "Unless we will get more funding, we'll have to stop the project.",
+       "mistake": "future_after_when"
+      }
+     ],
+     "explanation": {
+      "en": "If we don't get = Unless we get.",
+      "fr": "If we don't get = Unless we get."
+     },
+     "unit": "condition_time"
+    }
+   ]
+  },
+  {
+   "id": "sequence_examples",
+   "name": {
+    "en": "First, finally, for example, actually",
+    "fr": "First, finally, for example, actually"
+   },
+   "group": "other",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Ordering: first, then, after that, finally. At first = in the beginning, before a change. Examples: for example (new sentence), such as / like (before a list). Watch the false friends actually and eventually.",
+    "fr": "Pour ordonner : first, then, after that, finally. At first = au début, avant un changement. Exemples : for example (nouvelle phrase), such as / like (devant une liste). Attention aux faux amis actually et eventually."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Steps",
+      "fr": "Étapes"
+     },
+     "pattern": {
+      "en": "First, ... Then, ... After that, ... Finally, ...",
+      "fr": "First, ... Then, ... After that, ... Finally, ..."
+     },
+     "examples": [
+      "First, open the box. Then, take out the cables.",
+      "We waited for two hours, and finally the bus arrived."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "At first, in the end",
+      "fr": "At first, in the end"
+     },
+     "pattern": {
+      "en": "At first + past, but now ... · In the end / Eventually = after a long time",
+      "fr": "At first + passé, but now ... · In the end / Eventually = finalement"
+     },
+     "examples": [
+      "At first I didn't like my job, but now I love it.",
+      "Eventually, we found the right flat."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Examples, explaining",
+      "fr": "Exemples, reformuler"
+     },
+     "pattern": {
+      "en": "For example, ... · noun + such as / like + list · In other words, ...",
+      "fr": "For example, ... · nom + such as / like + liste · In other words, ..."
+     },
+     "examples": [
+      "For example, you can cook at home.",
+      "We sell fruit such as apples and pears."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "False friends: actually = en fait (actuellement = currently); eventually = finalement (éventuellement = possibly / maybe). D'abord = first; au début = at first.",
+    "fr": "Faux amis : actually = en fait (actuellement = currently) ; eventually = finalement (éventuellement = possibly / maybe). D'abord = first ; au début = at first."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Instructions",
+      "fr": "Consignes"
+     },
+     "example": "First, log in. Then, click Save."
+    },
+    {
+     "label": {
+      "en": "Telling a story",
+      "fr": "Raconter"
+     },
+     "example": "At first it was hard, but eventually it got easier."
+    },
+    {
+     "label": {
+      "en": "Giving examples",
+      "fr": "Donner des exemples"
+     },
+     "example": "There are many options, such as trains and buses."
+    },
+    {
+     "label": {
+      "en": "Explaining again",
+      "fr": "Reformuler"
+     },
+     "example": "In other words, we have spent too much."
+    }
+   ],
+   "signalWords": [
+    "first",
+    "then",
+    "finally",
+    "at first",
+    "eventually",
+    "for example",
+    "such as",
+    "actually"
+   ],
+   "frenchTip": {
+    "en": "Actuellement = currently / at the moment, not actually. Éventuellement = possibly / maybe, not eventually. Au début = at first; d'abord = first.",
+    "fr": "Actuellement = currently / at the moment, pas actually. Éventuellement = possibly / maybe, pas eventually. Au début = at first ; d'abord = first."
+   },
+   "commonMistakes": [
+    "at_last_finally",
+    "examples",
+    "false_friends"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'actuellement'",
+       "fr": "« actuellement »"
+      },
+      "back": "currently / at the moment (actually = en fait)"
+     },
+     {
+      "front": {
+       "en": "'éventuellement'",
+       "fr": "« éventuellement »"
+      },
+      "back": "possibly / maybe (eventually = finalement)"
+     },
+     {
+      "front": {
+       "en": "'Au début, je n'aimais pas...'",
+       "fr": "« Au début, je n'aimais pas... »"
+      },
+      "back": "At first, I didn't like..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Explain how to do something you know well (a recipe, a work task) in five steps with first, then, after that and finally.",
+      "fr": "Expliquez comment faire quelque chose que vous connaissez bien (une recette, une tâche) en cinq étapes avec first, then, after that et finally."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sq01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "___, open the box. Then, take out the cables.",
+     "options": [
+      {
+       "text": "First",
+       "correct": true
+      },
+      {
+       "text": "At first",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "Firstly of all",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "In first",
+       "correct": false,
+       "mistake": "at_last_finally"
+      }
+     ],
+     "explanation": {
+      "en": "The first step: First.",
+      "fr": "La première étape : First."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We waited for two hours, and ___ the bus arrived.",
+     "options": [
+      {
+       "text": "finally",
+       "correct": true
+      },
+      {
+       "text": "at the end",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "lastly",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "actually",
+       "correct": false,
+       "mistake": "false_friends"
+      }
+     ],
+     "explanation": {
+      "en": "After a long time: finally.",
+      "fr": "Après longtemps : finally."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'm actually working in Lyon, but I'll move to Paris next year.",
+     "answers": [
+      "I'm currently working in Lyon, but I'll move to Paris next year.",
+      "I'm working in Lyon at the moment, but I'll move to Paris next year.",
+      "At the moment I'm working in Lyon, but I'll move to Paris next year.",
+      "I am currently working in Lyon, but I'll move to Paris next year."
+     ],
+     "mistake": "false_friends",
+     "explanation": {
+      "en": "Actuellement = currently.",
+      "fr": "Actuellement = currently."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We sell fruit ___ apples, pears and plums.",
+     "options": [
+      {
+       "text": "such as",
+       "correct": true
+      },
+      {
+       "text": "for example",
+       "correct": false,
+       "mistake": "examples"
+      },
+      {
+       "text": "as",
+       "correct": false,
+       "mistake": "examples"
+      },
+      {
+       "text": "such like",
+       "correct": false,
+       "mistake": "examples"
+      }
+     ],
+     "explanation": {
+      "en": "Before a list inside the sentence: such as.",
+      "fr": "Devant une liste dans la phrase : such as."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Je t'appellerai éventuellement demain.' What does it mean?",
+     "options": [
+      {
+       "text": "I might call you tomorrow.",
+       "correct": true
+      },
+      {
+       "text": "I'll eventually call you tomorrow.",
+       "correct": false,
+       "mistake": "false_friends"
+      },
+      {
+       "text": "I'll finally call you tomorrow.",
+       "correct": false,
+       "mistake": "false_friends"
+      }
+     ],
+     "explanation": {
+      "en": "Éventuellement = maybe.",
+      "fr": "Éventuellement = peut-être."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq06",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "There are many ways to save money. ___ (for example / such as), you can cook at home.",
+     "answers": [
+      "For example",
+      "For instance"
+     ],
+     "commonWrong": [
+      {
+       "text": "Such as",
+       "mistake": "examples"
+      },
+      {
+       "text": "Like",
+       "mistake": "examples"
+      },
+      {
+       "text": "As",
+       "mistake": "examples"
+      }
+     ],
+     "explanation": {
+      "en": "Start of a new sentence: For example.",
+      "fr": "Début de phrase : For example."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq07",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'in other words'.",
+      "fr": "Réécrivez avec « in other words »."
+     },
+     "prompt": "The project is over budget, which means we have spent too much.",
+     "answers": [
+      "The project is over budget. In other words, we have spent too much.",
+      "The project is over budget; in other words, we have spent too much.",
+      "The project is over budget. In other words, we've spent too much.",
+      "The project is over budget, in other words, we have spent too much."
+     ],
+     "commonWrong": [
+      {
+       "text": "The project is over budget. In another words, we have spent too much.",
+       "mistake": "wrong_linker"
+      },
+      {
+       "text": "The project is over budget. With other words, we have spent too much.",
+       "mistake": "wrong_linker"
+      }
+     ],
+     "explanation": {
+      "en": "In other words = autrement dit.",
+      "fr": "In other words = autrement dit."
+     },
+     "unit": "sequence_examples"
+    },
+    {
+     "id": "sq08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ I didn't like my job, but now I love it.",
+     "options": [
+      {
+       "text": "At first",
+       "correct": true
+      },
+      {
+       "text": "First",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "At the first",
+       "correct": false,
+       "mistake": "at_last_finally"
+      },
+      {
+       "text": "Firstly",
+       "correct": false,
+       "mistake": "at_last_finally"
+      }
+     ],
+     "explanation": {
+      "en": "In the beginning, before a change: At first.",
+      "fr": "Au début, avant un changement : At first."
+     },
+     "unit": "sequence_examples"
+    }
+   ]
+  }
+ ]
+}

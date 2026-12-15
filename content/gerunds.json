@@ -1,0 +1,2670 @@
+{
+ "meta": {
+  "topic": "gerunds",
+  "title": {
+   "en": "English gerunds and infinitives: content bank",
+   "fr": "Le gérondif et l'infinitif en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "patterns": {
+    "en": "Verb patterns",
+    "fr": "Constructions verbales"
+   },
+   "other": {
+    "en": "Other uses of -ing and to",
+    "fr": "Autres emplois de -ing et to"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_verb_form' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 0,
+    "A2": 7,
+    "B1": 26,
+    "B2": 19,
+    "C1": 4
+   },
+   "byType": {
+    "gap": 17,
+    "mcq": 23,
+    "fix": 11,
+    "transform": 5
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_verb_form": {
+   "en": "Check what comes before the gap: some verbs take -ing, some take to + verb, some take an object + to, and after a preposition you always use -ing.",
+   "fr": "Regardez ce qui précède : certains verbes sont suivis de -ing, d'autres de to + verbe, d'autres d'un complément + to, et après une préposition on emploie toujours -ing."
+  },
+  "ing_after_verb": {
+   "en": "Some verbs are followed by -ing, not to: enjoy, finish, avoid, mind, keep, consider, suggest, practise, miss, imagine, risk, can't stand, can't help, give up, carry on. I enjoy working here (not 'enjoy to work').",
+   "fr": "Certains verbes sont suivis de -ing, pas de to : enjoy, finish, avoid, mind, keep, consider, suggest, practise, miss, imagine, risk, can't stand, can't help, give up, carry on. I enjoy working here (et non « enjoy to work »)."
+  },
+  "to_after_verb": {
+   "en": "Some verbs are followed by to + base verb, not -ing: want, decide, hope, plan, agree, refuse, manage, promise, afford, offer, expect, learn, seem, need, would like. We decided to wait (not 'decided waiting').",
+   "fr": "Certains verbes sont suivis de to + base verbale, pas de -ing : want, decide, hope, plan, agree, refuse, manage, promise, afford, offer, expect, learn, seem, need, would like. We decided to wait (et non « decided waiting »)."
+  },
+  "to_form": {
+   "en": "After to, use the base verb with no -s, -ed or -ing: She wants to leave (not 'to leaves', 'to left' or 'to leaving'). The negative is not to: I decided not to go.",
+   "fr": "Après to, on emploie la base verbale, sans -s, -ed ni -ing : She wants to leave (et non « to leaves », « to left » ou « to leaving »). La négation est not to : I decided not to go."
+  },
+  "object_to": {
+   "en": "Want, ask, tell, expect, allow, advise, remind, invite, encourage, help and would like take object + to + verb: I want you to come (not 'I want that you come' or 'I want you come').",
+   "fr": "Want, ask, tell, expect, allow, advise, remind, invite, encourage, help et would like se construisent avec complément + to + verbe : I want you to come (et non « I want that you come » ou « I want you come »)."
+  },
+  "make_let_base": {
+   "en": "Make and let take object + base verb, with no to: They made us wait. She let me leave early. (In the passive, make takes to: We were made to wait.)",
+   "fr": "Make et let se construisent avec complément + base verbale, sans to : They made us wait. She let me leave early. (Au passif, make prend to : We were made to wait.)"
+  },
+  "suggest_object": {
+   "en": "Suggest and recommend don't take a person + to: not 'He suggested me to call'. Use suggest + -ing (He suggested calling) or suggest (that) + subject + verb (He suggested (that) I call).",
+   "fr": "Suggest et recommend ne se construisent pas avec personne + to : pas de « He suggested me to call ». On dit suggest + -ing (He suggested calling) ou suggest (that) + sujet + verbe (He suggested (that) I call)."
+  },
+  "stop_meaning": {
+   "en": "Stop + -ing = no longer do it: I stopped smoking. Stop + to = stop one activity in order to do another: I stopped to smoke (I stopped walking so I could smoke).",
+   "fr": "Stop + -ing = arrêter de faire : I stopped smoking. Stop + to = s'arrêter pour faire autre chose : I stopped to smoke (je me suis arrêté pour fumer)."
+  },
+  "remember_forget": {
+   "en": "Remember / forget + to = a task you have to do (first remember, then do it): Remember to lock the door. Remember / forget + -ing = a memory of something done before: I remember locking the door. I'll never forget meeting her.",
+   "fr": "Remember / forget + to = une chose à faire (on s'en souvient, puis on la fait) : Remember to lock the door. Remember / forget + -ing = le souvenir d'une chose déjà faite : I remember locking the door. I'll never forget meeting her."
+  },
+  "try_meaning": {
+   "en": "Try + to = make an effort (it's difficult): I tried to open the window, but it was stuck. Try + -ing = do it as an experiment to see if it helps: Try restarting your computer.",
+   "fr": "Try + to = faire un effort (c'est difficile) : I tried to open the window, but it was stuck. Try + -ing = essayer comme solution, pour voir si ça marche : Try restarting your computer."
+  },
+  "regret_meaning": {
+   "en": "Regret + -ing = be sorry about something you did: I regret saying that. Regret + to = formal way to give bad news: We regret to inform you that...",
+   "fr": "Regret + -ing = regretter ce qu'on a fait : I regret saying that. Regret + to = formule soutenue pour annoncer une mauvaise nouvelle : We regret to inform you that..."
+  },
+  "would_like_to": {
+   "en": "Like, love, hate and prefer can take -ing or to with little difference (I like swimming / to swim). But would like, would love, would hate and would prefer always take to: I'd like to book a table (not 'I'd like booking').",
+   "fr": "Like, love, hate et prefer peuvent être suivis de -ing ou de to sans grande différence (I like swimming / to swim). Mais would like, would love, would hate et would prefer sont toujours suivis de to : I'd like to book a table (et non « I'd like booking »)."
+  },
+  "preposition_ing": {
+   "en": "After a preposition (in, on, at, of, for, about, without, before, after, instead of, by...), use -ing: I'm interested in learning, thanks for coming, before leaving, without saying goodbye.",
+   "fr": "Après une préposition (in, on, at, of, for, about, without, before, after, instead of, by...), on emploie -ing : I'm interested in learning, thanks for coming, before leaving, without saying goodbye."
+  },
+  "to_preposition": {
+   "en": "In some expressions, to is a preposition, not part of the infinitive, so it is followed by -ing: look forward to, be used to, get used to, object to, when it comes to. I look forward to hearing from you (not 'to hear').",
+   "fr": "Dans certaines expressions, to est une préposition et non la marque de l'infinitif ; il est donc suivi de -ing : look forward to, be used to, get used to, object to, when it comes to. I look forward to hearing from you (et non « to hear »)."
+  },
+  "purpose_to": {
+   "en": "To say why you do something, use to + base verb (or in order to): I came to see you. She called to ask about the meeting. Not 'for see' or 'for to see'.",
+   "fr": "Pour dire pourquoi on fait quelque chose, on emploie to + base verbale (ou in order to) : I came to see you. She called to ask about the meeting. Et non « for see » ou « for to see »."
+  },
+  "ing_subject": {
+   "en": "When an action is the subject of the sentence, use -ing: Learning a language takes time. Smoking is not allowed. (Not 'Learn a language takes time'.)",
+   "fr": "Quand une action est le sujet de la phrase, on emploie -ing : Learning a language takes time. Smoking is not allowed. (Et non « Learn a language takes time ».)"
+  },
+  "adjective_to": {
+   "en": "After many adjectives, use to + base verb: easy to use, hard to say, nice to meet you, ready to start. With it: It's important to check. It's difficult for me to understand.",
+   "fr": "Après beaucoup d'adjectifs, on emploie to + base verbale : easy to use, hard to say, nice to meet you, ready to start. Avec it : It's important to check. It's difficult for me to understand."
+  },
+  "used_to_form": {
+   "en": "Used to + base verb = a past habit or state that is no longer true: I used to live in Paris. Negative and question: didn't use to, did you use to? (no -d after did).",
+   "fr": "Used to + base verbale = une habitude ou un état passé qui n'est plus vrai : I used to live in Paris. Négation et question : didn't use to, did you use to? (sans -d après did)."
+  },
+  "be_used_to": {
+   "en": "Be used to + -ing = be familiar with something, it isn't strange any more: I'm used to working late. Get used to + -ing = become familiar: You'll get used to driving on the left. Don't confuse it with used to + base verb (a past habit).",
+   "fr": "Be used to + -ing = avoir l'habitude, ce n'est plus étrange : I'm used to working late. Get used to + -ing = s'habituer : You'll get used to driving on the left. À ne pas confondre avec used to + base verbale (une habitude passée)."
+  },
+  "french_infinitive": {
+   "en": "French uses the infinitive after prepositions (sans dire, avant de partir, au lieu d'attendre, merci de venir). English uses -ing: without saying, before leaving, instead of waiting, thanks for coming.",
+   "fr": "Le français emploie l'infinitif après une préposition (sans dire, avant de partir, au lieu d'attendre, merci de venir). L'anglais emploie -ing : without saying, before leaving, instead of waiting, thanks for coming."
+  },
+  "french_pour": {
+   "en": "Pour + infinitif = to + base verb, not 'for' + verb: Je suis venu pour vous voir = I came to see you. For + -ing is only used to say what something is used for: a tool for cutting.",
+   "fr": "Pour + infinitif = to + base verbale, et non « for » + verbe : Je suis venu pour vous voir = I came to see you. For + -ing sert seulement à dire à quoi sert un objet : a tool for cutting."
+  },
+  "french_que": {
+   "en": "French 'vouloir que + subjonctif' is want + object + to in English: Je veux que tu viennes = I want you to come. Il aimerait que nous signions = He'd like us to sign. Never 'want that'.",
+   "fr": "« Vouloir que + subjonctif » se dit want + complément + to en anglais : Je veux que tu viennes = I want you to come. Il aimerait que nous signions = He'd like us to sign. Jamais « want that »."
+  }
+ },
+ "units": [
+  {
+   "id": "verb_ing",
+   "name": {
+    "en": "Verbs + -ing",
+    "fr": "Verbes + -ing"
+   },
+   "group": "patterns",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Some verbs are followed by the -ing form of another verb: enjoy, finish, avoid, mind, keep, suggest, consider, can't stand. You have to learn which ones.",
+    "fr": "Certains verbes sont suivis d'un autre verbe à la forme en -ing : enjoy, finish, avoid, mind, keep, suggest, consider, can't stand. Il faut apprendre lesquels."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + enjoy / finish / avoid / keep... + verb-ing",
+      "fr": "sujet + enjoy / finish / avoid / keep... + verbe-ing"
+     },
+     "examples": [
+      "I enjoy working with people.",
+      "She finished writing the report at six."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + don't / didn't + verb + verb-ing · verb + not + verb-ing",
+      "fr": "sujet + don't / didn't + verbe + verbe-ing · verbe + not + verbe-ing"
+     },
+     "examples": [
+      "He doesn't mind waiting.",
+      "I'm considering not going."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do / Did + subject + verb + verb-ing?",
+      "fr": "Do / Did + sujet + verbe + verbe-ing ?"
+     },
+     "examples": [
+      "Would you mind closing the door?",
+      "Have you finished eating?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Common verbs + -ing: enjoy, finish, avoid, mind, keep (on), consider, suggest, practise, miss, imagine, risk, deny, admit, can't stand, can't help, give up, carry on, put off. Also go + -ing for activities: go shopping, go swimming.",
+    "fr": "Verbes courants + -ing : enjoy, finish, avoid, mind, keep (on), consider, suggest, practise, miss, imagine, risk, deny, admit, can't stand, can't help, give up, carry on, put off. Et go + -ing pour les activités : go shopping, go swimming."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Likes and dislikes",
+      "fr": "Goûts"
+     },
+     "example": "I can't stand waiting in queues."
+    },
+    {
+     "label": {
+      "en": "Finishing, continuing, stopping",
+      "fr": "Finir, continuer, arrêter"
+     },
+     "example": "Keep going, you're nearly there."
+    },
+    {
+     "label": {
+      "en": "Ideas and plans",
+      "fr": "Idées et projets"
+     },
+     "example": "We're considering moving to Lyon."
+    },
+    {
+     "label": {
+      "en": "Activities with go",
+      "fr": "Activités avec go"
+     },
+     "example": "Let's go running on Saturday."
+    }
+   ],
+   "signalWords": [
+    "enjoy",
+    "finish",
+    "avoid",
+    "mind",
+    "keep",
+    "suggest",
+    "consider",
+    "can't stand"
+   ],
+   "frenchTip": {
+    "en": "French uses the infinitive after all these verbs (j'aime travailler, j'ai fini d'écrire, éviter de), so the -ing form feels strange. Learn the list: enjoy doing, finish doing, avoid doing.",
+    "fr": "Le français emploie l'infinitif après tous ces verbes (j'aime travailler, j'ai fini d'écrire, éviter de), donc la forme en -ing surprend. Apprenez la liste : enjoy doing, finish doing, avoid doing."
+   },
+   "commonMistakes": [
+    "ing_after_verb",
+    "to_form",
+    "suggest_object"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "enjoy + ?",
+       "fr": "enjoy + ?"
+      },
+      "back": "enjoy doing (I enjoy cooking.)"
+     },
+     {
+      "front": {
+       "en": "'Ça te dérange d'attendre ?'",
+       "fr": "« Ça te dérange d'attendre ? »"
+      },
+      "back": "Do you mind waiting?"
+     },
+     {
+      "front": {
+       "en": "'Évite de rouler la nuit.'",
+       "fr": "« Évite de rouler la nuit. »"
+      },
+      "back": "Avoid driving at night."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three things you enjoy doing and one thing you can't stand doing at work.",
+      "fr": "Écrivez trois choses que vous aimez faire et une chose que vous ne supportez pas de faire au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "vi01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I enjoy ___ (cook) for my friends.",
+     "answers": [
+      "cooking"
+     ],
+     "commonWrong": [
+      {
+       "text": "to cook",
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "cook",
+       "mistake": "ing_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "enjoy + -ing.",
+      "fr": "enjoy + -ing."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Have you finished ___ the report?",
+     "options": [
+      {
+       "text": "writing",
+       "correct": true
+      },
+      {
+       "text": "to write",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "write",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "to writing",
+       "correct": false,
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "finish + -ing.",
+      "fr": "finish + -ing."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi03",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Would you mind ___ (send) me the file again?",
+     "answers": [
+      "sending"
+     ],
+     "commonWrong": [
+      {
+       "text": "to send",
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "send",
+       "mistake": "ing_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "mind + -ing.",
+      "fr": "mind + -ing."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi04",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "You should avoid to drive in the city centre at rush hour.",
+     "answers": [
+      "You should avoid driving in the city centre at rush hour."
+     ],
+     "mistake": "ing_after_verb",
+     "explanation": {
+      "en": "avoid + -ing.",
+      "fr": "avoid + -ing."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We're considering ___ a new office in Lyon.",
+     "options": [
+      {
+       "text": "opening",
+       "correct": true
+      },
+      {
+       "text": "to open",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "open",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "to opening",
+       "correct": false,
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "consider + -ing.",
+      "fr": "consider + -ing."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "My manager suggested me to take a few days off.",
+     "answers": [
+      "My manager suggested taking a few days off.",
+      "My manager suggested that I take a few days off.",
+      "My manager suggested I take a few days off.",
+      "My manager suggested that I should take a few days off.",
+      "My manager suggested I should take a few days off."
+     ],
+     "mistake": "suggest_object",
+     "explanation": {
+      "en": "suggest + -ing, or suggest (that) + subject + verb. Never suggest + person + to.",
+      "fr": "suggest + -ing, ou suggest (that) + sujet + verbe. Jamais suggest + personne + to."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi07",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "On Saturdays we usually go ___ (swim).",
+     "answers": [
+      "swimming"
+     ],
+     "commonWrong": [
+      {
+       "text": "to swim",
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "for swimming",
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "swim",
+       "mistake": "ing_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "go + -ing for activities: go swimming.",
+      "fr": "go + -ing pour les activités : go swimming."
+     },
+     "unit": "verb_ing"
+    },
+    {
+     "id": "vi08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Je ne peux pas m'empêcher de rire.' In English: I can't help ___.",
+     "options": [
+      {
+       "text": "laughing",
+       "correct": true
+      },
+      {
+       "text": "to laugh",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "laugh",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      },
+      {
+       "text": "of laughing",
+       "correct": false,
+       "mistake": "ing_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "can't help + -ing = can't stop yourself.",
+      "fr": "can't help + -ing = ne pas pouvoir s'empêcher."
+     },
+     "unit": "verb_ing"
+    }
+   ]
+  },
+  {
+   "id": "verb_to",
+   "name": {
+    "en": "Verbs + to + verb",
+    "fr": "Verbes + to + verbe"
+   },
+   "group": "patterns",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Other verbs are followed by to + base verb: want, would like, decide, hope, plan, need, agree, refuse, manage, promise, afford, offer.",
+    "fr": "D'autres verbes sont suivis de to + base verbale : want, would like, decide, hope, plan, need, agree, refuse, manage, promise, afford, offer."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + want / decide / hope... + to + base verb",
+      "fr": "sujet + want / decide / hope... + to + base verbale"
+     },
+     "examples": [
+      "I want to change jobs.",
+      "They agreed to lower the price."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + verb + not to + base verb · don't / didn't + verb + to",
+      "fr": "sujet + verbe + not to + base verbale · don't / didn't + verbe + to"
+     },
+     "examples": [
+      "We decided not to wait.",
+      "I can't afford to buy a car."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do / Did + subject + verb + to + base verb?",
+      "fr": "Do / Did + sujet + verbe + to + base verbale ?"
+     },
+     "examples": [
+      "Did you manage to finish?",
+      "Would you like to join us?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Common verbs + to: want, would like, need, decide, hope, plan, expect, agree, refuse, promise, offer, manage, afford, learn, seem, tend, threaten, arrange. The negative goes before to: decide not to.",
+    "fr": "Verbes courants + to : want, would like, need, decide, hope, plan, expect, agree, refuse, promise, offer, manage, afford, learn, seem, tend, threaten, arrange. La négation se place avant to : decide not to."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Wishes and plans",
+      "fr": "Souhaits et projets"
+     },
+     "example": "We're planning to expand next year."
+    },
+    {
+     "label": {
+      "en": "Decisions and promises",
+      "fr": "Décisions et promesses"
+     },
+     "example": "She promised to call back."
+    },
+    {
+     "label": {
+      "en": "Success and failure",
+      "fr": "Réussite et échec"
+     },
+     "example": "I finally managed to fix it."
+    }
+   ],
+   "signalWords": [
+    "want",
+    "would like",
+    "decide",
+    "hope",
+    "plan",
+    "agree",
+    "refuse",
+    "manage",
+    "afford"
+   ],
+   "frenchTip": {
+    "en": "Here English and French work the same way (vouloir faire = want to do), but don't forget 'to': I want to go (not 'I want go'). Réussir à faire = manage to do.",
+    "fr": "Ici l'anglais fonctionne comme le français (vouloir faire = want to do), mais n'oubliez pas « to » : I want to go (et non « I want go »). Réussir à faire = manage to do."
+   },
+   "commonMistakes": [
+    "to_after_verb",
+    "to_form",
+    "would_like_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "decide + ?",
+       "fr": "decide + ?"
+      },
+      "back": "decide to do (We decided to leave.)"
+     },
+     {
+      "front": {
+       "en": "'J'ai réussi à le réparer.'",
+       "fr": "« J'ai réussi à le réparer. »"
+      },
+      "back": "I managed to fix it."
+     },
+     {
+      "front": {
+       "en": "'Nous avons décidé de ne pas attendre.'",
+       "fr": "« Nous avons décidé de ne pas attendre. »"
+      },
+      "back": "We decided not to wait."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you hope to do this year and one thing you've decided not to do.",
+      "fr": "Écrivez deux choses que vous espérez faire cette année et une chose que vous avez décidé de ne pas faire."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "vt01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I want ___ (learn) Spanish.",
+     "answers": [
+      "to learn"
+     ],
+     "commonWrong": [
+      {
+       "text": "learning",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "learn",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "to learning",
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "want + to + base verb.",
+      "fr": "want + to + base verbale."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We decided ___ the meeting until Friday.",
+     "options": [
+      {
+       "text": "to postpone",
+       "correct": true
+      },
+      {
+       "text": "postponing",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "postpone",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "to postponed",
+       "correct": false,
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "decide + to.",
+      "fr": "decide + to."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I'd like booking a table for four, please.",
+     "answers": [
+      "I'd like to book a table for four, please.",
+      "I would like to book a table for four, please."
+     ],
+     "mistake": "would_like_to",
+     "explanation": {
+      "en": "would like + to.",
+      "fr": "would like + to."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt04",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Did you manage ___ (finish) the slides?",
+     "answers": [
+      "to finish"
+     ],
+     "commonWrong": [
+      {
+       "text": "finishing",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "finish",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "to finished",
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "manage + to = succeed in doing something difficult.",
+      "fr": "manage + to = réussir à faire quelque chose de difficile."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The supplier refused ___ the price.",
+     "options": [
+      {
+       "text": "to lower",
+       "correct": true
+      },
+      {
+       "text": "lowering",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "lower",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "to lowering",
+       "correct": false,
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "refuse + to.",
+      "fr": "refuse + to."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt06",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Make it negative with 'not'.",
+      "fr": "Mettez à la forme négative avec « not »."
+     },
+     "prompt": "We decided to take the train.",
+     "answers": [
+      "We decided not to take the train.",
+      "We decided to not take the train."
+     ],
+     "commonWrong": [
+      {
+       "text": "We didn't decided to take the train.",
+       "mistake": "to_form"
+      },
+      {
+       "text": "We decided don't take the train.",
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "The negative goes before to: decided not to.",
+      "fr": "La négation se place avant to : decided not to."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I can't afford ___ a new car this year.",
+     "options": [
+      {
+       "text": "to buy",
+       "correct": true
+      },
+      {
+       "text": "buying",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "buy",
+       "correct": false,
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "for buying",
+       "correct": false,
+       "mistake": "to_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "afford + to.",
+      "fr": "afford + to."
+     },
+     "unit": "verb_to"
+    },
+    {
+     "id": "vt08",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She seems ___ (know) a lot about the project.",
+     "answers": [
+      "to know"
+     ],
+     "commonWrong": [
+      {
+       "text": "knowing",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "know",
+       "mistake": "to_after_verb"
+      },
+      {
+       "text": "that she knows",
+       "mistake": "to_after_verb"
+      }
+     ],
+     "explanation": {
+      "en": "seem + to + base verb.",
+      "fr": "seem + to + base verbale."
+     },
+     "unit": "verb_to"
+    }
+   ]
+  },
+  {
+   "id": "object_to",
+   "name": {
+    "en": "Verb + person + to, make and let",
+    "fr": "Verbe + personne + to, make et let"
+   },
+   "group": "patterns",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To say what you want someone else to do, English uses verb + person + to + verb: I want you to come. Make and let are different: they take person + base verb, with no to.",
+    "fr": "Pour dire ce qu'on veut qu'une autre personne fasse, l'anglais emploie verbe + personne + to + verbe : I want you to come. Make et let sont différents : ils prennent personne + base verbale, sans to."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "want / ask / tell / expect... + person + to + base verb · make / let + person + base verb",
+      "fr": "want / ask / tell / expect... + personne + to + base verbale · make / let + personne + base verbale"
+     },
+     "examples": [
+      "I want you to meet our new client.",
+      "My boss let me leave early."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "tell / ask + person + not to + base verb",
+      "fr": "tell / ask + personne + not to + base verbale"
+     },
+     "examples": [
+      "She told us not to worry."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do you want + person + to + base verb?",
+      "fr": "Do you want + personne + to + base verbale ?"
+     },
+     "examples": [
+      "Do you want me to call them?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "+ person + to: want, would like, ask, tell, expect, allow, advise, remind, invite, encourage, persuade, need. + person + base verb: make, let (help can take both: help me (to) move). Use object pronouns: me, you, him, her, us, them.",
+    "fr": "+ personne + to : want, would like, ask, tell, expect, allow, advise, remind, invite, encourage, persuade, need. + personne + base verbale : make, let (help accepte les deux : help me (to) move). Employez les pronoms compléments : me, you, him, her, us, them."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Wanting someone to act",
+      "fr": "Vouloir que quelqu'un agisse"
+     },
+     "example": "We'd like you to join the team."
+    },
+    {
+     "label": {
+      "en": "Asking and telling",
+      "fr": "Demander et dire de faire"
+     },
+     "example": "Remind me to call the bank."
+    },
+    {
+     "label": {
+      "en": "Forcing and allowing",
+      "fr": "Obliger et permettre"
+     },
+     "example": "The rain made us cancel the trip."
+    }
+   ],
+   "signalWords": [
+    "want me to",
+    "ask her to",
+    "tell them to",
+    "make us",
+    "let me"
+   ],
+   "frenchTip": {
+    "en": "French says 'je veux que tu viennes' with que + subjonctif. English never uses that here: I want you to come. Faire faire = make someone do; laisser faire = let someone do.",
+    "fr": "Le français dit « je veux que tu viennes » avec que + subjonctif. L'anglais n'emploie jamais that ici : I want you to come. Faire faire = make someone do ; laisser faire = let someone do."
+   },
+   "commonMistakes": [
+    "object_to",
+    "make_let_base",
+    "french_que",
+    "suggest_object"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je veux que tu viennes.'",
+       "fr": "« Je veux que tu viennes. »"
+      },
+      "back": "I want you to come."
+     },
+     {
+      "front": {
+       "en": "'Il nous a fait attendre.'",
+       "fr": "« Il nous a fait attendre. »"
+      },
+      "back": "He made us wait."
+     },
+     {
+      "front": {
+       "en": "'Laisse-moi t'aider.'",
+       "fr": "« Laisse-moi t'aider. »"
+      },
+      "back": "Let me help you."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things your manager or teacher wants you to do, and one thing they let you do.",
+      "fr": "Écrivez deux choses que votre responsable ou professeur veut que vous fassiez, et une chose qu'il vous laisse faire."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ot01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Je veux que tu rencontres notre client.' In English: I want ___ our client.",
+     "options": [
+      {
+       "text": "you to meet",
+       "correct": true
+      },
+      {
+       "text": "that you meet",
+       "correct": false,
+       "mistake": "french_que"
+      },
+      {
+       "text": "you meet",
+       "correct": false,
+       "mistake": "object_to"
+      },
+      {
+       "text": "you meeting",
+       "correct": false,
+       "mistake": "object_to"
+      }
+     ],
+     "explanation": {
+      "en": "want + person + to.",
+      "fr": "want + personne + to."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "My parents didn't let me to go out on school nights.",
+     "answers": [
+      "My parents didn't let me go out on school nights."
+     ],
+     "mistake": "make_let_base",
+     "explanation": {
+      "en": "let + person + base verb, no to.",
+      "fr": "let + personne + base verbale, sans to."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot03",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Can you remind me ___ (call) the bank later?",
+     "answers": [
+      "to call"
+     ],
+     "commonWrong": [
+      {
+       "text": "call",
+       "mistake": "object_to"
+      },
+      {
+       "text": "calling",
+       "mistake": "object_to"
+      },
+      {
+       "text": "that I call",
+       "mistake": "object_to"
+      }
+     ],
+     "explanation": {
+      "en": "remind + person + to.",
+      "fr": "remind + personne + to."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The delay made us ___ our flight.",
+     "options": [
+      {
+       "text": "miss",
+       "correct": true
+      },
+      {
+       "text": "to miss",
+       "correct": false,
+       "mistake": "make_let_base"
+      },
+      {
+       "text": "missing",
+       "correct": false,
+       "mistake": "make_let_base"
+      },
+      {
+       "text": "missed",
+       "correct": false,
+       "mistake": "make_let_base"
+      }
+     ],
+     "explanation": {
+      "en": "make + person + base verb.",
+      "fr": "make + personne + base verbale."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot05",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Report the request with 'asked'.",
+      "fr": "Rapportez la demande avec « asked »."
+     },
+     "prompt": "'Please check the figures,' my boss said to me.",
+     "answers": [
+      "My boss asked me to check the figures."
+     ],
+     "commonWrong": [
+      {
+       "text": "My boss asked me check the figures.",
+       "mistake": "object_to"
+      },
+      {
+       "text": "My boss asked that I check the figures.",
+       "mistake": "object_to"
+      },
+      {
+       "text": "My boss asked to me to check the figures.",
+       "mistake": "object_to"
+      }
+     ],
+     "explanation": {
+      "en": "ask + person + to + base verb.",
+      "fr": "ask + personne + to + base verbale."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot06",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The doctor advised him ___ (not / eat) so much salt.",
+     "answers": [
+      "not to eat",
+      "to not eat"
+     ],
+     "commonWrong": [
+      {
+       "text": "don't eat",
+       "mistake": "object_to"
+      },
+      {
+       "text": "not eating",
+       "mistake": "object_to"
+      }
+     ],
+     "explanation": {
+      "en": "advise + person + not to + base verb.",
+      "fr": "advise + personne + not to + base verbale."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We expect that all staff attend the training.",
+     "answers": [
+      "We expect all staff to attend the training."
+     ],
+     "mistake": "object_to",
+     "explanation": {
+      "en": "expect + person + to.",
+      "fr": "expect + personne + to."
+     },
+     "unit": "object_to"
+    },
+    {
+     "id": "ot08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Il aimerait que nous signions aujourd'hui.' In English: He'd like ___ today.",
+     "options": [
+      {
+       "text": "us to sign",
+       "correct": true
+      },
+      {
+       "text": "that we sign",
+       "correct": false,
+       "mistake": "french_que"
+      },
+      {
+       "text": "we sign",
+       "correct": false,
+       "mistake": "object_to"
+      },
+      {
+       "text": "us sign",
+       "correct": false,
+       "mistake": "object_to"
+      }
+     ],
+     "explanation": {
+      "en": "would like + person + to.",
+      "fr": "would like + personne + to."
+     },
+     "unit": "object_to"
+    }
+   ]
+  },
+  {
+   "id": "ing_or_to_meaning",
+   "name": {
+    "en": "-ing or to: when the meaning changes",
+    "fr": "-ing ou to : quand le sens change"
+   },
+   "group": "patterns",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A few verbs take both -ing and to, with a different meaning: stop, remember, forget, try, regret. With like, love, hate and start, the meaning hardly changes.",
+    "fr": "Quelques verbes acceptent -ing et to, avec un sens différent : stop, remember, forget, try, regret. Avec like, love, hate et start, le sens change très peu."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "stop / remember / forget / try / regret + verb-ing · + to + base verb (different meaning)",
+      "fr": "stop / remember / forget / try / regret + verbe-ing · + to + base verbale (sens différent)"
+     },
+     "examples": [
+      "I stopped smoking. / I stopped to smoke.",
+      "Remember to lock the door. / I remember locking the door."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "(same pattern)",
+      "fr": "(même construction)"
+     },
+     "examples": [
+      "Don't forget to send it.",
+      "I'll never forget seeing the Alps for the first time."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "(same pattern)",
+      "fr": "(même construction)"
+     },
+     "examples": [
+      "Have you tried restarting it?",
+      "Did you remember to buy milk?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Simple test: -ing looks back at something that already happened (remember doing, regret doing), to looks forward to something still to do (remember to do). Stop + to = stop in order to do something else.",
+    "fr": "Test simple : -ing renvoie à quelque chose de déjà fait (remember doing, regret doing), to renvoie à quelque chose encore à faire (remember to do). Stop + to = s'arrêter pour faire autre chose."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "stop doing / stop to do",
+      "fr": "stop doing / stop to do"
+     },
+     "example": "He stopped drinking coffee. / He stopped to buy a coffee."
+    },
+    {
+     "label": {
+      "en": "remember to do / remember doing",
+      "fr": "remember to do / remember doing"
+     },
+     "example": "Remember to reply. / I remember replying."
+    },
+    {
+     "label": {
+      "en": "try to do / try doing",
+      "fr": "try to do / try doing"
+     },
+     "example": "I tried to call. / Try calling her mobile."
+    },
+    {
+     "label": {
+      "en": "like, love, hate, start: both are fine",
+      "fr": "like, love, hate, start : les deux conviennent"
+     },
+     "example": "It started raining / to rain."
+    }
+   ],
+   "signalWords": [
+    "stop",
+    "remember",
+    "forget",
+    "try",
+    "regret",
+    "go on"
+   ],
+   "frenchTip": {
+    "en": "French distinguishes these meanings with different structures (arrêter de fumer / s'arrêter pour fumer, se souvenir d'avoir fermé / penser à fermer). Translate the idea, not the words.",
+    "fr": "Le français distingue ces sens par des constructions différentes (arrêter de fumer / s'arrêter pour fumer, se souvenir d'avoir fermé / penser à fermer). Traduisez l'idée, pas les mots."
+   },
+   "commonMistakes": [
+    "stop_meaning",
+    "remember_forget",
+    "try_meaning",
+    "regret_meaning",
+    "would_like_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'ai arrêté de fumer.'",
+       "fr": "« J'ai arrêté de fumer. »"
+      },
+      "back": "I stopped smoking."
+     },
+     {
+      "front": {
+       "en": "'Pense à fermer la porte.'",
+       "fr": "« Pense à fermer la porte. »"
+      },
+      "back": "Remember to lock the door."
+     },
+     {
+      "front": {
+       "en": "'Essaie de redémarrer.' (as a solution)",
+       "fr": "« Essaie de redémarrer. » (comme solution)"
+      },
+      "back": "Try restarting it."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one thing you must remember to do this week and one thing you remember doing as a child.",
+      "fr": "Écrivez une chose que vous devez penser à faire cette semaine et un souvenir d'enfance avec remember doing."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "mc01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'J'ai arrêté de fumer l'an dernier.' In English: I stopped ___ last year.",
+     "options": [
+      {
+       "text": "smoking",
+       "correct": true
+      },
+      {
+       "text": "to smoke",
+       "correct": false,
+       "mistake": "stop_meaning"
+      },
+      {
+       "text": "smoke",
+       "correct": false,
+       "mistake": "stop_meaning"
+      },
+      {
+       "text": "of smoking",
+       "correct": false,
+       "mistake": "stop_meaning"
+      }
+     ],
+     "explanation": {
+      "en": "stop + -ing = no longer do it.",
+      "fr": "stop + -ing = ne plus faire."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Don't forget ___ (send) the invoice before Friday.",
+     "answers": [
+      "to send"
+     ],
+     "commonWrong": [
+      {
+       "text": "sending",
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "send",
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "to sending",
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "forget + to = a task still to do.",
+      "fr": "forget + to = une chose encore à faire."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I'm sure I locked the door. I remember ___ it.",
+     "options": [
+      {
+       "text": "locking",
+       "correct": true
+      },
+      {
+       "text": "to lock",
+       "correct": false,
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "lock",
+       "correct": false,
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "locked",
+       "correct": false,
+       "mistake": "remember_forget"
+      }
+     ],
+     "explanation": {
+      "en": "remember + -ing = a memory of something already done.",
+      "fr": "remember + -ing = le souvenir d'une chose déjà faite."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The printer isn't working? Try ___ it off and on again.",
+     "options": [
+      {
+       "text": "turning",
+       "correct": true
+      },
+      {
+       "text": "to turn",
+       "correct": false,
+       "mistake": "try_meaning"
+      },
+      {
+       "text": "turn",
+       "correct": false,
+       "mistake": "try_meaning"
+      },
+      {
+       "text": "for turning",
+       "correct": false,
+       "mistake": "try_meaning"
+      }
+     ],
+     "explanation": {
+      "en": "try + -ing = do it as an experiment to see if it helps.",
+      "fr": "try + -ing = essayer comme solution, pour voir si ça marche."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "We were driving for hours, so we stopped ___ (have) lunch in a small village.",
+     "answers": [
+      "to have"
+     ],
+     "commonWrong": [
+      {
+       "text": "having",
+       "mistake": "stop_meaning"
+      },
+      {
+       "text": "have",
+       "mistake": "stop_meaning"
+      },
+      {
+       "text": "for having",
+       "mistake": "purpose_to"
+      }
+     ],
+     "explanation": {
+      "en": "stop + to = stop in order to do something else.",
+      "fr": "stop + to = s'arrêter pour faire autre chose."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I tried hard ___ calm, but in the end I lost my temper.",
+     "options": [
+      {
+       "text": "to stay",
+       "correct": true
+      },
+      {
+       "text": "staying",
+       "correct": false,
+       "mistake": "try_meaning"
+      },
+      {
+       "text": "stay",
+       "correct": false,
+       "mistake": "try_meaning"
+      },
+      {
+       "text": "to staying",
+       "correct": false,
+       "mistake": "to_form"
+      }
+     ],
+     "explanation": {
+      "en": "try + to = make an effort, it was difficult.",
+      "fr": "try + to = faire un effort, c'était difficile."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We regret informing you that your application has not been successful.",
+     "answers": [
+      "We regret to inform you that your application has not been successful.",
+      "We regret to inform you that your application was not successful."
+     ],
+     "mistake": "regret_meaning",
+     "explanation": {
+      "en": "regret + to = formal way to give bad news now.",
+      "fr": "regret + to = formule soutenue pour annoncer une mauvaise nouvelle."
+     },
+     "unit": "ing_or_to_meaning"
+    },
+    {
+     "id": "mc08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "I'll never forget ___ the Grand Canyon for the first time.",
+     "options": [
+      {
+       "text": "seeing",
+       "correct": true
+      },
+      {
+       "text": "to see",
+       "correct": false,
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "see",
+       "correct": false,
+       "mistake": "remember_forget"
+      },
+      {
+       "text": "to have seen",
+       "correct": false,
+       "mistake": "remember_forget"
+      }
+     ],
+     "explanation": {
+      "en": "forget + -ing = a memory of something you did.",
+      "fr": "forget + -ing = le souvenir de quelque chose qu'on a fait."
+     },
+     "unit": "ing_or_to_meaning"
+    }
+   ]
+  },
+  {
+   "id": "after_prepositions",
+   "name": {
+    "en": "-ing after prepositions",
+    "fr": "-ing après une préposition"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "After a preposition (in, at, of, for, about, before, after, without, instead of, by), the verb always takes -ing. Watch out for look forward to, where to is a preposition.",
+    "fr": "Après une préposition (in, at, of, for, about, before, after, without, instead of, by), le verbe prend toujours -ing. Attention à look forward to, où to est une préposition."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "preposition + verb-ing · adjective + preposition + verb-ing",
+      "fr": "préposition + verbe-ing · adjectif + préposition + verbe-ing"
+     },
+     "examples": [
+      "Thanks for coming.",
+      "She's good at solving problems."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "preposition + not + verb-ing · without + verb-ing",
+      "fr": "préposition + not + verbe-ing · without + verbe-ing"
+     },
+     "examples": [
+      "He left without saying goodbye.",
+      "Sorry for not replying sooner."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Are you interested in + verb-ing? · How about + verb-ing?",
+      "fr": "Are you interested in + verbe-ing ? · How about + verbe-ing ?"
+     },
+     "examples": [
+      "How about meeting on Tuesday?",
+      "Are you interested in joining us?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Common pairs: interested in, good at, bad at, tired of, afraid of, worried about, thanks for, sorry for, apologise for, instead of, before, after, without, by, look forward to, object to, be used to.",
+    "fr": "Paires courantes : interested in, good at, bad at, tired of, afraid of, worried about, thanks for, sorry for, apologise for, instead of, before, after, without, by, look forward to, object to, be used to."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "After adjective + preposition",
+      "fr": "Après adjectif + préposition"
+     },
+     "example": "I'm tired of waiting."
+    },
+    {
+     "label": {
+      "en": "Time: before / after",
+      "fr": "Le temps : before / after"
+     },
+     "example": "Check your email before leaving."
+    },
+    {
+     "label": {
+      "en": "How: by",
+      "fr": "La manière : by"
+     },
+     "example": "You can save time by using shortcuts."
+    },
+    {
+     "label": {
+      "en": "Look forward to",
+      "fr": "Look forward to"
+     },
+     "example": "I look forward to hearing from you."
+    }
+   ],
+   "signalWords": [
+    "before",
+    "after",
+    "without",
+    "instead of",
+    "by",
+    "interested in",
+    "good at",
+    "look forward to"
+   ],
+   "frenchTip": {
+    "en": "French puts the infinitive after a preposition: sans dire, avant de partir, au lieu d'attendre. English puts -ing: without saying, before leaving, instead of waiting. 'Merci d'être venu' = Thanks for coming.",
+    "fr": "Le français met l'infinitif après une préposition : sans dire, avant de partir, au lieu d'attendre. L'anglais met -ing : without saying, before leaving, instead of waiting. « Merci d'être venu » = Thanks for coming."
+   },
+   "commonMistakes": [
+    "preposition_ing",
+    "to_preposition",
+    "french_infinitive"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'sans dire au revoir'",
+       "fr": "« sans dire au revoir »"
+      },
+      "back": "without saying goodbye"
+     },
+     {
+      "front": {
+       "en": "'avant de partir'",
+       "fr": "« avant de partir »"
+      },
+      "back": "before leaving"
+     },
+     {
+      "front": {
+       "en": "'J'ai hâte de vous voir.' (formal)",
+       "fr": "« J'ai hâte de vous voir. » (soutenu)"
+      },
+      "back": "I look forward to seeing you."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Finish these with -ing: I'm good at..., I'm tired of..., I'm interested in...",
+      "fr": "Complétez avec -ing : I'm good at..., I'm tired of..., I'm interested in..."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ap01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Thank you for ___ (come) today.",
+     "answers": [
+      "coming"
+     ],
+     "commonWrong": [
+      {
+       "text": "to come",
+       "mistake": "preposition_ing"
+      },
+      {
+       "text": "come",
+       "mistake": "preposition_ing"
+      }
+     ],
+     "explanation": {
+      "en": "for + -ing.",
+      "fr": "for + -ing."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She's very good at ___ problems.",
+     "options": [
+      {
+       "text": "solving",
+       "correct": true
+      },
+      {
+       "text": "solve",
+       "correct": false,
+       "mistake": "preposition_ing"
+      },
+      {
+       "text": "to solve",
+       "correct": false,
+       "mistake": "preposition_ing"
+      },
+      {
+       "text": "solved",
+       "correct": false,
+       "mistake": "preposition_ing"
+      }
+     ],
+     "explanation": {
+      "en": "good at + -ing.",
+      "fr": "good at + -ing."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "He left without say goodbye.",
+     "answers": [
+      "He left without saying goodbye."
+     ],
+     "mistake": "french_infinitive",
+     "explanation": {
+      "en": "without + -ing (sans dire = without saying).",
+      "fr": "without + -ing (sans dire = without saying)."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Vérifiez vos mails avant de partir.' In English: Check your emails before ___.",
+     "options": [
+      {
+       "text": "leaving",
+       "correct": true
+      },
+      {
+       "text": "to leave",
+       "correct": false,
+       "mistake": "french_infinitive"
+      },
+      {
+       "text": "leave",
+       "correct": false,
+       "mistake": "french_infinitive"
+      },
+      {
+       "text": "of leaving",
+       "correct": false,
+       "mistake": "french_infinitive"
+      }
+     ],
+     "explanation": {
+      "en": "before + -ing.",
+      "fr": "before + -ing."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap05",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I look forward to hear from you.",
+     "answers": [
+      "I look forward to hearing from you."
+     ],
+     "mistake": "to_preposition",
+     "explanation": {
+      "en": "look forward to + -ing: here to is a preposition.",
+      "fr": "look forward to + -ing : ici to est une préposition."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "You can save a lot of time by ___ (use) keyboard shortcuts.",
+     "answers": [
+      "using"
+     ],
+     "commonWrong": [
+      {
+       "text": "use",
+       "mistake": "preposition_ing"
+      },
+      {
+       "text": "to use",
+       "mistake": "preposition_ing"
+      }
+     ],
+     "explanation": {
+      "en": "by + -ing = how.",
+      "fr": "by + -ing = la manière."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Instead of ___ the bus, why don't you walk?",
+     "options": [
+      {
+       "text": "taking",
+       "correct": true
+      },
+      {
+       "text": "take",
+       "correct": false,
+       "mistake": "french_infinitive"
+      },
+      {
+       "text": "to take",
+       "correct": false,
+       "mistake": "french_infinitive"
+      },
+      {
+       "text": "took",
+       "correct": false,
+       "mistake": "preposition_ing"
+      }
+     ],
+     "explanation": {
+      "en": "instead of + -ing (au lieu de prendre).",
+      "fr": "instead of + -ing (au lieu de prendre)."
+     },
+     "unit": "after_prepositions"
+    },
+    {
+     "id": "ap08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite starting with 'I'm interested in'.",
+      "fr": "Réécrivez en commençant par « I'm interested in »."
+     },
+     "prompt": "I'd like to join the project.",
+     "answers": [
+      "I'm interested in joining the project.",
+      "I am interested in joining the project."
+     ],
+     "commonWrong": [
+      {
+       "text": "I'm interested to join the project.",
+       "mistake": "preposition_ing"
+      },
+      {
+       "text": "I'm interested in join the project.",
+       "mistake": "preposition_ing"
+      }
+     ],
+     "explanation": {
+      "en": "interested in + -ing.",
+      "fr": "interested in + -ing."
+     },
+     "unit": "after_prepositions"
+    }
+   ]
+  },
+  {
+   "id": "ing_subject_to_purpose",
+   "name": {
+    "en": "-ing as subject, to for purpose, adjective + to",
+    "fr": "-ing sujet, to de but, adjectif + to"
+   },
+   "group": "other",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Use -ing when an action is the subject of a sentence (Smoking is bad for you). Use to + verb to say why you do something (I came to help) and after many adjectives (easy to use).",
+    "fr": "On emploie -ing quand une action est le sujet de la phrase (Smoking is bad for you). On emploie to + verbe pour dire pourquoi on fait quelque chose (I came to help) et après beaucoup d'adjectifs (easy to use)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "verb-ing + verb (subject) · ... + to + base verb (purpose) · adjective + to + base verb",
+      "fr": "verbe-ing + verbe (sujet) · ... + to + base verbale (but) · adjectif + to + base verbale"
+     },
+     "examples": [
+      "Learning a language takes time.",
+      "I called to ask about the meeting.",
+      "This app is easy to use."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "Not + verb-ing... · so as not to / in order not to + base verb",
+      "fr": "Not + verbe-ing... · so as not to / in order not to + base verbale"
+     },
+     "examples": [
+      "Not knowing the answer is fine.",
+      "I left early so as not to miss the train."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Is it + adjective + to + base verb? · Why...? To + base verb.",
+      "fr": "Is it + adjectif + to + base verbale ? · Why...? To + base verbale."
+     },
+     "examples": [
+      "Is it hard to learn?",
+      "Why did you call? To check the time."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Purpose: to or in order to, never 'for + base verb' or 'for to'. Adjectives + to: easy, hard, difficult, nice, happy, ready, important, possible. With it: It's important to check the details.",
+    "fr": "But : to ou in order to, jamais « for + base verbale » ni « for to ». Adjectifs + to : easy, hard, difficult, nice, happy, ready, important, possible. Avec it : It's important to check the details."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "An action as the subject",
+      "fr": "Une action sujet de la phrase"
+     },
+     "example": "Working from home suits me."
+    },
+    {
+     "label": {
+      "en": "Why you do something",
+      "fr": "Pourquoi on fait quelque chose"
+     },
+     "example": "She went to Spain to improve her Spanish."
+    },
+    {
+     "label": {
+      "en": "Adjective + to",
+      "fr": "Adjectif + to"
+     },
+     "example": "Nice to meet you."
+    }
+   ],
+   "signalWords": [
+    "to",
+    "in order to",
+    "so as not to",
+    "it's easy to",
+    "it's important to"
+   ],
+   "frenchTip": {
+    "en": "Pour + infinitif = to + base verb, not 'for': Je suis venu pour aider = I came to help. And the French infinitive subject (Fumer est dangereux) becomes -ing: Smoking is dangerous.",
+    "fr": "Pour + infinitif = to + base verbale, et non « for » : Je suis venu pour aider = I came to help. Et l'infinitif sujet (Fumer est dangereux) devient -ing : Smoking is dangerous."
+   },
+   "commonMistakes": [
+    "ing_subject",
+    "purpose_to",
+    "adjective_to",
+    "french_pour"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je suis venu pour vous aider.'",
+       "fr": "« Je suis venu pour vous aider. »"
+      },
+      "back": "I came to help you."
+     },
+     {
+      "front": {
+       "en": "'Fumer est interdit.'",
+       "fr": "« Fumer est interdit. »"
+      },
+      "back": "Smoking is not allowed."
+     },
+     {
+      "front": {
+       "en": "'C'est facile à utiliser.'",
+       "fr": "« C'est facile à utiliser. »"
+      },
+      "back": "It's easy to use."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write why you are learning English with to: I'm learning English to...",
+      "fr": "Écrivez pourquoi vous apprenez l'anglais avec to : I'm learning English to..."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sp01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I went to the shop ___ some milk.",
+     "options": [
+      {
+       "text": "to buy",
+       "correct": true
+      },
+      {
+       "text": "for buy",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "for to buy",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "buying",
+       "correct": false,
+       "mistake": "purpose_to"
+      }
+     ],
+     "explanation": {
+      "en": "Purpose: to + base verb.",
+      "fr": "But : to + base verbale."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Nice ___ (meet) you.",
+     "answers": [
+      "to meet"
+     ],
+     "commonWrong": [
+      {
+       "text": "meeting",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "meet",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "for meeting",
+       "mistake": "adjective_to"
+      }
+     ],
+     "explanation": {
+      "en": "nice + to.",
+      "fr": "nice + to."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Learn a new language takes a lot of time.",
+     "answers": [
+      "Learning a new language takes a lot of time.",
+      "Learning a language takes a lot of time."
+     ],
+     "mistake": "ing_subject",
+     "explanation": {
+      "en": "An action as the subject: -ing.",
+      "fr": "Une action sujet : -ing."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Je vous appelle pour confirmer le rendez-vous.' In English: I'm calling ___ the appointment.",
+     "options": [
+      {
+       "text": "to confirm",
+       "correct": true
+      },
+      {
+       "text": "for confirm",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "for confirming",
+       "correct": false,
+       "mistake": "french_pour"
+      },
+      {
+       "text": "confirming",
+       "correct": false,
+       "mistake": "purpose_to"
+      }
+     ],
+     "explanation": {
+      "en": "Pour + infinitif = to + base verb.",
+      "fr": "Pour + infinitif = to + base verbale."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The new software is easy ___ (use).",
+     "answers": [
+      "to use"
+     ],
+     "commonWrong": [
+      {
+       "text": "using",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "for use",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "use",
+       "mistake": "adjective_to"
+      }
+     ],
+     "explanation": {
+      "en": "easy + to.",
+      "fr": "easy + to."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ in an open-plan office can be very noisy.",
+     "options": [
+      {
+       "text": "Working",
+       "correct": true
+      },
+      {
+       "text": "Works",
+       "correct": false,
+       "mistake": "ing_subject"
+      },
+      {
+       "text": "To working",
+       "correct": false,
+       "mistake": "ing_subject"
+      },
+      {
+       "text": "Worked",
+       "correct": false,
+       "mistake": "ing_subject"
+      }
+     ],
+     "explanation": {
+      "en": "An action as the subject: -ing.",
+      "fr": "Une action sujet : -ing."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp07",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's important ___ (check) the figures before you send them.",
+     "answers": [
+      "to check"
+     ],
+     "commonWrong": [
+      {
+       "text": "checking",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "check",
+       "mistake": "adjective_to"
+      },
+      {
+       "text": "for checking",
+       "mistake": "adjective_to"
+      }
+     ],
+     "explanation": {
+      "en": "It's + adjective + to.",
+      "fr": "It's + adjectif + to."
+     },
+     "unit": "ing_subject_to_purpose"
+    },
+    {
+     "id": "sp08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Join the sentences with 'so as not to'.",
+      "fr": "Reliez les phrases avec « so as not to »."
+     },
+     "prompt": "I left early. I didn't want to miss the train.",
+     "answers": [
+      "I left early so as not to miss the train."
+     ],
+     "commonWrong": [
+      {
+       "text": "I left early for not missing the train.",
+       "mistake": "french_pour"
+      },
+      {
+       "text": "I left early so as not missing the train.",
+       "mistake": "purpose_to"
+      }
+     ],
+     "explanation": {
+      "en": "so as not to + base verb = purpose, negative.",
+      "fr": "so as not to + base verbale = but négatif."
+     },
+     "unit": "ing_subject_to_purpose"
+    }
+   ]
+  },
+  {
+   "id": "used_to",
+   "name": {
+    "en": "Used to, be used to, get used to",
+    "fr": "Used to, be used to, get used to"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Used to + base verb = a past habit that has stopped (I used to smoke). Be used to + -ing = something is normal for you now (I'm used to getting up early). Get used to + -ing = it is becoming normal.",
+    "fr": "Used to + base verbale = une habitude passée qui a cessé (I used to smoke). Be used to + -ing = quelque chose est devenu normal pour vous (I'm used to getting up early). Get used to + -ing = on s'y habitue."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "used to + base verb · be used to + verb-ing · get used to + verb-ing",
+      "fr": "used to + base verbale · be used to + verbe-ing · get used to + verbe-ing"
+     },
+     "examples": [
+      "I used to live in Paris.",
+      "I'm used to working late.",
+      "You'll get used to it."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "didn't use to + base verb · not be used to + verb-ing",
+      "fr": "didn't use to + base verbale · not be used to + verbe-ing"
+     },
+     "examples": [
+      "I didn't use to like coffee.",
+      "She isn't used to driving on the left."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Did + subject + use to + base verb? · Are you used to + verb-ing?",
+      "fr": "Did + sujet + use to + base verbale ? · Are you used to + verbe-ing ?"
+     },
+     "examples": [
+      "Did you use to play football?",
+      "Are you used to the noise yet?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "After did / didn't, write use to (no -d). In be used to and get used to, to is a preposition: it is followed by -ing or a noun (I'm used to the cold).",
+    "fr": "Après did / didn't, on écrit use to (sans -d). Dans be used to et get used to, to est une préposition : il est suivi de -ing ou d'un nom (I'm used to the cold)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "A past habit that stopped",
+      "fr": "Une habitude passée révolue"
+     },
+     "example": "We used to go there every summer."
+    },
+    {
+     "label": {
+      "en": "A past state that changed",
+      "fr": "Un état passé qui a changé"
+     },
+     "example": "There used to be a cinema here."
+    },
+    {
+     "label": {
+      "en": "Familiar now",
+      "fr": "Habituel maintenant"
+     },
+     "example": "I'm used to speaking English at work."
+    },
+    {
+     "label": {
+      "en": "Becoming familiar",
+      "fr": "S'habituer"
+     },
+     "example": "It took me months to get used to the climate."
+    }
+   ],
+   "signalWords": [
+    "used to",
+    "didn't use to",
+    "be used to",
+    "get used to",
+    "any more",
+    "now"
+   ],
+   "frenchTip": {
+    "en": "Used to (do) = imparfait d'habitude: Je fumais = I used to smoke. Be used to (doing) = avoir l'habitude de: J'ai l'habitude de travailler tard = I'm used to working late. S'habituer à = get used to.",
+    "fr": "Used to (do) = imparfait d'habitude : Je fumais = I used to smoke. Be used to (doing) = avoir l'habitude de : J'ai l'habitude de travailler tard = I'm used to working late. S'habituer à = get used to."
+   },
+   "commonMistakes": [
+    "used_to_form",
+    "be_used_to",
+    "to_preposition"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Avant, j'habitais à Lyon.'",
+       "fr": "« Avant, j'habitais à Lyon. »"
+      },
+      "back": "I used to live in Lyon."
+     },
+     {
+      "front": {
+       "en": "'J'ai l'habitude de travailler tard.'",
+       "fr": "« J'ai l'habitude de travailler tard. »"
+      },
+      "back": "I'm used to working late."
+     },
+     {
+      "front": {
+       "en": "'Tu vas t'y habituer.'",
+       "fr": "« Tu vas t'y habituer. »"
+      },
+      "back": "You'll get used to it."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you used to do as a child and one thing you're used to doing now.",
+      "fr": "Écrivez deux choses que vous faisiez enfant et une chose que vous avez l'habitude de faire maintenant."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ut01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "When I was a child, I ___ (live) in Marseille.",
+     "answers": [
+      "used to live",
+      "lived"
+     ],
+     "commonWrong": [
+      {
+       "text": "use to live",
+       "mistake": "used_to_form"
+      },
+      {
+       "text": "was used to live",
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "used to living",
+       "mistake": "used_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "A past state that changed: used to + base verb (or past simple).",
+      "fr": "Un état passé qui a changé : used to + base verbale (ou prétérit)."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I didn't used to like coffee.",
+     "answers": [
+      "I didn't use to like coffee.",
+      "I did not use to like coffee."
+     ],
+     "mistake": "used_to_form",
+     "explanation": {
+      "en": "After didn't: use to, no -d.",
+      "fr": "Après didn't : use to, sans -d."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'J'ai l'habitude de travailler tard.' In English: I'm used to ___ late.",
+     "options": [
+      {
+       "text": "working",
+       "correct": true
+      },
+      {
+       "text": "work",
+       "correct": false,
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "worked",
+       "correct": false,
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "have worked",
+       "correct": false,
+       "mistake": "be_used_to"
+      }
+     ],
+     "explanation": {
+      "en": "be used to + -ing.",
+      "fr": "be used to + -ing."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Did you ___ play an instrument at school?",
+     "options": [
+      {
+       "text": "use to",
+       "correct": true
+      },
+      {
+       "text": "used to",
+       "correct": false,
+       "mistake": "used_to_form"
+      },
+      {
+       "text": "use",
+       "correct": false,
+       "mistake": "used_to_form"
+      },
+      {
+       "text": "using to",
+       "correct": false,
+       "mistake": "used_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "Question with did: use to (no -d).",
+      "fr": "Question avec did : use to (sans -d)."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Driving on the left was hard at first, but I soon got used to ___ (do) it.",
+     "answers": [
+      "doing"
+     ],
+     "commonWrong": [
+      {
+       "text": "do",
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "did",
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "to do",
+       "mistake": "to_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "get used to + -ing.",
+      "fr": "get used to + -ing."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She isn't used to speak English in meetings.",
+     "answers": [
+      "She isn't used to speaking English in meetings.",
+      "She is not used to speaking English in meetings."
+     ],
+     "mistake": "be_used_to",
+     "explanation": {
+      "en": "be used to + -ing.",
+      "fr": "be used to + -ing."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "There ___ a cinema on this street, but it closed years ago.",
+     "options": [
+      {
+       "text": "used to be",
+       "correct": true
+      },
+      {
+       "text": "was used to be",
+       "correct": false,
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "is used to being",
+       "correct": false,
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "use to be",
+       "correct": false,
+       "mistake": "used_to_form"
+      }
+     ],
+     "explanation": {
+      "en": "A past state that no longer exists: used to be.",
+      "fr": "Un état passé qui n'existe plus : used to be."
+     },
+     "unit": "used_to"
+    },
+    {
+     "id": "ut08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'be used to'.",
+      "fr": "Réécrivez avec « be used to »."
+     },
+     "prompt": "Working night shifts isn't strange for me any more.",
+     "answers": [
+      "I'm used to working night shifts.",
+      "I am used to working night shifts.",
+      "I'm used to working night shifts now.",
+      "I am used to working night shifts now."
+     ],
+     "commonWrong": [
+      {
+       "text": "I used to work night shifts.",
+       "mistake": "be_used_to"
+      },
+      {
+       "text": "I'm used to work night shifts.",
+       "mistake": "be_used_to"
+      }
+     ],
+     "explanation": {
+      "en": "be used to + -ing = it's normal for me now.",
+      "fr": "be used to + -ing = c'est devenu normal pour moi."
+     },
+     "unit": "used_to"
+    }
+   ]
+  }
+ ]
+}

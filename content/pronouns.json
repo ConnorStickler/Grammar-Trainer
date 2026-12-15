@@ -1,0 +1,2755 @@
+{
+ "meta": {
+  "topic": "pronouns",
+  "title": {
+   "en": "English pronouns and possessives: content bank",
+   "fr": "Les pronoms et possessifs en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-14",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "people": {
+    "en": "People and possession",
+    "fr": "Personnes et possession"
+   },
+   "pointing": {
+    "en": "Pointing, existence and replacing",
+    "fr": "Désigner, exister et remplacer"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_pronoun' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 10,
+    "A2": 21,
+    "B1": 19,
+    "B2": 5,
+    "C1": 1
+   },
+   "byType": {
+    "mcq": 21,
+    "gap": 14,
+    "fix": 14,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_pronoun": {
+   "en": "Ask what the word does: subject before the verb (I, he, they), object after a verb or preposition (me, him, them), owner before a noun (my, his) or alone (mine, his), or the same person as the subject (myself).",
+   "fr": "Demandez-vous quel rôle joue le mot : sujet devant le verbe (I, he, they), complément après un verbe ou une préposition (me, him, them), possesseur devant un nom (my, his) ou seul (mine, his), ou même personne que le sujet (myself)."
+  },
+  "subject_object": {
+   "en": "Subject pronouns go before the verb: I, you, he, she, it, we, they. Object pronouns go after a verb: me, you, him, her, it, us, them. Tom and I went (not 'Tom and me went'); she called him and me.",
+   "fr": "Les pronoms sujets se placent devant le verbe : I, you, he, she, it, we, they. Les pronoms compléments se placent après le verbe : me, you, him, her, it, us, them. Tom and I went (et non « Tom and me went ») ; she called him and me."
+  },
+  "object_after_prep": {
+   "en": "After a preposition (between, for, with, to, like, except), use the object form: between you and me, for him and me, people like us. Not 'between you and I'.",
+   "fr": "Après une préposition (between, for, with, to, like, except), on emploie la forme complément : between you and me, for him and me, people like us. Pas « between you and I »."
+  },
+  "dummy_it": {
+   "en": "English sentences need a subject. For weather, time, distance and 'it' + adjective, use it: It's raining. It's late. It's important to rest. Not 'Is raining'.",
+   "fr": "En anglais, une phrase a toujours un sujet. Pour la météo, l'heure, la distance et it + adjectif, on emploie it : It's raining. It's late. It's important to rest. Pas « Is raining »."
+  },
+  "french_cest": {
+   "en": "C'est is not always it's. For a person: he's / she's (She's a doctor) or this is (This is my brother). For a thing you point to: this is / that's. For a general comment: it's (It's difficult).",
+   "fr": "C'est ne se traduit pas toujours par it's. Pour une personne : he's / she's (She's a doctor) ou this is (This is my brother). Pour une chose montrée : this is / that's. Pour un commentaire général : it's (It's difficult)."
+  },
+  "its_its": {
+   "en": "Its (no apostrophe) = belonging to it: The company changed its name. It's = it is or it has: It's late. It's been a long day.",
+   "fr": "Its (sans apostrophe) = son / sa / ses pour une chose ou un animal : The company changed its name. It's = it is ou it has : It's late. It's been a long day."
+  },
+  "french_son_sa": {
+   "en": "His / her depend on the OWNER, not on the thing: Marie and her brother (she owns), Paul and his car. French son / sa agree with the noun; English doesn't.",
+   "fr": "His / her dépendent du POSSESSEUR, pas de l'objet : Marie and her brother (c'est à elle), Paul and his car. Le français accorde son / sa avec le nom ; l'anglais, non."
+  },
+  "possessive_pronoun": {
+   "en": "Before a noun: my, your, his, her, its, our, their. Alone, with no noun: mine, yours, his, hers, ours, theirs. This bag is mine (not 'the mine' or 'my'). A friend of mine.",
+   "fr": "Devant un nom : my, your, his, her, its, our, their. Seul, sans nom : mine, yours, his, hers, ours, theirs. This bag is mine (et non « the mine » ou « my »). A friend of mine = un de mes amis."
+  },
+  "possessive_s": {
+   "en": "For people and animals, use 's: my brother's car, Anna's idea. Plural in -s: just add ': my parents' house. Irregular plural: the children's room. The ... of ... is for things: the end of the film.",
+   "fr": "Pour les personnes et les animaux, on emploie 's : my brother's car, Anna's idea. Pluriel en -s : on ajoute seulement ' : my parents' house. Pluriel irrégulier : the children's room. The ... of ... sert pour les choses : the end of the film."
+  },
+  "whose_who_s": {
+   "en": "Whose asks about the owner: Whose phone is this? Who's = who is / who has: Who's calling?",
+   "fr": "Whose sert à demander le possesseur : Whose phone is this? (À qui est ce téléphone ?) Who's = who is / who has : Who's calling?"
+  },
+  "reflexive_form": {
+   "en": "Reflexive pronouns: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. Not 'hisself' or 'theirselves'. Plural -selves.",
+   "fr": "Pronoms réfléchis : myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. Pas « hisself » ni « theirselves ». Au pluriel : -selves."
+  },
+  "french_reflexive": {
+   "en": "Many French pronominal verbs are NOT reflexive in English: get up (se lever), relax (se détendre), remember (se souvenir), feel (se sentir), meet (se rencontrer), worry (s'inquiéter). Use myself, etc. only when the action really goes back to the subject: I cut myself.",
+   "fr": "Beaucoup de verbes pronominaux français ne sont PAS réfléchis en anglais : get up (se lever), relax (se détendre), remember (se souvenir), feel (se sentir), meet (se rencontrer), worry (s'inquiéter). On n'emploie myself, etc. que si l'action revient vraiment sur le sujet : I cut myself."
+  },
+  "each_other": {
+   "en": "Each other = one to the other (They help each other: A helps B, B helps A). Themselves = each one to himself (They hurt themselves: each was hurt). French se is often each other: ils se parlent = they talk to each other.",
+   "fr": "Each other = l'un l'autre (They help each other : A aide B, B aide A). Themselves = chacun soi-même (They hurt themselves : chacun s'est blessé). Le se réciproque français se traduit souvent par each other : ils se parlent = they talk to each other."
+  },
+  "by_myself": {
+   "en": "By myself / on my own = alone, without help: I did it by myself. I live on my own. Myself after a noun or pronoun adds emphasis: I painted it myself. Not 'by my own' or 'on myself'.",
+   "fr": "By myself / on my own = seul, sans aide : I did it by myself. I live on my own. Myself après un nom ou un pronom insiste : I painted it myself (moi-même). Pas « by my own » ni « on myself »."
+  },
+  "this_that": {
+   "en": "This / these = near you, or now. That / those = further away, or finished. These and those are plural: these shoes, those days. On the phone: This is Anna. Is that Tom?",
+   "fr": "This / these = près de vous, ou maintenant. That / those = plus loin, ou terminé. These et those sont pluriels : these shoes, those days. Au téléphone : This is Anna. Is that Tom?"
+  },
+  "there_it": {
+   "en": "There is / there are says something exists (il y a): There's a problem. There are two meetings today. It is points to something already known: There's a café on the corner. It's very good. Not 'It has a problem' for il y a.",
+   "fr": "There is / there are indique que quelque chose existe (il y a) : There's a problem. There are two meetings today. It is renvoie à une chose déjà connue : There's a café on the corner. It's very good. Pas « It has a problem » pour il y a."
+  },
+  "there_agreement": {
+   "en": "The verb agrees with the noun after it: there is + singular or uncountable (there is some milk), there are + plural (there are three rooms). Other tenses: there was / were, there has been / have been, there will be.",
+   "fr": "Le verbe s'accorde avec le nom qui suit : there is + singulier ou indénombrable (there is some milk), there are + pluriel (there are three rooms). Autres temps : there was / were, there has been / have been, there will be."
+  },
+  "one_ones": {
+   "en": "One / ones replaces a countable noun you have just said, to avoid repeating it: I don't like the red shirt. I prefer the blue one. These shoes are nicer than the old ones. Not for uncountables: I prefer white wine to red (not 'red one').",
+   "fr": "One / ones remplace un nom dénombrable déjà mentionné, pour éviter de le répéter : I don't like the red shirt. I prefer the blue one (celle-là, la bleue). These shoes are nicer than the old ones. Pas avec les indénombrables : I prefer white wine to red (et non « red one »)."
+  },
+  "other_another": {
+   "en": "Another + singular noun (another coffee = one more). Other + plural noun (other people). Others = other ones, with no noun (Some like it, others don't). The other(s) = the rest of a known group. Never 'anothers' or 'others people'.",
+   "fr": "Another + nom singulier (another coffee = un autre, encore un). Other + nom pluriel (other people). Others = d'autres, sans nom (Some like it, others don't). The other(s) = l'autre / les autres d'un groupe connu. Jamais « anothers » ni « others people »."
+  },
+  "some_any_one": {
+   "en": "Someone / something / somewhere in positive sentences and offers. Anyone / anything in questions and negatives. No one / nothing take a positive verb: Nobody came (not 'Nobody didn't come'). Anyone in a positive sentence = it doesn't matter who.",
+   "fr": "Someone / something / somewhere dans les phrases affirmatives et les offres. Anyone / anything dans les questions et les négations. No one / nothing s'emploient avec un verbe affirmatif : Nobody came (et non « Nobody didn't come »). Anyone à l'affirmative = n'importe qui."
+  },
+  "everyone_singular": {
+   "en": "Everyone, everybody, everything, someone, nobody take a singular verb: Everyone is here. Everything was ready. (But you can refer back with they: Everyone brought their laptop.)",
+   "fr": "Everyone, everybody, everything, someone, nobody s'emploient avec un verbe au singulier : Everyone is here. Everything was ready. (Mais on peut reprendre avec they : Everyone brought their laptop.)"
+  },
+  "singular_they": {
+   "en": "When you don't know or don't need to say if someone is a man or a woman, use they / them / their, even for one person: Someone left their umbrella. If a customer calls, tell them I'm out. Generic you = people in general (on).",
+   "fr": "Quand on ne sait pas, ou qu'on n'a pas besoin de dire, si c'est un homme ou une femme, on emploie they / them / their, même pour une seule personne : Someone left their umbrella. If a customer calls, tell them I'm out. Le you générique = les gens en général (on)."
+  }
+ },
+ "units": [
+  {
+   "id": "personal_pronouns",
+   "name": {
+    "en": "Subject and object: I, me, it",
+    "fr": "Sujet et complément : I, me, it"
+   },
+   "group": "people",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Subject pronouns (I, he, they) come before the verb; object pronouns (me, him, them) come after a verb or a preposition. Every English sentence needs a subject, so use it for the weather, time and comments.",
+    "fr": "Les pronoms sujets (I, he, they) se placent devant le verbe ; les pronoms compléments (me, him, them) après un verbe ou une préposition. Toute phrase anglaise a un sujet : on emploie it pour la météo, l'heure et les commentaires."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Subject",
+      "fr": "Sujet"
+     },
+     "pattern": {
+      "en": "I · you · he · she · it · we · they + verb",
+      "fr": "I · you · he · she · it · we · they + verbe"
+     },
+     "examples": [
+      "She works in Lyon.",
+      "Tom and I went to the meeting."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Object",
+      "fr": "Complément"
+     },
+     "pattern": {
+      "en": "verb / preposition + me · you · him · her · it · us · them",
+      "fr": "verbe / préposition + me · you · him · her · it · us · them"
+     },
+     "examples": [
+      "Can you help me?",
+      "This is between you and me."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Empty it",
+      "fr": "It « vide »"
+     },
+     "pattern": {
+      "en": "It + be + weather / time / distance / adjective",
+      "fr": "It + be + météo / heure / distance / adjectif"
+     },
+     "examples": [
+      "It's raining.",
+      "It's important to check your emails."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Put yourself last, politely: my colleague and I (subject), my colleague and me (object). Never leave out the subject: It's late, not 'Is late'.",
+    "fr": "Par politesse, on se cite en dernier : my colleague and I (sujet), my colleague and me (complément). On ne supprime jamais le sujet : It's late, et non « Is late »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Who does the action",
+      "fr": "Qui fait l'action"
+     },
+     "example": "We start at nine."
+    },
+    {
+     "label": {
+      "en": "Who receives it",
+      "fr": "Qui la reçoit"
+     },
+     "example": "The manager called us."
+    },
+    {
+     "label": {
+      "en": "After a preposition",
+      "fr": "Après une préposition"
+     },
+     "example": "Is this for me?"
+    },
+    {
+     "label": {
+      "en": "Weather, time and comments",
+      "fr": "Météo, heure, commentaires"
+     },
+     "example": "It's cold today. It's a good idea."
+    }
+   ],
+   "signalWords": [
+    "I",
+    "me",
+    "he",
+    "him",
+    "she",
+    "her",
+    "we",
+    "us",
+    "they",
+    "them",
+    "it"
+   ],
+   "frenchTip": {
+    "en": "Il pleut, il est tard, c'est important: always it in English. Moi aussi = me too; c'est moi = it's me. And never drop the subject as Italian or Spanish do.",
+    "fr": "Il pleut, il est tard, c'est important : toujours it en anglais. Moi aussi = me too ; c'est moi = it's me. Et on ne supprime jamais le sujet, contrairement à l'italien ou l'espagnol."
+   },
+   "commonMistakes": [
+    "subject_object",
+    "object_after_prep",
+    "dummy_it",
+    "french_cest"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Paul et moi sommes partis.'",
+       "fr": "« Paul et moi sommes partis. »"
+      },
+      "back": "Paul and I left."
+     },
+     {
+      "front": {
+       "en": "'entre vous et moi'",
+       "fr": "« entre vous et moi »"
+      },
+      "back": "between you and me"
+     },
+     {
+      "front": {
+       "en": "'Il fait froid.'",
+       "fr": "« Il fait froid. »"
+      },
+      "back": "It's cold."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about you and a colleague: one with ... and I, one with ... and me, one starting with It's.",
+      "fr": "Écrivez trois phrases sur vous et un collègue : une avec ... and I, une avec ... and me, une qui commence par It's."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "so01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Can you help ___, please?",
+     "options": [
+      {
+       "text": "me",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "correct": false,
+       "mistake": "subject_object"
+      },
+      {
+       "text": "my",
+       "correct": false,
+       "mistake": "wrong_pronoun"
+      },
+      {
+       "text": "mine",
+       "correct": false,
+       "mistake": "possessive_pronoun"
+      }
+     ],
+     "explanation": {
+      "en": "After the verb help: object form, me.",
+      "fr": "Après le verbe help : forme complément, me."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ (it) is raining again.",
+     "answers": [
+      "It"
+     ],
+     "commonWrong": [
+      {
+       "text": "He",
+       "mistake": "dummy_it"
+      },
+      {
+       "text": "There",
+       "mistake": "there_it"
+      },
+      {
+       "text": "This",
+       "mistake": "french_cest"
+      }
+     ],
+     "explanation": {
+      "en": "Weather: It is raining.",
+      "fr": "La météo : It is raining."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so03",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Me and Tom went to the meeting.",
+     "answers": [
+      "Tom and I went to the meeting."
+     ],
+     "mistake": "subject_object",
+     "explanation": {
+      "en": "Subject of went: Tom and I.",
+      "fr": "Sujet de went : Tom and I."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The manager sent the report to Sara and ___.",
+     "options": [
+      {
+       "text": "me",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "correct": false,
+       "mistake": "object_after_prep"
+      },
+      {
+       "text": "myself",
+       "correct": false,
+       "mistake": "french_reflexive"
+      },
+      {
+       "text": "mine",
+       "correct": false,
+       "mistake": "possessive_pronoun"
+      }
+     ],
+     "explanation": {
+      "en": "After the preposition to: me.",
+      "fr": "Après la préposition to : me."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so05",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I like this song. Do you like ___ (it)?",
+     "answers": [
+      "it"
+     ],
+     "commonWrong": [
+      {
+       "text": "him",
+       "mistake": "wrong_pronoun"
+      },
+      {
+       "text": "her",
+       "mistake": "wrong_pronoun"
+      },
+      {
+       "text": "its",
+       "mistake": "its_its"
+      }
+     ],
+     "explanation": {
+      "en": "English needs the object: like it.",
+      "fr": "L'anglais exige le complément : like it."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Between you and I, the project is late.",
+     "answers": [
+      "Between you and me, the project is late."
+     ],
+     "mistake": "object_after_prep",
+     "explanation": {
+      "en": "After between: me.",
+      "fr": "Après between : me."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so07",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Who's that? ___ my sister, Julie.",
+     "options": [
+      {
+       "text": "She's",
+       "correct": true
+      },
+      {
+       "text": "It's",
+       "correct": false,
+       "mistake": "french_cest"
+      },
+      {
+       "text": "He's",
+       "correct": false,
+       "mistake": "wrong_pronoun"
+      },
+      {
+       "text": "Her",
+       "correct": false,
+       "mistake": "subject_object"
+      }
+     ],
+     "explanation": {
+      "en": "A woman, describing who she is: She's.",
+      "fr": "Une femme, on dit qui elle est : She's."
+     },
+     "unit": "personal_pronouns"
+    },
+    {
+     "id": "so08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite, starting with 'It'.",
+      "fr": "Réécrivez en commençant par « It »."
+     },
+     "prompt": "To learn English quickly is difficult.",
+     "answers": [
+      "It is difficult to learn English quickly.",
+      "It's difficult to learn English quickly."
+     ],
+     "commonWrong": [
+      {
+       "text": "Is difficult to learn English quickly.",
+       "mistake": "dummy_it"
+      },
+      {
+       "text": "This is difficult to learn English quickly.",
+       "mistake": "french_cest"
+      }
+     ],
+     "explanation": {
+      "en": "It + be + adjective + to + verb is more natural.",
+      "fr": "It + be + adjectif + to + verbe est plus naturel."
+     },
+     "unit": "personal_pronouns"
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "name": {
+    "en": "My, mine, its, and possessive 's",
+    "fr": "My, mine, its et le 's possessif"
+   },
+   "group": "people",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "My, your, his, her, its, our, their go before a noun; mine, yours, his, hers, ours, theirs stand alone. His or her depends on the owner. For people, use 's: Anna's car, my parents' house.",
+    "fr": "My, your, his, her, its, our, their se placent devant un nom ; mine, yours, his, hers, ours, theirs s'emploient seuls. His ou her dépend du possesseur. Pour les personnes, on emploie 's : Anna's car, my parents' house."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Before a noun",
+      "fr": "Devant un nom"
+     },
+     "pattern": {
+      "en": "my · your · his · her · its · our · their + noun",
+      "fr": "my · your · his · her · its · our · their + nom"
+     },
+     "examples": [
+      "Marie lives with her brother.",
+      "The company changed its name."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Alone",
+      "fr": "Seul"
+     },
+     "pattern": {
+      "en": "mine · yours · his · hers · ours · theirs",
+      "fr": "mine · yours · his · hers · ours · theirs"
+     },
+     "examples": [
+      "Is this pen yours? No, it's hers.",
+      "He's a friend of mine."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Possessive 's",
+      "fr": "Le 's possessif"
+     },
+     "pattern": {
+      "en": "person + 's + noun · plural -s + ' · Whose + noun?",
+      "fr": "personne + 's + nom · pluriel en -s + ' · Whose + nom ?"
+     },
+     "examples": [
+      "This is my brother's car.",
+      "Whose phone is this? It's my parents'."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Its has no apostrophe (it's = it is). Mine, yours... never take the: It's mine, not 'the mine'. Things usually take of: the end of the film, the top of the page.",
+    "fr": "Its ne prend pas d'apostrophe (it's = it is). Mine, yours... ne prennent jamais the : It's mine, et non « the mine ». Pour les choses, on emploie souvent of : the end of the film, the top of the page."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Family and things",
+      "fr": "Famille et objets"
+     },
+     "example": "Paul and his wife live in Nantes."
+    },
+    {
+     "label": {
+      "en": "Avoiding repetition",
+      "fr": "Éviter la répétition"
+     },
+     "example": "Your office is bigger than mine."
+    },
+    {
+     "label": {
+      "en": "People's things",
+      "fr": "Ce qui appartient aux gens"
+     },
+     "example": "I'm using Sara's laptop."
+    },
+    {
+     "label": {
+      "en": "Asking about the owner",
+      "fr": "Demander le possesseur"
+     },
+     "example": "Whose keys are these?"
+    }
+   ],
+   "signalWords": [
+    "my",
+    "mine",
+    "his",
+    "her",
+    "hers",
+    "its",
+    "their",
+    "theirs",
+    "'s",
+    "whose"
+   ],
+   "frenchTip": {
+    "en": "Son / sa / ses agree with the noun; his / her agree with the owner: sa voiture (to Paul) = his car. Le mien = mine (no the). La voiture de mon frère = my brother's car.",
+    "fr": "Son / sa / ses s'accordent avec le nom ; his / her s'accordent avec le possesseur : sa voiture (celle de Paul) = his car. Le mien = mine (sans the). La voiture de mon frère = my brother's car."
+   },
+   "commonMistakes": [
+    "french_son_sa",
+    "its_its",
+    "possessive_pronoun",
+    "possessive_s",
+    "whose_who_s"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Marie et son frère'",
+       "fr": "« Marie et son frère »"
+      },
+      "back": "Marie and her brother"
+     },
+     {
+      "front": {
+       "en": "'C'est le mien.'",
+       "fr": "« C'est le mien. »"
+      },
+      "back": "It's mine."
+     },
+     {
+      "front": {
+       "en": "'la maison de mes parents'",
+       "fr": "« la maison de mes parents »"
+      },
+      "back": "my parents' house"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe three people in your family with his or her, and one thing that belongs to each, with 's.",
+      "fr": "Décrivez trois membres de votre famille avec his ou her, et un objet qui appartient à chacun, avec 's."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ps01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Marie lives with ___ brother.",
+     "options": [
+      {
+       "text": "her",
+       "correct": true
+      },
+      {
+       "text": "his",
+       "correct": false,
+       "mistake": "french_son_sa"
+      },
+      {
+       "text": "she",
+       "correct": false,
+       "mistake": "subject_object"
+      },
+      {
+       "text": "hers",
+       "correct": false,
+       "mistake": "possessive_pronoun"
+      }
+     ],
+     "explanation": {
+      "en": "The owner is Marie, a woman: her.",
+      "fr": "Le possesseur est Marie : her."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The company changed ___ (it) name last year.",
+     "answers": [
+      "its"
+     ],
+     "commonWrong": [
+      {
+       "text": "it's",
+       "mistake": "its_its"
+      },
+      {
+       "text": "it",
+       "mistake": "wrong_pronoun"
+      },
+      {
+       "text": "his",
+       "mistake": "french_son_sa"
+      }
+     ],
+     "explanation": {
+      "en": "Belonging to it: its, no apostrophe.",
+      "fr": "Appartenant à it : its, sans apostrophe."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "This bag isn't the mine.",
+     "answers": [
+      "This bag isn't mine.",
+      "This bag is not mine."
+     ],
+     "mistake": "possessive_pronoun",
+     "explanation": {
+      "en": "mine, never the mine.",
+      "fr": "mine, jamais the mine."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps04",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "This is ___ car.",
+     "options": [
+      {
+       "text": "my brother's",
+       "correct": true
+      },
+      {
+       "text": "the car of my brother",
+       "correct": false,
+       "mistake": "possessive_s"
+      },
+      {
+       "text": "my brother",
+       "correct": false,
+       "mistake": "possessive_s"
+      },
+      {
+       "text": "my brother car",
+       "correct": false,
+       "mistake": "possessive_s"
+      }
+     ],
+     "explanation": {
+      "en": "A person: 's. My brother's car.",
+      "fr": "Une personne : 's. My brother's car."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We're having dinner at my ___ (parents) house.",
+     "answers": [
+      "parents'"
+     ],
+     "commonWrong": [
+      {
+       "text": "parent's",
+       "mistake": "possessive_s"
+      },
+      {
+       "text": "parents",
+       "mistake": "possessive_s"
+      },
+      {
+       "text": "parents's",
+       "mistake": "possessive_s"
+      }
+     ],
+     "explanation": {
+      "en": "Plural in -s: add only '.",
+      "fr": "Pluriel en -s : on ajoute seulement '."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "___ laptop is this? Is it yours?",
+     "options": [
+      {
+       "text": "Whose",
+       "correct": true
+      },
+      {
+       "text": "Who's",
+       "correct": false,
+       "mistake": "whose_who_s"
+      },
+      {
+       "text": "Who",
+       "correct": false,
+       "mistake": "whose_who_s"
+      },
+      {
+       "text": "Which's",
+       "correct": false,
+       "mistake": "whose_who_s"
+      }
+     ],
+     "explanation": {
+      "en": "Asking about the owner: Whose.",
+      "fr": "Demander le possesseur : Whose."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps07",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Paul came with her wife.",
+     "answers": [
+      "Paul came with his wife."
+     ],
+     "mistake": "french_son_sa",
+     "explanation": {
+      "en": "The owner is Paul: his.",
+      "fr": "Le possesseur est Paul : his."
+     },
+     "unit": "possessives"
+    },
+    {
+     "id": "ps08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'of'.",
+      "fr": "Réécrivez avec « of »."
+     },
+     "prompt": "He's one of my friends.",
+     "answers": [
+      "He's a friend of mine.",
+      "He is a friend of mine."
+     ],
+     "commonWrong": [
+      {
+       "text": "He's a friend of me.",
+       "mistake": "possessive_pronoun"
+      },
+      {
+       "text": "He's a friend of my.",
+       "mistake": "possessive_pronoun"
+      }
+     ],
+     "explanation": {
+      "en": "a friend of mine = one of my friends.",
+      "fr": "a friend of mine = un de mes amis."
+     },
+     "unit": "possessives"
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "name": {
+    "en": "Myself, each other, on my own",
+    "fr": "Myself, each other, on my own"
+   },
+   "group": "people",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Myself, yourself, themselves... are for actions that go back to the subject, or for emphasis. Each other is for two people doing the same thing to one another. Many French pronominal verbs are not reflexive in English.",
+    "fr": "Myself, yourself, themselves... s'emploient quand l'action revient sur le sujet, ou pour insister. Each other s'emploie quand deux personnes font la même chose l'une à l'autre. Beaucoup de verbes pronominaux français ne sont pas réfléchis en anglais."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Reflexive",
+      "fr": "Réfléchi"
+     },
+     "pattern": {
+      "en": "myself · yourself · himself · herself · itself · ourselves · yourselves · themselves",
+      "fr": "myself · yourself · himself · herself · itself · ourselves · yourselves · themselves"
+     },
+     "examples": [
+      "I cut myself.",
+      "Help yourselves to coffee."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "One another",
+      "fr": "L'un l'autre"
+     },
+     "pattern": {
+      "en": "subject + verb + each other / one another",
+      "fr": "sujet + verbe + each other / one another"
+     },
+     "examples": [
+      "Anna and Tom email each other every day."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Alone or emphasis",
+      "fr": "Seul, ou insistance"
+     },
+     "pattern": {
+      "en": "by myself / on my own · noun + myself",
+      "fr": "by myself / on my own · nom + myself"
+     },
+     "examples": [
+      "She lives on her own.",
+      "I fixed it myself."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Not reflexive in English: get up, wake up, relax, feel, remember, meet, worry, hurry, sit down, get dressed. Say 'I feel tired', not 'I feel myself tired'.",
+    "fr": "Non réfléchis en anglais : get up, wake up, relax, feel, remember, meet, worry, hurry, sit down, get dressed. On dit « I feel tired », et non « I feel myself tired »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "The action comes back",
+      "fr": "L'action revient sur le sujet"
+     },
+     "example": "Did you hurt yourself?"
+    },
+    {
+     "label": {
+      "en": "Two people, both ways",
+      "fr": "Deux personnes, dans les deux sens"
+     },
+     "example": "We've known each other for years."
+    },
+    {
+     "label": {
+      "en": "Alone, without help",
+      "fr": "Seul, sans aide"
+     },
+     "example": "He built the website by himself."
+    },
+    {
+     "label": {
+      "en": "Polite offers",
+      "fr": "Offres polies"
+     },
+     "example": "Make yourself at home."
+    }
+   ],
+   "signalWords": [
+    "myself",
+    "yourself",
+    "themselves",
+    "each other",
+    "by myself",
+    "on my own"
+   ],
+   "frenchTip": {
+    "en": "Se lever, se détendre, se souvenir, se sentir: no myself in English (get up, relax, remember, feel). Ils se parlent = they talk to each other. Tout seul = by myself / on my own.",
+    "fr": "Se lever, se détendre, se souvenir, se sentir : pas de myself en anglais (get up, relax, remember, feel). Ils se parlent = they talk to each other. Tout seul = by myself / on my own."
+   },
+   "commonMistakes": [
+    "reflexive_form",
+    "french_reflexive",
+    "each_other",
+    "by_myself"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je me lève à 7 h.'",
+       "fr": "« Je me lève à 7 h. »"
+      },
+      "back": "I get up at 7. (no myself)"
+     },
+     {
+      "front": {
+       "en": "'Ils se connaissent.'",
+       "fr": "« Ils se connaissent. »"
+      },
+      "back": "They know each other."
+     },
+     {
+      "front": {
+       "en": "'Je l'ai fait tout seul.'",
+       "fr": "« Je l'ai fait tout seul. »"
+      },
+      "back": "I did it by myself / on my own."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your morning with three French pronominal verbs (se lever, se doucher, s'habiller) and check which ones need myself in English.",
+      "fr": "Décrivez votre matin avec trois verbes pronominaux (se lever, se doucher, s'habiller) et vérifiez lesquels prennent myself en anglais."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rf01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Be careful with that knife. Don't cut ___.",
+     "options": [
+      {
+       "text": "yourself",
+       "correct": true
+      },
+      {
+       "text": "you",
+       "correct": false,
+       "mistake": "subject_object"
+      },
+      {
+       "text": "yourselve",
+       "correct": false,
+       "mistake": "reflexive_form"
+      },
+      {
+       "text": "each other",
+       "correct": false,
+       "mistake": "each_other"
+      }
+     ],
+     "explanation": {
+      "en": "The action comes back to you: yourself.",
+      "fr": "L'action revient sur vous : yourself."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf02",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I get myself up at seven every day.",
+     "answers": [
+      "I get up at seven every day."
+     ],
+     "mistake": "french_reflexive",
+     "explanation": {
+      "en": "get up, with no myself.",
+      "fr": "get up, sans myself."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf03",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "They looked at ___ (them) in the mirror and laughed.",
+     "answers": [
+      "themselves"
+     ],
+     "commonWrong": [
+      {
+       "text": "theirselves",
+       "mistake": "reflexive_form"
+      },
+      {
+       "text": "them",
+       "mistake": "subject_object"
+      },
+      {
+       "text": "each other",
+       "mistake": "each_other"
+      }
+     ],
+     "explanation": {
+      "en": "Each looked at himself or herself: themselves.",
+      "fr": "Chacun s'est regardé : themselves."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Anna and Tom have known ___ for ten years.",
+     "options": [
+      {
+       "text": "each other",
+       "correct": true
+      },
+      {
+       "text": "themselves",
+       "correct": false,
+       "mistake": "each_other"
+      },
+      {
+       "text": "them",
+       "correct": false,
+       "mistake": "each_other"
+      },
+      {
+       "text": "theirselves",
+       "correct": false,
+       "mistake": "reflexive_form"
+      }
+     ],
+     "explanation": {
+      "en": "A knows B and B knows A: each other.",
+      "fr": "A connaît B et B connaît A : each other."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf05",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I feel myself very tired today.",
+     "answers": [
+      "I feel very tired today."
+     ],
+     "mistake": "french_reflexive",
+     "explanation": {
+      "en": "feel + adjective, no myself.",
+      "fr": "feel + adjectif, sans myself."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf06",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "He did the whole project on his ___ (own).",
+     "answers": [
+      "own"
+     ],
+     "commonWrong": [
+      {
+       "text": "self",
+       "mistake": "by_myself"
+      },
+      {
+       "text": "himself",
+       "mistake": "by_myself"
+      },
+      {
+       "text": "one",
+       "mistake": "by_myself"
+      }
+     ],
+     "explanation": {
+      "en": "Alone, without help: on his own.",
+      "fr": "Seul, sans aide : on his own."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Nobody helped me. I wrote the code ___.",
+     "options": [
+      {
+       "text": "myself",
+       "correct": true
+      },
+      {
+       "text": "by me",
+       "correct": false,
+       "mistake": "by_myself"
+      },
+      {
+       "text": "on myself",
+       "correct": false,
+       "mistake": "by_myself"
+      },
+      {
+       "text": "me",
+       "correct": false,
+       "mistake": "subject_object"
+      }
+     ],
+     "explanation": {
+      "en": "Emphasis after the noun: myself (or by myself).",
+      "fr": "Insistance après le nom : myself (ou by myself)."
+     },
+     "unit": "reflexive"
+    },
+    {
+     "id": "rf08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'each other'.",
+      "fr": "Réécrivez avec « each other »."
+     },
+     "prompt": "Paul helps Sara and Sara helps Paul.",
+     "answers": [
+      "Paul and Sara help each other.",
+      "Sara and Paul help each other.",
+      "They help each other."
+     ],
+     "commonWrong": [
+      {
+       "text": "Paul and Sara help themselves.",
+       "mistake": "each_other"
+      },
+      {
+       "text": "Paul and Sara help them.",
+       "mistake": "each_other"
+      }
+     ],
+     "explanation": {
+      "en": "Both ways: help each other.",
+      "fr": "Dans les deux sens : help each other."
+     },
+     "unit": "reflexive"
+    }
+   ]
+  },
+  {
+   "id": "this_that",
+   "name": {
+    "en": "This, that, these, those",
+    "fr": "This, that, these, those"
+   },
+   "group": "pointing",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "This and these point to things near you or happening now; that and those to things further away or finished. These and those are plural. On the phone: This is Anna. Is that Tom?",
+    "fr": "This et these désignent ce qui est proche ou actuel ; that et those ce qui est plus loin ou terminé. These et those sont pluriels. Au téléphone : This is Anna. Is that Tom?"
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Near",
+      "fr": "Proche"
+     },
+     "pattern": {
+      "en": "this + singular · these + plural",
+      "fr": "this + singulier · these + pluriel"
+     },
+     "examples": [
+      "This coffee is cold.",
+      "These shoes are new."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Far, or finished",
+      "fr": "Loin, ou terminé"
+     },
+     "pattern": {
+      "en": "that + singular · those + plural",
+      "fr": "that + singulier · those + pluriel"
+     },
+     "examples": [
+      "Look at that building.",
+      "Those were good times."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Alone",
+      "fr": "Seul"
+     },
+     "pattern": {
+      "en": "this / that / these / those + verb",
+      "fr": "this / that / these / those + verbe"
+     },
+     "examples": [
+      "Is this yours?",
+      "That's a good idea."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Ce / cette / ces have no near/far difference in French; English does. Ceci / cela = this / that. Ça = that or it: That's great! It's great!",
+    "fr": "Ce / cette / ces ne distinguent pas proche et lointain ; l'anglais, si. Ceci / cela = this / that. Ça = that ou it : That's great! It's great!"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Pointing",
+      "fr": "Montrer"
+     },
+     "example": "Can I try these jeans?"
+    },
+    {
+     "label": {
+      "en": "Now and then",
+      "fr": "Maintenant et autrefois"
+     },
+     "example": "This week is busy. That week was quiet."
+    },
+    {
+     "label": {
+      "en": "On the phone and introductions",
+      "fr": "Au téléphone, présentations"
+     },
+     "example": "Hello, this is Anna. This is my colleague, Tom."
+    },
+    {
+     "label": {
+      "en": "Reacting",
+      "fr": "Réagir"
+     },
+     "example": "That's a shame."
+    }
+   ],
+   "signalWords": [
+    "this",
+    "that",
+    "these",
+    "those"
+   ],
+   "frenchTip": {
+    "en": "Ces chaussures (ici) = these shoes; ces années-là = those years. C'est super ! = That's great! Allô, c'est Anna = Hello, this is Anna (not 'it's Anna' on the phone, though it's me is fine).",
+    "fr": "Ces chaussures (ici) = these shoes ; ces années-là = those years. C'est super ! = That's great! Allô, c'est Anna = Hello, this is Anna."
+   },
+   "commonMistakes": [
+    "this_that",
+    "french_cest"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'ces chaussures (ici)'",
+       "fr": "« ces chaussures (ici) »"
+      },
+      "back": "these shoes"
+     },
+     {
+      "front": {
+       "en": "'C'est une bonne idée !'",
+       "fr": "« C'est une bonne idée ! »"
+      },
+      "back": "That's a good idea!"
+     },
+     {
+      "front": {
+       "en": "'Allô, c'est Anna.'",
+       "fr": "« Allô, c'est Anna. »"
+      },
+      "back": "Hello, this is Anna."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Look around you. Write two sentences with this / these (near) and two with that / those (far).",
+      "fr": "Regardez autour de vous. Écrivez deux phrases avec this / these (proche) et deux avec that / those (loin)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "tt01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ shoes are very comfortable. I'm wearing them now.",
+     "options": [
+      {
+       "text": "These",
+       "correct": true
+      },
+      {
+       "text": "This",
+       "correct": false,
+       "mistake": "this_that"
+      },
+      {
+       "text": "That",
+       "correct": false,
+       "mistake": "this_that"
+      },
+      {
+       "text": "Those",
+       "correct": false,
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "Plural, near (I'm wearing them): These.",
+      "fr": "Pluriel, proche (je les porte) : These."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Look at ___ (that / those) house over there!",
+     "answers": [
+      "that"
+     ],
+     "commonWrong": [
+      {
+       "text": "this",
+       "mistake": "this_that"
+      },
+      {
+       "text": "those",
+       "mistake": "this_that"
+      },
+      {
+       "text": "these",
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "Singular, far away: that.",
+      "fr": "Singulier, au loin : that."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt03",
+     "type": "fix",
+     "level": "A1",
+     "context": "work",
+     "prompt": "This documents are for the meeting.",
+     "answers": [
+      "These documents are for the meeting."
+     ],
+     "mistake": "this_that",
+     "explanation": {
+      "en": "Plural noun: these.",
+      "fr": "Nom pluriel : these."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "(on the phone) Hello, ___ Anna from the sales team.",
+     "options": [
+      {
+       "text": "this is",
+       "correct": true
+      },
+      {
+       "text": "it's",
+       "correct": false,
+       "mistake": "french_cest"
+      },
+      {
+       "text": "here is",
+       "correct": false,
+       "mistake": "this_that"
+      },
+      {
+       "text": "that is",
+       "correct": false,
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "Saying who you are on the phone: this is.",
+      "fr": "Se présenter au téléphone : this is."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt05",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Do you remember ___ (that / those) days when we were students?",
+     "answers": [
+      "those"
+     ],
+     "commonWrong": [
+      {
+       "text": "these",
+       "mistake": "this_that"
+      },
+      {
+       "text": "that",
+       "mistake": "this_that"
+      },
+      {
+       "text": "this",
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "Plural, in the past: those.",
+      "fr": "Pluriel, dans le passé : those."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "You got the job? ___ fantastic!",
+     "options": [
+      {
+       "text": "That's",
+       "correct": true
+      },
+      {
+       "text": "This is",
+       "correct": false,
+       "mistake": "this_that"
+      },
+      {
+       "text": "It has",
+       "correct": false,
+       "mistake": "french_cest"
+      },
+      {
+       "text": "These are",
+       "correct": false,
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "Reacting to news: That's.",
+      "fr": "Réagir à une nouvelle : That's."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt07",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "These week is very busy.",
+     "answers": [
+      "This week is very busy."
+     ],
+     "mistake": "this_that",
+     "explanation": {
+      "en": "Singular noun, now: this week.",
+      "fr": "Nom singulier, maintenant : this week."
+     },
+     "unit": "this_that"
+    },
+    {
+     "id": "tt08",
+     "type": "transform",
+     "level": "A2",
+     "context": "daily",
+     "instruction": {
+      "en": "Make it plural.",
+      "fr": "Mettez au pluriel."
+     },
+     "prompt": "That book is very old.",
+     "answers": [
+      "Those books are very old."
+     ],
+     "commonWrong": [
+      {
+       "text": "That books are very old.",
+       "mistake": "this_that"
+      },
+      {
+       "text": "Those book is very old.",
+       "mistake": "this_that"
+      },
+      {
+       "text": "These books are very old.",
+       "mistake": "this_that"
+      }
+     ],
+     "explanation": {
+      "en": "that → those, is → are.",
+      "fr": "that → those, is → are."
+     },
+     "unit": "this_that"
+    }
+   ]
+  },
+  {
+   "id": "there_is",
+   "name": {
+    "en": "There is, there are, or it is?",
+    "fr": "There is, there are ou it is ?"
+   },
+   "group": "pointing",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "There is / there are says that something exists (il y a). The verb agrees with the noun after it. Once the thing is known, refer to it with it or they.",
+    "fr": "There is / there are indique que quelque chose existe (il y a). Le verbe s'accorde avec le nom qui suit. Une fois la chose connue, on la reprend avec it ou they."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Present",
+      "fr": "Présent"
+     },
+     "pattern": {
+      "en": "there is + singular / uncountable · there are + plural",
+      "fr": "there is + singulier / indénombrable · there are + pluriel"
+     },
+     "examples": [
+      "There's a café on the corner.",
+      "There are three meeting rooms."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Negative and question",
+      "fr": "Négation et question"
+     },
+     "pattern": {
+      "en": "there isn't / aren't any... · Is there...? Are there...?",
+      "fr": "there isn't / aren't any... · Is there...? Are there...?"
+     },
+     "examples": [
+      "There isn't any milk.",
+      "Are there any questions?"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Other tenses",
+      "fr": "Autres temps"
+     },
+     "pattern": {
+      "en": "there was / were · there has been / have been · there will be",
+      "fr": "there was / were · there has been / have been · there will be"
+     },
+     "examples": [
+      "There was a problem yesterday.",
+      "There will be a meeting on Monday."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Il y a for existence = there is / are, never 'it has' or 'it is'. Il y a for time = ago: two years ago. There's + plural is common in speech, but write there are.",
+    "fr": "Il y a (existence) = there is / are, jamais « it has » ni « it is ». Il y a (temps) = ago : two years ago. À l'oral on entend there's + pluriel, mais à l'écrit : there are."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Describing a place",
+      "fr": "Décrire un lieu"
+     },
+     "example": "There are two bedrooms and there's a small garden."
+    },
+    {
+     "label": {
+      "en": "Problems and news",
+      "fr": "Problèmes et nouvelles"
+     },
+     "example": "There's been an accident."
+    },
+    {
+     "label": {
+      "en": "Plans",
+      "fr": "Projets"
+     },
+     "example": "There will be a party on Friday."
+    },
+    {
+     "label": {
+      "en": "Asking",
+      "fr": "Demander"
+     },
+     "example": "Is there a bank near here?"
+    }
+   ],
+   "signalWords": [
+    "there is",
+    "there are",
+    "there was",
+    "there has been",
+    "there will be"
+   ],
+   "frenchTip": {
+    "en": "Il y a un problème = There's a problem (not 'It has a problem'). Il y avait = there was / were. Il y aura = there will be. Il y a deux ans = two years ago.",
+    "fr": "Il y a un problème = There's a problem (et non « It has a problem »). Il y avait = there was / were. Il y aura = there will be. Il y a deux ans = two years ago."
+   },
+   "commonMistakes": [
+    "there_it",
+    "there_agreement"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il y a un problème.'",
+       "fr": "« Il y a un problème. »"
+      },
+      "back": "There's a problem."
+     },
+     {
+      "front": {
+       "en": "'Il y avait beaucoup de monde.'",
+       "fr": "« Il y avait beaucoup de monde. »"
+      },
+      "back": "There were a lot of people."
+     },
+     {
+      "front": {
+       "en": "'Il y aura une réunion.'",
+       "fr": "« Il y aura une réunion. »"
+      },
+      "back": "There will be a meeting."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your street or your office in five sentences with there is / there are, then say something about one thing with it.",
+      "fr": "Décrivez votre rue ou votre bureau en cinq phrases avec there is / there are, puis dites quelque chose sur l'un des éléments avec it."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "th01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ a supermarket near my flat.",
+     "options": [
+      {
+       "text": "There's",
+       "correct": true
+      },
+      {
+       "text": "It has",
+       "correct": false,
+       "mistake": "there_it"
+      },
+      {
+       "text": "It's",
+       "correct": false,
+       "mistake": "there_it"
+      },
+      {
+       "text": "There are",
+       "correct": false,
+       "mistake": "there_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Something exists, singular: There's.",
+      "fr": "Une chose existe, singulier : There's."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th02",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "There ___ (be) three meeting rooms on this floor.",
+     "answers": [
+      "are"
+     ],
+     "commonWrong": [
+      {
+       "text": "is",
+       "mistake": "there_agreement"
+      },
+      {
+       "text": "has",
+       "mistake": "there_it"
+      },
+      {
+       "text": "be",
+       "mistake": "there_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Plural noun: there are.",
+      "fr": "Nom pluriel : there are."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th03",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "It has a problem with the printer.",
+     "answers": [
+      "There is a problem with the printer.",
+      "There's a problem with the printer."
+     ],
+     "mistake": "there_it",
+     "explanation": {
+      "en": "Il y a = there is.",
+      "fr": "Il y a = there is."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "There's a new café on the corner. ___ very good.",
+     "options": [
+      {
+       "text": "It's",
+       "correct": true
+      },
+      {
+       "text": "There's",
+       "correct": false,
+       "mistake": "there_it"
+      },
+      {
+       "text": "It has",
+       "correct": false,
+       "mistake": "there_it"
+      },
+      {
+       "text": "Is",
+       "correct": false,
+       "mistake": "dummy_it"
+      }
+     ],
+     "explanation": {
+      "en": "The café is now known: It's.",
+      "fr": "Le café est déjà connu : It's."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th05",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "There ___ (be) a lot of people at the party last night.",
+     "answers": [
+      "were"
+     ],
+     "commonWrong": [
+      {
+       "text": "was",
+       "mistake": "there_agreement"
+      },
+      {
+       "text": "had",
+       "mistake": "there_it"
+      },
+      {
+       "text": "are",
+       "mistake": "there_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Past, plural: there were.",
+      "fr": "Passé, pluriel : there were."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ any questions before we finish?",
+     "options": [
+      {
+       "text": "Are there",
+       "correct": true
+      },
+      {
+       "text": "Is there",
+       "correct": false,
+       "mistake": "there_agreement"
+      },
+      {
+       "text": "Have they",
+       "correct": false,
+       "mistake": "there_it"
+      },
+      {
+       "text": "There are",
+       "correct": false,
+       "mistake": "there_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Question, plural: Are there.",
+      "fr": "Question, pluriel : Are there."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th07",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "There have been an accident on the motorway.",
+     "answers": [
+      "There has been an accident on the motorway.",
+      "There's been an accident on the motorway."
+     ],
+     "mistake": "there_agreement",
+     "explanation": {
+      "en": "Singular (an accident): there has been.",
+      "fr": "Singulier (an accident) : there has been."
+     },
+     "unit": "there_is"
+    },
+    {
+     "id": "th08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'there will be'.",
+      "fr": "Réécrivez avec « there will be »."
+     },
+     "prompt": "We are going to have a meeting on Monday.",
+     "answers": [
+      "There will be a meeting on Monday.",
+      "On Monday there will be a meeting.",
+      "On Monday, there will be a meeting."
+     ],
+     "commonWrong": [
+      {
+       "text": "It will be a meeting on Monday.",
+       "mistake": "there_it"
+      },
+      {
+       "text": "There will have a meeting on Monday.",
+       "mistake": "there_it"
+      }
+     ],
+     "explanation": {
+      "en": "Future existence: there will be.",
+      "fr": "Existence future : there will be."
+     },
+     "unit": "there_is"
+    }
+   ]
+  },
+  {
+   "id": "one_other",
+   "name": {
+    "en": "One, ones, another, the other",
+    "fr": "One, ones, another, the other"
+   },
+   "group": "pointing",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "One / ones replace a countable noun to avoid repeating it. Another = one more, with a singular noun. Other + plural noun, others alone, and the other(s) for the rest of a known group.",
+    "fr": "One / ones remplacent un nom dénombrable pour éviter la répétition. Another = un de plus, avec un nom singulier. Other + nom pluriel, others seul, et the other(s) pour le reste d'un groupe connu."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Replacing a noun",
+      "fr": "Remplacer un nom"
+     },
+     "pattern": {
+      "en": "the + adjective + one / ones · which one?",
+      "fr": "the + adjectif + one / ones · which one?"
+     },
+     "examples": [
+      "I don't like the red shirt. I prefer the blue one.",
+      "Which ones do you want?"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Another and other",
+      "fr": "Another et other"
+     },
+     "pattern": {
+      "en": "another + singular · other + plural · others (alone)",
+      "fr": "another + singulier · other + pluriel · others (seul)"
+     },
+     "examples": [
+      "Would you like another coffee?",
+      "Some people agree, others don't."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "The rest",
+      "fr": "Le reste"
+     },
+     "pattern": {
+      "en": "the other + singular · the others / the other + plural",
+      "fr": "the other + singulier · the others / the other + pluriel"
+     },
+     "examples": [
+      "One twin is a doctor; the other is a teacher.",
+      "Tom is here. Where are the others?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Never 'anothers', 'others people' or 'the others ones'. One / ones only for countable nouns: I prefer white wine to red (not 'red one').",
+    "fr": "Jamais « anothers », « others people » ni « the others ones ». One / ones uniquement pour les dénombrables : I prefer white wine to red (et non « red one »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Shopping and choosing",
+      "fr": "Achats et choix"
+     },
+     "example": "Can I see the bigger one?"
+    },
+    {
+     "label": {
+      "en": "One more",
+      "fr": "Un de plus"
+     },
+     "example": "Can we have another five minutes?"
+    },
+    {
+     "label": {
+      "en": "Comparing groups",
+      "fr": "Comparer des groupes"
+     },
+     "example": "Some colleagues work from home; others come in."
+    },
+    {
+     "label": {
+      "en": "Two of something",
+      "fr": "Deux éléments"
+     },
+     "example": "I lost one glove and can't find the other."
+    }
+   ],
+   "signalWords": [
+    "one",
+    "ones",
+    "another",
+    "other",
+    "others",
+    "the other"
+   ],
+   "frenchTip": {
+    "en": "Celui-là / la bleue = that one / the blue one. Un autre café = another coffee. Les autres (gens) = other people / the others. D'autres = others, without -s on other before a noun.",
+    "fr": "Celui-là / la bleue = that one / the blue one. Un autre café = another coffee. Les autres (gens) = other people / the others. D'autres = others : pas de -s sur other devant un nom."
+   },
+   "commonMistakes": [
+    "one_ones",
+    "other_another"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'la bleue (chemise)'",
+       "fr": "« la bleue (chemise) »"
+      },
+      "back": "the blue one"
+     },
+     {
+      "front": {
+       "en": "'un autre café'",
+       "fr": "« un autre café »"
+      },
+      "back": "another coffee"
+     },
+     {
+      "front": {
+       "en": "'les autres (personnes)'",
+       "fr": "« les autres (personnes) »"
+      },
+      "back": "the others / the other people"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Imagine you are buying shoes. Write a short dialogue with one, ones, another and the other.",
+      "fr": "Imaginez que vous achetez des chaussures. Écrivez un court dialogue avec one, ones, another et the other."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "oo01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I don't like this shirt. Can I see the blue ___?",
+     "options": [
+      {
+       "text": "one",
+       "correct": true
+      },
+      {
+       "text": "ones",
+       "correct": false,
+       "mistake": "one_ones"
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "one_ones"
+      },
+      {
+       "text": "other",
+       "correct": false,
+       "mistake": "other_another"
+      }
+     ],
+     "explanation": {
+      "en": "Singular countable noun (shirt): one.",
+      "fr": "Nom dénombrable singulier (shirt) : one."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Would you like ___ (another / other) cup of tea?",
+     "answers": [
+      "another"
+     ],
+     "commonWrong": [
+      {
+       "text": "other",
+       "mistake": "other_another"
+      },
+      {
+       "text": "an other",
+       "mistake": "other_another"
+      },
+      {
+       "text": "others",
+       "mistake": "other_another"
+      }
+     ],
+     "explanation": {
+      "en": "One more, singular: another.",
+      "fr": "Un de plus, singulier : another."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Some clients pay quickly; others clients pay late.",
+     "answers": [
+      "Some clients pay quickly; other clients pay late.",
+      "Some clients pay quickly; others pay late."
+     ],
+     "mistake": "other_another",
+     "explanation": {
+      "en": "other + plural noun, or others alone.",
+      "fr": "other + nom pluriel, ou others seul."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "These shoes are more comfortable than my old ___.",
+     "options": [
+      {
+       "text": "ones",
+       "correct": true
+      },
+      {
+       "text": "one",
+       "correct": false,
+       "mistake": "one_ones"
+      },
+      {
+       "text": "others",
+       "correct": false,
+       "mistake": "other_another"
+      },
+      {
+       "text": "them",
+       "correct": false,
+       "mistake": "one_ones"
+      }
+     ],
+     "explanation": {
+      "en": "Plural countable noun (shoes): ones.",
+      "fr": "Nom dénombrable pluriel (shoes) : ones."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I have two sisters. One lives in Paris and ___ (other) lives in Lille.",
+     "answers": [
+      "the other"
+     ],
+     "commonWrong": [
+      {
+       "text": "another",
+       "mistake": "other_another"
+      },
+      {
+       "text": "other",
+       "mistake": "other_another"
+      },
+      {
+       "text": "the others",
+       "mistake": "other_another"
+      }
+     ],
+     "explanation": {
+      "en": "The second of two: the other.",
+      "fr": "La deuxième de deux : the other."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Tom is in the office. ___ are working from home today.",
+     "options": [
+      {
+       "text": "The others",
+       "correct": true
+      },
+      {
+       "text": "The other",
+       "correct": false,
+       "mistake": "other_another"
+      },
+      {
+       "text": "Others ones",
+       "correct": false,
+       "mistake": "other_another"
+      },
+      {
+       "text": "Another",
+       "correct": false,
+       "mistake": "other_another"
+      }
+     ],
+     "explanation": {
+      "en": "The rest of the team, no noun: The others.",
+      "fr": "Le reste de l'équipe, sans nom : The others."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo07",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I prefer white wine to red one.",
+     "answers": [
+      "I prefer white wine to red.",
+      "I prefer white wine to red wine."
+     ],
+     "mistake": "one_ones",
+     "explanation": {
+      "en": "Wine is uncountable: no one.",
+      "fr": "Wine est indénombrable : pas de one."
+     },
+     "unit": "one_other"
+    },
+    {
+     "id": "oo08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'another'.",
+      "fr": "Réécrivez avec « another »."
+     },
+     "prompt": "We need two more weeks to finish.",
+     "answers": [
+      "We need another two weeks to finish.",
+      "We need another 2 weeks to finish."
+     ],
+     "commonWrong": [
+      {
+       "text": "We need other two weeks to finish.",
+       "mistake": "other_another"
+      },
+      {
+       "text": "We need two others weeks to finish.",
+       "mistake": "other_another"
+      }
+     ],
+     "explanation": {
+      "en": "another + number + plural = that much more.",
+      "fr": "another + nombre + pluriel = encore autant."
+     },
+     "unit": "one_other"
+    }
+   ]
+  },
+  {
+   "id": "someone_everyone",
+   "name": {
+    "en": "Someone, anyone, everyone, and they",
+    "fr": "Someone, anyone, everyone et they"
+   },
+   "group": "pointing",
+   "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Some- words go in positive sentences, any- in questions and negatives, no- with a positive verb. Everyone, nobody and something take a singular verb, but you can refer back to them with they / their.",
+    "fr": "Les mots en some- s'emploient à l'affirmative, en any- dans les questions et négations, en no- avec un verbe affirmatif. Everyone, nobody et something prennent un verbe au singulier, mais on les reprend avec they / their."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "some- / any- / no-",
+      "fr": "some- / any- / no-"
+     },
+     "pattern": {
+      "en": "someone · something · somewhere / anyone... / no one, nothing, nowhere",
+      "fr": "someone · something · somewhere / anyone... / no one, nothing, nowhere"
+     },
+     "examples": [
+      "Someone called for you.",
+      "I didn't see anyone.",
+      "Nobody came."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "every- + singular verb",
+      "fr": "every- + verbe singulier"
+     },
+     "pattern": {
+      "en": "everyone · everybody · everything · everywhere + is / has / -s",
+      "fr": "everyone · everybody · everything · everywhere + is / has / -s"
+     },
+     "examples": [
+      "Everyone is here.",
+      "Everything was ready."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Singular they",
+      "fr": "They singulier"
+     },
+     "pattern": {
+      "en": "someone / everyone / a person ... they · them · their",
+      "fr": "someone / everyone / une personne ... they · them · their"
+     },
+     "examples": [
+      "Someone left their umbrella.",
+      "If a customer calls, tell them I'm out."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "One negative only: Nobody came, I didn't see anyone (not 'I didn't see nobody'). Generic you = on: You can't smoke here. One (One should...) is very formal.",
+    "fr": "Une seule négation : Nobody came, I didn't see anyone (et non « I didn't see nobody »). Le you générique = on : You can't smoke here. One (One should...) est très soutenu."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Unknown people",
+      "fr": "Personnes inconnues"
+     },
+     "example": "Someone has taken my pen."
+    },
+    {
+     "label": {
+      "en": "Questions and offers",
+      "fr": "Questions et offres"
+     },
+     "example": "Is anyone there? Would you like something to drink?"
+    },
+    {
+     "label": {
+      "en": "Everybody, all together",
+      "fr": "Tout le monde"
+     },
+     "example": "Everybody knows the answer."
+    },
+    {
+     "label": {
+      "en": "Not saying man or woman",
+      "fr": "Sans préciser homme ou femme"
+     },
+     "example": "Each candidate must bring their passport."
+    }
+   ],
+   "signalWords": [
+    "someone",
+    "anyone",
+    "no one",
+    "nobody",
+    "everyone",
+    "everything",
+    "they",
+    "their"
+   ],
+   "frenchTip": {
+    "en": "Tout le monde est là = Everyone IS here (singular). Personne n'est venu = Nobody came (one negative). Quelqu'un a oublié son parapluie = Someone left their umbrella. On = you, people or we.",
+    "fr": "Tout le monde est là = Everyone IS here (singulier). Personne n'est venu = Nobody came (une seule négation). Quelqu'un a oublié son parapluie = Someone left their umbrella. On = you, people ou we."
+   },
+   "commonMistakes": [
+    "some_any_one",
+    "everyone_singular",
+    "singular_they"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Tout le monde est prêt.'",
+       "fr": "« Tout le monde est prêt. »"
+      },
+      "back": "Everyone is ready."
+     },
+     {
+      "front": {
+       "en": "'Personne n'a appelé.'",
+       "fr": "« Personne n'a appelé. »"
+      },
+      "back": "Nobody called. / No one called."
+     },
+     {
+      "front": {
+       "en": "'Quelqu'un a oublié son sac.'",
+       "fr": "« Quelqu'un a oublié son sac. »"
+      },
+      "back": "Someone left their bag."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your last team meeting with someone, anyone, everyone and nobody, and one sentence with their for one person.",
+      "fr": "Racontez votre dernière réunion d'équipe avec someone, anyone, everyone et nobody, et une phrase avec their pour une seule personne."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "se01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I can't see ___ in the meeting room.",
+     "options": [
+      {
+       "text": "anyone",
+       "correct": true
+      },
+      {
+       "text": "someone",
+       "correct": false,
+       "mistake": "some_any_one"
+      },
+      {
+       "text": "nobody",
+       "correct": false,
+       "mistake": "some_any_one"
+      },
+      {
+       "text": "any",
+       "correct": false,
+       "mistake": "some_any_one"
+      }
+     ],
+     "explanation": {
+      "en": "A negative (can't): anyone.",
+      "fr": "Une négation (can't) : anyone."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Everyone ___ (be) here, so let's start.",
+     "answers": [
+      "is"
+     ],
+     "commonWrong": [
+      {
+       "text": "are",
+       "mistake": "everyone_singular"
+      },
+      {
+       "text": "be",
+       "mistake": "everyone_singular"
+      },
+      {
+       "text": "were",
+       "mistake": "everyone_singular"
+      }
+     ],
+     "explanation": {
+      "en": "Everyone + singular verb: is.",
+      "fr": "Everyone + verbe singulier : is."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I didn't see nobody at the station.",
+     "answers": [
+      "I didn't see anybody at the station.",
+      "I didn't see anyone at the station.",
+      "I saw nobody at the station.",
+      "I saw no one at the station."
+     ],
+     "mistake": "some_any_one",
+     "explanation": {
+      "en": "One negative only: didn't ... anyone, or saw nobody.",
+      "fr": "Une seule négation : didn't ... anyone, ou saw nobody."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Someone left ___ umbrella in the office.",
+     "options": [
+      {
+       "text": "their",
+       "correct": true
+      },
+      {
+       "text": "his",
+       "correct": false,
+       "mistake": "singular_they"
+      },
+      {
+       "text": "its",
+       "correct": false,
+       "mistake": "its_its"
+      },
+      {
+       "text": "they",
+       "correct": false,
+       "mistake": "subject_object"
+      }
+     ],
+     "explanation": {
+      "en": "We don't know who: their.",
+      "fr": "On ne sait pas qui : their."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Nobody ___ (know) the password. Can you reset it?",
+     "answers": [
+      "knows"
+     ],
+     "commonWrong": [
+      {
+       "text": "know",
+       "mistake": "everyone_singular"
+      },
+      {
+       "text": "doesn't know",
+       "mistake": "some_any_one"
+      },
+      {
+       "text": "don't know",
+       "mistake": "some_any_one"
+      }
+     ],
+     "explanation": {
+      "en": "Nobody + singular, positive verb: knows.",
+      "fr": "Nobody + verbe singulier, affirmatif : knows."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm hungry. Is there ___ to eat?",
+     "options": [
+      {
+       "text": "anything",
+       "correct": true
+      },
+      {
+       "text": "nothing",
+       "correct": false,
+       "mistake": "some_any_one"
+      },
+      {
+       "text": "everything",
+       "correct": false,
+       "mistake": "some_any_one"
+      },
+      {
+       "text": "any",
+       "correct": false,
+       "mistake": "some_any_one"
+      }
+     ],
+     "explanation": {
+      "en": "A question: anything.",
+      "fr": "Une question : anything."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se07",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite without 'he or she'.",
+      "fr": "Réécrivez sans « he or she »."
+     },
+     "prompt": "If a customer complains, he or she should get a reply within 24 hours.",
+     "answers": [
+      "If a customer complains, they should get a reply within 24 hours."
+     ],
+     "commonWrong": [
+      {
+       "text": "If a customer complains, it should get a reply within 24 hours.",
+       "mistake": "singular_they"
+      },
+      {
+       "text": "If a customer complains, he should get a reply within 24 hours.",
+       "mistake": "singular_they"
+      }
+     ],
+     "explanation": {
+      "en": "Singular they for one unknown person.",
+      "fr": "They singulier pour une personne inconnue."
+     },
+     "unit": "someone_everyone"
+    },
+    {
+     "id": "se08",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Everybody have their own way of working.",
+     "answers": [
+      "Everybody has their own way of working."
+     ],
+     "mistake": "everyone_singular",
+     "explanation": {
+      "en": "Everybody has (singular), then their.",
+      "fr": "Everybody has (singulier), puis their."
+     },
+     "unit": "someone_everyone"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2659 @@
+{
+ "meta": {
+  "topic": "relative",
+  "title": {
+   "en": "English relative clauses: content bank",
+   "fr": "Les propositions relatives en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "pronouns": {
+    "en": "Relative pronouns",
+    "fr": "Les pronoms relatifs"
+   },
+   "clauses": {
+    "en": "Types of relative clause",
+    "fr": "Les types de relatives"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_relative' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 21,
+   "byLevel": {
+    "A1": 0,
+    "A2": 3,
+    "B1": 17,
+    "B2": 24,
+    "C1": 12
+   },
+   "byType": {
+    "gap": 10,
+    "mcq": 23,
+    "fix": 15,
+    "transform": 8
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_relative": {
+   "en": "Check which word the clause describes: a person (who / that), a thing (which / that), a place (where), a time (when), something belonging to someone (whose), or a whole idea (which, with a comma).",
+   "fr": "Regardez ce que la relative décrit : une personne (who / that), une chose (which / that), un lieu (where), un moment (when), une possession (whose), ou toute une idée (which, après une virgule)."
+  },
+  "who_for_people": {
+   "en": "Use who (or that) for people, not which: the colleague who helped me, the people who live here.",
+   "fr": "On emploie who (ou that) pour les personnes, pas which : the colleague who helped me, the people who live here."
+  },
+  "which_for_things": {
+   "en": "Use which (or that) for things and animals, not who: the train which goes to Lyon, the report that I wrote.",
+   "fr": "On emploie which (ou that) pour les choses et les animaux, pas who : the train which goes to Lyon, the report that I wrote."
+  },
+  "what_for_that": {
+   "en": "What can't follow a noun or everything / all / something. Use that or which: the film that we saw, everything that happened, all (that) I know (not 'the film what', 'everything what').",
+   "fr": "What ne peut pas suivre un nom ni everything / all / something. On emploie that ou which : the film that we saw, everything that happened, all (that) I know (et non « the film what », « everything what »)."
+  },
+  "what_thing_that": {
+   "en": "What means 'the thing that' and has no noun before it: What I need is time. I don't know what you mean. That and which always need a noun before them.",
+   "fr": "What signifie « ce que / ce qui » et n'a pas de nom devant lui : What I need is time. I don't know what you mean. That et which ont toujours besoin d'un nom devant eux."
+  },
+  "resumptive_pronoun": {
+   "en": "The relative pronoun replaces he, she, it or them, so don't repeat them: the man who I met (not 'who I met him'), a friend who lives in Rome (not 'who she lives').",
+   "fr": "Le pronom relatif remplace he, she, it ou them : ne les répétez pas. The man who I met (et non « who I met him »), a friend who lives in Rome (et non « who she lives »)."
+  },
+  "omit_rule": {
+   "en": "You can leave out who / which / that only when a new subject follows it (it is the object): the laptop (that) I bought. When the pronoun is the subject, keep it: the woman who lives upstairs (not 'the woman lives upstairs').",
+   "fr": "On peut omettre who / which / that seulement quand un nouveau sujet suit (le pronom est complément) : the laptop (that) I bought. Quand le pronom est sujet, on le garde : the woman who lives upstairs (et non « the woman lives upstairs »)."
+  },
+  "whose_form": {
+   "en": "For possession, use whose + noun: the man whose car was stolen. Not 'who's' (= who is), not 'who his', not 'which'. Whose works for people and things: a company whose profits fell.",
+   "fr": "Pour la possession, on emploie whose + nom : the man whose car was stolen. Pas « who's » (= who is), pas « who his », pas « which ». Whose s'emploie pour les personnes et les choses : a company whose profits fell."
+  },
+  "where_which": {
+   "en": "Where already contains the preposition (= in which, at which): the town where I grew up (not 'where I grew up in'). With which or that, keep the preposition: the town (that) I grew up in, the town in which I grew up.",
+   "fr": "Where contient déjà la préposition (= in which, at which) : the town where I grew up (et non « where I grew up in »). Avec which ou that, on garde la préposition : the town (that) I grew up in, the town in which I grew up."
+  },
+  "when_time": {
+   "en": "For a time, use when (or that, or nothing), not where: the day when we met, the year (that) I was born.",
+   "fr": "Pour un moment, on emploie when (ou that, ou rien), pas where : the day when we met, the year (that) I was born."
+  },
+  "why_reason": {
+   "en": "After the reason, use why, that or nothing: That's the reason (why) I left. Not 'the reason because'.",
+   "fr": "Après the reason, on emploie why, that ou rien : That's the reason (why) I left. Et non « the reason because »."
+  },
+  "that_non_defining": {
+   "en": "Don't use that in a clause between commas (extra information). Use who for people and which for things: My sister, who lives in Canada,... Paris, which is the capital,...",
+   "fr": "On n'emploie pas that dans une relative entre virgules (information en plus). On emploie who pour les personnes et which pour les choses : My sister, who lives in Canada,... Paris, which is the capital,..."
+  },
+  "commas_non_defining": {
+   "en": "Commas show extra information about something already clear: My father, who is 70, still runs (I have one father). With no commas, the clause tells you which one: The colleague who helped me has left (one of several colleagues).",
+   "fr": "Les virgules signalent une information en plus sur quelque chose de déjà identifié : My father, who is 70, still runs (je n'ai qu'un père). Sans virgules, la relative dit de qui ou de quoi il s'agit : The colleague who helped me has left (un collègue parmi d'autres)."
+  },
+  "relative_preposition": {
+   "en": "Keep the preposition the verb needs (talk to, work for, rely on). Put it at the end (the company I work for) or, more formally, before whom / which (the company for which I work). Never before that or who. Don't add one the verb doesn't take: the meeting (that) we attended.",
+   "fr": "Gardez la préposition dont le verbe a besoin (talk to, work for, rely on). On la met à la fin (the company I work for) ou, dans un style soutenu, devant whom / which (the company for which I work). Jamais devant that ou who. N'en ajoutez pas si le verbe n'en prend pas : the meeting (that) we attended."
+  },
+  "sentence_which": {
+   "en": "To comment on a whole sentence, use a comma + which: He didn't call back, which was annoying. Not what, that or it.",
+   "fr": "Pour commenter toute une phrase, on emploie virgule + which : He didn't call back, which was annoying. Et non what, that ou it."
+  },
+  "quantifier_whom": {
+   "en": "After some of, all of, most of, none of, neither of, both of, use whom for people and which for things: ten candidates, three of whom had no experience. Using 'of them' makes two sentences joined by a comma, which is wrong.",
+   "fr": "Après some of, all of, most of, none of, neither of, both of, on emploie whom pour les personnes et which pour les choses : ten candidates, three of whom had no experience. Avec « of them », on obtient deux phrases collées par une virgule, ce qui est faux."
+  },
+  "participle_clause": {
+   "en": "A relative clause can be shortened with -ing (active: the woman sitting there = who is sitting there) or a past participle (passive: the car parked outside = that is parked outside). Drop both the pronoun and be. After the first, the last, the only, use to + verb: the first person to notice.",
+   "fr": "Une relative peut être raccourcie avec -ing (actif : the woman sitting there = who is sitting there) ou un participe passé (passif : the car parked outside = that is parked outside). On supprime le pronom et be. Après the first, the last, the only, on emploie to + verbe : the first person to notice."
+  },
+  "participle_active_passive": {
+   "en": "Choose the participle by meaning: -ing if the noun does the action (passengers travelling to Paris), the past participle if something is done to it (documents signed yesterday).",
+   "fr": "Choisissez le participe selon le sens : -ing si le nom fait l'action (passengers travelling to Paris), le participe passé si l'action est subie (documents signed yesterday)."
+  },
+  "french_qui": {
+   "en": "French qui is not always who. Qui for a thing is which or that: Le livre qui est sur la table = The book that / which is on the table. Who is only for people.",
+   "fr": "Le « qui » français ne se traduit pas toujours par who. Pour une chose, qui = which ou that : Le livre qui est sur la table = The book that / which is on the table. Who s'emploie seulement pour les personnes."
+  },
+  "french_dont": {
+   "en": "French dont has no single English word. For possession, use whose (la collègue dont le fils = the colleague whose son). Otherwise use the verb's own preposition: le sujet dont je parlais = the subject (that) I was talking about.",
+   "fr": "« Dont » n'a pas d'équivalent unique en anglais. Pour la possession, on emploie whose (la collègue dont le fils = the colleague whose son). Sinon, on reprend la préposition du verbe : le sujet dont je parlais = the subject (that) I was talking about."
+  },
+  "french_ce_qui": {
+   "en": "Ce qui / ce que at the start of a sentence or after a verb = what: Ce qui m'inquiète = What worries me. Je ne sais pas ce que tu veux = I don't know what you want. After a whole sentence, it becomes which: ..., ce qui était agaçant = ..., which was annoying.",
+   "fr": "Ce qui / ce que en début de phrase ou après un verbe = what : Ce qui m'inquiète = What worries me. Je ne sais pas ce que tu veux = I don't know what you want. Après une phrase entière, on emploie which : ..., ce qui était agaçant = ..., which was annoying."
+  }
+ },
+ "units": [
+  {
+   "id": "who_which_that",
+   "name": {
+    "en": "Who, which and that",
+    "fr": "Who, which et that"
+   },
+   "group": "pronouns",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A relative clause tells you which person or thing you mean. Use who for people, which for things, and that for both.",
+    "fr": "Une proposition relative précise de quelle personne ou de quelle chose on parle. On emploie who pour les personnes, which pour les choses, et that pour les deux."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "person + who / that + verb · thing + which / that + verb",
+      "fr": "personne + who / that + verbe · chose + which / that + verbe"
+     },
+     "examples": [
+      "The woman who lives next door is a doctor.",
+      "Is this the train that goes to Lyon?"
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun + who / which / that + don't / didn't... + verb",
+      "fr": "nom + who / which / that + don't / didn't... + verbe"
+     },
+     "examples": [
+      "People who don't eat meat can choose the fish.",
+      "The printer that didn't work has been fixed."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Who / Where... + is + noun + who / which / that...?",
+      "fr": "Who / Where... + is + nom + who / which / that... ?"
+     },
+     "examples": [
+      "Who's the man who called this morning?",
+      "Where's the file that I sent you?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The relative pronoun replaces he, she, it or they, so don't repeat them: the man who works here (not 'who he works here'). What is never used after a noun: the film that we saw (not 'the film what').",
+    "fr": "Le pronom relatif remplace he, she, it ou they : ne les répétez pas : the man who works here (et non « who he works here »). What ne s'emploie jamais après un nom : the film that we saw (et non « the film what »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Saying which person",
+      "fr": "Préciser de quelle personne"
+     },
+     "example": "He's the manager who hired me."
+    },
+    {
+     "label": {
+      "en": "Saying which thing",
+      "fr": "Préciser de quelle chose"
+     },
+     "example": "I lost the keys that you gave me."
+    },
+    {
+     "label": {
+      "en": "Describing a type of person",
+      "fr": "Décrire un type de personne"
+     },
+     "example": "I like people who say what they think."
+    },
+    {
+     "label": {
+      "en": "Describing a type of thing",
+      "fr": "Décrire un type de chose"
+     },
+     "example": "We need a tool which works offline."
+    }
+   ],
+   "signalWords": [
+    "who",
+    "which",
+    "that"
+   ],
+   "frenchTip": {
+    "en": "French qui and que work for people and things. English chooses by meaning: who for people, which for things, that for both. Le livre qui... = the book that / which..., never 'the book who'.",
+    "fr": "En français, qui et que s'emploient pour les personnes et les choses. L'anglais choisit selon le sens : who pour les personnes, which pour les choses, that pour les deux. Le livre qui... = the book that / which..., jamais « the book who »."
+   },
+   "commonMistakes": [
+    "who_for_people",
+    "which_for_things",
+    "what_for_that",
+    "resumptive_pronoun",
+    "french_qui"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "person + ? / thing + ?",
+       "fr": "personne + ? / chose + ?"
+      },
+      "back": "person + who (that) · thing + which (that)"
+     },
+     {
+      "front": {
+       "en": "'Le collègue qui m'a aidé est parti.'",
+       "fr": "« Le collègue qui m'a aidé est parti. »"
+      },
+      "back": "The colleague who helped me has left."
+     },
+     {
+      "front": {
+       "en": "'Le film que nous avons vu était génial.'",
+       "fr": "« Le film que nous avons vu était génial. »"
+      },
+      "back": "The film (that) we saw was brilliant."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe three people at work or in your family with who, and two objects you use every day with which or that.",
+      "fr": "Décrivez trois personnes de votre travail ou de votre famille avec who, et deux objets que vous utilisez tous les jours avec which ou that."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wh01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The woman ___ (who / which) lives next door is a doctor.",
+     "answers": [
+      "who",
+      "that"
+     ],
+     "commonWrong": [
+      {
+       "text": "which",
+       "mistake": "who_for_people"
+      },
+      {
+       "text": "what",
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "A person: who (or that).",
+      "fr": "Une personne : who (ou that)."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I lost the keys ___ you gave me.",
+     "options": [
+      {
+       "text": "that",
+       "correct": true
+      },
+      {
+       "text": "who",
+       "correct": false,
+       "mistake": "which_for_things"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "where",
+       "correct": false,
+       "mistake": "wrong_relative"
+      }
+     ],
+     "explanation": {
+      "en": "Things: that (or which, or nothing).",
+      "fr": "Des choses : that (ou which, ou rien)."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "He's the manager ___ hired me.",
+     "options": [
+      {
+       "text": "who",
+       "correct": true
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "who_for_people"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "whose",
+       "correct": false,
+       "mistake": "whose_form"
+      }
+     ],
+     "explanation": {
+      "en": "A person, and the pronoun is the subject of hired: who.",
+      "fr": "Une personne, et le pronom est sujet de hired : who."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh04",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The film what we watched last night was brilliant.",
+     "answers": [
+      "The film that we watched last night was brilliant.",
+      "The film which we watched last night was brilliant.",
+      "The film we watched last night was brilliant."
+     ],
+     "mistake": "what_for_that",
+     "explanation": {
+      "en": "After a noun: that or which, never what.",
+      "fr": "Après un nom : that ou which, jamais what."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh05",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I have a colleague which speaks five languages.",
+     "answers": [
+      "I have a colleague who speaks five languages.",
+      "I have a colleague that speaks five languages."
+     ],
+     "mistake": "who_for_people",
+     "explanation": {
+      "en": "A colleague is a person: who (or that).",
+      "fr": "Un collègue est une personne : who (ou that)."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Is this the train ___ (that / who) goes to Lyon?",
+     "answers": [
+      "that",
+      "which"
+     ],
+     "commonWrong": [
+      {
+       "text": "who",
+       "mistake": "which_for_things"
+      },
+      {
+       "text": "what",
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "A thing: that or which.",
+      "fr": "Une chose : that ou which."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh07",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Join the two sentences with a relative pronoun.",
+      "fr": "Reliez les deux phrases avec un pronom relatif."
+     },
+     "prompt": "I met a man. He works for the UN.",
+     "answers": [
+      "I met a man who works for the UN.",
+      "I met a man that works for the UN."
+     ],
+     "commonWrong": [
+      {
+       "text": "I met a man who he works for the UN.",
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "I met a man which works for the UN.",
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "who replaces he: don't keep both.",
+      "fr": "who remplace he : on ne garde pas les deux."
+     },
+     "unit": "who_which_that"
+    },
+    {
+     "id": "wh08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Le livre qui est sur la table est à moi.' In English: The book ___ is on the table is mine.",
+     "options": [
+      {
+       "text": "that",
+       "correct": true
+      },
+      {
+       "text": "who",
+       "correct": false,
+       "mistake": "french_qui"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "where",
+       "correct": false,
+       "mistake": "wrong_relative"
+      }
+     ],
+     "explanation": {
+      "en": "qui for a thing = that or which, not who.",
+      "fr": "qui pour une chose = that ou which, pas who."
+     },
+     "unit": "who_which_that"
+    }
+   ]
+  },
+  {
+   "id": "whose_where_when",
+   "name": {
+    "en": "Whose, where, when and why",
+    "fr": "Whose, where, when et why"
+   },
+   "group": "pronouns",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Whose shows possession (the man whose car...). Where is for places, when for times, and why after the reason.",
+    "fr": "Whose exprime la possession (the man whose car...). Where s'emploie pour les lieux, when pour les moments, et why après the reason."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "noun + whose + noun · place + where · time + when · the reason + why",
+      "fr": "nom + whose + nom · lieu + where · moment + when · the reason + why"
+     },
+     "examples": [
+      "That's the man whose car was stolen.",
+      "This is the hotel where we stayed."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun + whose / where / when + subject + don't / didn't... + verb",
+      "fr": "nom + whose / where / when + sujet + don't / didn't... + verbe"
+     },
+     "examples": [
+      "It was a day when nothing went right.",
+      "Customers whose payments didn't arrive will be contacted."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do you know + noun + where / whose...?",
+      "fr": "Do you know + nom + where / whose... ?"
+     },
+     "examples": [
+      "Do you know a shop where I can buy a charger?",
+      "Is that the client whose order was late?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Whose is always followed by a noun and works for people and things (a company whose profits fell). Who's means who is. Where already contains the preposition: the town where I grew up (not 'where I grew up in').",
+    "fr": "Whose est toujours suivi d'un nom et s'emploie pour les personnes et les choses (a company whose profits fell). Who's veut dire who is. Where contient déjà la préposition : the town where I grew up (et non « where I grew up in »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Possession",
+      "fr": "Possession"
+     },
+     "example": "I have a friend whose brother is a chef."
+    },
+    {
+     "label": {
+      "en": "Places",
+      "fr": "Lieux"
+     },
+     "example": "This is the office where I work."
+    },
+    {
+     "label": {
+      "en": "Times",
+      "fr": "Moments"
+     },
+     "example": "I remember the day when we met."
+    },
+    {
+     "label": {
+      "en": "Reasons",
+      "fr": "Raisons"
+     },
+     "example": "That's the reason why I left."
+    }
+   ],
+   "signalWords": [
+    "whose",
+    "where",
+    "when",
+    "why"
+   ],
+   "frenchTip": {
+    "en": "Dont + possession becomes whose: la collègue dont le fils travaille ici = the colleague whose son works here. Où is where for a place but when for a time: le jour où = the day when, not 'the day where'.",
+    "fr": "Dont + possession devient whose : la collègue dont le fils travaille ici = the colleague whose son works here. Où se dit where pour un lieu mais when pour un moment : le jour où = the day when, et non « the day where »."
+   },
+   "commonMistakes": [
+    "whose_form",
+    "where_which",
+    "when_time",
+    "why_reason",
+    "french_dont"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'la femme dont la voiture...'",
+       "fr": "« la femme dont la voiture... »"
+      },
+      "back": "the woman whose car..."
+     },
+     {
+      "front": {
+       "en": "'le jour où nous nous sommes rencontrés'",
+       "fr": "« le jour où nous nous sommes rencontrés »"
+      },
+      "back": "the day (when) we met"
+     },
+     {
+      "front": {
+       "en": "'la ville où j'ai grandi'",
+       "fr": "« la ville où j'ai grandi »"
+      },
+      "back": "the town where I grew up / the town I grew up in"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about a place where you were happy, a day when everything went wrong, and a person whose job you would like.",
+      "fr": "Écrivez sur un lieu où vous avez été heureux, un jour où tout est allé de travers, et une personne dont vous aimeriez avoir le métier."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wr01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "That's the man ___ (who / whose) car was stolen.",
+     "answers": [
+      "whose"
+     ],
+     "commonWrong": [
+      {
+       "text": "who",
+       "mistake": "whose_form"
+      },
+      {
+       "text": "who's",
+       "mistake": "whose_form"
+      },
+      {
+       "text": "which",
+       "mistake": "whose_form"
+      }
+     ],
+     "explanation": {
+      "en": "Possession: whose + noun.",
+      "fr": "Possession : whose + nom."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "This is the hotel ___ we stayed last summer.",
+     "options": [
+      {
+       "text": "where",
+       "correct": true
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "where_which"
+      },
+      {
+       "text": "who",
+       "correct": false,
+       "mistake": "which_for_things"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "A place with no preposition after stayed: where (= in which).",
+      "fr": "Un lieu sans préposition après stayed : where (= in which)."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I remember the day where we met.",
+     "answers": [
+      "I remember the day when we met.",
+      "I remember the day that we met.",
+      "I remember the day we met."
+     ],
+     "mistake": "when_time",
+     "explanation": {
+      "en": "A time: when (or that, or nothing).",
+      "fr": "Un moment : when (ou that, ou rien)."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr04",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "This is the town where I grew up in.",
+     "answers": [
+      "This is the town where I grew up.",
+      "This is the town I grew up in.",
+      "This is the town that I grew up in.",
+      "This is the town which I grew up in.",
+      "This is the town in which I grew up."
+     ],
+     "mistake": "where_which",
+     "explanation": {
+      "en": "where already means 'in which': drop in, or use which / that ... in.",
+      "fr": "where veut déjà dire « in which » : supprimez in, ou employez which / that ... in."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'C'est la collègue dont le fils travaille chez nous.' In English: She's the colleague ___ son works for us.",
+     "options": [
+      {
+       "text": "whose",
+       "correct": true
+      },
+      {
+       "text": "who",
+       "correct": false,
+       "mistake": "french_dont"
+      },
+      {
+       "text": "of whom",
+       "correct": false,
+       "mistake": "french_dont"
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "whose_form"
+      }
+     ],
+     "explanation": {
+      "en": "dont + possession = whose.",
+      "fr": "dont + possession = whose."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Do you know a shop ___ (where / which) I can buy a phone charger?",
+     "answers": [
+      "where"
+     ],
+     "commonWrong": [
+      {
+       "text": "which",
+       "mistake": "where_which"
+      },
+      {
+       "text": "when",
+       "mistake": "wrong_relative"
+      }
+     ],
+     "explanation": {
+      "en": "A place, and buy needs no preposition here: where.",
+      "fr": "Un lieu, et buy n'a pas de préposition ici : where."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr07",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Join the two sentences with whose.",
+      "fr": "Reliez les deux phrases avec whose."
+     },
+     "prompt": "I have a friend. Her brother is a famous chef.",
+     "answers": [
+      "I have a friend whose brother is a famous chef."
+     ],
+     "commonWrong": [
+      {
+       "text": "I have a friend who her brother is a famous chef.",
+       "mistake": "whose_form"
+      },
+      {
+       "text": "I have a friend who's brother is a famous chef.",
+       "mistake": "whose_form"
+      }
+     ],
+     "explanation": {
+      "en": "whose replaces her.",
+      "fr": "whose remplace her."
+     },
+     "unit": "whose_where_when"
+    },
+    {
+     "id": "wr08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "That's the reason ___ I left the company.",
+     "options": [
+      {
+       "text": "why",
+       "correct": true
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "mistake": "why_reason"
+      },
+      {
+       "text": "where",
+       "correct": false,
+       "mistake": "why_reason"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_thing_that"
+      }
+     ],
+     "explanation": {
+      "en": "the reason why (or that, or nothing).",
+      "fr": "the reason why (ou that, ou rien)."
+     },
+     "unit": "whose_where_when"
+    }
+   ]
+  },
+  {
+   "id": "leaving_out",
+   "name": {
+    "en": "Leaving out the pronoun",
+    "fr": "Omettre le pronom"
+   },
+   "group": "pronouns",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "In everyday English, who, which and that are often left out when a new subject follows them: the laptop (that) I bought. You can't leave them out when they are the subject.",
+    "fr": "En anglais courant, on omet souvent who, which et that quand un nouveau sujet les suit : the laptop (that) I bought. On ne peut pas les omettre quand ils sont sujets."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "noun + (that) + subject + verb · noun + who / that + verb (keep it)",
+      "fr": "nom + (that) + sujet + verbe · nom + who / that + verbe (on le garde)"
+     },
+     "examples": [
+      "The laptop I bought last week has stopped working.",
+      "The woman who lives upstairs is very friendly."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun + (that) + subject + don't / didn't + verb",
+      "fr": "nom + (that) + sujet + don't / didn't + verbe"
+     },
+     "examples": [
+      "The email you didn't answer was from the bank.",
+      "There's nothing I don't like about it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Is that + noun + (that) + subject + verb...?",
+      "fr": "Is that + nom + (that) + sujet + verbe... ?"
+     },
+     "examples": [
+      "Is that the song you told me about?",
+      "Have you read the report I sent?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Test: if a new subject (I, you, she, the team...) comes after the pronoun, you can drop it. A preposition then goes to the end: the people I work with, the song I told you about.",
+    "fr": "Le test : si un nouveau sujet (I, you, she, the team...) suit le pronom, on peut l'omettre. La préposition se place alors à la fin : the people I work with, the song I told you about."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Everyday speech",
+      "fr": "Langue courante"
+     },
+     "example": "Is that the jacket you bought?"
+    },
+    {
+     "label": {
+      "en": "With a preposition at the end",
+      "fr": "Avec une préposition à la fin"
+     },
+     "example": "The people we work with are very helpful."
+    },
+    {
+     "label": {
+      "en": "After everything, all, something",
+      "fr": "Après everything, all, something"
+     },
+     "example": "Everything she said was true."
+    },
+    {
+     "label": {
+      "en": "Keep it when it is the subject",
+      "fr": "On le garde quand il est sujet"
+     },
+     "example": "The man who called you is here."
+    }
+   ],
+   "signalWords": [
+    "(that)",
+    "the people I...",
+    "everything you...",
+    "the song I told you about"
+   ],
+   "frenchTip": {
+    "en": "French can never drop que, so learners keep it or add the object again (the man that I met him). English drops the pronoun easily, but never adds it, the or him after the verb.",
+    "fr": "En français, on ne peut jamais supprimer que, donc on a tendance à le garder ou à répéter le complément (the man that I met him). L'anglais supprime facilement le pronom, mais n'ajoute jamais it, them ou him après le verbe."
+   },
+   "commonMistakes": [
+    "omit_rule",
+    "resumptive_pronoun",
+    "relative_preposition",
+    "what_for_that"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Can I drop that? 'the car that I rented'",
+       "fr": "Peut-on omettre that ? « the car that I rented »"
+      },
+      "back": "Yes: the car I rented (a new subject, I, follows)."
+     },
+     {
+      "front": {
+       "en": "Can I drop who? 'the man who called'",
+       "fr": "Peut-on omettre who ? « the man who called »"
+      },
+      "back": "No: who is the subject of called."
+     },
+     {
+      "front": {
+       "en": "'les gens avec qui je travaille'",
+       "fr": "« les gens avec qui je travaille »"
+      },
+      "back": "the people I work with"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about things you bought, people you work with and places you went, leaving out the pronoun each time.",
+      "fr": "Écrivez trois phrases sur des choses que vous avez achetées, des gens avec qui vous travaillez et des lieux où vous êtes allé, sans le pronom relatif."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "om01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The report ___ yesterday is on your desk.",
+     "options": [
+      {
+       "text": "you asked for",
+       "correct": true
+      },
+      {
+       "text": "you asked for it",
+       "correct": false,
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "that you asked for it",
+       "correct": false,
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "asked for",
+       "correct": false,
+       "mistake": "omit_rule"
+      }
+     ],
+     "explanation": {
+      "en": "The report (that) you asked for: no it at the end.",
+      "fr": "The report (that) you asked for : pas de it à la fin."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om02",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The man that I met him at the conference called me.",
+     "answers": [
+      "The man that I met at the conference called me.",
+      "The man who I met at the conference called me.",
+      "The man I met at the conference called me.",
+      "The man whom I met at the conference called me."
+     ],
+     "mistake": "resumptive_pronoun",
+     "explanation": {
+      "en": "that replaces him: don't keep both.",
+      "fr": "that remplace him : on ne garde pas les deux."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Which word can you leave out? 'The laptop that I bought last week has stopped working.'",
+     "options": [
+      {
+       "text": "that",
+       "correct": true
+      },
+      {
+       "text": "I",
+       "correct": false,
+       "mistake": "omit_rule"
+      },
+      {
+       "text": "bought",
+       "correct": false,
+       "mistake": "omit_rule"
+      },
+      {
+       "text": "has",
+       "correct": false,
+       "mistake": "omit_rule"
+      }
+     ],
+     "explanation": {
+      "en": "that is followed by a new subject (I), so it can go.",
+      "fr": "that est suivi d'un nouveau sujet (I) : on peut l'omettre."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om04",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The woman lives upstairs is very friendly.",
+     "answers": [
+      "The woman who lives upstairs is very friendly.",
+      "The woman that lives upstairs is very friendly."
+     ],
+     "mistake": "omit_rule",
+     "explanation": {
+      "en": "who is the subject of lives, so it can't be left out.",
+      "fr": "who est sujet de lives : on ne peut pas l'omettre."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The people ___ (we / work with) are very helpful.",
+     "answers": [
+      "we work with",
+      "who we work with",
+      "that we work with",
+      "whom we work with"
+     ],
+     "commonWrong": [
+      {
+       "text": "we work with them",
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "work with",
+       "mistake": "omit_rule"
+      },
+      {
+       "text": "which we work with",
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "The people (who) we work with: the preposition goes to the end.",
+      "fr": "The people (who) we work with : la préposition va à la fin."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om06",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Join the sentences without a relative pronoun.",
+      "fr": "Reliez les phrases sans pronom relatif."
+     },
+     "prompt": "This is the song. I told you about it.",
+     "answers": [
+      "This is the song I told you about."
+     ],
+     "commonWrong": [
+      {
+       "text": "This is the song I told you about it.",
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "This is the song about I told you.",
+       "mistake": "relative_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "Drop it, keep about at the end.",
+      "fr": "Supprimez it, gardez about à la fin."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      {
+       "text": "Everything she said was true.",
+       "correct": true
+      },
+      {
+       "text": "Everything what she said was true.",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "Everything she said it was true.",
+       "correct": false,
+       "mistake": "resumptive_pronoun"
+      },
+      {
+       "text": "All what she said was true.",
+       "correct": false,
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "everything (that) she said: never what after everything or all.",
+      "fr": "everything (that) she said : jamais what après everything ou all."
+     },
+     "unit": "leaving_out"
+    },
+    {
+     "id": "om08",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The flat in that we live is too small.",
+     "answers": [
+      "The flat in which we live is too small.",
+      "The flat that we live in is too small.",
+      "The flat which we live in is too small.",
+      "The flat we live in is too small.",
+      "The flat where we live is too small."
+     ],
+     "mistake": "relative_preposition",
+     "explanation": {
+      "en": "No preposition before that: in which, or that ... in, or where.",
+      "fr": "Pas de préposition devant that : in which, ou that ... in, ou where."
+     },
+     "unit": "leaving_out"
+    }
+   ]
+  },
+  {
+   "id": "non_defining",
+   "name": {
+    "en": "Commas: extra information",
+    "fr": "Les virgules : information en plus"
+   },
+   "group": "clauses",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A clause between commas adds extra information about someone or something we already know. It uses who or which, never that, and the pronoun can't be left out.",
+    "fr": "Une relative entre virgules ajoute une information sur une personne ou une chose déjà identifiée. On emploie who ou which, jamais that, et on ne peut pas omettre le pronom."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "noun, who / which / whose + verb..., rest of sentence",
+      "fr": "nom, who / which / whose + verbe..., suite de la phrase"
+     },
+     "examples": [
+      "My sister, who lives in Canada, is coming to visit.",
+      "Our new office, which opened in May, is near the station."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun, who / which + doesn't / didn't + verb...,",
+      "fr": "nom, who / which + doesn't / didn't + verbe...,"
+     },
+     "examples": [
+      "Paul, who doesn't drink coffee, ordered tea.",
+      "The old system, which didn't work offline, has been replaced."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Did + noun, who / which..., + verb?",
+      "fr": "Did + nom, who / which..., + verbe ?"
+     },
+     "examples": [
+      "Did Marc, who used to work at Airbus, get the job?",
+      "Is Lyon, which is near the Alps, a good base?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No commas: the clause tells you which one (The colleague who helped me has left, out of several colleagues). Commas: extra information (My father, who is 70, still runs). In speech, the commas are short pauses.",
+    "fr": "Sans virgules : la relative dit de qui il s'agit (The colleague who helped me has left, parmi plusieurs collègues). Avec virgules : information en plus (My father, who is 70, still runs). À l'oral, les virgules sont de courtes pauses."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Extra facts about a person",
+      "fr": "Information sur une personne"
+     },
+     "example": "Ms Dubois, who runs the Lyon office, will join us."
+    },
+    {
+     "label": {
+      "en": "Extra facts about a place or thing",
+      "fr": "Information sur un lieu ou une chose"
+     },
+     "example": "Paris, which is the capital of France, has two airports."
+    },
+    {
+     "label": {
+      "en": "With whose",
+      "fr": "Avec whose"
+     },
+     "example": "Ms Dubois, whose team handles the project, will join us."
+    },
+    {
+     "label": {
+      "en": "Formal writing and reports",
+      "fr": "Écrits et rapports soutenus"
+     },
+     "example": "The project, which started in 2024, is now complete."
+    }
+   ],
+   "signalWords": [
+    "names",
+    "my mother / my father",
+    "capital cities",
+    ", who",
+    ", which"
+   ],
+   "frenchTip": {
+    "en": "French uses the same pronoun with or without commas (qui, que), so learners write 'Paris, that is...'. In English, a clause between commas always uses who or which.",
+    "fr": "Le français emploie le même pronom avec ou sans virgules (qui, que), donc on écrit souvent « Paris, that is... ». En anglais, une relative entre virgules prend toujours who ou which."
+   },
+   "commonMistakes": [
+    "that_non_defining",
+    "commas_non_defining",
+    "whose_form",
+    "who_for_people"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "', that' after a name?",
+       "fr": "« , that » après un nom propre ?"
+      },
+      "back": "Never: Paris, which... / Marc, who..."
+     },
+     {
+      "front": {
+       "en": "'Mon père, qui a 70 ans, court encore.'",
+       "fr": "« Mon père, qui a 70 ans, court encore. »"
+      },
+      "back": "My father, who is 70, still runs."
+     },
+     {
+      "front": {
+       "en": "Commas or not? 'I have two brothers. The brother who lives in Lyon is a nurse.'",
+       "fr": "Virgules ou pas ? « I have two brothers. The brother who lives in Lyon is a nurse. »"
+      },
+      "back": "No commas: who lives in Lyon tells you which brother."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about your city, a family member and your company, each with extra information between commas.",
+      "fr": "Écrivez trois phrases sur votre ville, un membre de votre famille et votre entreprise, chacune avec une information entre virgules."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "nd01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "My sister, ___ lives in Canada, is coming to visit.",
+     "options": [
+      {
+       "text": "who",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "that_non_defining"
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "who_for_people"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "Between commas, for a person: who.",
+      "fr": "Entre virgules, pour une personne : who."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Paris, that is the capital of France, has two main airports.",
+     "answers": [
+      "Paris, which is the capital of France, has two main airports."
+     ],
+     "mistake": "that_non_defining",
+     "explanation": {
+      "en": "Between commas: which, never that.",
+      "fr": "Entre virgules : which, jamais that."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      {
+       "text": "My father, who is 70, still goes running.",
+       "correct": true
+      },
+      {
+       "text": "My father who is 70 still goes running.",
+       "correct": false,
+       "mistake": "commas_non_defining"
+      },
+      {
+       "text": "My father, that is 70, still goes running.",
+       "correct": false,
+       "mistake": "that_non_defining"
+      },
+      {
+       "text": "My father, who he is 70, still goes running.",
+       "correct": false,
+       "mistake": "resumptive_pronoun"
+      }
+     ],
+     "explanation": {
+      "en": "You have one father, so the clause is extra information: commas and who.",
+      "fr": "On n'a qu'un père : la relative est une information en plus, donc virgules et who."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'My brother, who lives in Lyon, is a nurse.' What do the commas tell you?",
+     "options": [
+      {
+       "text": "I have one brother, and this is extra information.",
+       "correct": true
+      },
+      {
+       "text": "I have more than one brother.",
+       "correct": false,
+       "mistake": "commas_non_defining"
+      },
+      {
+       "text": "The brother in Lyon is not the nurse.",
+       "correct": false,
+       "mistake": "commas_non_defining"
+      }
+     ],
+     "explanation": {
+      "en": "Commas = extra information about someone already identified, so one brother.",
+      "fr": "Virgules = information en plus sur une personne déjà identifiée, donc un seul frère."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Our new office, ___ (which / that) opened in May, is near the station.",
+     "answers": [
+      "which"
+     ],
+     "commonWrong": [
+      {
+       "text": "that",
+       "mistake": "that_non_defining"
+      },
+      {
+       "text": "who",
+       "mistake": "which_for_things"
+      },
+      {
+       "text": "what",
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "Between commas, for a thing: which.",
+      "fr": "Entre virgules, pour une chose : which."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Join with a clause between commas.",
+      "fr": "Reliez avec une relative entre virgules."
+     },
+     "prompt": "Marc is our new manager. He used to work at Airbus.",
+     "answers": [
+      "Marc, who used to work at Airbus, is our new manager.",
+      "Marc, who is our new manager, used to work at Airbus."
+     ],
+     "commonWrong": [
+      {
+       "text": "Marc, that used to work at Airbus, is our new manager.",
+       "mistake": "that_non_defining"
+      },
+      {
+       "text": "Marc who used to work at Airbus is our new manager.",
+       "mistake": "commas_non_defining"
+      }
+     ],
+     "explanation": {
+      "en": "A name: commas and who.",
+      "fr": "Un nom propre : virgules et who."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "I sent the report to Ms Dubois, who's team is handling the project.",
+     "answers": [
+      "I sent the report to Ms Dubois, whose team is handling the project."
+     ],
+     "mistake": "whose_form",
+     "explanation": {
+      "en": "Possession: whose. Who's = who is.",
+      "fr": "Possession : whose. Who's = who is."
+     },
+     "unit": "non_defining"
+    },
+    {
+     "id": "nd08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The house, ___ was built in 1890, needs a new roof.",
+     "options": [
+      {
+       "text": "which",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "that_non_defining"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "where",
+       "correct": false,
+       "mistake": "where_which"
+      }
+     ],
+     "explanation": {
+      "en": "Between commas, a thing, subject of was built: which.",
+      "fr": "Entre virgules, une chose, sujet de was built : which."
+     },
+     "unit": "non_defining"
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "name": {
+    "en": "Prepositions and whom",
+    "fr": "Prépositions et whom"
+   },
+   "group": "clauses",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "When the verb needs a preposition (work for, talk to, rely on), put it at the end in everyday English, or before whom / which in formal English.",
+    "fr": "Quand le verbe a besoin d'une préposition (work for, talk to, rely on), on la met à la fin en anglais courant, ou devant whom / which dans un style soutenu."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "everyday: noun + (that) + subject + verb + preposition · formal: noun + preposition + whom / which + subject + verb",
+      "fr": "courant : nom + (that) + sujet + verbe + préposition · soutenu : nom + préposition + whom / which + sujet + verbe"
+     },
+     "examples": [
+      "The company I work for is based in Toulouse.",
+      "The company for which I work is based in Toulouse."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun + preposition + whom / which + subject + don't / didn't + verb",
+      "fr": "nom + préposition + whom / which + sujet + don't / didn't + verbe"
+     },
+     "examples": [
+      "It's a subject about which I don't know much.",
+      "She's someone I wouldn't argue with."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Who's the person + (that) + subject + verb + preposition?",
+      "fr": "Who's the person + (that) + sujet + verbe + préposition ?"
+     },
+     "examples": [
+      "Who's the person you were talking to?",
+      "Is this the file you were looking for?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "After a preposition, use whom (people) or which (things), never who or that: to whom, for which. Whom is formal; in speech, people say 'the person I spoke to'. With some of / all of / none of, use whom or which: three of whom.",
+    "fr": "Après une préposition, on emploie whom (personnes) ou which (choses), jamais who ou that : to whom, for which. Whom est soutenu ; à l'oral, on dit « the person I spoke to ». Avec some of / all of / none of, on emploie whom ou which : three of whom."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Everyday: preposition at the end",
+      "fr": "Courant : préposition à la fin"
+     },
+     "example": "That's the client I told you about."
+    },
+    {
+     "label": {
+      "en": "Formal: preposition first",
+      "fr": "Soutenu : préposition en tête"
+     },
+     "example": "The person to whom the letter was addressed has left."
+    },
+    {
+     "label": {
+      "en": "Quantity + of whom / of which",
+      "fr": "Quantité + of whom / of which"
+     },
+     "example": "I have three brothers, all of whom live abroad."
+    },
+    {
+     "label": {
+      "en": "Verbs with no preposition",
+      "fr": "Verbes sans préposition"
+     },
+     "example": "The meeting we attended was useful."
+    }
+   ],
+   "signalWords": [
+    "to whom",
+    "for which",
+    "with whom",
+    "all of whom",
+    "most of which"
+   ],
+   "frenchTip": {
+    "en": "Dont and auquel / avec qui change in English: use the verb's own preposition. Le sujet dont je parlais = the subject I was talking about. La personne avec qui je travaille = the person I work with (or with whom I work).",
+    "fr": "Dont, auquel et avec qui changent en anglais : on reprend la préposition du verbe. Le sujet dont je parlais = the subject I was talking about. La personne avec qui je travaille = the person I work with (ou with whom I work)."
+   },
+   "commonMistakes": [
+    "relative_preposition",
+    "french_dont",
+    "quantifier_whom",
+    "who_for_people"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'l'entreprise pour laquelle je travaille'",
+       "fr": "« l'entreprise pour laquelle je travaille »"
+      },
+      "back": "the company I work for / the company for which I work"
+     },
+     {
+      "front": {
+       "en": "preposition + who or whom?",
+       "fr": "préposition + who ou whom ?"
+      },
+      "back": "whom: to whom, with whom (never 'to who' in formal English)"
+     },
+     {
+      "front": {
+       "en": "'trois frères, qui vivent tous à l'étranger'",
+       "fr": "« trois frères, qui vivent tous à l'étranger »"
+      },
+      "back": "three brothers, all of whom live abroad"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two sentences about people you rely on or work with, once with the preposition at the end and once in a formal style.",
+      "fr": "Écrivez deux phrases sur des personnes sur qui vous comptez ou avec qui vous travaillez, une fois avec la préposition à la fin et une fois en style soutenu."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pr01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The colleague ___ I share an office is on holiday.",
+     "options": [
+      {
+       "text": "with whom",
+       "correct": true
+      },
+      {
+       "text": "with that",
+       "correct": false,
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "whom",
+       "correct": false,
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "with which",
+       "correct": false,
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "share an office with + a person: with whom.",
+      "fr": "share an office with + une personne : with whom."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr02",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in a formal style, with the preposition before the pronoun.",
+      "fr": "Réécrivez en style soutenu, avec la préposition devant le pronom."
+     },
+     "prompt": "The company I work for is based in Toulouse.",
+     "answers": [
+      "The company for which I work is based in Toulouse."
+     ],
+     "commonWrong": [
+      {
+       "text": "The company for that I work is based in Toulouse.",
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "The company for who I work is based in Toulouse.",
+       "mistake": "which_for_things"
+      }
+     ],
+     "explanation": {
+      "en": "for + which (a thing).",
+      "fr": "for + which (une chose)."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The hotel which we stayed was very noisy.",
+     "answers": [
+      "The hotel which we stayed at was very noisy.",
+      "The hotel which we stayed in was very noisy.",
+      "The hotel that we stayed at was very noisy.",
+      "The hotel that we stayed in was very noisy.",
+      "The hotel we stayed at was very noisy.",
+      "The hotel we stayed in was very noisy.",
+      "The hotel where we stayed was very noisy.",
+      "The hotel at which we stayed was very noisy.",
+      "The hotel in which we stayed was very noisy."
+     ],
+     "mistake": "relative_preposition",
+     "explanation": {
+      "en": "stay at / in a hotel: keep the preposition, or use where.",
+      "fr": "stay at / in a hotel : gardez la préposition, ou employez where."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'C'est le sujet dont je voulais te parler.' In English: That's the subject ___.",
+     "options": [
+      {
+       "text": "I wanted to talk to you about",
+       "correct": true
+      },
+      {
+       "text": "of which I wanted to talk to you",
+       "correct": false,
+       "mistake": "french_dont"
+      },
+      {
+       "text": "whose I wanted to talk to you about",
+       "correct": false,
+       "mistake": "french_dont"
+      },
+      {
+       "text": "that I wanted to talk to you",
+       "correct": false,
+       "mistake": "relative_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "dont = the verb's own preposition: talk about.",
+      "fr": "dont = la préposition du verbe : talk about."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The people to ___ (who / whom) the letter was addressed have not replied.",
+     "answers": [
+      "whom"
+     ],
+     "commonWrong": [
+      {
+       "text": "who",
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "that",
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "which",
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "After a preposition, a person: whom.",
+      "fr": "Après une préposition, une personne : whom."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The conference, ___ over 500 people attended, was a great success.",
+     "options": [
+      {
+       "text": "which",
+       "correct": true
+      },
+      {
+       "text": "to which",
+       "correct": false,
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "in which",
+       "correct": false,
+       "mistake": "relative_preposition"
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "that_non_defining"
+      }
+     ],
+     "explanation": {
+      "en": "attend takes no preposition: which we attended.",
+      "fr": "attend n'a pas de préposition : which over 500 people attended."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "She's the person on who I rely most.",
+     "answers": [
+      "She's the person on whom I rely most.",
+      "She's the person I rely on most.",
+      "She's the person who I rely on most.",
+      "She's the person that I rely on most.",
+      "She's the person whom I rely on most.",
+      "She is the person on whom I rely most.",
+      "She is the person I rely on most."
+     ],
+     "mistake": "relative_preposition",
+     "explanation": {
+      "en": "After a preposition: whom. Or put on at the end.",
+      "fr": "Après une préposition : whom. Ou mettez on à la fin."
+     },
+     "unit": "prepositions"
+    },
+    {
+     "id": "pr08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Join with 'all of whom'.",
+      "fr": "Reliez avec « all of whom »."
+     },
+     "prompt": "I have three brothers. All of them live abroad.",
+     "answers": [
+      "I have three brothers, all of whom live abroad."
+     ],
+     "commonWrong": [
+      {
+       "text": "I have three brothers, all of them live abroad.",
+       "mistake": "quantifier_whom"
+      },
+      {
+       "text": "I have three brothers, all of who live abroad.",
+       "mistake": "quantifier_whom"
+      },
+      {
+       "text": "I have three brothers, all of which live abroad.",
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "all of them becomes all of whom.",
+      "fr": "all of them devient all of whom."
+     },
+     "unit": "prepositions"
+    }
+   ]
+  },
+  {
+   "id": "which_what",
+   "name": {
+    "en": "What, and which for a whole idea",
+    "fr": "What, et which pour toute une idée"
+   },
+   "group": "clauses",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "What means 'the thing that' and has no noun before it: What I need is a holiday. To comment on a whole sentence, add a comma + which: He didn't call, which was annoying.",
+    "fr": "What signifie « ce que / ce qui » et n'a pas de nom devant lui : What I need is a holiday. Pour commenter toute une phrase, on ajoute virgule + which : He didn't call, which was annoying."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "What + subject + verb + is... · sentence, which + verb",
+      "fr": "What + sujet + verbe + is... · phrase, which + verbe"
+     },
+     "examples": [
+      "What I need now is a holiday.",
+      "She passed all her exams, which surprised everyone."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "I don't know / understand + what... · sentence, which + doesn't / didn't + verb",
+      "fr": "I don't know / understand + what... · phrase, which + doesn't / didn't + verbe"
+     },
+     "examples": [
+      "I don't understand what you mean.",
+      "The train was late, which didn't help."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do you know + what + subject + verb?",
+      "fr": "Do you know + what + sujet + verbe ?"
+     },
+     "examples": [
+      "Do you know what time it starts?",
+      "Is that what you wanted?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "What has no noun before it. That and which always need one: the thing that worries me, everything that happened. A comment on a whole sentence always uses a comma + which, never what or that.",
+    "fr": "What n'a pas de nom devant lui. That et which en ont toujours besoin : the thing that worries me, everything that happened. Un commentaire sur toute une phrase prend toujours virgule + which, jamais what ni that."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "What = the thing that",
+      "fr": "What = ce que / ce qui"
+     },
+     "example": "What worries me is the cost."
+    },
+    {
+     "label": {
+      "en": "After know, understand, ask",
+      "fr": "Après know, understand, ask"
+     },
+     "example": "Tell me what happened."
+    },
+    {
+     "label": {
+      "en": "Commenting on a whole sentence",
+      "fr": "Commenter toute une phrase"
+     },
+     "example": "The train was cancelled, which meant we missed the meeting."
+    },
+    {
+     "label": {
+      "en": "Everything / all + that",
+      "fr": "Everything / all + that"
+     },
+     "example": "Tell me everything that happened."
+    }
+   ],
+   "signalWords": [
+    "what",
+    ", which",
+    "ce qui",
+    "ce que"
+   ],
+   "frenchTip": {
+    "en": "Ce qui / ce que = what at the start of a sentence or after a verb (Ce qui m'inquiète = What worries me). After a whole sentence, ce qui = which: ..., ce qui était agaçant = ..., which was annoying. Tout ce que = everything (that), not 'everything what'.",
+    "fr": "Ce qui / ce que = what en début de phrase ou après un verbe (Ce qui m'inquiète = What worries me). Après une phrase entière, ce qui = which : ..., ce qui était agaçant = ..., which was annoying. Tout ce que = everything (that), et non « everything what »."
+   },
+   "commonMistakes": [
+    "what_thing_that",
+    "what_for_that",
+    "sentence_which",
+    "french_ce_qui"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ce dont j'ai besoin, c'est de vacances.'",
+       "fr": "« Ce dont j'ai besoin, c'est de vacances. »"
+      },
+      "back": "What I need is a holiday."
+     },
+     {
+      "front": {
+       "en": "'Il n'a pas rappelé, ce qui était agaçant.'",
+       "fr": "« Il n'a pas rappelé, ce qui était agaçant. »"
+      },
+      "back": "He didn't call back, which was annoying."
+     },
+     {
+      "front": {
+       "en": "'tout ce qu'elle a dit'",
+       "fr": "« tout ce qu'elle a dit »"
+      },
+      "back": "everything (that) she said"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two sentences that start with What I... and two that end with a comment using , which...",
+      "fr": "Écrivez deux phrases qui commencent par What I... et deux qui se terminent par un commentaire avec , which..."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wt01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I don't understand ___ you mean.",
+     "options": [
+      {
+       "text": "what",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "what_thing_that"
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "what_thing_that"
+      },
+      {
+       "text": "the thing what",
+       "correct": false,
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "No noun before it, = the thing that: what.",
+      "fr": "Pas de nom devant, = ce que : what."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The thing what worries me is the cost.",
+     "answers": [
+      "The thing that worries me is the cost.",
+      "The thing which worries me is the cost.",
+      "What worries me is the cost."
+     ],
+     "mistake": "what_for_that",
+     "explanation": {
+      "en": "After a noun: that or which. Or just What worries me.",
+      "fr": "Après un nom : that ou which. Ou simplement What worries me."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He didn't call me back, ___ was annoying.",
+     "options": [
+      {
+       "text": "which",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "sentence_which"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "sentence_which"
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "sentence_which"
+      }
+     ],
+     "explanation": {
+      "en": "A comment on the whole sentence: comma + which.",
+      "fr": "Un commentaire sur toute la phrase : virgule + which."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt04",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ (what / that) I need now is a holiday.",
+     "answers": [
+      "what"
+     ],
+     "commonWrong": [
+      {
+       "text": "that",
+       "mistake": "what_thing_that"
+      },
+      {
+       "text": "which",
+       "mistake": "what_thing_that"
+      },
+      {
+       "text": "the thing what",
+       "mistake": "what_for_that"
+      }
+     ],
+     "explanation": {
+      "en": "No noun before it: What I need...",
+      "fr": "Pas de nom devant : What I need..."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt05",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "She passed all her exams, what surprised everyone.",
+     "answers": [
+      "She passed all her exams, which surprised everyone."
+     ],
+     "mistake": "sentence_which",
+     "explanation": {
+      "en": "Comment on the whole sentence: which, not what.",
+      "fr": "Commentaire sur toute la phrase : which, pas what."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Ce qui m'inquiète, c'est le délai.' In English: ___ worries me is the deadline.",
+     "options": [
+      {
+       "text": "What",
+       "correct": true
+      },
+      {
+       "text": "Which",
+       "correct": false,
+       "mistake": "french_ce_qui"
+      },
+      {
+       "text": "That",
+       "correct": false,
+       "mistake": "french_ce_qui"
+      },
+      {
+       "text": "It",
+       "correct": false,
+       "mistake": "french_ce_qui"
+      }
+     ],
+     "explanation": {
+      "en": "Ce qui at the start = What.",
+      "fr": "Ce qui en début de phrase = What."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt07",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Join the sentences with which.",
+      "fr": "Reliez les phrases avec which."
+     },
+     "prompt": "The train was cancelled. This meant we missed the meeting.",
+     "answers": [
+      "The train was cancelled, which meant we missed the meeting.",
+      "The train was cancelled, which meant that we missed the meeting."
+     ],
+     "commonWrong": [
+      {
+       "text": "The train was cancelled, what meant we missed the meeting.",
+       "mistake": "sentence_which"
+      },
+      {
+       "text": "The train was cancelled, that meant we missed the meeting.",
+       "mistake": "sentence_which"
+      }
+     ],
+     "explanation": {
+      "en": "which refers to the whole first sentence: comma + which.",
+      "fr": "which reprend toute la première phrase : virgule + which."
+     },
+     "unit": "which_what"
+    },
+    {
+     "id": "wt08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      {
+       "text": "Tell me everything that happened.",
+       "correct": true
+      },
+      {
+       "text": "Tell me everything what happened.",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "Tell me all what happened.",
+       "correct": false,
+       "mistake": "what_for_that"
+      },
+      {
+       "text": "Tell me which happened.",
+       "correct": false,
+       "mistake": "what_thing_that"
+      }
+     ],
+     "explanation": {
+      "en": "everything + that (or nothing), never what.",
+      "fr": "everything + that (ou rien), jamais what."
+     },
+     "unit": "which_what"
+    }
+   ]
+  },
+  {
+   "id": "reduced",
+   "name": {
+    "en": "Short forms: -ing, -ed and to",
+    "fr": "Formes courtes : -ing, -ed et to"
+   },
+   "group": "clauses",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A relative clause can be shortened. Use -ing when the noun does the action (the woman sitting there), the past participle when something is done to it (the car parked outside), and to + verb after the first, the last, the only.",
+    "fr": "On peut raccourcir une relative. On emploie -ing quand le nom fait l'action (the woman sitting there), le participe passé quand l'action est subie (the car parked outside), et to + verbe après the first, the last, the only."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "noun + verb-ing (= who is / was + -ing) · noun + past participle (= that is / was + -ed)",
+      "fr": "nom + verbe-ing (= who is / was + -ing) · nom + participe passé (= that is / was + -ed)"
+     },
+     "examples": [
+      "The woman sitting next to Paul is my boss.",
+      "The documents signed yesterday are in the file."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "noun + not + verb-ing / past participle",
+      "fr": "nom + not + verbe-ing / participe passé"
+     },
+     "examples": [
+      "Anyone not wearing a badge will be stopped.",
+      "Invoices not paid by Friday will be cancelled."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Who's + noun + verb-ing...?",
+      "fr": "Who's + nom + verbe-ing... ?"
+     },
+     "examples": [
+      "Who's the man standing by the door?",
+      "Are these the boxes delivered this morning?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Drop the pronoun and the verb be: who is sitting → sitting, that was parked → parked. With other verbs, -ing replaces the whole verb: people who live here → people living here. After the first, the last, the only, the next, use to + verb: the first person to notice.",
+    "fr": "On supprime le pronom et be : who is sitting → sitting, that was parked → parked. Avec d'autres verbes, -ing remplace tout le verbe : people who live here → people living here. Après the first, the last, the only, the next, on emploie to + verbe : the first person to notice."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Active: the noun does it",
+      "fr": "Actif : le nom fait l'action"
+     },
+     "example": "Passengers travelling to Paris must change at Lyon."
+    },
+    {
+     "label": {
+      "en": "Passive: it is done to the noun",
+      "fr": "Passif : l'action est subie"
+     },
+     "example": "The car parked outside belongs to my boss."
+    },
+    {
+     "label": {
+      "en": "After the first / last / only",
+      "fr": "Après the first / last / only"
+     },
+     "example": "She was the first woman to win the prize."
+    },
+    {
+     "label": {
+      "en": "Notices and instructions",
+      "fr": "Consignes et avis"
+     },
+     "example": "Anyone wanting to join should sign up by Friday."
+    }
+   ],
+   "signalWords": [
+    "sitting",
+    "parked",
+    "signed",
+    "the first to",
+    "the only one to"
+   ],
+   "frenchTip": {
+    "en": "French uses the same short forms with the participle (la voiture garée dehors, les passagers voyageant à Paris), so they feel natural. Be careful with the first / the last: French says le premier à remarquer, English says the first to notice, not 'the first noticing'.",
+    "fr": "Le français connaît les mêmes formes courtes (la voiture garée dehors, les passagers voyageant à Paris), donc elles paraissent naturelles. Attention à the first / the last : le premier à remarquer = the first to notice, et non « the first noticing »."
+   },
+   "commonMistakes": [
+    "participle_clause",
+    "participle_active_passive",
+    "omit_rule",
+    "quantifier_whom"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'la femme assise à côté de Paul'",
+       "fr": "« la femme assise à côté de Paul »"
+      },
+      "back": "the woman sitting next to Paul"
+     },
+     {
+      "front": {
+       "en": "'les documents signés hier'",
+       "fr": "« les documents signés hier »"
+      },
+      "back": "the documents signed yesterday"
+     },
+     {
+      "front": {
+       "en": "'le premier à remarquer le problème'",
+       "fr": "« le premier à remarquer le problème »"
+      },
+      "back": "the first (person) to notice the problem"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Look around you and describe three people or things with a short form: one with -ing, one with a past participle, one with the first / the last + to.",
+      "fr": "Regardez autour de vous et décrivez trois personnes ou choses avec une forme courte : une avec -ing, une avec un participe passé, une avec the first / the last + to."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rd01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Who's the woman ___ next to Paul?",
+     "options": [
+      {
+       "text": "sitting",
+       "correct": true
+      },
+      {
+       "text": "sits",
+       "correct": false,
+       "mistake": "omit_rule"
+      },
+      {
+       "text": "who sitting",
+       "correct": false,
+       "mistake": "participle_clause"
+      },
+      {
+       "text": "is sitting",
+       "correct": false,
+       "mistake": "omit_rule"
+      }
+     ],
+     "explanation": {
+      "en": "who is sitting → sitting.",
+      "fr": "who is sitting → sitting."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd02",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The car ___ (park) outside belongs to my boss.",
+     "answers": [
+      "parked",
+      "that is parked",
+      "which is parked"
+     ],
+     "commonWrong": [
+      {
+       "text": "parking",
+       "mistake": "participle_active_passive"
+      },
+      {
+       "text": "park",
+       "mistake": "participle_clause"
+      },
+      {
+       "text": "is parked",
+       "mistake": "omit_rule"
+      }
+     ],
+     "explanation": {
+      "en": "The car is parked by someone: passive, parked.",
+      "fr": "La voiture est garée : passif, parked."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Passengers travelled to Paris must change at Lyon.",
+     "answers": [
+      "Passengers travelling to Paris must change at Lyon.",
+      "Passengers traveling to Paris must change at Lyon.",
+      "Passengers who are travelling to Paris must change at Lyon.",
+      "Passengers who are traveling to Paris must change at Lyon.",
+      "Passengers who travel to Paris must change at Lyon."
+     ],
+     "mistake": "participle_active_passive",
+     "explanation": {
+      "en": "The passengers do the travelling: active, travelling.",
+      "fr": "Les passagers voyagent : actif, travelling."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd04",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Shorten the relative clause.",
+      "fr": "Raccourcissez la relative."
+     },
+     "prompt": "The documents which were signed yesterday are in the file.",
+     "answers": [
+      "The documents signed yesterday are in the file."
+     ],
+     "commonWrong": [
+      {
+       "text": "The documents signing yesterday are in the file.",
+       "mistake": "participle_active_passive"
+      },
+      {
+       "text": "The documents were signed yesterday are in the file.",
+       "mistake": "omit_rule"
+      }
+     ],
+     "explanation": {
+      "en": "Drop which were: signed yesterday.",
+      "fr": "Supprimez which were : signed yesterday."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We interviewed ten candidates, three of ___ had no experience.",
+     "options": [
+      {
+       "text": "whom",
+       "correct": true
+      },
+      {
+       "text": "them",
+       "correct": false,
+       "mistake": "quantifier_whom"
+      },
+      {
+       "text": "who",
+       "correct": false,
+       "mistake": "quantifier_whom"
+      },
+      {
+       "text": "which",
+       "correct": false,
+       "mistake": "who_for_people"
+      }
+     ],
+     "explanation": {
+      "en": "three of + people: three of whom.",
+      "fr": "three of + personnes : three of whom."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd06",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "He gave me two options, neither of ___ (which / whom) was very attractive.",
+     "answers": [
+      "which"
+     ],
+     "commonWrong": [
+      {
+       "text": "them",
+       "mistake": "quantifier_whom"
+      },
+      {
+       "text": "whom",
+       "mistake": "which_for_things"
+      },
+      {
+       "text": "that",
+       "mistake": "quantifier_whom"
+      }
+     ],
+     "explanation": {
+      "en": "neither of + things: neither of which.",
+      "fr": "neither of + choses : neither of which."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We have 200 employees, most of them work from home.",
+     "answers": [
+      "We have 200 employees, most of whom work from home.",
+      "We have 200 employees. Most of them work from home.",
+      "We have 200 employees; most of them work from home."
+     ],
+     "mistake": "quantifier_whom",
+     "explanation": {
+      "en": "One sentence: most of whom. Or make two sentences.",
+      "fr": "Une seule phrase : most of whom. Ou faites deux phrases."
+     },
+     "unit": "reduced"
+    },
+    {
+     "id": "rd08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The first person ___ the problem was a student.",
+     "options": [
+      {
+       "text": "to notice",
+       "correct": true
+      },
+      {
+       "text": "noticing",
+       "correct": false,
+       "mistake": "participle_clause"
+      },
+      {
+       "text": "noticed",
+       "correct": false,
+       "mistake": "participle_active_passive"
+      },
+      {
+       "text": "to noticing",
+       "correct": false,
+       "mistake": "participle_clause"
+      }
+     ],
+     "explanation": {
+      "en": "After the first: to + verb.",
+      "fr": "Après the first : to + verbe."
+     },
+     "unit": "reduced"
+    }
+   ]
+  }
+ ]
+}

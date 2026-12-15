@@ -1,0 +1,2719 @@
+{
+ "meta": {
+  "topic": "unreal",
+  "title": {
+   "en": "English unreal past and subjunctive: content bank",
+   "fr": "Le passé irréel et le subjonctif en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "unreal": {
+    "en": "Unreal past",
+    "fr": "Le passé irréel"
+   },
+   "subj": {
+    "en": "The subjunctive",
+    "fr": "Le subjonctif"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_unreal' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 16,
+   "byLevel": {
+    "A1": 0,
+    "A2": 0,
+    "B1": 6,
+    "B2": 28,
+    "C1": 22
+   },
+   "byType": {
+    "mcq": 21,
+    "gap": 14,
+    "fix": 14,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_unreal": {
+   "en": "Is the situation real or imaginary? For imaginary or wished-for situations, English moves one tense back (past for now, past perfect for the past). After suggest, insist and essential that, use the base verb.",
+   "fr": "La situation est-elle réelle ou imaginaire ? Pour l'imaginaire ou le souhait, l'anglais recule d'un temps (passé pour le présent, past perfect pour le passé). Après suggest, insist et essential that, on emploie la base verbale."
+  },
+  "its_time_past": {
+   "en": "It's time / It's high time / It's about time + subject + PAST simple, even though it means now: It's time we left. It's high time you found a job. Not 'It's time we leave'.",
+   "fr": "It's time / It's high time / It's about time + sujet + PRÉTÉRIT, même si le sens est présent : It's time we left. It's high time you found a job. Pas « It's time we leave »."
+  },
+  "its_time_to": {
+   "en": "Without a subject, use to + verb: It's time to go. With a subject, use for ... to or the past: It's time for us to go = It's time we went.",
+   "fr": "Sans sujet, on emploie to + verbe : It's time to go. Avec un sujet : for ... to ou le prétérit : It's time for us to go = It's time we went."
+  },
+  "would_rather_form": {
+   "en": "I'd rather (= I would rather) + base verb, with no to: I'd rather stay in. I'd rather not say. For the past: I'd rather have stayed.",
+   "fr": "I'd rather (= I would rather) + base verbale, sans to : I'd rather stay in. I'd rather not say. Au passé : I'd rather have stayed."
+  },
+  "would_rather_you": {
+   "en": "When the other person does the action, use I'd rather + subject + PAST: I'd rather you didn't smoke here. I'd rather you came tomorrow (meaning now or future).",
+   "fr": "Quand c'est l'autre personne qui agit : I'd rather + sujet + PRÉTÉRIT : I'd rather you didn't smoke here. I'd rather you came tomorrow (sens présent ou futur)."
+  },
+  "prefer_rather": {
+   "en": "Would rather ... than + base verb (I'd rather walk than take the bus). Prefer + noun / -ing + to (I prefer walking to driving), or would prefer to + verb (I'd prefer to walk).",
+   "fr": "Would rather ... than + base verbale (I'd rather walk than take the bus). Prefer + nom / -ing + to (I prefer walking to driving), ou would prefer to + verbe (I'd prefer to walk)."
+  },
+  "as_if_tense": {
+   "en": "As if / as though + present when it's probably true (It looks as if it's going to rain). + past when it's unreal (He talks as if he owned the place, but he doesn't). + past perfect for an unreal past (She looked as if she had seen a ghost).",
+   "fr": "As if / as though + présent si c'est sans doute vrai (It looks as if it's going to rain). + prétérit si c'est irréel (He talks as if he owned the place, ce qui n'est pas le cas). + past perfect pour un passé irréel (She looked as if she had seen a ghost)."
+  },
+  "as_if_like": {
+   "en": "Like + clause (It looks like it's going to rain) is common in speech, but write as if / as though. Like + noun is fine: He swims like a fish.",
+   "fr": "Like + proposition (It looks like it's going to rain) est courant à l'oral, mais à l'écrit on préfère as if / as though. Like + nom est correct : He swims like a fish."
+  },
+  "suppose_past": {
+   "en": "Suppose / Supposing / What if / Imagine + past for an imaginary situation (What if you lost your job?) and + present for a real possibility (What if it rains?). Past perfect for the past: What if we had missed the train?",
+   "fr": "Suppose / Supposing / What if / Imagine + prétérit pour une situation imaginaire (What if you lost your job?), + présent pour une vraie possibilité (What if it rains?). Past perfect pour le passé : What if we had missed the train?"
+  },
+  "subjunctive_base": {
+   "en": "After suggest, recommend, insist, demand, propose + that, formal English uses the base verb for every person: We suggest that he take a break. They insisted that she be present. No -s, and be (not is / was).",
+   "fr": "Après suggest, recommend, insist, demand, propose + that, l'anglais soutenu emploie la base verbale pour toutes les personnes : We suggest that he take a break. They insisted that she be present. Pas de -s, et be (pas is / was)."
+  },
+  "subjunctive_should": {
+   "en": "British English often uses should + base verb instead: We suggest that he should take a break. You can also avoid the structure: We suggest taking a break. Not 'suggest him to take'.",
+   "fr": "L'anglais britannique emploie souvent should + base verbale : We suggest that he should take a break. On peut aussi éviter la structure : We suggest taking a break. Pas « suggest him to take »."
+  },
+  "subjunctive_negative": {
+   "en": "The negative subjunctive is not + base verb, with no do: We recommend that he not travel alone. It is essential that the data not be shared.",
+   "fr": "Le subjonctif négatif est not + base verbale, sans do : We recommend that he not travel alone. It is essential that the data not be shared."
+  },
+  "essential_that": {
+   "en": "It is essential / vital / important / necessary that + subject + base verb (or should + verb): It is essential that every employee attend. Also after nouns: the recommendation that he resign.",
+   "fr": "It is essential / vital / important / necessary that + sujet + base verbale (ou should + verbe) : It is essential that every employee attend. Aussi après des noms : the recommendation that he resign."
+  },
+  "fixed_subjunctive": {
+   "en": "A few fixed expressions keep the old subjunctive: Long live..., God bless..., Be that as it may (= even so), Come what may (= whatever happens), If need be (= if necessary), So be it.",
+   "fr": "Quelques expressions figées gardent l'ancien subjonctif : Long live..., God bless..., Be that as it may (= quoi qu'il en soit), Come what may (= quoi qu'il arrive), If need be (= si nécessaire), So be it."
+  },
+  "hope_wish": {
+   "en": "Hope = something possible: I hope you pass (present or will). Wish = something unreal or unlikely: I wish I had more time (past). Would rather = a preference, It's time = something should already happen.",
+   "fr": "Hope = quelque chose de possible : I hope you pass (présent ou will). Wish = quelque chose d'irréel ou d'improbable : I wish I had more time (prétérit). Would rather = une préférence, It's time = quelque chose aurait déjà dû arriver."
+  },
+  "french_subjonctif": {
+   "en": "French uses the subjunctive much more: il faut que tu partes = you have to leave (not 'it is necessary that you leave' in normal speech); je veux que tu viennes = I want you to come (not 'I want that you come').",
+   "fr": "Le français emploie bien plus le subjonctif : il faut que tu partes = you have to leave (et non « it is necessary that you leave » à l'oral) ; je veux que tu viennes = I want you to come (et non « I want that you come »)."
+  }
+ },
+ "units": [
+  {
+   "id": "its_time",
+   "name": {
+    "en": "It's time we left",
+    "fr": "It's time we left"
+   },
+   "group": "unreal",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "It's time / It's high time / It's about time + subject + past simple says that something should already be happening. Without a subject: It's time to go.",
+    "fr": "It's time / It's high time / It's about time + sujet + prétérit indique que quelque chose devrait déjà se produire. Sans sujet : It's time to go."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "With a subject",
+      "fr": "Avec un sujet"
+     },
+     "pattern": {
+      "en": "It's (high / about) time + subject + past simple",
+      "fr": "It's (high / about) time + sujet + prétérit"
+     },
+     "examples": [
+      "It's time we left.",
+      "It's high time you found a job."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Without a subject",
+      "fr": "Sans sujet"
+     },
+     "pattern": {
+      "en": "It's time + to + base verb · It's time for + person + to + verb",
+      "fr": "It's time + to + base verbale · It's time for + personne + to + verbe"
+     },
+     "examples": [
+      "It's time to go.",
+      "It's time for the kids to go to bed."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Criticism",
+      "fr": "Reproche"
+     },
+     "pattern": {
+      "en": "It's about time / high time = it should have happened already",
+      "fr": "It's about time / high time = cela aurait déjà dû arriver"
+     },
+     "examples": [
+      "It's about time they fixed the lift."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The past here doesn't mean the past: It's time we went = we should go now.",
+    "fr": "Le prétérit ici n'exprime pas le passé : It's time we went = nous devrions partir maintenant."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Leaving",
+      "fr": "Partir"
+     },
+     "example": "It's late. It's time we went home."
+    },
+    {
+     "label": {
+      "en": "Complaining",
+      "fr": "Se plaindre"
+     },
+     "example": "It's about time the council repaired this road."
+    },
+    {
+     "label": {
+      "en": "Advice",
+      "fr": "Conseiller"
+     },
+     "example": "It's high time you saw a doctor."
+    },
+    {
+     "label": {
+      "en": "Routines",
+      "fr": "Habitudes"
+     },
+     "example": "It's time to start the meeting."
+    }
+   ],
+   "signalWords": [
+    "it's time",
+    "it's high time",
+    "it's about time"
+   ],
+   "frenchTip": {
+    "en": "Il est temps que nous partions = It's time we left (past, not 'we leave'). Il est grand temps = It's high time.",
+    "fr": "Il est temps que nous partions = It's time we left (prétérit, et non « we leave »). Il est grand temps = It's high time."
+   },
+   "commonMistakes": [
+    "its_time_past",
+    "its_time_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il est temps qu'on parte.'",
+       "fr": "« Il est temps qu'on parte. »"
+      },
+      "back": "It's time we left."
+     },
+     {
+      "front": {
+       "en": "'Il est grand temps que tu...'",
+       "fr": "« Il est grand temps que tu... »"
+      },
+      "back": "It's high time you..."
+     },
+     {
+      "front": {
+       "en": "'Il est l'heure d'y aller.'",
+       "fr": "« Il est l'heure d'y aller. »"
+      },
+      "back": "It's time to go."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three things that should already have happened at work or at home, with It's (high / about) time.",
+      "fr": "Écrivez trois choses qui auraient déjà dû se produire au travail ou à la maison, avec It's (high / about) time."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ti01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's eleven o'clock. It's time we ___ home.",
+     "options": [
+      {
+       "text": "went",
+       "correct": true
+      },
+      {
+       "text": "go",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "will go",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "going",
+       "correct": false,
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "It's time + subject + past: went.",
+      "fr": "It's time + sujet + prétérit : went."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's time ___ (go). The taxi is here.",
+     "answers": [
+      "to go"
+     ],
+     "commonWrong": [
+      {
+       "text": "go",
+       "mistake": "its_time_to"
+      },
+      {
+       "text": "going",
+       "mistake": "its_time_to"
+      },
+      {
+       "text": "we go",
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "No subject: to go.",
+      "fr": "Pas de sujet : to go."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's high time you find a proper job.",
+     "answers": [
+      "It's high time you found a proper job."
+     ],
+     "mistake": "its_time_past",
+     "explanation": {
+      "en": "high time + past: found.",
+      "fr": "high time + prétérit : found."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's about time they ___ the lift. It's been broken for weeks.",
+     "options": [
+      {
+       "text": "fixed",
+       "correct": true
+      },
+      {
+       "text": "fix",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "have fixed",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "would fix",
+       "correct": false,
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "about time + past.",
+      "fr": "about time + prétérit."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's time for the children ___ (go) to bed.",
+     "answers": [
+      "to go"
+     ],
+     "commonWrong": [
+      {
+       "text": "go",
+       "mistake": "its_time_to"
+      },
+      {
+       "text": "went",
+       "mistake": "its_time_to"
+      },
+      {
+       "text": "going",
+       "mistake": "its_time_to"
+      }
+     ],
+     "explanation": {
+      "en": "time for + person + to + verb.",
+      "fr": "time for + personne + to + verbe."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's time that we will start the meeting.",
+     "answers": [
+      "It's time that we started the meeting.",
+      "It's time we started the meeting.",
+      "It's time to start the meeting."
+     ],
+     "mistake": "its_time_past",
+     "explanation": {
+      "en": "No will: It's time we started.",
+      "fr": "Pas de will : It's time we started."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "You look exhausted. It's high time you ___ a holiday.",
+     "options": [
+      {
+       "text": "took",
+       "correct": true
+      },
+      {
+       "text": "take",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "taken",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "would take",
+       "correct": false,
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "high time + past: took.",
+      "fr": "high time + prétérit : took."
+     },
+     "unit": "its_time"
+    },
+    {
+     "id": "ti08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'It's time'.",
+      "fr": "Réécrivez avec « It's time »."
+     },
+     "prompt": "We should really update the website now.",
+     "answers": [
+      "It's time we updated the website.",
+      "It's time to update the website.",
+      "It's time for us to update the website.",
+      "It's high time we updated the website."
+     ],
+     "commonWrong": [
+      {
+       "text": "It's time we update the website.",
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "It's time we will update the website.",
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "It's time + subject + past.",
+      "fr": "It's time + sujet + prétérit."
+     },
+     "unit": "its_time"
+    }
+   ]
+  },
+  {
+   "id": "would_rather",
+   "name": {
+    "en": "I'd rather, I'd rather you didn't",
+    "fr": "I'd rather, I'd rather you didn't"
+   },
+   "group": "unreal",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "I'd rather + base verb gives your preference. When someone else does the action, use I'd rather + subject + past: I'd rather you didn't call after ten.",
+    "fr": "I'd rather + base verbale exprime une préférence. Quand c'est quelqu'un d'autre qui agit : I'd rather + sujet + prétérit : I'd rather you didn't call after ten."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Your own preference",
+      "fr": "Sa propre préférence"
+     },
+     "pattern": {
+      "en": "I'd rather + base verb (+ than + base verb)",
+      "fr": "I'd rather + base verbale (+ than + base verbale)"
+     },
+     "examples": [
+      "I'd rather stay in tonight.",
+      "I'd rather walk than take the bus."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Someone else",
+      "fr": "Quelqu'un d'autre"
+     },
+     "pattern": {
+      "en": "I'd rather + subject + past simple",
+      "fr": "I'd rather + sujet + prétérit"
+     },
+     "examples": [
+      "I'd rather you didn't smoke here.",
+      "I'd rather you came tomorrow."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Past and prefer",
+      "fr": "Passé et prefer"
+     },
+     "pattern": {
+      "en": "I'd rather have + p.p. · prefer -ing to -ing · would prefer to + verb",
+      "fr": "I'd rather have + p.p. · prefer -ing to -ing · would prefer to + verbe"
+     },
+     "examples": [
+      "I'd rather have stayed at home.",
+      "I prefer walking to driving."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No to after would rather: I'd rather go (not 'to go'). But would prefer takes to: I'd prefer to go.",
+    "fr": "Pas de to après would rather : I'd rather go (et non « to go »). Mais would prefer prend to : I'd prefer to go."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Choices",
+      "fr": "Choix"
+     },
+     "example": "Would you rather have tea or coffee?"
+    },
+    {
+     "label": {
+      "en": "Polite requests",
+      "fr": "Demandes polies"
+     },
+     "example": "I'd rather you didn't tell anyone."
+    },
+    {
+     "label": {
+      "en": "Regrets",
+      "fr": "Regrets"
+     },
+     "example": "I'd rather have known earlier."
+    },
+    {
+     "label": {
+      "en": "Comparing options",
+      "fr": "Comparer"
+     },
+     "example": "I'd rather work late than come in on Saturday."
+    }
+   ],
+   "signalWords": [
+    "would rather",
+    "I'd rather",
+    "than",
+    "prefer"
+   ],
+   "frenchTip": {
+    "en": "Je préférerais rester = I'd rather stay. Je préférerais que tu ne fumes pas = I'd rather you didn't smoke (past, not 'you don't smoke').",
+    "fr": "Je préférerais rester = I'd rather stay. Je préférerais que tu ne fumes pas = I'd rather you didn't smoke (prétérit, et non « you don't smoke »)."
+   },
+   "commonMistakes": [
+    "would_rather_form",
+    "would_rather_you",
+    "prefer_rather",
+    "french_subjonctif"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je préférerais rester.'",
+       "fr": "« Je préférerais rester. »"
+      },
+      "back": "I'd rather stay."
+     },
+     {
+      "front": {
+       "en": "'Je préférerais que tu ne le dises pas.'",
+       "fr": "« Je préférerais que tu ne le dises pas. »"
+      },
+      "back": "I'd rather you didn't say it."
+     },
+     {
+      "front": {
+       "en": "'plutôt marcher que prendre le bus'",
+       "fr": "« plutôt marcher que prendre le bus »"
+      },
+      "back": "I'd rather walk than take the bus."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three preferences about your weekend with I'd rather ... than, and two polite requests with I'd rather you....",
+      "fr": "Écrivez trois préférences pour votre week-end avec I'd rather ... than, et deux demandes polies avec I'd rather you...."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wr01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm tired. I'd rather ___ in tonight.",
+     "options": [
+      {
+       "text": "stay",
+       "correct": true
+      },
+      {
+       "text": "to stay",
+       "correct": false,
+       "mistake": "would_rather_form"
+      },
+      {
+       "text": "staying",
+       "correct": false,
+       "mistake": "would_rather_form"
+      },
+      {
+       "text": "stayed",
+       "correct": false,
+       "mistake": "would_rather_form"
+      }
+     ],
+     "explanation": {
+      "en": "I'd rather + base verb.",
+      "fr": "I'd rather + base verbale."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'd rather walk ___ (than / to) take the bus.",
+     "answers": [
+      "than"
+     ],
+     "commonWrong": [
+      {
+       "text": "to",
+       "mistake": "prefer_rather"
+      },
+      {
+       "text": "that",
+       "mistake": "prefer_rather"
+      },
+      {
+       "text": "then",
+       "mistake": "prefer_rather"
+      }
+     ],
+     "explanation": {
+      "en": "would rather ... than.",
+      "fr": "would rather ... than."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I'd rather you don't smoke in the house.",
+     "answers": [
+      "I'd rather you didn't smoke in the house."
+     ],
+     "mistake": "would_rather_you",
+     "explanation": {
+      "en": "Someone else: past, didn't.",
+      "fr": "Quelqu'un d'autre : prétérit, didn't."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'd rather you ___ the client yourself.",
+     "options": [
+      {
+       "text": "called",
+       "correct": true
+      },
+      {
+       "text": "call",
+       "correct": false,
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "to call",
+       "correct": false,
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "will call",
+       "correct": false,
+       "mistake": "would_rather_you"
+      }
+     ],
+     "explanation": {
+      "en": "I'd rather + you + past.",
+      "fr": "I'd rather + you + prétérit."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I prefer cycling ___ (to / than) driving.",
+     "answers": [
+      "to"
+     ],
+     "commonWrong": [
+      {
+       "text": "than",
+       "mistake": "prefer_rather"
+      },
+      {
+       "text": "that",
+       "mistake": "prefer_rather"
+      },
+      {
+       "text": "rather than",
+       "mistake": "prefer_rather"
+      }
+     ],
+     "explanation": {
+      "en": "prefer -ing to -ing.",
+      "fr": "prefer -ing to -ing."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'd rather to work late than come in on Saturday.",
+     "answers": [
+      "I'd rather work late than come in on Saturday."
+     ],
+     "mistake": "would_rather_form",
+     "explanation": {
+      "en": "No to after would rather.",
+      "fr": "Pas de to après would rather."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The party was awful. I'd rather ___ at home.",
+     "options": [
+      {
+       "text": "have stayed",
+       "correct": true
+      },
+      {
+       "text": "stayed",
+       "correct": false,
+       "mistake": "would_rather_form"
+      },
+      {
+       "text": "stay",
+       "correct": false,
+       "mistake": "would_rather_form"
+      },
+      {
+       "text": "had stayed",
+       "correct": false,
+       "mistake": "would_rather_form"
+      }
+     ],
+     "explanation": {
+      "en": "Past preference: I'd rather have + p.p.",
+      "fr": "Préférence passée : I'd rather have + p.p."
+     },
+     "unit": "would_rather"
+    },
+    {
+     "id": "wr08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'I'd rather'.",
+      "fr": "Réécrivez avec « I'd rather »."
+     },
+     "prompt": "Please don't mention this to anyone.",
+     "answers": [
+      "I'd rather you didn't mention this to anyone.",
+      "I would rather you didn't mention this to anyone.",
+      "I'd rather you did not mention this to anyone."
+     ],
+     "commonWrong": [
+      {
+       "text": "I'd rather you don't mention this to anyone.",
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "I'd rather you not to mention this to anyone.",
+       "mistake": "would_rather_you"
+      }
+     ],
+     "explanation": {
+      "en": "I'd rather + you + didn't + verb.",
+      "fr": "I'd rather + you + didn't + verbe."
+     },
+     "unit": "would_rather"
+    }
+   ]
+  },
+  {
+   "id": "as_if",
+   "name": {
+    "en": "As if, as though",
+    "fr": "As if, as though"
+   },
+   "group": "unreal",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "As if / as though compare with how things seem. Use the present when it's probably true, the past when it's not true, and the past perfect for an unreal past.",
+    "fr": "As if / as though comparent avec une apparence. Présent si c'est sans doute vrai, prétérit si c'est faux, past perfect pour un passé irréel."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Probably true",
+      "fr": "Sans doute vrai"
+     },
+     "pattern": {
+      "en": "look / sound / seem + as if + present / will / going to",
+      "fr": "look / sound / seem + as if + présent / will / going to"
+     },
+     "examples": [
+      "It looks as if it's going to rain."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Not true",
+      "fr": "Faux"
+     },
+     "pattern": {
+      "en": "as if / as though + past simple (were)",
+      "fr": "as if / as though + prétérit (were)"
+     },
+     "examples": [
+      "He talks as if he owned the company.",
+      "She acts as though she were the boss."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Unreal past",
+      "fr": "Passé irréel"
+     },
+     "pattern": {
+      "en": "as if / as though + past perfect",
+      "fr": "as if / as though + past perfect"
+     },
+     "examples": [
+      "You look as if you'd seen a ghost."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Like + clause is common in speech (It looks like it's going to rain) but write as if. Were is more formal than was: as if he were.",
+    "fr": "Like + proposition est courant à l'oral (It looks like it's going to rain) mais on écrit as if. Were est plus soutenu que was : as if he were."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Weather and appearance",
+      "fr": "Météo et apparences"
+     },
+     "example": "It sounds as if they're having fun."
+    },
+    {
+     "label": {
+      "en": "Criticising behaviour",
+      "fr": "Critiquer"
+     },
+     "example": "He spends money as if he were a millionaire."
+    },
+    {
+     "label": {
+      "en": "Reactions",
+      "fr": "Réactions"
+     },
+     "example": "She looked at me as though I was mad."
+    },
+    {
+     "label": {
+      "en": "Stories",
+      "fr": "Récits"
+     },
+     "example": "The room looked as if nobody had lived there for years."
+    }
+   ],
+   "signalWords": [
+    "as if",
+    "as though",
+    "look as if",
+    "sound as if"
+   ],
+   "frenchTip": {
+    "en": "Comme si + imparfait = as if + past (comme s'il était le patron = as if he were the boss). On dirait qu'il va pleuvoir = It looks as if it's going to rain.",
+    "fr": "Comme si + imparfait = as if + prétérit (comme s'il était le patron = as if he were the boss). On dirait qu'il va pleuvoir = It looks as if it's going to rain."
+   },
+   "commonMistakes": [
+    "as_if_tense",
+    "as_if_like"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'On dirait qu'il va pleuvoir.'",
+       "fr": "« On dirait qu'il va pleuvoir. »"
+      },
+      "back": "It looks as if it's going to rain."
+     },
+     {
+      "front": {
+       "en": "'comme s'il était le patron'",
+       "fr": "« comme s'il était le patron »"
+      },
+      "back": "as if he were the boss"
+     },
+     {
+      "front": {
+       "en": "'comme si tu avais vu un fantôme'",
+       "fr": "« comme si tu avais vu un fantôme »"
+      },
+      "back": "as if you'd seen a ghost"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe someone who behaves as if they were more important than they are, in three sentences with as if / as though.",
+      "fr": "Décrivez quelqu'un qui se comporte comme s'il était plus important qu'il ne l'est, en trois phrases avec as if / as though."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ai01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Look at those clouds. It looks as if it ___ to rain.",
+     "options": [
+      {
+       "text": "is going",
+       "correct": true
+      },
+      {
+       "text": "went",
+       "correct": false,
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "had gone",
+       "correct": false,
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "goes",
+       "correct": false,
+       "mistake": "as_if_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Probably true: present.",
+      "fr": "Sans doute vrai : présent."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai02",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He talks as if he ___ (own) the company, but he's just an intern.",
+     "answers": [
+      "owned"
+     ],
+     "commonWrong": [
+      {
+       "text": "owns",
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "own",
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "has owned",
+       "mistake": "as_if_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Not true: past, owned.",
+      "fr": "Faux : prétérit, owned."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "You look as if you see a ghost.",
+     "answers": [
+      "You look as if you'd seen a ghost.",
+      "You look as if you had seen a ghost.",
+      "You look as though you'd seen a ghost.",
+      "You look as though you had seen a ghost."
+     ],
+     "mistake": "as_if_tense",
+     "explanation": {
+      "en": "Unreal past: had seen.",
+      "fr": "Passé irréel : had seen."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "She gives orders as though she ___ the manager.",
+     "options": [
+      {
+       "text": "were",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "be",
+       "correct": false,
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "had",
+       "correct": false,
+       "mistake": "as_if_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Not true: were.",
+      "fr": "Faux : were."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai05",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The flat looked as if nobody ___ (live) there for years.",
+     "answers": [
+      "had lived"
+     ],
+     "commonWrong": [
+      {
+       "text": "lived",
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "lives",
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "has lived",
+       "mistake": "as_if_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Unreal past: had lived.",
+      "fr": "Passé irréel : had lived."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "(formal report) The figures suggest ___ sales will fall.",
+     "options": [
+      {
+       "text": "that",
+       "correct": true
+      },
+      {
+       "text": "like",
+       "correct": false,
+       "mistake": "as_if_like"
+      },
+      {
+       "text": "as like",
+       "correct": false,
+       "mistake": "as_if_like"
+      },
+      {
+       "text": "as if like",
+       "correct": false,
+       "mistake": "as_if_like"
+      }
+     ],
+     "explanation": {
+      "en": "Formal: that, not like.",
+      "fr": "Soutenu : that, pas like."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "In the report, it seems like the project will be late.",
+     "answers": [
+      "In the report, it seems as if the project will be late.",
+      "In the report, it seems as though the project will be late.",
+      "In the report, it seems that the project will be late."
+     ],
+     "mistake": "as_if_like",
+     "explanation": {
+      "en": "Written: as if / as though.",
+      "fr": "À l'écrit : as if / as though."
+     },
+     "unit": "as_if"
+    },
+    {
+     "id": "ai08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'as if'.",
+      "fr": "Réécrivez avec « as if »."
+     },
+     "prompt": "He spends money like a millionaire, but he isn't one.",
+     "answers": [
+      "He spends money as if he were a millionaire.",
+      "He spends money as if he was a millionaire.",
+      "He spends money as though he were a millionaire.",
+      "He spends money as though he was a millionaire."
+     ],
+     "commonWrong": [
+      {
+       "text": "He spends money as if he is a millionaire.",
+       "mistake": "as_if_tense"
+      },
+      {
+       "text": "He spends money as if he would be a millionaire.",
+       "mistake": "as_if_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Not true: as if + past (were).",
+      "fr": "Faux : as if + prétérit (were)."
+     },
+     "unit": "as_if"
+    }
+   ]
+  },
+  {
+   "id": "suppose_what_if",
+   "name": {
+    "en": "Suppose, what if, hope or wish?",
+    "fr": "Suppose, what if, hope ou wish ?"
+   },
+   "group": "unreal",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Suppose, supposing, what if and imagine introduce a situation: present for a real possibility, past for an imaginary one. Hope is for possible things, wish for unreal ones.",
+    "fr": "Suppose, supposing, what if et imagine introduisent une situation : présent pour une possibilité réelle, prétérit pour une situation imaginaire. Hope pour le possible, wish pour l'irréel."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Real possibility",
+      "fr": "Possibilité réelle"
+     },
+     "pattern": {
+      "en": "What if / Suppose + present, ... will",
+      "fr": "What if / Suppose + présent, ... will"
+     },
+     "examples": [
+      "What if it rains? We'll go to the cinema."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Imaginary",
+      "fr": "Imaginaire"
+     },
+     "pattern": {
+      "en": "What if / Suppose / Imagine + past, ... would",
+      "fr": "What if / Suppose / Imagine + prétérit, ... would"
+     },
+     "examples": [
+      "Suppose you lost your job, what would you do?"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Hope or wish",
+      "fr": "Hope ou wish"
+     },
+     "pattern": {
+      "en": "hope + present / will (possible) · wish + past (unreal)",
+      "fr": "hope + présent / will (possible) · wish + prétérit (irréel)"
+     },
+     "examples": [
+      "I hope you pass the exam.",
+      "I wish I had more time."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Past perfect for an imaginary past: What if we had missed the train?",
+    "fr": "Past perfect pour un passé imaginaire : What if we had missed the train?"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Planning for problems",
+      "fr": "Anticiper"
+     },
+     "example": "What if the client says no?"
+    },
+    {
+     "label": {
+      "en": "Imagining",
+      "fr": "Imaginer"
+     },
+     "example": "Imagine you won the lottery."
+    },
+    {
+     "label": {
+      "en": "Good wishes",
+      "fr": "Vœux"
+     },
+     "example": "I hope you have a great trip."
+    },
+    {
+     "label": {
+      "en": "Regrets",
+      "fr": "Regrets"
+     },
+     "example": "I wish I lived closer to work."
+    }
+   ],
+   "signalWords": [
+    "what if",
+    "suppose",
+    "supposing",
+    "imagine",
+    "hope",
+    "wish"
+   ],
+   "frenchTip": {
+    "en": "Et si on perdait ? = What if we lost? J'espère que tu réussiras = I hope you pass / will pass. Si seulement j'avais plus de temps = I wish I had more time.",
+    "fr": "Et si on perdait ? = What if we lost? J'espère que tu réussiras = I hope you pass / will pass. Si seulement j'avais plus de temps = I wish I had more time."
+   },
+   "commonMistakes": [
+    "suppose_past",
+    "hope_wish"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Et si on ratait le train ?'",
+       "fr": "« Et si on ratait le train ? »"
+      },
+      "back": "What if we missed the train?"
+     },
+     {
+      "front": {
+       "en": "'J'espère que tu vas bien.'",
+       "fr": "« J'espère que tu vas bien. »"
+      },
+      "back": "I hope you're well."
+     },
+     {
+      "front": {
+       "en": "'J'aimerais avoir plus de temps.'",
+       "fr": "« J'aimerais avoir plus de temps. »"
+      },
+      "back": "I wish I had more time."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two what if questions about a real risk at work and two imaginary ones with past verbs.",
+      "fr": "Écrivez deux questions en what if sur un vrai risque au travail et deux imaginaires avec un prétérit."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sw01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I ___ you have a great holiday!",
+     "options": [
+      {
+       "text": "hope",
+       "correct": true
+      },
+      {
+       "text": "wish",
+       "correct": false,
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "would rather",
+       "correct": false,
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "suppose",
+       "correct": false,
+       "mistake": "suppose_past"
+      }
+     ],
+     "explanation": {
+      "en": "Possible: hope.",
+      "fr": "Possible : hope."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I wish I ___ (have) more free time.",
+     "answers": [
+      "had"
+     ],
+     "commonWrong": [
+      {
+       "text": "have",
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "will have",
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "would have",
+       "mistake": "hope_wish"
+      }
+     ],
+     "explanation": {
+      "en": "Unreal now: wish + past.",
+      "fr": "Irréel présent : wish + prétérit."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Suppose you ___ the lottery, what would you do?",
+     "options": [
+      {
+       "text": "won",
+       "correct": true
+      },
+      {
+       "text": "win",
+       "correct": false,
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "will win",
+       "correct": false,
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "had won",
+       "correct": false,
+       "mistake": "suppose_past"
+      }
+     ],
+     "explanation": {
+      "en": "Imaginary, would: past.",
+      "fr": "Imaginaire, would : prétérit."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw04",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I wish the meeting will finish early today.",
+     "answers": [
+      "I hope the meeting will finish early today.",
+      "I hope the meeting finishes early today."
+     ],
+     "mistake": "hope_wish",
+     "explanation": {
+      "en": "Possible future: hope.",
+      "fr": "Futur possible : hope."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "What if the client ___ (say) no tomorrow? We need a plan B.",
+     "answers": [
+      "says"
+     ],
+     "commonWrong": [
+      {
+       "text": "said",
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "will say",
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "would say",
+       "mistake": "suppose_past"
+      }
+     ],
+     "explanation": {
+      "en": "Real possibility: present.",
+      "fr": "Possibilité réelle : présent."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "What if we ___ the train? We'd have been stuck there all night.",
+     "options": [
+      {
+       "text": "had missed",
+       "correct": true
+      },
+      {
+       "text": "missed",
+       "correct": false,
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "miss",
+       "correct": false,
+       "mistake": "suppose_past"
+      },
+      {
+       "text": "have missed",
+       "correct": false,
+       "mistake": "suppose_past"
+      }
+     ],
+     "explanation": {
+      "en": "Imaginary past: past perfect.",
+      "fr": "Passé imaginaire : past perfect."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw07",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Imagine you can live anywhere. Where would you go?",
+     "answers": [
+      "Imagine you could live anywhere. Where would you go?"
+     ],
+     "mistake": "suppose_past",
+     "explanation": {
+      "en": "Imaginary, would: could.",
+      "fr": "Imaginaire, would : could."
+     },
+     "unit": "suppose_what_if"
+    },
+    {
+     "id": "sw08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'I wish'.",
+      "fr": "Réécrivez avec « I wish »."
+     },
+     "prompt": "I'm sorry I don't speak Spanish.",
+     "answers": [
+      "I wish I spoke Spanish.",
+      "I wish I could speak Spanish."
+     ],
+     "commonWrong": [
+      {
+       "text": "I wish I speak Spanish.",
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "I hope I spoke Spanish.",
+       "mistake": "hope_wish"
+      }
+     ],
+     "explanation": {
+      "en": "wish + past.",
+      "fr": "wish + prétérit."
+     },
+     "unit": "suppose_what_if"
+    }
+   ]
+  },
+  {
+   "id": "subjunctive_verbs",
+   "name": {
+    "en": "We suggest that he be...: the subjunctive",
+    "fr": "We suggest that he be... : le subjonctif"
+   },
+   "group": "subj",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "After suggest, recommend, insist, demand, propose and request + that, formal English uses the base verb for all persons: We recommend that she take a break. British English often uses should instead.",
+    "fr": "Après suggest, recommend, insist, demand, propose et request + that, l'anglais soutenu emploie la base verbale à toutes les personnes : We recommend that she take a break. L'anglais britannique emploie souvent should."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Subjunctive",
+      "fr": "Subjonctif"
+     },
+     "pattern": {
+      "en": "suggest / insist / recommend + that + subject + base verb",
+      "fr": "suggest / insist / recommend + that + sujet + base verbale"
+     },
+     "examples": [
+      "We suggest that he take a break.",
+      "They insisted that she be present."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Negative",
+      "fr": "Négation"
+     },
+     "pattern": {
+      "en": "that + subject + not + base verb (no do)",
+      "fr": "that + sujet + not + base verbale (sans do)"
+     },
+     "examples": [
+      "We recommend that he not travel alone."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Alternatives",
+      "fr": "Variantes"
+     },
+     "pattern": {
+      "en": "that + subject + should + verb · suggest + -ing",
+      "fr": "that + sujet + should + verbe · suggest + -ing"
+     },
+     "examples": [
+      "We suggest that he should take a break.",
+      "We suggest taking a break."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Never 'suggest someone to do': We suggest that you call / We suggest calling. No -s: that she take, not 'takes'.",
+    "fr": "Jamais « suggest someone to do » : We suggest that you call / We suggest calling. Pas de -s : that she take, et non « takes »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Recommendations",
+      "fr": "Recommandations"
+     },
+     "example": "The doctor recommended that he rest."
+    },
+    {
+     "label": {
+      "en": "Formal demands",
+      "fr": "Exigences officielles"
+     },
+     "example": "The union demands that the plan be withdrawn."
+    },
+    {
+     "label": {
+      "en": "Minutes and reports",
+      "fr": "Comptes rendus"
+     },
+     "example": "It was proposed that the meeting be postponed."
+    },
+    {
+     "label": {
+      "en": "Polite suggestions",
+      "fr": "Suggestions polies"
+     },
+     "example": "I suggest that we start now."
+    }
+   ],
+   "signalWords": [
+    "suggest",
+    "recommend",
+    "insist",
+    "demand",
+    "propose",
+    "request"
+   ],
+   "frenchTip": {
+    "en": "Je propose qu'il vienne = I suggest that he come / should come / I suggest he comes (informal). Not 'I suggest him to come'.",
+    "fr": "Je propose qu'il vienne = I suggest that he come / should come / I suggest he comes (familier). Pas « I suggest him to come »."
+   },
+   "commonMistakes": [
+    "subjunctive_base",
+    "subjunctive_should",
+    "subjunctive_negative",
+    "french_subjonctif"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je suggère qu'il prenne une pause.'",
+       "fr": "« Je suggère qu'il prenne une pause. »"
+      },
+      "back": "I suggest that he take a break."
+     },
+     {
+      "front": {
+       "en": "'Ils ont exigé qu'elle soit présente.'",
+       "fr": "« Ils ont exigé qu'elle soit présente. »"
+      },
+      "back": "They insisted that she be present."
+     },
+     {
+      "front": {
+       "en": "'Nous recommandons qu'il ne voyage pas seul.'",
+       "fr": "« Nous recommandons qu'il ne voyage pas seul. »"
+      },
+      "back": "We recommend that he not travel alone."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three recommendations for a colleague's report, one with the subjunctive, one with should and one with suggest + -ing.",
+      "fr": "Écrivez trois recommandations pour le rapport d'un collègue : une au subjonctif, une avec should et une avec suggest + -ing."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sv01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The doctor recommended that he ___ for a week.",
+     "options": [
+      {
+       "text": "rest",
+       "correct": true
+      },
+      {
+       "text": "rests",
+       "correct": false,
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "to rest",
+       "correct": false,
+       "mistake": "subjunctive_should"
+      },
+      {
+       "text": "rested",
+       "correct": false,
+       "mistake": "subjunctive_base"
+      }
+     ],
+     "explanation": {
+      "en": "recommend that + base verb.",
+      "fr": "recommend that + base verbale."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I suggest him to call the supplier.",
+     "answers": [
+      "I suggest that he call the supplier.",
+      "I suggest that he should call the supplier.",
+      "I suggest he call the supplier.",
+      "I suggest calling the supplier."
+     ],
+     "mistake": "subjunctive_should",
+     "explanation": {
+      "en": "suggest that + subject + (should) verb.",
+      "fr": "suggest that + sujet + (should) verbe."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv03",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "They insisted that she ___ (be) present at the meeting.",
+     "answers": [
+      "be",
+      "should be"
+     ],
+     "commonWrong": [
+      {
+       "text": "is",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "was",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "to be",
+       "mistake": "subjunctive_should"
+      }
+     ],
+     "explanation": {
+      "en": "insist that + be.",
+      "fr": "insist that + be."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We recommend that he ___ alone.",
+     "options": [
+      {
+       "text": "not travel",
+       "correct": true
+      },
+      {
+       "text": "doesn't travel",
+       "correct": false,
+       "mistake": "subjunctive_negative"
+      },
+      {
+       "text": "not travels",
+       "correct": false,
+       "mistake": "subjunctive_negative"
+      },
+      {
+       "text": "don't travel",
+       "correct": false,
+       "mistake": "subjunctive_negative"
+      }
+     ],
+     "explanation": {
+      "en": "not + base verb, no do.",
+      "fr": "not + base verbale, sans do."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The committee proposed that the meeting ___ (postpone).",
+     "answers": [
+      "be postponed",
+      "should be postponed"
+     ],
+     "commonWrong": [
+      {
+       "text": "is postponed",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "was postponed",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "postponed",
+       "mistake": "subjunctive_base"
+      }
+     ],
+     "explanation": {
+      "en": "Passive subjunctive: be postponed.",
+      "fr": "Subjonctif passif : be postponed."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv06",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The client demands that the order is delivered by Friday.",
+     "answers": [
+      "The client demands that the order be delivered by Friday.",
+      "The client demands that the order should be delivered by Friday."
+     ],
+     "mistake": "subjunctive_base",
+     "explanation": {
+      "en": "demand that + be.",
+      "fr": "demand that + be."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I suggest ___ earlier next time.",
+     "options": [
+      {
+       "text": "starting",
+       "correct": true
+      },
+      {
+       "text": "to start",
+       "correct": false,
+       "mistake": "subjunctive_should"
+      },
+      {
+       "text": "us to start",
+       "correct": false,
+       "mistake": "subjunctive_should"
+      },
+      {
+       "text": "start",
+       "correct": false,
+       "mistake": "subjunctive_should"
+      }
+     ],
+     "explanation": {
+      "en": "suggest + -ing.",
+      "fr": "suggest + -ing."
+     },
+     "unit": "subjunctive_verbs"
+    },
+    {
+     "id": "sv08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'recommend that'.",
+      "fr": "Réécrivez avec « recommend that »."
+     },
+     "prompt": "My advice is for the company to hire more staff.",
+     "answers": [
+      "I recommend that the company hire more staff.",
+      "I recommend that the company should hire more staff."
+     ],
+     "commonWrong": [
+      {
+       "text": "I recommend that the company hires more staff.",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "I recommend the company to hire more staff.",
+       "mistake": "subjunctive_should"
+      }
+     ],
+     "explanation": {
+      "en": "recommend that + base verb.",
+      "fr": "recommend that + base verbale."
+     },
+     "unit": "subjunctive_verbs"
+    }
+   ]
+  },
+  {
+   "id": "essential_that",
+   "name": {
+    "en": "It's essential that..., be that as it may",
+    "fr": "It's essential that..., be that as it may"
+   },
+   "group": "subj",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "After essential, vital, important, necessary + that, formal English also uses the base verb (or should). A few fixed expressions keep the old subjunctive: be that as it may, come what may, if need be.",
+    "fr": "Après essential, vital, important, necessary + that, l'anglais soutenu emploie aussi la base verbale (ou should). Quelques expressions figées gardent l'ancien subjonctif : be that as it may, come what may, if need be."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Adjective + that",
+      "fr": "Adjectif + that"
+     },
+     "pattern": {
+      "en": "It is essential / vital / important + that + subject + base verb",
+      "fr": "It is essential / vital / important + that + sujet + base verbale"
+     },
+     "examples": [
+      "It is essential that every employee attend."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Noun + that",
+      "fr": "Nom + that"
+     },
+     "pattern": {
+      "en": "the recommendation / demand / suggestion + that + subject + base verb",
+      "fr": "the recommendation / demand / suggestion + that + sujet + base verbale"
+     },
+     "examples": [
+      "the recommendation that he resign"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Fixed expressions",
+      "fr": "Expressions figées"
+     },
+     "pattern": {
+      "en": "be that as it may · come what may · if need be · so be it · long live",
+      "fr": "be that as it may · come what may · if need be · so be it · long live"
+     },
+     "examples": [
+      "Be that as it may, we must decide today.",
+      "We'll finish, come what may."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "In everyday English, say It's important for everyone to attend or Everyone has to attend: the subjunctive is formal.",
+    "fr": "Au quotidien, on dit It's important for everyone to attend ou Everyone has to attend : le subjonctif est soutenu."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Rules and policies",
+      "fr": "Règles et procédures"
+     },
+     "example": "It is vital that the door be kept closed."
+    },
+    {
+     "label": {
+      "en": "Formal reports",
+      "fr": "Rapports officiels"
+     },
+     "example": "It is important that the data not be shared."
+    },
+    {
+     "label": {
+      "en": "Arguments",
+      "fr": "Argumenter"
+     },
+     "example": "Be that as it may, the budget is too high."
+    },
+    {
+     "label": {
+      "en": "Determination",
+      "fr": "Détermination"
+     },
+     "example": "Come what may, we'll launch in May."
+    }
+   ],
+   "signalWords": [
+    "essential that",
+    "vital that",
+    "important that",
+    "be that as it may",
+    "if need be"
+   ],
+   "frenchTip": {
+    "en": "Il faut que tout le monde vienne = Everyone has to come (normal) / It is essential that everyone come (formal). Quoi qu'il en soit = be that as it may; si nécessaire = if need be.",
+    "fr": "Il faut que tout le monde vienne = Everyone has to come (courant) / It is essential that everyone come (soutenu). Quoi qu'il en soit = be that as it may ; si nécessaire = if need be."
+   },
+   "commonMistakes": [
+    "essential_that",
+    "subjunctive_negative",
+    "fixed_subjunctive",
+    "french_subjonctif"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il est essentiel que chacun soit présent.'",
+       "fr": "« Il est essentiel que chacun soit présent. »"
+      },
+      "back": "It is essential that everyone be present."
+     },
+     {
+      "front": {
+       "en": "'Quoi qu'il en soit, ...'",
+       "fr": "« Quoi qu'il en soit, ... »"
+      },
+      "back": "Be that as it may, ..."
+     },
+     {
+      "front": {
+       "en": "'si nécessaire'",
+       "fr": "« si nécessaire »"
+      },
+      "back": "if need be"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two rules for your workplace with It is essential / vital that..., and use if need be and be that as it may in a short email.",
+      "fr": "Écrivez deux règles pour votre lieu de travail avec It is essential / vital that..., et employez if need be et be that as it may dans un court e-mail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "et01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It is essential that every employee ___ the training.",
+     "options": [
+      {
+       "text": "attend",
+       "correct": true
+      },
+      {
+       "text": "attends",
+       "correct": false,
+       "mistake": "essential_that"
+      },
+      {
+       "text": "to attend",
+       "correct": false,
+       "mistake": "essential_that"
+      },
+      {
+       "text": "attended",
+       "correct": false,
+       "mistake": "essential_that"
+      }
+     ],
+     "explanation": {
+      "en": "essential that + base verb.",
+      "fr": "essential that + base verbale."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et02",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "It is vital that the door ___ (keep) closed at all times.",
+     "answers": [
+      "be kept",
+      "should be kept"
+     ],
+     "commonWrong": [
+      {
+       "text": "is kept",
+       "mistake": "essential_that"
+      },
+      {
+       "text": "keeps",
+       "mistake": "essential_that"
+      },
+      {
+       "text": "to be kept",
+       "mistake": "essential_that"
+      }
+     ],
+     "explanation": {
+      "en": "Passive subjunctive: be kept.",
+      "fr": "Subjonctif passif : be kept."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et03",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "It is important that the data is not shared outside the team.",
+     "answers": [
+      "It is important that the data not be shared outside the team.",
+      "It is important that the data should not be shared outside the team."
+     ],
+     "mistake": "subjunctive_negative",
+     "explanation": {
+      "en": "not be shared.",
+      "fr": "not be shared."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "___, we still need to make a decision today.",
+     "options": [
+      {
+       "text": "Be that as it may",
+       "correct": true
+      },
+      {
+       "text": "Be it that as it may",
+       "correct": false,
+       "mistake": "fixed_subjunctive"
+      },
+      {
+       "text": "Is that as it may",
+       "correct": false,
+       "mistake": "fixed_subjunctive"
+      },
+      {
+       "text": "Be as it may that",
+       "correct": false,
+       "mistake": "fixed_subjunctive"
+      }
+     ],
+     "explanation": {
+      "en": "Fixed: Be that as it may.",
+      "fr": "Figé : Be that as it may."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We can work this weekend, if need ___ (be).",
+     "answers": [
+      "be"
+     ],
+     "commonWrong": [
+      {
+       "text": "is",
+       "mistake": "fixed_subjunctive"
+      },
+      {
+       "text": "being",
+       "mistake": "fixed_subjunctive"
+      },
+      {
+       "text": "are",
+       "mistake": "fixed_subjunctive"
+      }
+     ],
+     "explanation": {
+      "en": "Fixed: if need be.",
+      "fr": "Figé : if need be."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et06",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's necessary that you are here at eight tomorrow.",
+     "answers": [
+      "It's necessary that you be here at eight tomorrow.",
+      "You need to be here at eight tomorrow.",
+      "You have to be here at eight tomorrow.",
+      "It's necessary for you to be here at eight tomorrow."
+     ],
+     "mistake": "french_subjonctif",
+     "explanation": {
+      "en": "Formal: that you be. Normal: You need to be.",
+      "fr": "Soutenu : that you be. Courant : You need to be."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The board accepted the recommendation that he ___.",
+     "options": [
+      {
+       "text": "resign",
+       "correct": true
+      },
+      {
+       "text": "resigns",
+       "correct": false,
+       "mistake": "essential_that"
+      },
+      {
+       "text": "resigned",
+       "correct": false,
+       "mistake": "essential_that"
+      },
+      {
+       "text": "to resign",
+       "correct": false,
+       "mistake": "essential_that"
+      }
+     ],
+     "explanation": {
+      "en": "recommendation that + base verb.",
+      "fr": "recommendation that + base verbale."
+     },
+     "unit": "essential_that"
+    },
+    {
+     "id": "et08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite formally with 'It is essential that'.",
+      "fr": "Réécrivez en registre soutenu avec « It is essential that »."
+     },
+     "prompt": "Everyone must sign the form.",
+     "answers": [
+      "It is essential that everyone sign the form.",
+      "It is essential that everyone should sign the form.",
+      "It's essential that everyone sign the form."
+     ],
+     "commonWrong": [
+      {
+       "text": "It is essential that everyone signs the form.",
+       "mistake": "essential_that"
+      },
+      {
+       "text": "It is essential that everyone must sign the form.",
+       "mistake": "essential_that"
+      }
+     ],
+     "explanation": {
+      "en": "essential that + base verb (no -s).",
+      "fr": "essential that + base verbale (sans -s)."
+     },
+     "unit": "essential_that"
+    }
+   ]
+  },
+  {
+   "id": "unreal_review",
+   "name": {
+    "en": "Choosing: it's time, I'd rather, as if, wish",
+    "fr": "Choisir : it's time, I'd rather, as if, wish"
+   },
+   "group": "subj",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "All these structures use a past form for an unreal present. Choose by meaning: it's time (should happen now), I'd rather you (preference about someone else), as if (unreal comparison), wish / if only (regret).",
+    "fr": "Toutes ces structures emploient une forme passée pour un présent irréel. Choisissez selon le sens : it's time (devrait arriver maintenant), I'd rather you (préférence sur autrui), as if (comparaison irréelle), wish / if only (regret)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Past = unreal now",
+      "fr": "Prétérit = présent irréel"
+     },
+     "pattern": {
+      "en": "it's time / I'd rather you / as if / wish / what if + past",
+      "fr": "it's time / I'd rather you / as if / wish / what if + prétérit"
+     },
+     "examples": [
+      "I wish I knew.",
+      "It's time we went."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Past perfect = unreal past",
+      "fr": "Past perfect = passé irréel"
+     },
+     "pattern": {
+      "en": "wish / as if / what if / if only + past perfect",
+      "fr": "wish / as if / what if / if only + past perfect"
+     },
+     "examples": [
+      "If only I had listened.",
+      "He acted as if nothing had happened."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Base verb = formal requirement",
+      "fr": "Base verbale = exigence soutenue"
+     },
+     "pattern": {
+      "en": "suggest / insist / essential + that + base verb",
+      "fr": "suggest / insist / essential + that + base verbale"
+     },
+     "examples": [
+      "I insist that he apologise."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "A quick test: if the situation is real and possible, use the normal tense (hope, what if + present).",
+    "fr": "Petit test : si la situation est réelle et possible, gardez le temps normal (hope, what if + présent)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Regret",
+      "fr": "Regret"
+     },
+     "example": "If only I hadn't said that."
+    },
+    {
+     "label": {
+      "en": "Impatience",
+      "fr": "Impatience"
+     },
+     "example": "It's about time you called your mother."
+    },
+    {
+     "label": {
+      "en": "Preferences",
+      "fr": "Préférences"
+     },
+     "example": "I'd rather we met in person."
+    },
+    {
+     "label": {
+      "en": "Formal requests",
+      "fr": "Demandes soutenues"
+     },
+     "example": "We ask that all phones be switched off."
+    }
+   ],
+   "signalWords": [
+    "if only",
+    "wish",
+    "it's time",
+    "I'd rather",
+    "as if",
+    "that ... be"
+   ],
+   "frenchTip": {
+    "en": "French uses the subjunctive or the imperfect in many of these; English uses the past (or the base verb after suggest). Don't copy the French tense.",
+    "fr": "Le français emploie le subjonctif ou l'imparfait dans beaucoup de ces cas ; l'anglais emploie le prétérit (ou la base verbale après suggest). Ne copiez pas le temps français."
+   },
+   "commonMistakes": [
+    "hope_wish",
+    "its_time_past",
+    "would_rather_you",
+    "as_if_tense",
+    "subjunctive_base"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Si seulement je l'avais écouté.'",
+       "fr": "« Si seulement je l'avais écouté. »"
+      },
+      "back": "If only I had listened to him."
+     },
+     {
+      "front": {
+       "en": "'Je préférerais qu'on se voie.'",
+       "fr": "« Je préférerais qu'on se voie. »"
+      },
+      "back": "I'd rather we met."
+     },
+     {
+      "front": {
+       "en": "'J'exige qu'il s'excuse.'",
+       "fr": "« J'exige qu'il s'excuse. »"
+      },
+      "back": "I insist that he apologise."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one sentence each with if only, it's time, I'd rather you, as if and insist that, all about the same situation at work.",
+      "fr": "Écrivez une phrase avec if only, it's time, I'd rather you, as if et insist that, toutes sur la même situation au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ur01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "If only I ___ to your advice last year!",
+     "options": [
+      {
+       "text": "had listened",
+       "correct": true
+      },
+      {
+       "text": "listened",
+       "correct": false,
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "listen",
+       "correct": false,
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "would listen",
+       "correct": false,
+       "mistake": "hope_wish"
+      }
+     ],
+     "explanation": {
+      "en": "Past regret: past perfect.",
+      "fr": "Regret passé : past perfect."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur02",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I'd rather we ___ (meet) in person.",
+     "answers": [
+      "met"
+     ],
+     "commonWrong": [
+      {
+       "text": "meet",
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "will meet",
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "to meet",
+       "mistake": "would_rather_you"
+      }
+     ],
+     "explanation": {
+      "en": "I'd rather + subject + past.",
+      "fr": "I'd rather + sujet + prétérit."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's about time you ___ your inbox. You have 3,000 emails!",
+     "options": [
+      {
+       "text": "cleared",
+       "correct": true
+      },
+      {
+       "text": "clear",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "cleaning",
+       "correct": false,
+       "mistake": "its_time_past"
+      },
+      {
+       "text": "will clear",
+       "correct": false,
+       "mistake": "its_time_past"
+      }
+     ],
+     "explanation": {
+      "en": "about time + past.",
+      "fr": "about time + prétérit."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur04",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "He acted as if nothing happens.",
+     "answers": [
+      "He acted as if nothing had happened.",
+      "He acted as though nothing had happened."
+     ],
+     "mistake": "as_if_tense",
+     "explanation": {
+      "en": "Unreal past: had happened.",
+      "fr": "Passé irréel : had happened."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "I insist that he ___ (apologise) to the client.",
+     "answers": [
+      "apologise",
+      "apologize",
+      "should apologise",
+      "should apologize"
+     ],
+     "commonWrong": [
+      {
+       "text": "apologises",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "apologizes",
+       "mistake": "subjunctive_base"
+      },
+      {
+       "text": "to apologise",
+       "mistake": "subjunctive_base"
+      }
+     ],
+     "explanation": {
+      "en": "insist that + base verb.",
+      "fr": "insist that + base verbale."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "I ___ you'd told me earlier. Now it's too late.",
+     "options": [
+      {
+       "text": "wish",
+       "correct": true
+      },
+      {
+       "text": "hope",
+       "correct": false,
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "would rather",
+       "correct": false,
+       "mistake": "would_rather_you"
+      },
+      {
+       "text": "suppose",
+       "correct": false,
+       "mistake": "suppose_past"
+      }
+     ],
+     "explanation": {
+      "en": "Regret about the past: wish.",
+      "fr": "Regret sur le passé : wish."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We ask that all phones are switched off during the exam.",
+     "answers": [
+      "We ask that all phones be switched off during the exam.",
+      "We ask that all phones should be switched off during the exam."
+     ],
+     "mistake": "subjunctive_base",
+     "explanation": {
+      "en": "ask that + be.",
+      "fr": "ask that + be."
+     },
+     "unit": "unreal_review"
+    },
+    {
+     "id": "ur08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'If only'.",
+      "fr": "Réécrivez avec « If only »."
+     },
+     "prompt": "I regret that I didn't buy the tickets earlier.",
+     "answers": [
+      "If only I had bought the tickets earlier.",
+      "If only I'd bought the tickets earlier.",
+      "If only I had bought the tickets earlier!",
+      "If only I'd bought the tickets earlier!"
+     ],
+     "commonWrong": [
+      {
+       "text": "If only I bought the tickets earlier.",
+       "mistake": "hope_wish"
+      },
+      {
+       "text": "If only I would buy the tickets earlier.",
+       "mistake": "hope_wish"
+      }
+     ],
+     "explanation": {
+      "en": "If only + past perfect.",
+      "fr": "If only + past perfect."
+     },
+     "unit": "unreal_review"
+    }
+   ]
+  }
+ ]
+}

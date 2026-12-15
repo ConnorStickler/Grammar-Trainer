@@ -1,0 +1,5641 @@
+{
+ "meta": {
+  "title": {
+   "en": "English tenses: content bank",
+   "fr": "Les temps en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-11",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "present": {
+    "en": "Present",
+    "fr": "Présent"
+   },
+   "past": {
+    "en": "Past",
+    "fr": "Passé"
+   },
+   "future": {
+    "en": "Future",
+    "fr": "Futur"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap with the verb in brackets.",
+    "fr": "Complétez avec le verbe entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Compare after lower-casing, trimming, collapsing spaces, dropping final punctuation and treating ' and ’ the same. Expand contractions on both sides ('ll→ will, 're→ are, 's→ is/has, 've→ have, 'm→ am, n't→ not) before comparing. For two-gap items, answers use ' / ' between gaps. Any wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_tense' note.",
+  "counts": {
+   "tenses": 14,
+   "items": 136,
+   "mistakes": 55,
+   "byLevel": {
+    "A1": 12,
+    "A2": 41,
+    "B1": 41,
+    "B2": 29,
+    "C1": 13
+   },
+   "byType": {
+    "gap": 37,
+    "mcq": 51,
+    "fix": 36,
+    "transform": 12
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_tense": {
+   "en": "This tense doesn't fit the meaning here. Look at the time words and ask: is the action finished, in progress, repeated, or planned?",
+   "fr": "Ce temps ne correspond pas au sens ici. Regardez les marqueurs de temps et demandez-vous : l'action est-elle terminée, en cours, habituelle ou prévue ?"
+  },
+  "spelling_ing": {
+   "en": "Check the -ing spelling: drop a final silent -e (make → making), double a final consonant after one stressed vowel (run → running, plan → planning), and change -ie to -y (lie → lying).",
+   "fr": "Vérifiez l'orthographe en -ing : on supprime le -e muet final (make → making), on double la consonne finale après une seule voyelle accentuée (run → running, plan → planning), et -ie devient -y (lie → lying)."
+  },
+  "stative_continuous": {
+   "en": "Stative verbs (know, believe, need, want, own, belong, understand, prefer, mean...) describe states, not actions, so they are not normally used in continuous forms.",
+   "fr": "Les verbes d'état (know, believe, need, want, own, belong, understand, prefer, mean...) décrivent un état et non une action : on ne les emploie normalement pas à la forme continue (be + -ing)."
+  },
+  "missing_be": {
+   "en": "Continuous forms need the verb BE before the -ing form: I am working, she was calling, they have been waiting.",
+   "fr": "Les formes continues ont besoin de l'auxiliaire BE devant la forme en -ing : I am working, she was calling, they have been waiting."
+  },
+  "double_aux_main": {
+   "en": "After an auxiliary (do/does/did, will, can...) the main verb stays in the base form, with no -s, no -ed and no 'to'.",
+   "fr": "Après un auxiliaire (do/does/did, will, can...), le verbe principal reste à la base verbale : pas de -s, pas de -ed et pas de « to »."
+  },
+  "word_order_question": {
+   "en": "In questions, the auxiliary comes before the subject: Do you..., Is she..., Have they..., Did he..., Will you...",
+   "fr": "Dans une question, l'auxiliaire se place avant le sujet : Do you..., Is she..., Have they..., Did he..., Will you..."
+  },
+  "missing_do": {
+   "en": "Ordinary verbs need do/does/did to make negatives and questions: I don't eat, Does she work?, We didn't go.",
+   "fr": "Les verbes ordinaires ont besoin de do/does/did pour la négation et la question : I don't eat, Does she work?, We didn't go."
+  },
+  "be_agreement": {
+   "en": "Match BE to the subject: I am, he/she/it is, you/we/they are.",
+   "fr": "Accordez BE avec le sujet : I am, he/she/it is, you/we/they are."
+  },
+  "missing_ing": {
+   "en": "After BE in a continuous form, the verb needs -ing: are holding, not 'are hold'.",
+   "fr": "Après BE dans une forme continue, le verbe prend -ing : are holding, et non « are hold »."
+  },
+  "third_person_s": {
+   "en": "With he, she, it (or one person/thing), the present simple adds -s or -es: she works, it goes, the manager watches.",
+   "fr": "Avec he, she, it (ou une seule personne/chose), le présent simple prend un -s ou -es : she works, it goes, the manager watches."
+  },
+  "s_with_plural": {
+   "en": "Don't add -s with I, you, we, they or plural subjects: they work, my colleagues live, we need.",
+   "fr": "Pas de -s avec I, you, we, they ou un sujet au pluriel : they work, my colleagues live, we need."
+  },
+  "does_plus_s": {
+   "en": "After does/doesn't the -s has already been used, so the main verb takes no -s: Does she work? She doesn't work.",
+   "fr": "Après does/doesn't, le -s est déjà porté par l'auxiliaire : le verbe principal reste sans -s. Does she work? She doesn't work."
+  },
+  "do_vs_does": {
+   "en": "Use does/doesn't with he, she, it and do/don't with I, you, we, they.",
+   "fr": "On utilise does/doesn't avec he, she, it et do/don't avec I, you, we, they."
+  },
+  "continuous_for_habit": {
+   "en": "For routines, habits, timetables and permanent facts, use the present simple, not the continuous: I check my emails every morning.",
+   "fr": "Pour les routines, habitudes, horaires et faits permanents, on utilise le présent simple et non la forme continue : I check my emails every morning."
+  },
+  "es_spelling": {
+   "en": "Verbs ending in -s, -sh, -ch, -x, -o add -es (watches, goes, fixes); consonant + y becomes -ies (studies, carries).",
+   "fr": "Les verbes en -s, -sh, -ch, -x, -o prennent -es (watches, goes, fixes) ; consonne + y devient -ies (studies, carries)."
+  },
+  "be_plus_base": {
+   "en": "Don't put BE in front of an ordinary present simple verb: say 'I work', not 'I am work'. BE is only used before an -ing form, an adjective or a noun.",
+   "fr": "Ne mettez pas BE devant un verbe au présent simple : on dit « I work » et non « I am work ». BE s'emploie devant une forme en -ing, un adjectif ou un nom."
+  },
+  "simple_for_now": {
+   "en": "For an action happening now or around now (a temporary situation), use the present continuous: I'm working on the report at the moment.",
+   "fr": "Pour une action en cours maintenant ou en ce moment (situation temporaire), on utilise le présent continu : I'm working on the report at the moment."
+  },
+  "pp_finished_time": {
+   "en": "Don't use the present perfect with a finished time (yesterday, last week, in 2019, two days ago, when I was...). Use the past simple. Careful: the French passé composé does both jobs, English doesn't.",
+   "fr": "On n'emploie pas le present perfect avec un moment terminé (yesterday, last week, in 2019, two days ago, when I was...). On utilise le prétérit. Attention : le passé composé français couvre les deux cas, pas l'anglais."
+  },
+  "past_for_pp": {
+   "en": "When the time period is not finished (today, this week, ever, never, yet, already, so far) or the result matters now, use the present perfect: I've already sent it.",
+   "fr": "Quand la période n'est pas terminée (today, this week, ever, never, yet, already, so far) ou que le résultat compte maintenant, on utilise le present perfect : I've already sent it."
+  },
+  "present_for_duration": {
+   "en": "French uses the present with 'depuis', but English uses the present perfect (simple or continuous) for something that started in the past and is still true: I've worked here since 2020, not 'I work here since 2020'.",
+   "fr": "Le français utilise le présent avec « depuis », mais l'anglais utilise le present perfect (simple ou continu) pour une situation commencée dans le passé et toujours vraie : I've worked here since 2020, et non « I work here since 2020 »."
+  },
+  "for_since": {
+   "en": "Use 'for' with a length of time (for three years, for two hours) and 'since' with a starting point (since 2019, since Monday, since I joined).",
+   "fr": "On utilise « for » avec une durée (for three years, for two hours) et « since » avec un point de départ (since 2019, since Monday, since I joined)."
+  },
+  "wrong_participle": {
+   "en": "The present perfect uses have/has + past participle (3rd column): go-went-GONE, write-wrote-WRITTEN, see-saw-SEEN. Don't use the past simple form.",
+   "fr": "Le present perfect se construit avec have/has + participe passé (3e colonne) : go-went-GONE, write-wrote-WRITTEN, see-saw-SEEN. N'utilisez pas la forme du prétérit."
+  },
+  "have_vs_has": {
+   "en": "Use has with he, she, it and have with I, you, we, they.",
+   "fr": "On utilise has avec he, she, it et have avec I, you, we, they."
+  },
+  "been_vs_gone": {
+   "en": "'She has gone to Paris' means she is there now. 'She has been to Paris' means she went and came back (experience).",
+   "fr": "« She has gone to Paris » signifie qu'elle y est encore. « She has been to Paris » signifie qu'elle y est allée et revenue (expérience)."
+  },
+  "yet_already_position": {
+   "en": "'Already' usually goes between have and the participle (I've already done it); 'yet' goes at the end of negatives and questions (Have you finished yet?).",
+   "fr": "« Already » se place généralement entre have et le participe (I've already done it) ; « yet » se place en fin de phrase négative ou interrogative (Have you finished yet?)."
+  },
+  "ppc_for_quantity": {
+   "en": "When you say how many or how much has been completed (three reports, 50 emails), use the present perfect simple, not the continuous: I've written three reports.",
+   "fr": "Quand on indique combien a été accompli (three reports, 50 emails), on utilise le present perfect simple et non la forme continue : I've written three reports."
+  },
+  "pp_for_activity_duration": {
+   "en": "To stress how long an ongoing activity has lasted, or to explain a present result of a recent activity (tired, out of breath), the present perfect continuous is the natural choice: I've been waiting for 20 minutes.",
+   "fr": "Pour insister sur la durée d'une activité toujours en cours, ou expliquer un résultat visible d'une activité récente (fatigué, essoufflé), le present perfect continu est le choix naturel : I've been waiting for 20 minutes."
+  },
+  "been_missing": {
+   "en": "The present perfect continuous needs three parts: have/has + been + -ing. Don't forget 'been'.",
+   "fr": "Le present perfect continu comporte trois éléments : have/has + been + -ing. N'oubliez pas « been »."
+  },
+  "irregular_past": {
+   "en": "This verb is irregular: learn its past form (go → went, buy → bought, take → took, think → thought). Don't add -ed.",
+   "fr": "Ce verbe est irrégulier : apprenez sa forme au prétérit (go → went, buy → bought, take → took, think → thought). N'ajoutez pas -ed."
+  },
+  "did_plus_past": {
+   "en": "After did/didn't, the main verb goes back to the base form: Did you go? I didn't see it. (not 'Did you went', 'didn't saw')",
+   "fr": "Après did/didn't, le verbe principal revient à la base verbale : Did you go? I didn't see it. (et non « Did you went », « didn't saw »)."
+  },
+  "ed_spelling": {
+   "en": "Check the -ed spelling: stop → stopped, plan → planned, study → studied, but play → played.",
+   "fr": "Vérifiez l'orthographe en -ed : stop → stopped, plan → planned, study → studied, mais play → played."
+  },
+  "pp_for_past": {
+   "en": "A finished time (yesterday, last Monday, in 2018, ago) needs the past simple: I sent it yesterday.",
+   "fr": "Un moment terminé (yesterday, last Monday, in 2018, ago) demande le prétérit : I sent it yesterday."
+  },
+  "was_were": {
+   "en": "Use was with I, he, she, it and were with you, we, they.",
+   "fr": "On utilise was avec I, he, she, it et were avec you, we, they."
+  },
+  "past_simple_for_background": {
+   "en": "For an action in progress at a moment in the past, or the background when something else happened, use the past continuous: I was driving when you called.",
+   "fr": "Pour une action en cours à un moment du passé, ou le décor au moment où autre chose s'est produit, on utilise le prétérit continu (past continuous) : I was driving when you called."
+  },
+  "continuous_for_short_action": {
+   "en": "The short action that interrupts (when the phone rang, when he arrived) is in the past simple, not the continuous.",
+   "fr": "L'action courte qui interrompt (when the phone rang, when he arrived) se met au prétérit simple, pas à la forme continue."
+  },
+  "imparfait_transfer": {
+   "en": "The French imparfait is not always the past continuous. For past habits or states, English uses the past simple or 'used to': When I was a student, I lived in Lyon.",
+   "fr": "L'imparfait français ne correspond pas toujours au past continuous. Pour une habitude ou un état passé, l'anglais emploie le prétérit simple ou « used to » : When I was a student, I lived in Lyon."
+  },
+  "past_for_earlier_past": {
+   "en": "When one past action happened before another past action or moment, and the order matters, use the past perfect (had + past participle) for the earlier one: When I arrived, the meeting had already started.",
+   "fr": "Quand une action passée a eu lieu avant une autre action ou un autre moment du passé, et que l'ordre compte, on utilise le past perfect (had + participe passé) pour la plus ancienne : When I arrived, the meeting had already started."
+  },
+  "pastperf_unneeded": {
+   "en": "If the actions are told in the order they happened, the past simple is enough: I opened the file and read it.",
+   "fr": "Si les actions sont racontées dans l'ordre chronologique, le prétérit suffit : I opened the file and read it."
+  },
+  "had_participle": {
+   "en": "The past perfect is had + past participle (3rd column): had gone, had written, had left.",
+   "fr": "Le past perfect se forme avec had + participe passé (3e colonne) : had gone, had written, had left."
+  },
+  "pastperfcont_for_duration": {
+   "en": "To show how long an activity had been going on before a past moment, use the past perfect continuous: She had been working there for ten years when she resigned.",
+   "fr": "Pour exprimer depuis combien de temps une activité durait avant un moment du passé, on utilise le past perfect continu : She had been working there for ten years when she resigned."
+  },
+  "imparfait_depuis": {
+   "en": "French uses the imparfait with 'depuis' (J'attendais depuis une heure), but English uses the past perfect continuous: I had been waiting for an hour.",
+   "fr": "Le français emploie l'imparfait avec « depuis » (J'attendais depuis une heure), mais l'anglais utilise le past perfect continu : I had been waiting for an hour."
+  },
+  "will_plus_to": {
+   "en": "After will, use the base verb without 'to': I will call, not 'I will to call'.",
+   "fr": "Après will, on emploie la base verbale sans « to » : I will call, et non « I will to call »."
+  },
+  "will_plus_s": {
+   "en": "Will never changes and the verb after it takes no -s: she will send, not 'she will sends'.",
+   "fr": "Will est invariable et le verbe qui suit ne prend pas de -s : she will send, et non « she will sends »."
+  },
+  "future_in_time_clause": {
+   "en": "After when, as soon as, before, after, until, once, if, English uses a present tense, not will, even for the future: I'll call you when I arrive. (French says 'quand j'arriverai', English doesn't.)",
+   "fr": "Après when, as soon as, before, after, until, once, if, l'anglais utilise un temps du présent et non will, même pour le futur : I'll call you when I arrive. (Le français dit « quand j'arriverai », pas l'anglais.)"
+  },
+  "will_for_arrangement": {
+   "en": "For a fixed arrangement with other people (a meeting, an appointment, a booking), use the present continuous: I'm meeting the client on Tuesday.",
+   "fr": "Pour un rendez-vous ou un arrangement déjà fixé avec d'autres personnes, on utilise le présent continu : I'm meeting the client on Tuesday."
+  },
+  "will_for_plan": {
+   "en": "For an intention you decided before speaking, use 'be going to': I'm going to ask for a raise.",
+   "fr": "Pour une intention décidée avant de parler, on utilise « be going to » : I'm going to ask for a raise."
+  },
+  "going_to_for_decision": {
+   "en": "For a decision you make at the moment of speaking, or an offer or promise, use will: 'The printer's jammed.' 'I'll fix it.'",
+   "fr": "Pour une décision prise au moment où l'on parle, une offre ou une promesse, on utilise will : « The printer's jammed. » « I'll fix it. »"
+  },
+  "going_to_missing_be": {
+   "en": "'Going to' needs BE before it: I'm going to, she's going to, they're going to.",
+   "fr": "« Going to » a besoin de BE devant : I'm going to, she's going to, they're going to."
+  },
+  "evidence_prediction": {
+   "en": "When you predict from what you can see now (evidence), use 'be going to': Look at those clouds, it's going to rain.",
+   "fr": "Pour une prédiction basée sur un indice présent, on utilise « be going to » : Look at those clouds, it's going to rain."
+  },
+  "timetable_simple": {
+   "en": "For timetables and schedules (trains, flights, courses, opening hours), use the present simple: The train leaves at 7.15.",
+   "fr": "Pour les horaires et programmes officiels (trains, vols, cours, heures d'ouverture), on utilise le présent simple : The train leaves at 7.15."
+  },
+  "present_simple_for_arrangement": {
+   "en": "For personal arrangements, use the present continuous, not the present simple: We're having dinner with the team on Friday.",
+   "fr": "Pour un arrangement personnel, on utilise le présent continu et non le présent simple : We're having dinner with the team on Friday."
+  },
+  "future_continuous_needed": {
+   "en": "For an action that will be in progress at a moment in the future, use will be + -ing: This time tomorrow I'll be flying to Montreal.",
+   "fr": "Pour une action qui sera en cours à un moment précis du futur, on utilise will be + -ing : This time tomorrow I'll be flying to Montreal."
+  },
+  "future_perfect_needed": {
+   "en": "With 'by' + a future time (by Friday, by the end of the year), use the future perfect for something completed before then: I'll have finished it by Friday.",
+   "fr": "Avec « by » + un moment futur (by Friday, by the end of the year), on utilise le futur antérieur anglais (will have + participe) pour une action terminée avant ce moment : I'll have finished it by Friday."
+  },
+  "will_have_form": {
+   "en": "The future perfect is will have + past participle (never 'will has'): she will have left.",
+   "fr": "Le future perfect se forme avec will have + participe passé (jamais « will has ») : she will have left."
+  },
+  "fpc_needed": {
+   "en": "To say how long an activity will have lasted at a future point, use will have been + -ing: By June, I'll have been working here for ten years.",
+   "fr": "Pour dire combien de temps une activité aura duré à un moment futur, on utilise will have been + -ing : By June, I'll have been working here for ten years."
+  }
+ },
+ "tenses": [
+  {
+   "id": "present_simple",
+   "name": {
+    "en": "Present simple",
+    "fr": "Présent simple"
+   },
+   "group": "present",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": "repeated",
+   "summary": {
+    "en": "For habits, routines, permanent situations, facts and timetables.",
+    "fr": "Pour les habitudes, les routines, les situations permanentes, les vérités générales et les horaires."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "I/you/we/they + verb · he/she/it + verb-s",
+      "fr": "I/you/we/they + verbe · he/she/it + verbe-s"
+     },
+     "examples": [
+      "I work in finance.",
+      "She works in finance."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + don't/doesn't + verb",
+      "fr": "sujet + don't/doesn't + verbe"
+     },
+     "examples": [
+      "I don't work on Fridays.",
+      "He doesn't drink coffee."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do/Does + subject + verb?",
+      "fr": "Do/Does + sujet + verbe?"
+     },
+     "examples": [
+      "Do you travel for work?",
+      "Does the shop open on Sundays?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "He/she/it adds -s. Verbs ending in -s, -sh, -ch, -x, -o add -es (watches, goes); consonant + y → -ies (studies). Have → has.",
+    "fr": "Avec he/she/it on ajoute -s. Les verbes en -s, -sh, -ch, -x, -o prennent -es (watches, goes) ; consonne + y → -ies (studies). Have → has."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Habits and routines",
+      "fr": "Habitudes et routines"
+     },
+     "example": "I check my emails every morning."
+    },
+    {
+     "label": {
+      "en": "Permanent situations",
+      "fr": "Situations permanentes"
+     },
+     "example": "Our company employs 200 people."
+    },
+    {
+     "label": {
+      "en": "Facts and general truths",
+      "fr": "Faits et vérités générales"
+     },
+     "example": "Water boils at 100°C."
+    },
+    {
+     "label": {
+      "en": "Timetables and schedules",
+      "fr": "Horaires et programmes"
+     },
+     "example": "The meeting starts at 9."
+    },
+    {
+     "label": {
+      "en": "States (know, like, need, believe...)",
+      "fr": "États (know, like, need, believe...)"
+     },
+     "example": "I need more time."
+    }
+   ],
+   "signalWords": [
+    "always",
+    "usually",
+    "often",
+    "sometimes",
+    "rarely",
+    "never",
+    "every day/week",
+    "on Mondays",
+    "once a month"
+   ],
+   "frenchTip": {
+    "en": "French uses one present for 'je travaille' (habit) and 'je travaille' (right now). English separates them: I work (habit) / I'm working (now). Frequency adverbs go before the main verb: I often travel (not 'I travel often' in most cases), but after BE: I'm often late.",
+    "fr": "Le français a un seul présent pour « je travaille » (habitude) et « je travaille » (en ce moment). L'anglais les distingue : I work (habitude) / I'm working (maintenant). Les adverbes de fréquence se placent avant le verbe principal : I often travel, mais après BE : I'm often late."
+   },
+   "commonMistakes": [
+    "third_person_s",
+    "does_plus_s",
+    "do_vs_does",
+    "be_plus_base",
+    "continuous_for_habit",
+    "es_spelling"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Present simple with he/she/it?",
+       "fr": "Présent simple avec he/she/it ?"
+      },
+      "back": "verb + -s: she works, he goes, it costs"
+     },
+     {
+      "front": {
+       "en": "Negative with he/she/it?",
+       "fr": "Négation avec he/she/it ?"
+      },
+      "back": "doesn't + base verb: he doesn't work"
+     },
+     {
+      "front": {
+       "en": "Question in the present simple?",
+       "fr": "Question au présent simple ?"
+      },
+      "back": "Do/Does + subject + verb: Does she work here?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about your work routine.",
+      "fr": "Écrivez trois phrases sur votre routine de travail."
+     },
+     {
+      "en": "Write one fact about your company or your town.",
+      "fr": "Écrivez un fait sur votre entreprise ou votre ville."
+     },
+     {
+      "en": "Write one question you could ask a new colleague.",
+      "fr": "Écrivez une question que vous pourriez poser à un nouveau collègue."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ps01",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "My manager ___ (work) from home on Fridays.",
+     "answers": [
+      "works"
+     ],
+     "commonWrong": [
+      {
+       "text": "work",
+       "mistake": "third_person_s"
+      },
+      {
+       "text": "is working",
+       "mistake": "continuous_for_habit"
+      },
+      {
+       "text": "is work",
+       "mistake": "be_plus_base"
+      }
+     ],
+     "explanation": {
+      "en": "A routine ('on Fridays') with 'my manager' (= he/she): present simple + -s.",
+      "fr": "Une routine (« on Fridays ») avec « my manager » (= he/she) : présent simple + -s."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "We ___ (not / eat) meat.",
+     "answers": [
+      "don't eat",
+      "do not eat"
+     ],
+     "commonWrong": [
+      {
+       "text": "doesn't eat",
+       "mistake": "do_vs_does"
+      },
+      {
+       "text": "not eat",
+       "mistake": "missing_do"
+      },
+      {
+       "text": "aren't eat",
+       "mistake": "be_plus_base"
+      }
+     ],
+     "explanation": {
+      "en": "Negative with 'we': don't + base verb.",
+      "fr": "Négation avec « we » : don't + base verbale."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps03",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "___ she ___ (speak) German?",
+     "answers": [
+      "Does / speak",
+      "Does speak"
+     ],
+     "commonWrong": [
+      {
+       "text": "Does / speaks",
+       "mistake": "does_plus_s"
+      },
+      {
+       "text": "Do / speak",
+       "mistake": "do_vs_does"
+      },
+      {
+       "text": "Is / speak",
+       "mistake": "be_plus_base"
+      }
+     ],
+     "explanation": {
+      "en": "Question with 'she': Does + subject + base verb (no -s on speak).",
+      "fr": "Question avec « she » : Does + sujet + base verbale (pas de -s sur speak)."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps04",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "The bus ___ every ten minutes.",
+     "options": [
+      {
+       "text": "goes",
+       "correct": true
+      },
+      {
+       "text": "go",
+       "correct": false,
+       "mistake": "third_person_s"
+      },
+      {
+       "text": "gos",
+       "correct": false,
+       "mistake": "es_spelling"
+      },
+      {
+       "text": "is going",
+       "correct": false,
+       "mistake": "continuous_for_habit"
+      }
+     ],
+     "explanation": {
+      "en": "A regular timetable with 'the bus' (= it): goes (go + -es).",
+      "fr": "Un horaire régulier avec « the bus » (= it) : goes (go + -es)."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She ___ the sales team, so she knows all the clients.",
+     "options": [
+      {
+       "text": "manages",
+       "correct": true
+      },
+      {
+       "text": "manage",
+       "correct": false,
+       "mistake": "third_person_s"
+      },
+      {
+       "text": "is managing",
+       "correct": false,
+       "mistake": "continuous_for_habit"
+      },
+      {
+       "text": "does manage",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "A permanent job situation: present simple, with -s for 'she'.",
+      "fr": "Une situation professionnelle permanente : présent simple, avec -s pour « she »."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps06",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "He don't like long meetings.",
+     "answers": [
+      "He doesn't like long meetings.",
+      "He does not like long meetings."
+     ],
+     "mistake": "do_vs_does",
+     "explanation": {
+      "en": "With 'he' the negative is doesn't: He doesn't like long meetings.",
+      "fr": "Avec « he », la négation est doesn't : He doesn't like long meetings."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps07",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "My sister studys law in Bordeaux.",
+     "answers": [
+      "My sister studies law in Bordeaux."
+     ],
+     "mistake": "es_spelling",
+     "explanation": {
+      "en": "Consonant + y → -ies: study → studies.",
+      "fr": "Consonne + y → -ies : study → studies."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps08",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Does your company has an office in Lyon?",
+     "answers": [
+      "Does your company have an office in Lyon?"
+     ],
+     "mistake": "does_plus_s",
+     "explanation": {
+      "en": "After 'does', use the base verb: have, not has.",
+      "fr": "Après « does », on emploie la base verbale : have et non has."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps09",
+     "type": "transform",
+     "level": "A1",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "They work in the same building.",
+     "answers": [
+      "Do they work in the same building?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Are they work in the same building?",
+       "mistake": "be_plus_base"
+      },
+      {
+       "text": "They work in the same building?",
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Do + they + base verb.",
+      "fr": "Do + they + base verbale."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps10",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "The new software saves a lot of time.",
+     "answers": [
+      "The new software doesn't save a lot of time.",
+      "The new software does not save a lot of time."
+     ],
+     "commonWrong": [
+      {
+       "text": "The new software doesn't saves a lot of time.",
+       "mistake": "does_plus_s"
+      },
+      {
+       "text": "The new software don't save a lot of time.",
+       "mistake": "do_vs_does"
+      }
+     ],
+     "explanation": {
+      "en": "doesn't + base verb: save, not saves.",
+      "fr": "doesn't + base verbale : save et non saves."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps11",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I ___ what you mean, but I don't agree.",
+     "options": [
+      {
+       "text": "understand",
+       "correct": true
+      },
+      {
+       "text": "am understanding",
+       "correct": false,
+       "mistake": "stative_continuous"
+      },
+      {
+       "text": "understands",
+       "correct": false,
+       "mistake": "s_with_plural"
+      },
+      {
+       "text": "have understand",
+       "correct": false,
+       "mistake": "wrong_participle"
+      }
+     ],
+     "explanation": {
+      "en": "'Understand' is a stative verb: present simple, not continuous.",
+      "fr": "« Understand » est un verbe d'état : présent simple, pas de forme continue."
+     },
+     "tense": "present_simple"
+    },
+    {
+     "id": "ps12",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "This contract ___ (belong) to the legal department, not to us.",
+     "answers": [
+      "belongs"
+     ],
+     "commonWrong": [
+      {
+       "text": "is belonging",
+       "mistake": "stative_continuous"
+      },
+      {
+       "text": "belong",
+       "mistake": "third_person_s"
+      }
+     ],
+     "explanation": {
+      "en": "'Belong' is a stative verb: present simple, with -s for 'this contract'.",
+      "fr": "« Belong » est un verbe d'état : présent simple, avec -s pour « this contract »."
+     },
+     "tense": "present_simple"
+    }
+   ]
+  },
+  {
+   "id": "present_continuous",
+   "name": {
+    "en": "Present continuous",
+    "fr": "Présent continu (be + -ing)"
+   },
+   "group": "present",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": "now",
+   "summary": {
+    "en": "For actions happening now, temporary situations, changes in progress and (see the future section) arrangements.",
+    "fr": "Pour les actions en cours, les situations temporaires, les évolutions en cours et (voir la partie futur) les arrangements prévus."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + am/is/are + verb-ing",
+      "fr": "sujet + am/is/are + verbe-ing"
+     },
+     "examples": [
+      "I'm writing the report.",
+      "They're working remotely this month."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + am not/isn't/aren't + verb-ing",
+      "fr": "sujet + am not/isn't/aren't + verbe-ing"
+     },
+     "examples": [
+      "She isn't answering her phone."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Am/Is/Are + subject + verb-ing?",
+      "fr": "Am/Is/Are + sujet + verbe-ing?"
+     },
+     "examples": [
+      "Are you listening?",
+      "What is he working on?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Spelling: make → making, run → running, plan → planning, lie → lying. Stative verbs (know, want, need, believe, own...) are not usually used in this form.",
+    "fr": "Orthographe : make → making, run → running, plan → planning, lie → lying. Les verbes d'état (know, want, need, believe, own...) ne s'emploient généralement pas à cette forme."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Happening now",
+      "fr": "En cours maintenant"
+     },
+     "example": "Sorry, I'm talking to a client."
+    },
+    {
+     "label": {
+      "en": "Temporary situations",
+      "fr": "Situations temporaires"
+     },
+     "example": "I'm staying at a hotel until my flat is ready."
+    },
+    {
+     "label": {
+      "en": "Trends and changes",
+      "fr": "Tendances et évolutions"
+     },
+     "example": "Prices are rising."
+    },
+    {
+     "label": {
+      "en": "Annoying habits (with always)",
+      "fr": "Habitudes agaçantes (avec always)"
+     },
+     "example": "He's always interrupting me!"
+    }
+   ],
+   "signalWords": [
+    "now",
+    "right now",
+    "at the moment",
+    "currently",
+    "this week/month",
+    "today",
+    "Look!",
+    "Listen!"
+   ],
+   "frenchTip": {
+    "en": "Think of 'être en train de'. If you can say 'je suis en train de...' in French, the present continuous is usually right. If it's a habit, use the present simple.",
+    "fr": "Pensez à « être en train de ». Si vous pouvez dire « je suis en train de... », le présent continu est généralement correct. S'il s'agit d'une habitude, utilisez le présent simple."
+   },
+   "commonMistakes": [
+    "simple_for_now",
+    "missing_be",
+    "stative_continuous",
+    "spelling_ing",
+    "continuous_for_habit"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Form of the present continuous?",
+       "fr": "Forme du présent continu ?"
+      },
+      "back": "am/is/are + verb-ing: I'm working"
+     },
+     {
+      "front": {
+       "en": "Which verbs don't take -ing (usually)?",
+       "fr": "Quels verbes ne prennent pas -ing (en général) ?"
+      },
+      "back": "state verbs: know, want, need, believe, own, prefer"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you are working on this week.",
+      "fr": "Écrivez sur quoi vous travaillez cette semaine."
+     },
+     {
+      "en": "Write one change that is happening in your industry.",
+      "fr": "Écrivez une évolution en cours dans votre secteur."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pc01",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Shh! The baby ___ (sleep).",
+     "answers": [
+      "is sleeping",
+      "'s sleeping"
+     ],
+     "commonWrong": [
+      {
+       "text": "sleeps",
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "sleeping",
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Happening right now: is + -ing.",
+      "fr": "En cours maintenant : is + -ing."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc02",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "I can't talk now, I ___ (drive).",
+     "answers": [
+      "am driving",
+      "'m driving"
+     ],
+     "commonWrong": [
+      {
+       "text": "drive",
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "driving",
+       "mistake": "missing_be"
+      },
+      {
+       "text": "am driveing",
+       "mistake": "spelling_ing"
+      }
+     ],
+     "explanation": {
+      "en": "Happening now: am + driving (drive loses its -e).",
+      "fr": "En cours : am + driving (drive perd son -e)."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Look! Someone ___ in the boss's office.",
+     "options": [
+      {
+       "text": "is sitting",
+       "correct": true
+      },
+      {
+       "text": "sits",
+       "correct": false,
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "is siting",
+       "correct": false,
+       "mistake": "spelling_ing"
+      },
+      {
+       "text": "sitting",
+       "correct": false,
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "'Look!' shows it's happening now. Sit → sitting (double t).",
+      "fr": "« Look! » montre que c'est en cours. Sit → sitting (on double le t)."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "This month we ___ on a new project for a Canadian client.",
+     "options": [
+      {
+       "text": "are working",
+       "correct": true
+      },
+      {
+       "text": "work",
+       "correct": false,
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "working",
+       "correct": false,
+       "mistake": "missing_be"
+      },
+      {
+       "text": "is working",
+       "correct": false,
+       "mistake": "be_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "A temporary situation ('this month'): are + working, because 'we' takes are.",
+      "fr": "Une situation temporaire (« this month ») : are + working, car « we » prend are."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I ___ you need more time, so let's move the deadline.",
+     "options": [
+      {
+       "text": "know",
+       "correct": true
+      },
+      {
+       "text": "am knowing",
+       "correct": false,
+       "mistake": "stative_continuous"
+      },
+      {
+       "text": "knowing",
+       "correct": false,
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "'Know' is a stative verb, so it stays in the present simple even about now.",
+      "fr": "« Know » est un verbe d'état : il reste au présent simple, même pour parler du moment présent."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc06",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "She is runing in the park now.",
+     "answers": [
+      "She is running in the park now.",
+      "She's running in the park now."
+     ],
+     "mistake": "spelling_ing",
+     "explanation": {
+      "en": "Run → running: one vowel + one consonant, so double the n.",
+      "fr": "Run → running : une voyelle + une consonne, on double le n."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc07",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Why you are laughing?",
+     "answers": [
+      "Why are you laughing?"
+     ],
+     "mistake": "word_order_question",
+     "explanation": {
+      "en": "Question word + are + subject + -ing.",
+      "fr": "Mot interrogatif + are + sujet + -ing."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'm wanting to change departments.",
+     "answers": [
+      "I want to change departments."
+     ],
+     "mistake": "stative_continuous",
+     "explanation": {
+      "en": "'Want' is a stative verb: I want, not I'm wanting.",
+      "fr": "« Want » est un verbe d'état : I want et non I'm wanting."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc09",
+     "type": "transform",
+     "level": "A1",
+     "context": "daily",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "They are watching the match.",
+     "answers": [
+      "They aren't watching the match.",
+      "They are not watching the match.",
+      "They're not watching the match."
+     ],
+     "commonWrong": [
+      {
+       "text": "They don't watching the match.",
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Put 'not' after are.",
+      "fr": "On place « not » après are."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc10",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Online sales ___ (grow) fast this year.",
+     "answers": [
+      "are growing"
+     ],
+     "commonWrong": [
+      {
+       "text": "grow",
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "grows",
+       "mistake": "third_person_s"
+      }
+     ],
+     "explanation": {
+      "en": "A trend in progress: are growing.",
+      "fr": "Une tendance en cours : are growing."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc11",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He ___ me in meetings. It's so annoying!",
+     "options": [
+      {
+       "text": "is always interrupting",
+       "correct": true
+      },
+      {
+       "text": "always is interrupting",
+       "correct": false,
+       "mistake": "word_order_question"
+      },
+      {
+       "text": "is interrupting always",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "always interrupt",
+       "correct": false,
+       "mistake": "third_person_s"
+      }
+     ],
+     "explanation": {
+      "en": "'Always' + present continuous expresses irritation. 'Always' goes between is and the -ing form.",
+      "fr": "« Always » + présent continu exprime l'agacement. « Always » se place entre is et la forme en -ing."
+     },
+     "tense": "present_continuous"
+    },
+    {
+     "id": "pc12",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Why ___ so difficult today? You're usually so helpful.",
+     "options": [
+      {
+       "text": "are you being",
+       "correct": true
+      },
+      {
+       "text": "are you",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "do you be",
+       "correct": false,
+       "mistake": "missing_do"
+      }
+     ],
+     "explanation": {
+      "en": "'Be' can take -ing for temporary behaviour: You're being difficult (today, not usually).",
+      "fr": "« Be » peut prendre -ing pour un comportement temporaire : You're being difficult (aujourd'hui, pas d'habitude)."
+     },
+     "tense": "present_continuous"
+    }
+   ]
+  },
+  {
+   "id": "present_perfect",
+   "name": {
+    "en": "Present perfect",
+    "fr": "Present perfect (have + participe passé)"
+   },
+   "group": "present",
+   "levels": [
+    "A2",
+    "C1"
+   ],
+   "timeline": "past_to_now",
+   "summary": {
+    "en": "Links the past to now: experience, recent actions with a result now, and situations that started in the past and continue.",
+    "fr": "Relie le passé au présent : expérience, actions récentes avec un résultat présent, et situations commencées dans le passé qui continuent."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + have/has + past participle",
+      "fr": "sujet + have/has + participe passé"
+     },
+     "examples": [
+      "I've finished the slides.",
+      "She has worked here since 2021."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + haven't/hasn't + past participle",
+      "fr": "sujet + haven't/hasn't + participe passé"
+     },
+     "examples": [
+      "We haven't received the invoice yet."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Have/Has + subject + past participle?",
+      "fr": "Have/Has + sujet + participe passé?"
+     },
+     "examples": [
+      "Have you ever been to Canada?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Regular participles end in -ed (worked). Irregular ones must be learnt: gone, written, seen, done, taken, made, been.",
+    "fr": "Les participes réguliers se terminent en -ed (worked). Les irréguliers s'apprennent : gone, written, seen, done, taken, made, been."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Life experience (no time given)",
+      "fr": "Expérience de vie (sans date)"
+     },
+     "example": "I've worked with American clients before."
+    },
+    {
+     "label": {
+      "en": "Recent action, result now",
+      "fr": "Action récente, résultat présent"
+     },
+     "example": "I've lost my badge (so I can't get in)."
+    },
+    {
+     "label": {
+      "en": "Unfinished period",
+      "fr": "Période non terminée"
+     },
+     "example": "We've had three meetings this week."
+    },
+    {
+     "label": {
+      "en": "Started in the past, still true (for/since)",
+      "fr": "Commencé dans le passé, toujours vrai (for/since)"
+     },
+     "example": "I've known her for ten years."
+    }
+   ],
+   "signalWords": [
+    "ever",
+    "never",
+    "already",
+    "yet",
+    "just",
+    "so far",
+    "recently",
+    "this week/year",
+    "for",
+    "since"
+   ],
+   "frenchTip": {
+    "en": "Two traps for French speakers. 1) Passé composé + date → English past simple: 'J'ai envoyé le mail hier' = I sent the email yesterday. 2) Présent + depuis → English present perfect: 'Je travaille ici depuis 2020' = I've worked here since 2020.",
+    "fr": "Deux pièges pour les francophones. 1) Passé composé + date → prétérit anglais : « J'ai envoyé le mail hier » = I sent the email yesterday. 2) Présent + depuis → present perfect : « Je travaille ici depuis 2020 » = I've worked here since 2020."
+   },
+   "commonMistakes": [
+    "pp_finished_time",
+    "present_for_duration",
+    "for_since",
+    "wrong_participle",
+    "have_vs_has",
+    "been_vs_gone"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Can I use the present perfect with 'yesterday'?",
+       "fr": "Peut-on utiliser le present perfect avec « yesterday » ?"
+      },
+      "back": "No: finished time → past simple. I saw him yesterday."
+     },
+     {
+      "front": {
+       "en": "'Je travaille ici depuis 2020' in English?",
+       "fr": "« Je travaille ici depuis 2020 » en anglais ?"
+      },
+      "back": "I've worked / I've been working here since 2020."
+     },
+     {
+      "front": {
+       "en": "for or since + 2019?",
+       "fr": "for ou since + 2019 ?"
+      },
+      "back": "since 2019 (a starting point). for + a length: for 5 years."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you have never done.",
+      "fr": "Écrivez deux choses que vous n'avez jamais faites."
+     },
+     {
+      "en": "Write how long you have had your job (for/since).",
+      "fr": "Écrivez depuis combien de temps vous avez votre poste (for/since)."
+     },
+     {
+      "en": "Write one thing you've already done today and one you haven't done yet.",
+      "fr": "Écrivez une chose que vous avez déjà faite aujourd'hui et une que vous n'avez pas encore faite."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pp01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I ___ (never / be) to Japan.",
+     "answers": [
+      "have never been",
+      "'ve never been"
+     ],
+     "commonWrong": [
+      {
+       "text": "never was",
+       "mistake": "past_for_pp"
+      },
+      {
+       "text": "have never went",
+       "mistake": "wrong_participle"
+      },
+      {
+       "text": "has never been",
+       "mistake": "have_vs_has"
+      }
+     ],
+     "explanation": {
+      "en": "Life experience with 'never': have + never + been.",
+      "fr": "Expérience de vie avec « never » : have + never + been."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She ___ (already / send) the invoice.",
+     "answers": [
+      "has already sent",
+      "'s already sent"
+     ],
+     "commonWrong": [
+      {
+       "text": "already sent",
+       "mistake": "past_for_pp"
+      },
+      {
+       "text": "has already send",
+       "mistake": "wrong_participle"
+      },
+      {
+       "text": "have already sent",
+       "mistake": "have_vs_has"
+      }
+     ],
+     "explanation": {
+      "en": "'Already' + result now: has + already + sent.",
+      "fr": "« Already » + résultat présent : has + already + sent."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I ___ the report yesterday.",
+     "options": [
+      {
+       "text": "finished",
+       "correct": true
+      },
+      {
+       "text": "have finished",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "have finish",
+       "correct": false,
+       "mistake": "wrong_participle"
+      }
+     ],
+     "explanation": {
+      "en": "'Yesterday' is a finished time, so past simple, even though French says « j'ai fini ».",
+      "fr": "« Yesterday » est un moment terminé, donc prétérit, même si le français dit « j'ai fini »."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I ___ in this company since 2019.",
+     "options": [
+      {
+       "text": "have worked",
+       "correct": true
+      },
+      {
+       "text": "work",
+       "correct": false,
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "worked",
+       "correct": false,
+       "mistake": "pp_for_past"
+      },
+      {
+       "text": "am working",
+       "correct": false,
+       "mistake": "present_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "Started in 2019 and still true: present perfect with since. French « depuis » + présent becomes have worked.",
+      "fr": "Commencé en 2019 et toujours vrai : present perfect avec since. « Depuis » + présent devient have worked."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We've been partners ___ five years.",
+     "options": [
+      {
+       "text": "for",
+       "correct": true
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      },
+      {
+       "text": "during",
+       "correct": false,
+       "mistake": "for_since"
+      },
+      {
+       "text": "from",
+       "correct": false,
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "'Five years' is a length of time: for.",
+      "fr": "« Five years » est une durée : for."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Where's Tom?' 'He ___ to the bank. He'll be back in ten minutes.'",
+     "options": [
+      {
+       "text": "has gone",
+       "correct": true
+      },
+      {
+       "text": "has been",
+       "correct": false,
+       "mistake": "been_vs_gone"
+      },
+      {
+       "text": "went",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "is gone",
+       "correct": false,
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "He is at the bank now: has gone. 'Has been' would mean he went and came back.",
+      "fr": "Il est à la banque en ce moment : has gone. « Has been » voudrait dire qu'il y est allé et revenu."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp07",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I have met the new director last week.",
+     "answers": [
+      "I met the new director last week."
+     ],
+     "mistake": "pp_finished_time",
+     "explanation": {
+      "en": "'Last week' is finished: past simple 'met'.",
+      "fr": "« Last week » est terminé : prétérit « met »."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We know each other since university.",
+     "answers": [
+      "We've known each other since university.",
+      "We have known each other since university."
+     ],
+     "mistake": "present_for_duration",
+     "explanation": {
+      "en": "Started at university and still true: present perfect. 'Know' is stative, so the simple form.",
+      "fr": "Commencé à l'université et toujours vrai : present perfect. « Know » est un verbe d'état, donc forme simple."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp09",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Have you wrote to the supplier?",
+     "answers": [
+      "Have you written to the supplier?"
+     ],
+     "mistake": "wrong_participle",
+     "explanation": {
+      "en": "Participle of write: written (write-wrote-written).",
+      "fr": "Participe passé de write : written (write-wrote-written)."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp10",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "The client has replied.",
+     "answers": [
+      "The client hasn't replied yet.",
+      "The client hasn't replied.",
+      "The client has not replied.",
+      "The client has not replied yet."
+     ],
+     "commonWrong": [
+      {
+       "text": "The client didn't reply.",
+       "mistake": "past_for_pp"
+      },
+      {
+       "text": "The client doesn't replied.",
+       "mistake": "double_aux_main"
+      }
+     ],
+     "explanation": {
+      "en": "hasn't + participle, and 'yet' fits naturally at the end.",
+      "fr": "hasn't + participe, et « yet » se place naturellement à la fin."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp14",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Have you finished already the report?",
+     "answers": [
+      "Have you finished the report yet?",
+      "Have you already finished the report?"
+     ],
+     "mistake": "yet_already_position",
+     "explanation": {
+      "en": "In questions, 'yet' usually goes at the end (Have you finished the report yet?). 'Already' goes before the participle and shows surprise.",
+      "fr": "Dans une question, « yet » se place en général à la fin (Have you finished the report yet?). « Already » se place avant le participe et marque la surprise."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp11",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "This is the best coffee I ___ (ever / taste).",
+     "answers": [
+      "have ever tasted",
+      "'ve ever tasted"
+     ],
+     "commonWrong": [
+      {
+       "text": "ever tasted",
+       "mistake": "past_for_pp"
+      },
+      {
+       "text": "have ever taste",
+       "mistake": "wrong_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Superlative + ever: present perfect (experience up to now).",
+      "fr": "Superlatif + ever : present perfect (expérience jusqu'à maintenant)."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp12",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's the third time he ___ late this week.",
+     "options": [
+      {
+       "text": "has been",
+       "correct": true
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "was",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "has gone",
+       "correct": false,
+       "mistake": "been_vs_gone"
+      }
+     ],
+     "explanation": {
+      "en": "'It's the first/second/third time...' is followed by the present perfect.",
+      "fr": "« It's the first/second/third time... » est suivi du present perfect."
+     },
+     "tense": "present_perfect"
+    },
+    {
+     "id": "pp13",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Since the merger was announced, our share price ___ by 12%.",
+     "options": [
+      {
+       "text": "has risen",
+       "correct": true
+      },
+      {
+       "text": "rose",
+       "correct": false,
+       "mistake": "past_for_pp"
+      },
+      {
+       "text": "has raised",
+       "correct": false,
+       "mistake": "wrong_participle"
+      },
+      {
+       "text": "is rising",
+       "correct": false,
+       "mistake": "present_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "'Since' + still relevant now: present perfect. Rise-rose-risen (intransitive), not raise (transitive).",
+      "fr": "« Since » + encore pertinent : present perfect. Rise-rose-risen (intransitif), et non raise (transitif)."
+     },
+     "tense": "present_perfect"
+    }
+   ]
+  },
+  {
+   "id": "present_perfect_continuous",
+   "name": {
+    "en": "Present perfect continuous",
+    "fr": "Present perfect continu (have been + -ing)"
+   },
+   "group": "present",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": "past_to_now_ongoing",
+   "summary": {
+    "en": "Stresses the duration of an activity that started in the past and continues now, or explains a present result of a recent activity.",
+    "fr": "Insiste sur la durée d'une activité commencée dans le passé qui continue, ou explique un résultat présent d'une activité récente."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + have/has been + verb-ing",
+      "fr": "sujet + have/has been + verbe-ing"
+     },
+     "examples": [
+      "I've been waiting for 20 minutes.",
+      "She's been working on it all morning."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + haven't/hasn't been + verb-ing",
+      "fr": "sujet + haven't/hasn't been + verbe-ing"
+     },
+     "examples": [
+      "We haven't been sleeping well."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Have/Has + subject + been + verb-ing?",
+      "fr": "Have/Has + sujet + been + verbe-ing?"
+     },
+     "examples": [
+      "How long have you been learning English?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Three parts: have/has + been + -ing. Not used with stative verbs (know, own, believe): use the present perfect simple instead.",
+    "fr": "Trois éléments : have/has + been + -ing. Pas avec les verbes d'état (know, own, believe) : on utilise alors le present perfect simple."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Duration up to now (how long?)",
+      "fr": "Durée jusqu'à maintenant (depuis combien de temps ?)"
+     },
+     "example": "I've been learning English for six years."
+    },
+    {
+     "label": {
+      "en": "Recent activity with a visible result",
+      "fr": "Activité récente avec un résultat visible"
+     },
+     "example": "You look tired. Have you been working late?"
+    },
+    {
+     "label": {
+      "en": "Repeated activity up to now",
+      "fr": "Activité répétée jusqu'à maintenant"
+     },
+     "example": "She's been calling all morning."
+    }
+   ],
+   "signalWords": [
+    "for",
+    "since",
+    "how long",
+    "all day/morning",
+    "lately",
+    "recently"
+   ],
+   "frenchTip": {
+    "en": "'Depuis combien de temps...?' → How long have you been...? 'Ça fait deux heures que j'attends' → I've been waiting for two hours. Use the simple form when you count results: I've written 10 emails (not been writing).",
+    "fr": "« Depuis combien de temps... ? » → How long have you been...? « Ça fait deux heures que j'attends » → I've been waiting for two hours. On emploie la forme simple pour compter un résultat : I've written 10 emails."
+   },
+   "commonMistakes": [
+    "present_for_duration",
+    "ppc_for_quantity",
+    "been_missing",
+    "stative_continuous",
+    "for_since"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ça fait une heure que j'attends' in English?",
+       "fr": "« Ça fait une heure que j'attends » en anglais ?"
+      },
+      "back": "I've been waiting for an hour."
+     },
+     {
+      "front": {
+       "en": "Continuous or simple: I've ___ three reports.",
+       "fr": "Continu ou simple : I've ___ three reports."
+      },
+      "back": "written (simple: a number of results)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write how long you have been learning English.",
+      "fr": "Écrivez depuis combien de temps vous apprenez l'anglais."
+     },
+     {
+      "en": "Write what you've been doing at work lately.",
+      "fr": "Écrivez ce que vous faites au travail ces derniers temps."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ppc01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I ___ (wait) for you for half an hour!",
+     "answers": [
+      "have been waiting",
+      "'ve been waiting"
+     ],
+     "commonWrong": [
+      {
+       "text": "am waiting",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "wait",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "have waiting",
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Activity still going on + 'for half an hour': have been waiting.",
+      "fr": "Activité toujours en cours + « for half an hour » : have been waiting."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "How long ___ you ___ (learn) English?",
+     "answers": [
+      "have / been learning",
+      "have been learning"
+     ],
+     "commonWrong": [
+      {
+       "text": "are / learning",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "do / learn",
+       "mistake": "present_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "'How long' + still continuing: present perfect continuous.",
+      "fr": "« How long » + toujours en cours : present perfect continu."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You look exhausted. ___ late again?",
+     "options": [
+      {
+       "text": "Have you been working",
+       "correct": true
+      },
+      {
+       "text": "Are you working",
+       "correct": false,
+       "mistake": "simple_for_now"
+      },
+      {
+       "text": "Did you work",
+       "correct": false,
+       "mistake": "pp_for_activity_duration"
+      },
+      {
+       "text": "Have you worked",
+       "correct": false,
+       "mistake": "pp_for_activity_duration"
+      }
+     ],
+     "explanation": {
+      "en": "A visible present result (tired) of a recent activity: present perfect continuous.",
+      "fr": "Un résultat visible (la fatigue) d'une activité récente : present perfect continu."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I ___ twelve emails since lunch.",
+     "options": [
+      {
+       "text": "have written",
+       "correct": true
+      },
+      {
+       "text": "have been writing",
+       "correct": false,
+       "mistake": "ppc_for_quantity"
+      },
+      {
+       "text": "am writing",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "wrote",
+       "correct": false,
+       "mistake": "past_for_pp"
+      }
+     ],
+     "explanation": {
+      "en": "We count finished results (twelve emails): present perfect simple.",
+      "fr": "On compte des résultats terminés (douze mails) : present perfect simple."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We ___ each other for years.",
+     "options": [
+      {
+       "text": "have known",
+       "correct": true
+      },
+      {
+       "text": "have been knowing",
+       "correct": false,
+       "mistake": "stative_continuous"
+      },
+      {
+       "text": "know",
+       "correct": false,
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "are knowing",
+       "correct": false,
+       "mistake": "stative_continuous"
+      }
+     ],
+     "explanation": {
+      "en": "'Know' is stative: use the simple form, even for duration.",
+      "fr": "« Know » est un verbe d'état : forme simple, même pour la durée."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She has working here since March.",
+     "answers": [
+      "She has been working here since March.",
+      "She's been working here since March."
+     ],
+     "mistake": "been_missing",
+     "explanation": {
+      "en": "has + been + working.",
+      "fr": "has + been + working."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I am working on this project since January.",
+     "answers": [
+      "I have been working on this project since January.",
+      "I've been working on this project since January."
+     ],
+     "mistake": "present_for_duration",
+     "explanation": {
+      "en": "Started in January and still going: have been working (not the present).",
+      "fr": "Commencé en janvier et toujours en cours : have been working (pas le présent)."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc08",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "They've been building three new warehouses this year.",
+     "answers": [
+      "They've built three new warehouses this year.",
+      "They have built three new warehouses this year."
+     ],
+     "mistake": "ppc_for_quantity",
+     "explanation": {
+      "en": "A number of completed things: present perfect simple.",
+      "fr": "Un nombre de choses terminées : present perfect simple."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc09",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It ___ (rain) all day and the roads are flooded.",
+     "answers": [
+      "has been raining",
+      "'s been raining"
+     ],
+     "commonWrong": [
+      {
+       "text": "is raining",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "has rained",
+       "mistake": "pp_for_activity_duration"
+      },
+      {
+       "text": "rains",
+       "mistake": "present_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "Duration ('all day') + present result: has been raining.",
+      "fr": "Durée (« all day ») + résultat présent : has been raining."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc10",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Lately, the board ___ whether to relocate the headquarters.",
+     "options": [
+      {
+       "text": "has been debating",
+       "correct": true
+      },
+      {
+       "text": "debates",
+       "correct": false,
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "has debated",
+       "correct": false,
+       "mistake": "pp_for_activity_duration"
+      },
+      {
+       "text": "is debated",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "An ongoing activity over a recent period ('lately'): has been debating.",
+      "fr": "Une activité en cours sur une période récente (« lately ») : has been debating."
+     },
+     "tense": "present_perfect_continuous"
+    },
+    {
+     "id": "ppc11",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'for' and the present perfect continuous.",
+      "fr": "Réécrivez avec « for » et le present perfect continu."
+     },
+     "prompt": "I started working on the budget two hours ago. I'm still working on it.",
+     "answers": [
+      "I've been working on the budget for two hours.",
+      "I have been working on the budget for two hours."
+     ],
+     "commonWrong": [
+      {
+       "text": "I'm working on the budget for two hours.",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "I've been working on the budget since two hours.",
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "Started two hours ago and still continuing: have been working... for two hours.",
+      "fr": "Commencé il y a deux heures et toujours en cours : have been working... for two hours."
+     },
+     "tense": "present_perfect_continuous"
+    }
+   ]
+  },
+  {
+   "id": "past_simple",
+   "name": {
+    "en": "Past simple",
+    "fr": "Prétérit (past simple)"
+   },
+   "group": "past",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": "point_past",
+   "summary": {
+    "en": "For finished actions and situations at a finished time in the past.",
+    "fr": "Pour les actions et situations terminées, à un moment passé et révolu."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + verb-ed (or irregular past)",
+      "fr": "sujet + verbe-ed (ou passé irrégulier)"
+     },
+     "examples": [
+      "I called the client yesterday.",
+      "We went to Berlin last year."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + didn't + base verb",
+      "fr": "sujet + didn't + base verbale"
+     },
+     "examples": [
+      "She didn't come to the meeting."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Did + subject + base verb?",
+      "fr": "Did + sujet + base verbale?"
+     },
+     "examples": [
+      "Did you get my message?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Same form for all persons. Regular: -ed (stop → stopped, study → studied). Irregular verbs must be learnt (go → went, buy → bought). BE: was/were.",
+    "fr": "Même forme à toutes les personnes. Réguliers : -ed (stop → stopped, study → studied). Les verbes irréguliers s'apprennent (go → went, buy → bought). BE : was/were."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Finished action at a finished time",
+      "fr": "Action terminée à un moment révolu"
+     },
+     "example": "I signed the contract on Monday."
+    },
+    {
+     "label": {
+      "en": "A series of past actions",
+      "fr": "Une suite d'actions passées"
+     },
+     "example": "He opened the file, checked the figures and sent it."
+    },
+    {
+     "label": {
+      "en": "Past habits and states",
+      "fr": "Habitudes et états passés"
+     },
+     "example": "When I was a student, I worked in a café."
+    }
+   ],
+   "signalWords": [
+    "yesterday",
+    "last week/month/year",
+    "ago",
+    "in 2015",
+    "when I was...",
+    "then",
+    "at 3 o'clock"
+   ],
+   "frenchTip": {
+    "en": "The English past simple translates both the passé composé (j'ai appelé) and often the imparfait (j'habitais). If there's a finished time, don't use 'have + participle'.",
+    "fr": "Le prétérit anglais traduit à la fois le passé composé (j'ai appelé) et souvent l'imparfait (j'habitais). S'il y a un moment terminé, n'employez pas « have + participe »."
+   },
+   "commonMistakes": [
+    "irregular_past",
+    "did_plus_past",
+    "pp_finished_time",
+    "ed_spelling",
+    "was_were"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Negative in the past simple?",
+       "fr": "Négation au prétérit ?"
+      },
+      "back": "didn't + base verb: I didn't go"
+     },
+     {
+      "front": {
+       "en": "Past of buy / think / bring?",
+       "fr": "Prétérit de buy / think / bring ?"
+      },
+      "back": "bought / thought / brought"
+     },
+     {
+      "front": {
+       "en": "'J'ai vu Marc hier' in English?",
+       "fr": "« J'ai vu Marc hier » en anglais ?"
+      },
+      "back": "I saw Marc yesterday."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three things you did last weekend.",
+      "fr": "Écrivez trois choses que vous avez faites le week-end dernier."
+     },
+     {
+      "en": "Write a card for an irregular verb you often get wrong.",
+      "fr": "Créez une carte pour un verbe irrégulier sur lequel vous vous trompez souvent."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pa01",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "We ___ (go) to the cinema last night.",
+     "answers": [
+      "went"
+     ],
+     "commonWrong": [
+      {
+       "text": "goed",
+       "mistake": "irregular_past"
+      },
+      {
+       "text": "have gone",
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "go",
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "'Last night' = finished: past of go is went.",
+      "fr": "« Last night » = terminé : le prétérit de go est went."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa02",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "I ___ (not / see) the email.",
+     "answers": [
+      "didn't see",
+      "did not see"
+     ],
+     "commonWrong": [
+      {
+       "text": "didn't saw",
+       "mistake": "did_plus_past"
+      },
+      {
+       "text": "don't see",
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "not saw",
+       "mistake": "did_plus_past"
+      }
+     ],
+     "explanation": {
+      "en": "didn't + base verb: didn't see.",
+      "fr": "didn't + base verbale : didn't see."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa03",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "The meeting ___ (be) very long.",
+     "answers": [
+      "was"
+     ],
+     "commonWrong": [
+      {
+       "text": "were",
+       "mistake": "was_were"
+      },
+      {
+       "text": "has been",
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "'The meeting' = it: was.",
+      "fr": "« The meeting » = it : was."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "___ you ___ the contract on Friday?",
+     "options": [
+      {
+       "text": "Did / sign",
+       "correct": true
+      },
+      {
+       "text": "Did / signed",
+       "correct": false,
+       "mistake": "did_plus_past"
+      },
+      {
+       "text": "Have / signed",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "Do / signed",
+       "correct": false,
+       "mistake": "did_plus_past"
+      }
+     ],
+     "explanation": {
+      "en": "Did + subject + base verb, with a finished time (on Friday).",
+      "fr": "Did + sujet + base verbale, avec un moment terminé (on Friday)."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The company ___ its first shop in 1998.",
+     "options": [
+      {
+       "text": "opened",
+       "correct": true
+      },
+      {
+       "text": "has opened",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "opens",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "was opening",
+       "correct": false,
+       "mistake": "past_simple_for_background"
+      }
+     ],
+     "explanation": {
+      "en": "A finished date (1998): past simple.",
+      "fr": "Une date révolue (1998) : prétérit."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa06",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She buyed a new laptop for the office.",
+     "answers": [
+      "She bought a new laptop for the office."
+     ],
+     "mistake": "irregular_past",
+     "explanation": {
+      "en": "Buy is irregular: bought.",
+      "fr": "Buy est irrégulier : bought."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa07",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Did you went to the party?",
+     "answers": [
+      "Did you go to the party?"
+     ],
+     "mistake": "did_plus_past",
+     "explanation": {
+      "en": "After did, use the base verb: go.",
+      "fr": "Après did, on emploie la base verbale : go."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I have spoken to him two days ago.",
+     "answers": [
+      "I spoke to him two days ago."
+     ],
+     "mistake": "pp_finished_time",
+     "explanation": {
+      "en": "'Ago' always takes the past simple.",
+      "fr": "« Ago » demande toujours le prétérit."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa09",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "They planed the event very carefully.",
+     "answers": [
+      "They planned the event very carefully."
+     ],
+     "mistake": "ed_spelling",
+     "explanation": {
+      "en": "Plan → planned: double the n.",
+      "fr": "Plan → planned : on double le n."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa10",
+     "type": "transform",
+     "level": "A1",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "He left early.",
+     "answers": [
+      "Did he leave early?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Did he left early?",
+       "mistake": "did_plus_past"
+      },
+      {
+       "text": "He left early?",
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Did + he + base verb (leave).",
+      "fr": "Did + he + base verbale (leave)."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa11",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "When I was a child, I ___ in a small village.",
+     "options": [
+      {
+       "text": "lived",
+       "correct": true
+      },
+      {
+       "text": "was living",
+       "correct": false,
+       "mistake": "imparfait_transfer"
+      },
+      {
+       "text": "have lived",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "live",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "A past state over a long period: past simple. The French imparfait doesn't mean continuous here.",
+      "fr": "Un état passé sur une longue période : prétérit. L'imparfait français ne correspond pas ici à la forme continue."
+     },
+     "tense": "past_simple"
+    },
+    {
+     "id": "pa12",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Who ___ (write) this report? It's excellent.",
+     "answers": [
+      "wrote"
+     ],
+     "commonWrong": [
+      {
+       "text": "did write",
+       "mistake": "word_order_question"
+      },
+      {
+       "text": "did wrote",
+       "mistake": "did_plus_past"
+      },
+      {
+       "text": "has wrote",
+       "mistake": "wrong_participle"
+      }
+     ],
+     "explanation": {
+      "en": "When 'who' is the subject, no 'did': Who wrote...?",
+      "fr": "Quand « who » est sujet, pas de « did » : Who wrote...?"
+     },
+     "tense": "past_simple"
+    }
+   ]
+  },
+  {
+   "id": "past_continuous",
+   "name": {
+    "en": "Past continuous",
+    "fr": "Past continuous (was/were + -ing)"
+   },
+   "group": "past",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": "span_past",
+   "summary": {
+    "en": "For an action in progress at a moment in the past, often the background to a shorter action.",
+    "fr": "Pour une action en cours à un moment du passé, souvent le décor d'une action plus courte."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + was/were + verb-ing",
+      "fr": "sujet + was/were + verbe-ing"
+     },
+     "examples": [
+      "I was working at 8 pm.",
+      "They were having lunch when I arrived."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + wasn't/weren't + verb-ing",
+      "fr": "sujet + wasn't/weren't + verbe-ing"
+     },
+     "examples": [
+      "She wasn't listening."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Was/Were + subject + verb-ing?",
+      "fr": "Was/Were + sujet + verbe-ing?"
+     },
+     "examples": [
+      "What were you doing at 10?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "was with I/he/she/it, were with you/we/they. Not used with stative verbs.",
+    "fr": "was avec I/he/she/it, were avec you/we/they. Pas avec les verbes d'état."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "In progress at a past moment",
+      "fr": "En cours à un moment du passé"
+     },
+     "example": "At 9 o'clock I was driving to work."
+    },
+    {
+     "label": {
+      "en": "Background + interruption (when)",
+      "fr": "Décor + interruption (when)"
+     },
+     "example": "I was presenting when the projector broke."
+    },
+    {
+     "label": {
+      "en": "Two actions at the same time (while)",
+      "fr": "Deux actions simultanées (while)"
+     },
+     "example": "While he was talking, I was taking notes."
+    },
+    {
+     "label": {
+      "en": "Scene-setting in a story",
+      "fr": "Planter le décor d'un récit"
+     },
+     "example": "It was raining and everyone was rushing home."
+    }
+   ],
+   "signalWords": [
+    "while",
+    "when",
+    "at that moment",
+    "at 8 o'clock yesterday",
+    "all evening"
+   ],
+   "frenchTip": {
+    "en": "It often matches 'j'étais en train de...'. But not every imparfait: 'Je travaillais à Lyon' (habit/state) is usually 'I worked in Lyon' or 'I used to work in Lyon'.",
+    "fr": "Il correspond souvent à « j'étais en train de... ». Mais pas à tous les imparfaits : « Je travaillais à Lyon » (habitude/état) se dit en général « I worked in Lyon » ou « I used to work in Lyon »."
+   },
+   "commonMistakes": [
+    "past_simple_for_background",
+    "continuous_for_short_action",
+    "was_were",
+    "imparfait_transfer",
+    "stative_continuous"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Which action is in the past continuous: 'I ___ (cook) when she ___ (call)'?",
+       "fr": "Quelle action est au past continuous : « I ___ (cook) when she ___ (call) » ?"
+      },
+      "back": "I was cooking (background) when she called (short action)."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you were doing at 8 o'clock last night.",
+      "fr": "Écrivez ce que vous faisiez hier soir à 20 h."
+     },
+     {
+      "en": "Write a sentence with 'while' about two things at work.",
+      "fr": "Écrivez une phrase avec « while » sur deux actions au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pac01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "At 7 o'clock yesterday I ___ (have) dinner.",
+     "answers": [
+      "was having"
+     ],
+     "commonWrong": [
+      {
+       "text": "had",
+       "mistake": "past_simple_for_background"
+      },
+      {
+       "text": "were having",
+       "mistake": "was_were"
+      },
+      {
+       "text": "was haveing",
+       "mistake": "spelling_ing"
+      }
+     ],
+     "explanation": {
+      "en": "In progress at a past moment: was having.",
+      "fr": "En cours à un moment du passé : was having."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We ___ (talk) about you when you came in!",
+     "answers": [
+      "were talking"
+     ],
+     "commonWrong": [
+      {
+       "text": "talked",
+       "mistake": "past_simple_for_background"
+      },
+      {
+       "text": "was talking",
+       "mistake": "was_were"
+      }
+     ],
+     "explanation": {
+      "en": "Background action when another one happened: were talking.",
+      "fr": "Action de fond quand une autre s'est produite : were talking."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I was writing an email when the power ___ off.",
+     "options": [
+      {
+       "text": "went",
+       "correct": true
+      },
+      {
+       "text": "was going",
+       "correct": false,
+       "mistake": "continuous_for_short_action"
+      },
+      {
+       "text": "goes",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "has gone",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "The short interrupting action is in the past simple: went.",
+      "fr": "L'action courte qui interrompt est au prétérit : went."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "While I ___ the figures, my colleague was preparing the slides.",
+     "options": [
+      {
+       "text": "was checking",
+       "correct": true
+      },
+      {
+       "text": "checked",
+       "correct": false,
+       "mistake": "past_simple_for_background"
+      },
+      {
+       "text": "were checking",
+       "correct": false,
+       "mistake": "was_were"
+      },
+      {
+       "text": "am checking",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Two actions in progress at the same time (while): past continuous for both.",
+      "fr": "Deux actions en cours en même temps (while) : past continuous pour les deux."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "When I was young, I ___ tennis every Saturday.",
+     "options": [
+      {
+       "text": "played",
+       "correct": true
+      },
+      {
+       "text": "was playing",
+       "correct": false,
+       "mistake": "imparfait_transfer"
+      },
+      {
+       "text": "have played",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "A past habit, not an action in progress: past simple (or 'used to play').",
+      "fr": "Une habitude passée, pas une action en cours : prétérit (ou « used to play »)."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac06",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "They was waiting for the taxi.",
+     "answers": [
+      "They were waiting for the taxi."
+     ],
+     "mistake": "was_were",
+     "explanation": {
+      "en": "'They' takes were.",
+      "fr": "« They » prend were."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I walked to the station when I was seeing an accident.",
+     "answers": [
+      "I was walking to the station when I saw an accident."
+     ],
+     "mistake": "continuous_for_short_action",
+     "explanation": {
+      "en": "Background: was walking. Short action: saw.",
+      "fr": "Décor : was walking. Action courte : saw."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She was knowing the answer but she didn't say anything.",
+     "answers": [
+      "She knew the answer but she didn't say anything."
+     ],
+     "mistake": "stative_continuous",
+     "explanation": {
+      "en": "'Know' is stative: knew.",
+      "fr": "« Know » est un verbe d'état : knew."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac09",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "You were working at midnight.",
+     "answers": [
+      "Were you working at midnight?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Did you working at midnight?",
+       "mistake": "missing_be"
+      },
+      {
+       "text": "Was you working at midnight?",
+       "mistake": "was_were"
+      }
+     ],
+     "explanation": {
+      "en": "Were + you + -ing.",
+      "fr": "Were + you + -ing."
+     },
+     "tense": "past_continuous"
+    },
+    {
+     "id": "pac10",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The CEO ___ when a journalist interrupted him with a question.",
+     "options": [
+      {
+       "text": "was still speaking",
+       "correct": true
+      },
+      {
+       "text": "still spoke",
+       "correct": false,
+       "mistake": "past_simple_for_background"
+      },
+      {
+       "text": "had still spoken",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "still was speaking",
+       "correct": false,
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "An action in progress, interrupted: was (still) speaking. 'Still' goes after was.",
+      "fr": "Une action en cours, interrompue : was (still) speaking. « Still » se place après was."
+     },
+     "tense": "past_continuous"
+    }
+   ]
+  },
+  {
+   "id": "past_perfect",
+   "name": {
+    "en": "Past perfect",
+    "fr": "Past perfect (plus-que-parfait)"
+   },
+   "group": "past",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": "before_past",
+   "summary": {
+    "en": "For an action that happened before another past action or past moment: 'the past of the past'.",
+    "fr": "Pour une action antérieure à une autre action ou à un autre moment du passé : « le passé du passé »."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + had + past participle",
+      "fr": "sujet + had + participe passé"
+     },
+     "examples": [
+      "When I arrived, the meeting had started."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + hadn't + past participle",
+      "fr": "sujet + hadn't + participe passé"
+     },
+     "examples": [
+      "I hadn't read the contract before I signed it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Had + subject + past participle?",
+      "fr": "Had + sujet + participe passé?"
+     },
+     "examples": [
+      "Had you met her before?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "had + past participle for all persons. 'I'd' can mean 'I had' (I'd finished) or 'I would' (I'd go).",
+    "fr": "had + participe passé à toutes les personnes. « I'd » peut signifier « I had » (I'd finished) ou « I would » (I'd go)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Earlier past action",
+      "fr": "Action passée antérieure"
+     },
+     "example": "The train had left when we got to the station."
+    },
+    {
+     "label": {
+      "en": "Reported speech (backshift)",
+      "fr": "Discours indirect (concordance des temps)"
+     },
+     "example": "She said she had sent the file."
+    },
+    {
+     "label": {
+      "en": "Regrets and third conditional",
+      "fr": "Regrets et conditionnel passé"
+     },
+     "example": "If I had known, I would have called."
+    }
+   ],
+   "signalWords": [
+    "already",
+    "before",
+    "by the time",
+    "after",
+    "just",
+    "never... before",
+    "when"
+   ],
+   "frenchTip": {
+    "en": "It works like the French plus-que-parfait (j'avais fini). Good news: you can usually translate directly. Just don't use it when the actions are told in order.",
+    "fr": "Il fonctionne comme le plus-que-parfait français (j'avais fini). Bonne nouvelle : on peut en général traduire directement. Mais on ne l'emploie pas quand les actions sont racontées dans l'ordre."
+   },
+   "commonMistakes": [
+    "past_for_earlier_past",
+    "pastperf_unneeded",
+    "had_participle"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "When the meeting started, I ___ (already / leave).",
+       "fr": "When the meeting started, I ___ (already / leave)."
+      },
+      "back": "had already left"
+     },
+     {
+      "front": {
+       "en": "Past perfect: form?",
+       "fr": "Past perfect : forme ?"
+      },
+      "back": "had + past participle"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a sentence with 'by the time' about a bad day at work.",
+      "fr": "Écrivez une phrase avec « by the time » sur une mauvaise journée au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ppf01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "When I got to the office, the meeting ___ (already / start).",
+     "answers": [
+      "had already started"
+     ],
+     "commonWrong": [
+      {
+       "text": "already started",
+       "mistake": "past_for_earlier_past"
+      },
+      {
+       "text": "has already started",
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "had already start",
+       "mistake": "had_participle"
+      }
+     ],
+     "explanation": {
+      "en": "It started before I arrived: had already started.",
+      "fr": "Elle a commencé avant mon arrivée : had already started."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I ___ (never / see) snow before I moved to Canada.",
+     "answers": [
+      "had never seen"
+     ],
+     "commonWrong": [
+      {
+       "text": "never saw",
+       "mistake": "past_for_earlier_past"
+      },
+      {
+       "text": "have never seen",
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "had never saw",
+       "mistake": "had_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Experience up to a past moment: had never seen.",
+      "fr": "Expérience jusqu'à un moment passé : had never seen."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "By the time the manager arrived, we ___ the problem.",
+     "options": [
+      {
+       "text": "had solved",
+       "correct": true
+      },
+      {
+       "text": "solved",
+       "correct": false,
+       "mistake": "past_for_earlier_past"
+      },
+      {
+       "text": "have solved",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "were solving",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "'By the time' + past: the earlier completed action is in the past perfect.",
+      "fr": "« By the time » + passé : l'action terminée avant se met au past perfect."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She told me she ___ the report the day before.",
+     "options": [
+      {
+       "text": "had finished",
+       "correct": true
+      },
+      {
+       "text": "has finished",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "finishes",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Reported speech in the past: 'I finished' becomes 'she had finished'.",
+      "fr": "Discours indirect au passé : « I finished » devient « she had finished »."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I got up, had a shower and ___ to work.",
+     "options": [
+      {
+       "text": "drove",
+       "correct": true
+      },
+      {
+       "text": "had driven",
+       "correct": false,
+       "mistake": "pastperf_unneeded"
+      },
+      {
+       "text": "was driving",
+       "correct": false,
+       "mistake": "continuous_for_short_action"
+      }
+     ],
+     "explanation": {
+      "en": "Actions told in order: past simple is enough.",
+      "fr": "Actions racontées dans l'ordre : le prétérit suffit."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I didn't recognise him because he grew a beard.",
+     "answers": [
+      "I didn't recognise him because he had grown a beard."
+     ],
+     "mistake": "past_for_earlier_past",
+     "explanation": {
+      "en": "He grew the beard before I saw him: had grown.",
+      "fr": "Il s'est laissé pousser la barbe avant que je le voie : had grown."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "They had went home before the storm started.",
+     "answers": [
+      "They had gone home before the storm started."
+     ],
+     "mistake": "had_participle",
+     "explanation": {
+      "en": "Participle of go: gone.",
+      "fr": "Participe passé de go : gone."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf08",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "If we ___ (know) about the strike, we would have taken the train earlier.",
+     "answers": [
+      "had known"
+     ],
+     "commonWrong": [
+      {
+       "text": "knew",
+       "mistake": "past_for_earlier_past"
+      },
+      {
+       "text": "would know",
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "have known",
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "Third conditional: if + past perfect, would have + participle.",
+      "fr": "Conditionnel passé : if + past perfect, would have + participe."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf09",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Join the sentences with 'when' and the past perfect.",
+      "fr": "Reliez les phrases avec « when » et le past perfect."
+     },
+     "prompt": "The plane left. Then we arrived at the airport.",
+     "answers": [
+      "When we arrived at the airport, the plane had left.",
+      "The plane had left when we arrived at the airport.",
+      "When we arrived at the airport, the plane had already left.",
+      "The plane had already left when we arrived at the airport."
+     ],
+     "commonWrong": [
+      {
+       "text": "When we arrived at the airport, the plane left.",
+       "mistake": "past_for_earlier_past"
+      }
+     ],
+     "explanation": {
+      "en": "The earlier action (the plane left) goes in the past perfect.",
+      "fr": "L'action antérieure (le départ de l'avion) se met au past perfect."
+     },
+     "tense": "past_perfect"
+    },
+    {
+     "id": "ppf10",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "No sooner ___ the deal than the market crashed.",
+     "options": [
+      {
+       "text": "had they signed",
+       "correct": true
+      },
+      {
+       "text": "they had signed",
+       "correct": false,
+       "mistake": "word_order_question"
+      },
+      {
+       "text": "did they sign",
+       "correct": false,
+       "mistake": "past_for_earlier_past"
+      },
+      {
+       "text": "have they signed",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "'No sooner' + inversion + past perfect: No sooner had they signed... than...",
+      "fr": "« No sooner » + inversion + past perfect : No sooner had they signed... than..."
+     },
+     "tense": "past_perfect"
+    }
+   ]
+  },
+  {
+   "id": "past_perfect_continuous",
+   "name": {
+    "en": "Past perfect continuous",
+    "fr": "Past perfect continu (had been + -ing)"
+   },
+   "group": "past",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": "span_before_past",
+   "summary": {
+    "en": "For an activity that had been going on for some time before a past moment, often explaining a past situation.",
+    "fr": "Pour une activité qui durait depuis un certain temps avant un moment du passé, souvent pour expliquer une situation passée."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + had been + verb-ing",
+      "fr": "sujet + had been + verbe-ing"
+     },
+     "examples": [
+      "I had been waiting for an hour when he called."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + hadn't been + verb-ing",
+      "fr": "sujet + hadn't been + verbe-ing"
+     },
+     "examples": [
+      "She hadn't been sleeping well."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Had + subject + been + verb-ing?",
+      "fr": "Had + sujet + been + verbe-ing?"
+     },
+     "examples": [
+      "How long had you been working there?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "had + been + -ing for all persons. Not with stative verbs (use had known, had owned...).",
+    "fr": "had + been + -ing à toutes les personnes. Pas avec les verbes d'état (on utilise had known, had owned...)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Duration before a past moment",
+      "fr": "Durée avant un moment du passé"
+     },
+     "example": "He had been working there for 20 years when he retired."
+    },
+    {
+     "label": {
+      "en": "Cause of a past situation",
+      "fr": "Cause d'une situation passée"
+     },
+     "example": "Her eyes were red because she had been crying."
+    }
+   ],
+   "signalWords": [
+    "for",
+    "since",
+    "how long",
+    "before",
+    "when",
+    "all day"
+   ],
+   "frenchTip": {
+    "en": "'J'attendais depuis une heure quand il est arrivé' → I had been waiting for an hour when he arrived. The French imparfait + depuis becomes had been + -ing.",
+    "fr": "« J'attendais depuis une heure quand il est arrivé » → I had been waiting for an hour when he arrived. L'imparfait + depuis devient had been + -ing."
+   },
+   "commonMistakes": [
+    "imparfait_depuis",
+    "pastperfcont_for_duration",
+    "been_missing",
+    "ppc_for_quantity"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'attendais depuis 20 minutes' in English?",
+       "fr": "« J'attendais depuis 20 minutes » en anglais ?"
+      },
+      "back": "I had been waiting for 20 minutes."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write how long you had been studying/working before you started your current job.",
+      "fr": "Écrivez depuis combien de temps vous étudiiez/travailliez avant votre poste actuel."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ppfc01",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I ___ (wait) for an hour when the doctor finally called my name.",
+     "answers": [
+      "had been waiting"
+     ],
+     "commonWrong": [
+      {
+       "text": "was waiting",
+       "mistake": "imparfait_depuis"
+      },
+      {
+       "text": "have been waiting",
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "had waiting",
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Duration up to a past moment: had been waiting.",
+      "fr": "Durée jusqu'à un moment passé : had been waiting."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc02",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She was exhausted because she ___ all night.",
+     "options": [
+      {
+       "text": "had been working",
+       "correct": true
+      },
+      {
+       "text": "was working",
+       "correct": false,
+       "mistake": "pastperfcont_for_duration"
+      },
+      {
+       "text": "has been working",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "worked",
+       "correct": false,
+       "mistake": "pastperfcont_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "The cause of a past situation (exhausted): had been working.",
+      "fr": "La cause d'une situation passée (épuisée) : had been working."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He ___ for the company for 15 years when it closed.",
+     "options": [
+      {
+       "text": "had been working",
+       "correct": true
+      },
+      {
+       "text": "was working",
+       "correct": false,
+       "mistake": "imparfait_depuis"
+      },
+      {
+       "text": "worked",
+       "correct": false,
+       "mistake": "pastperfcont_for_duration"
+      },
+      {
+       "text": "has worked",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      }
+     ],
+     "explanation": {
+      "en": "'For 15 years' up to a past event: had been working.",
+      "fr": "« For 15 years » jusqu'à un événement passé : had been working."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc04",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We were negotiating for months before they accepted our offer.",
+     "answers": [
+      "We had been negotiating for months before they accepted our offer."
+     ],
+     "mistake": "imparfait_depuis",
+     "explanation": {
+      "en": "Duration ('for months') before a past event: had been negotiating.",
+      "fr": "Durée (« for months ») avant un événement passé : had been negotiating."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc05",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "By noon, she had been sending forty invitations.",
+     "answers": [
+      "By noon, she had sent forty invitations."
+     ],
+     "mistake": "ppc_for_quantity",
+     "explanation": {
+      "en": "A number of completed things: past perfect simple (had sent).",
+      "fr": "Un nombre de choses terminées : past perfect simple (had sent)."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The investors were nervous; rumours ___ for weeks before the announcement.",
+     "options": [
+      {
+       "text": "had been circulating",
+       "correct": true
+      },
+      {
+       "text": "were circulating",
+       "correct": false,
+       "mistake": "pastperfcont_for_duration"
+      },
+      {
+       "text": "have been circulating",
+       "correct": false,
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "had circulated",
+       "correct": false,
+       "mistake": "pastperfcont_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "An ongoing activity over weeks, before a past event: had been circulating.",
+      "fr": "Une activité qui durait depuis des semaines avant un événement passé : had been circulating."
+     },
+     "tense": "past_perfect_continuous"
+    },
+    {
+     "id": "ppfc07",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "How long ___ you ___ (live) in Toulouse before you moved to Paris?",
+     "answers": [
+      "had / been living",
+      "had been living"
+     ],
+     "commonWrong": [
+      {
+       "text": "were / living",
+       "mistake": "imparfait_depuis"
+      },
+      {
+       "text": "have / been living",
+       "mistake": "pp_finished_time"
+      },
+      {
+       "text": "did / live",
+       "mistake": "pastperfcont_for_duration"
+      }
+     ],
+     "explanation": {
+      "en": "'How long' + before a past moment: had you been living.",
+      "fr": "« How long » + avant un moment passé : had you been living."
+     },
+     "tense": "past_perfect_continuous"
+    }
+   ]
+  },
+  {
+   "id": "future_will",
+   "name": {
+    "en": "Future with will",
+    "fr": "Futur avec will"
+   },
+   "group": "future",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": "point_future",
+   "summary": {
+    "en": "For instant decisions, offers, promises, and predictions based on opinion.",
+    "fr": "Pour les décisions prises sur le moment, les offres, les promesses et les prédictions fondées sur une opinion."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + will ('ll) + base verb",
+      "fr": "sujet + will ('ll) + base verbale"
+     },
+     "examples": [
+      "I'll send you the file.",
+      "It will be expensive."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + won't (will not) + base verb",
+      "fr": "sujet + won't (will not) + base verbale"
+     },
+     "examples": [
+      "Don't worry, I won't tell anyone."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Will + subject + base verb?",
+      "fr": "Will + sujet + base verbale?"
+     },
+     "examples": [
+      "Will you be at the conference?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Will is the same for all persons; the verb after it never takes -s or 'to'. Shall I / Shall we...? for offers and suggestions.",
+    "fr": "Will est invariable ; le verbe qui suit ne prend jamais de -s ni de « to ». Shall I / Shall we...? pour les offres et suggestions."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Decision at the moment of speaking",
+      "fr": "Décision prise sur le moment"
+     },
+     "example": "'We're out of paper.' 'I'll order some.'"
+    },
+    {
+     "label": {
+      "en": "Offers and promises",
+      "fr": "Offres et promesses"
+     },
+     "example": "I'll help you with the presentation."
+    },
+    {
+     "label": {
+      "en": "Predictions (opinion, I think...)",
+      "fr": "Prédictions (opinion, I think...)"
+     },
+     "example": "I think the client will accept."
+    },
+    {
+     "label": {
+      "en": "Future facts",
+      "fr": "Faits futurs"
+     },
+     "example": "The CEO will be 60 next year."
+    }
+   ],
+   "signalWords": [
+    "I think",
+    "probably",
+    "I'm sure",
+    "maybe",
+    "I promise",
+    "tomorrow",
+    "next year"
+   ],
+   "frenchTip": {
+    "en": "Don't translate every French futur with will. After quand, dès que, avant que, une fois que, English uses the present: 'Quand j'arriverai' = When I arrive. For plans and appointments, use going to or the present continuous.",
+    "fr": "Ne traduisez pas tous les futurs français par will. Après quand, dès que, avant que, une fois que, l'anglais utilise le présent : « Quand j'arriverai » = When I arrive. Pour les projets et rendez-vous, utilisez going to ou le présent continu."
+   },
+   "commonMistakes": [
+    "will_plus_to",
+    "will_plus_s",
+    "future_in_time_clause",
+    "will_for_arrangement",
+    "will_for_plan"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je t'appellerai quand j'arriverai' in English?",
+       "fr": "« Je t'appellerai quand j'arriverai » en anglais ?"
+      },
+      "back": "I'll call you when I arrive."
+     },
+     {
+      "front": {
+       "en": "Offer help with will:",
+       "fr": "Proposer son aide avec will :"
+      },
+      "back": "I'll carry that for you."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a promise you could make to a client.",
+      "fr": "Écrivez une promesse que vous pourriez faire à un client."
+     },
+     {
+      "en": "Write one prediction about your industry in 10 years.",
+      "fr": "Écrivez une prédiction sur votre secteur dans 10 ans."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fw01",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "'The phone's ringing.' 'Don't worry, I ___ (get) it.'",
+     "answers": [
+      "'ll get",
+      "will get"
+     ],
+     "commonWrong": [
+      {
+       "text": "am going to get",
+       "mistake": "going_to_for_decision"
+      },
+      {
+       "text": "get",
+       "mistake": "going_to_for_decision"
+      },
+      {
+       "text": "will to get",
+       "mistake": "will_plus_to"
+      }
+     ],
+     "explanation": {
+      "en": "Decision at the moment of speaking: I'll get it.",
+      "fr": "Décision prise sur le moment : I'll get it."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I think the new product ___ (sell) well.",
+     "answers": [
+      "will sell"
+     ],
+     "commonWrong": [
+      {
+       "text": "will sells",
+       "mistake": "will_plus_s"
+      },
+      {
+       "text": "will to sell",
+       "mistake": "will_plus_to"
+      },
+      {
+       "text": "sells",
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Prediction based on opinion (I think): will + base verb.",
+      "fr": "Prédiction fondée sur une opinion (I think) : will + base verbale."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I promise I ___ late again.",
+     "options": [
+      {
+       "text": "won't be",
+       "correct": true
+      },
+      {
+       "text": "don't be",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "won't to be",
+       "correct": false,
+       "mistake": "will_plus_to"
+      },
+      {
+       "text": "am not being",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "Promise: will/won't + base verb.",
+      "fr": "Promesse : will/won't + base verbale."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'll send you the details as soon as I ___ back to the office.",
+     "options": [
+      {
+       "text": "get",
+       "correct": true
+      },
+      {
+       "text": "will get",
+       "correct": false,
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "am going to get",
+       "correct": false,
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "got",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "After 'as soon as', use the present for the future: as soon as I get back.",
+      "fr": "Après « as soon as », on emploie le présent pour le futur : as soon as I get back."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "When the results ___, we'll decide.",
+     "options": [
+      {
+       "text": "come in",
+       "correct": true
+      },
+      {
+       "text": "will come in",
+       "correct": false,
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "came in",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "After 'when' (future meaning): present simple.",
+      "fr": "Après « when » (sens futur) : présent simple."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw06",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She will calls you tomorrow.",
+     "answers": [
+      "She will call you tomorrow.",
+      "She'll call you tomorrow."
+     ],
+     "mistake": "will_plus_s",
+     "explanation": {
+      "en": "No -s after will.",
+      "fr": "Pas de -s après will."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I will tell you when I will know.",
+     "answers": [
+      "I'll tell you when I know.",
+      "I will tell you when I know."
+     ],
+     "mistake": "future_in_time_clause",
+     "explanation": {
+      "en": "After 'when', no will: when I know.",
+      "fr": "Après « when », pas de will : when I know."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Before you will leave, please switch off the lights.",
+     "answers": [
+      "Before you leave, please switch off the lights."
+     ],
+     "mistake": "future_in_time_clause",
+     "explanation": {
+      "en": "After 'before', use the present: before you leave.",
+      "fr": "Après « before », on emploie le présent : before you leave."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw09",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "You will help me.",
+     "answers": [
+      "Will you help me?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Do you will help me?",
+       "mistake": "word_order_question"
+      },
+      {
+       "text": "You will help me?",
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Will + you + base verb.",
+      "fr": "Will + you + base verbale."
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw10",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "This bag looks heavy. ___ I carry it for you?",
+     "options": [
+      {
+       "text": "Shall",
+       "correct": true
+      },
+      {
+       "text": "Will",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "Do",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "Am",
+       "correct": false,
+       "mistake": "be_plus_base"
+      }
+     ],
+     "explanation": {
+      "en": "Offers with I/we: Shall I...? (Will I...? asks about the future, not an offer.)",
+      "fr": "Offre avec I/we : Shall I...? (Will I...? interroge sur le futur, ce n'est pas une offre.)"
+     },
+     "tense": "future_will"
+    },
+    {
+     "id": "fw11",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Once we ___ (receive) payment, we'll ship the goods.",
+     "answers": [
+      "receive",
+      "have received"
+     ],
+     "commonWrong": [
+      {
+       "text": "will receive",
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "will have received",
+       "mistake": "future_in_time_clause"
+      }
+     ],
+     "explanation": {
+      "en": "After 'once', present simple or present perfect, never will.",
+      "fr": "Après « once », présent simple ou present perfect, jamais will."
+     },
+     "tense": "future_will"
+    }
+   ]
+  },
+  {
+   "id": "future_going_to",
+   "name": {
+    "en": "Future with be going to",
+    "fr": "Futur avec be going to"
+   },
+   "group": "future",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": "plan_future",
+   "summary": {
+    "en": "For plans and intentions decided before speaking, and predictions based on present evidence.",
+    "fr": "Pour les projets et intentions décidés avant de parler, et les prédictions fondées sur un indice présent."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + am/is/are going to + base verb",
+      "fr": "sujet + am/is/are going to + base verbale"
+     },
+     "examples": [
+      "I'm going to apply for the job.",
+      "It's going to rain."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + am not/isn't/aren't going to + base verb",
+      "fr": "sujet + am not/isn't/aren't going to + base verbale"
+     },
+     "examples": [
+      "We aren't going to renew the contract."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Am/Is/Are + subject + going to + base verb?",
+      "fr": "Am/Is/Are + sujet + going to + base verbale?"
+     },
+     "examples": [
+      "Are you going to tell him?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Don't forget BE (am/is/are). In fast speech: gonna (informal, spoken only).",
+    "fr": "N'oubliez pas BE (am/is/are). À l'oral rapide : gonna (familier, uniquement à l'oral)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Plans and intentions",
+      "fr": "Projets et intentions"
+     },
+     "example": "I'm going to learn Spanish next year."
+    },
+    {
+     "label": {
+      "en": "Prediction from evidence",
+      "fr": "Prédiction fondée sur un indice"
+     },
+     "example": "Look at the queue! We're going to be late."
+    }
+   ],
+   "signalWords": [
+    "next week/year",
+    "tomorrow",
+    "soon",
+    "Look!",
+    "I've decided",
+    "this summer"
+   ],
+   "frenchTip": {
+    "en": "It's close to the French futur proche 'je vais + infinitif', but used for intentions decided in advance. For a decision made right now, English uses will: 'Je vais t'aider' (on the spot) = I'll help you.",
+    "fr": "C'est proche du futur proche « je vais + infinitif », mais réservé aux intentions décidées à l'avance. Pour une décision prise sur le moment, l'anglais emploie will : « Je vais t'aider » (spontané) = I'll help you."
+   },
+   "commonMistakes": [
+    "going_to_missing_be",
+    "will_for_plan",
+    "going_to_for_decision",
+    "evidence_prediction"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Plan or instant decision? 'I've booked a course. I ___ learn Italian.'",
+       "fr": "Projet ou décision spontanée ? « I've booked a course. I ___ learn Italian. »"
+      },
+      "back": "Plan → I'm going to learn Italian."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two plans you have for next year.",
+      "fr": "Écrivez deux projets que vous avez pour l'année prochaine."
+     },
+     {
+      "en": "Write a prediction from something you can see right now.",
+      "fr": "Écrivez une prédiction à partir de quelque chose que vous voyez maintenant."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "gt01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "We ___ (visit) my parents next weekend. We decided last month.",
+     "answers": [
+      "are going to visit",
+      "'re going to visit"
+     ],
+     "commonWrong": [
+      {
+       "text": "will visit",
+       "mistake": "will_for_plan"
+      },
+      {
+       "text": "going to visit",
+       "mistake": "going_to_missing_be"
+      },
+      {
+       "text": "are going to visiting",
+       "mistake": "double_aux_main"
+      }
+     ],
+     "explanation": {
+      "en": "A plan decided before: are going to visit.",
+      "fr": "Un projet décidé à l'avance : are going to visit."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Look at those black clouds! It ___ (rain).",
+     "answers": [
+      "is going to rain",
+      "'s going to rain"
+     ],
+     "commonWrong": [
+      {
+       "text": "will rain",
+       "mistake": "evidence_prediction"
+      },
+      {
+       "text": "rains",
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "going to rain",
+       "mistake": "going_to_missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Prediction from evidence you can see: is going to rain.",
+      "fr": "Prédiction fondée sur un indice visible : is going to rain."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I ___ ask for a pay rise. I've already prepared my arguments.",
+     "options": [
+      {
+       "text": "am going to",
+       "correct": true
+      },
+      {
+       "text": "will",
+       "correct": false,
+       "mistake": "will_for_plan"
+      },
+      {
+       "text": "going to",
+       "correct": false,
+       "mistake": "going_to_missing_be"
+      },
+      {
+       "text": "go to",
+       "correct": false,
+       "mistake": "going_to_missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "A plan made before speaking (arguments ready): am going to.",
+      "fr": "Un projet préparé à l'avance (arguments prêts) : am going to."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'There's no milk for the coffee machine.' 'Oh, I ___ buy some on my break.'",
+     "options": [
+      {
+       "text": "'ll",
+       "correct": true
+      },
+      {
+       "text": "'m going to",
+       "correct": false,
+       "mistake": "going_to_for_decision"
+      },
+      {
+       "text": "buy",
+       "correct": false,
+       "mistake": "going_to_for_decision"
+      }
+     ],
+     "explanation": {
+      "en": "Decision made at the moment of speaking: I'll.",
+      "fr": "Décision prise au moment où l'on parle : I'll."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Be careful! The tray ___ fall!",
+     "options": [
+      {
+       "text": "is going to",
+       "correct": true
+      },
+      {
+       "text": "will to",
+       "correct": false,
+       "mistake": "will_plus_to"
+      },
+      {
+       "text": "goes to",
+       "correct": false,
+       "mistake": "going_to_missing_be"
+      },
+      {
+       "text": "is going",
+       "correct": false,
+       "mistake": "going_to_missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "You can see it's about to happen: is going to.",
+      "fr": "On voit que ça va se produire : is going to."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt06",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She going to start a new job in May.",
+     "answers": [
+      "She is going to start a new job in May.",
+      "She's going to start a new job in May."
+     ],
+     "mistake": "going_to_missing_be",
+     "explanation": {
+      "en": "BE is needed: she is going to.",
+      "fr": "BE est obligatoire : she is going to."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I've decided: I will move to the marketing team next year.",
+     "answers": [
+      "I've decided: I'm going to move to the marketing team next year.",
+      "I've decided: I am going to move to the marketing team next year."
+     ],
+     "mistake": "will_for_plan",
+     "explanation": {
+      "en": "'I've decided' shows a plan: going to.",
+      "fr": "« I've decided » indique un projet : going to."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt08",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence negative.",
+      "fr": "Mettez cette phrase à la forme négative."
+     },
+     "prompt": "They are going to hire more staff.",
+     "answers": [
+      "They aren't going to hire more staff.",
+      "They are not going to hire more staff.",
+      "They're not going to hire more staff."
+     ],
+     "commonWrong": [
+      {
+       "text": "They don't going to hire more staff.",
+       "mistake": "going_to_missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Put 'not' after are.",
+      "fr": "On place « not » après are."
+     },
+     "tense": "future_going_to"
+    },
+    {
+     "id": "gt09",
+     "type": "transform",
+     "level": "A2",
+     "context": "daily",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "He is going to cook dinner.",
+     "answers": [
+      "Is he going to cook dinner?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Does he going to cook dinner?",
+       "mistake": "going_to_missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Is + he + going to + base verb.",
+      "fr": "Is + he + going to + base verbale."
+     },
+     "tense": "future_going_to"
+    }
+   ]
+  },
+  {
+   "id": "present_for_future",
+   "name": {
+    "en": "Present tenses for the future",
+    "fr": "Les temps du présent pour le futur"
+   },
+   "group": "future",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": "arranged_future",
+   "summary": {
+    "en": "Present continuous for personal arrangements; present simple for timetables and schedules.",
+    "fr": "Présent continu pour les arrangements personnels ; présent simple pour les horaires et programmes."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "am/is/are + verb-ing (arrangement) · present simple (timetable)",
+      "fr": "am/is/are + verbe-ing (rendez-vous prévu) · présent simple (horaires)"
+     },
+     "examples": [
+      "I'm meeting the client on Thursday.",
+      "The train leaves at 6.40."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "am not/isn't/aren't + -ing · don't/doesn't + verb",
+      "fr": "am not/isn't/aren't + -ing · don't/doesn't + verbe"
+     },
+     "examples": [
+      "We aren't coming to the party.",
+      "The shop doesn't open until 10."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Are you + -ing...? · What time does... + verb?",
+      "fr": "Are you + -ing...? · What time does... + verbe?"
+     },
+     "examples": [
+      "What are you doing this weekend?",
+      "When does the course start?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Same forms as the present tenses. The future meaning comes from a time expression or the context.",
+    "fr": "Mêmes formes que les temps du présent. Le sens futur vient d'une expression de temps ou du contexte."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Fixed arrangements (diary, calendar)",
+      "fr": "Arrangements fixés (agenda)"
+     },
+     "example": "I'm flying to Montreal on Monday."
+    },
+    {
+     "label": {
+      "en": "Timetables and official schedules",
+      "fr": "Horaires et programmes officiels"
+     },
+     "example": "The conference starts at 9 tomorrow."
+    },
+    {
+     "label": {
+      "en": "After when, if, as soon as, before...",
+      "fr": "Après when, if, as soon as, before..."
+     },
+     "example": "Call me when you land."
+    }
+   ],
+   "signalWords": [
+    "tomorrow",
+    "on Monday",
+    "next week",
+    "at 6 pm",
+    "this evening",
+    "What time...?"
+   ],
+   "frenchTip": {
+    "en": "If it's in your diary with a time and other people are involved, use the present continuous: 'Je vois le directeur demain' = I'm seeing the director tomorrow. French often uses the present here too, but English needs -ing.",
+    "fr": "Si c'est noté dans votre agenda avec d'autres personnes, utilisez le présent continu : « Je vois le directeur demain » = I'm seeing the director tomorrow. Le français utilise souvent le présent simple, mais l'anglais exige la forme en -ing."
+   },
+   "commonMistakes": [
+    "will_for_arrangement",
+    "present_simple_for_arrangement",
+    "timetable_simple",
+    "future_in_time_clause"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Diary arrangement: 'Je dîne avec Paul vendredi'?",
+       "fr": "Rendez-vous noté : « Je dîne avec Paul vendredi » ?"
+      },
+      "back": "I'm having dinner with Paul on Friday."
+     },
+     {
+      "front": {
+       "en": "Timetable: 'Le train part à 8 h'?",
+       "fr": "Horaire : « Le train part à 8 h » ?"
+      },
+      "back": "The train leaves at 8."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Look at your diary: write two arrangements for next week.",
+      "fr": "Regardez votre agenda : écrivez deux rendez-vous de la semaine prochaine."
+     },
+     {
+      "en": "Write a timetable sentence about your train, bus or class.",
+      "fr": "Écrivez une phrase sur l'horaire de votre train, bus ou cours."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pf01",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I ___ (meet) the new supplier at 3 pm tomorrow.",
+     "answers": [
+      "am meeting",
+      "'m meeting"
+     ],
+     "commonWrong": [
+      {
+       "text": "will meet",
+       "mistake": "will_for_arrangement"
+      },
+      {
+       "text": "meet",
+       "mistake": "present_simple_for_arrangement"
+      },
+      {
+       "text": "meeting",
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "A fixed arrangement with a time: present continuous.",
+      "fr": "Un rendez-vous fixé avec une heure : présent continu."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Hurry up! The film ___ (start) at 8.",
+     "answers": [
+      "starts"
+     ],
+     "commonWrong": [
+      {
+       "text": "is starting",
+       "mistake": "timetable_simple"
+      },
+      {
+       "text": "will start",
+       "mistake": "timetable_simple"
+      },
+      {
+       "text": "start",
+       "mistake": "third_person_s"
+      }
+     ],
+     "explanation": {
+      "en": "A schedule: present simple.",
+      "fr": "Un horaire : présent simple."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "What ___ this weekend?",
+     "options": [
+      {
+       "text": "are you doing",
+       "correct": true
+      },
+      {
+       "text": "do you do",
+       "correct": false,
+       "mistake": "present_simple_for_arrangement"
+      },
+      {
+       "text": "will you do",
+       "correct": false,
+       "mistake": "will_for_arrangement"
+      },
+      {
+       "text": "you are doing",
+       "correct": false,
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Asking about arrangements: What are you doing...?",
+      "fr": "Pour demander quels sont les projets : What are you doing...?"
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Our flight ___ at 6.15, so we need to be at the airport by 4.30.",
+     "options": [
+      {
+       "text": "leaves",
+       "correct": true
+      },
+      {
+       "text": "is leaving",
+       "correct": false,
+       "mistake": "timetable_simple"
+      },
+      {
+       "text": "leave",
+       "correct": false,
+       "mistake": "third_person_s"
+      },
+      {
+       "text": "will leave",
+       "correct": false,
+       "mistake": "timetable_simple"
+      }
+     ],
+     "explanation": {
+      "en": "An official timetable: present simple.",
+      "fr": "Un horaire officiel : présent simple."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We ___ the quarterly review on Tuesday. It's in everyone's calendar.",
+     "options": [
+      {
+       "text": "are holding",
+       "correct": true
+      },
+      {
+       "text": "will hold",
+       "correct": false,
+       "mistake": "will_for_arrangement"
+      },
+      {
+       "text": "hold",
+       "correct": false,
+       "mistake": "present_simple_for_arrangement"
+      },
+      {
+       "text": "are hold",
+       "correct": false,
+       "mistake": "missing_ing"
+      }
+     ],
+     "explanation": {
+      "en": "An arrangement already in the calendar: present continuous.",
+      "fr": "Un arrangement déjà noté au calendrier : présent continu."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I see the dentist tomorrow at 10.",
+     "answers": [
+      "I'm seeing the dentist tomorrow at 10.",
+      "I am seeing the dentist tomorrow at 10."
+     ],
+     "mistake": "present_simple_for_arrangement",
+     "explanation": {
+      "en": "A personal appointment: present continuous.",
+      "fr": "Un rendez-vous personnel : présent continu."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Let me know if you will need anything.",
+     "answers": [
+      "Let me know if you need anything."
+     ],
+     "mistake": "future_in_time_clause",
+     "explanation": {
+      "en": "After 'if' (condition), use the present: if you need.",
+      "fr": "Après « if » (condition), on emploie le présent : if you need."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Which sentence describes an arrangement?",
+     "options": [
+      {
+       "text": "We're signing the contract on Friday.",
+       "correct": true
+      },
+      {
+       "text": "We'll sign the contract on Friday, I think.",
+       "correct": false,
+       "mistake": "will_for_arrangement"
+      },
+      {
+       "text": "We sign the contract on Fridays.",
+       "correct": false,
+       "mistake": "continuous_for_habit"
+      }
+     ],
+     "explanation": {
+      "en": "Present continuous + a date shows a fixed arrangement.",
+      "fr": "Présent continu + une date : un arrangement fixé."
+     },
+     "tense": "present_for_future"
+    },
+    {
+     "id": "pf09",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The training course ___ (not / finish) until 6, so I'll be late.",
+     "answers": [
+      "doesn't finish",
+      "does not finish"
+     ],
+     "commonWrong": [
+      {
+       "text": "isn't finishing",
+       "mistake": "timetable_simple"
+      },
+      {
+       "text": "won't finish",
+       "mistake": "timetable_simple"
+      },
+      {
+       "text": "don't finish",
+       "mistake": "do_vs_does"
+      }
+     ],
+     "explanation": {
+      "en": "An official schedule: present simple negative.",
+      "fr": "Un programme officiel : présent simple à la forme négative."
+     },
+     "tense": "present_for_future"
+    }
+   ]
+  },
+  {
+   "id": "future_continuous",
+   "name": {
+    "en": "Future continuous",
+    "fr": "Futur continu (will be + -ing)"
+   },
+   "group": "future",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": "span_future",
+   "summary": {
+    "en": "For an action in progress at a moment in the future, and for polite questions about plans.",
+    "fr": "Pour une action en cours à un moment du futur, et pour poser poliment des questions sur les projets de quelqu'un."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + will be + verb-ing",
+      "fr": "sujet + will be + verbe-ing"
+     },
+     "examples": [
+      "This time tomorrow I'll be flying to Tokyo."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + won't be + verb-ing",
+      "fr": "sujet + won't be + verbe-ing"
+     },
+     "examples": [
+      "I won't be working on Friday."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Will + subject + be + verb-ing?",
+      "fr": "Will + sujet + be + verbe-ing?"
+     },
+     "examples": [
+      "Will you be using the meeting room this afternoon?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "will + be + -ing for all persons. Not with stative verbs.",
+    "fr": "will + be + -ing à toutes les personnes. Pas avec les verbes d'état."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "In progress at a future moment",
+      "fr": "En cours à un moment futur"
+     },
+     "example": "At 10 am I'll be presenting to the board."
+    },
+    {
+     "label": {
+      "en": "Polite questions about plans",
+      "fr": "Questions polies sur les projets"
+     },
+     "example": "Will you be needing a taxi?"
+    },
+    {
+     "label": {
+      "en": "Things that will happen as normal",
+      "fr": "Ce qui se passera normalement"
+     },
+     "example": "I'll be seeing her at the conference anyway."
+    }
+   ],
+   "signalWords": [
+    "this time tomorrow/next week",
+    "at 10 tomorrow",
+    "all day tomorrow",
+    "when you arrive"
+   ],
+   "frenchTip": {
+    "en": "There's no exact French equivalent: think 'je serai en train de...'. 'Demain à 10 h, je serai en réunion' → Tomorrow at 10, I'll be having a meeting / I'll be in a meeting.",
+    "fr": "Pas d'équivalent exact en français : pensez « je serai en train de... ». « Demain à 10 h, je serai en réunion » → Tomorrow at 10, I'll be having a meeting / I'll be in a meeting."
+   },
+   "commonMistakes": [
+    "future_continuous_needed",
+    "missing_be",
+    "stative_continuous",
+    "will_plus_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Demain à cette heure-ci, je serai dans l'avion'?",
+       "fr": "« Demain à cette heure-ci, je serai dans l'avion » ?"
+      },
+      "back": "This time tomorrow I'll be flying."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you will be doing at 10 am next Monday.",
+      "fr": "Écrivez ce que vous serez en train de faire lundi prochain à 10 h."
+     },
+     {
+      "en": "Write a polite question to a client using 'Will you be...?'",
+      "fr": "Écrivez une question polie à un client avec « Will you be...? »"
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fc01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Don't call me at 2, I ___ (give) a presentation.",
+     "answers": [
+      "'ll be giving",
+      "will be giving"
+     ],
+     "commonWrong": [
+      {
+       "text": "will give",
+       "mistake": "future_continuous_needed"
+      },
+      {
+       "text": "am giving",
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "will giving",
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "In progress at a future moment (at 2): will be giving.",
+      "fr": "En cours à un moment futur (à 14 h) : will be giving."
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "This time next week we ___ (lie) on a beach.",
+     "answers": [
+      "'ll be lying",
+      "will be lying"
+     ],
+     "commonWrong": [
+      {
+       "text": "will lie",
+       "mistake": "future_continuous_needed"
+      },
+      {
+       "text": "will be lieing",
+       "mistake": "spelling_ing"
+      }
+     ],
+     "explanation": {
+      "en": "In progress at a future time: will be lying (lie → lying).",
+      "fr": "En cours à un moment futur : will be lying (lie → lying)."
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ the car this evening? If not, I'd like to borrow it.",
+     "options": [
+      {
+       "text": "Will you be using",
+       "correct": true
+      },
+      {
+       "text": "Will you use",
+       "correct": false,
+       "mistake": "future_continuous_needed"
+      },
+      {
+       "text": "Are you use",
+       "correct": false,
+       "mistake": "missing_be"
+      },
+      {
+       "text": "Do you be using",
+       "correct": false,
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Polite question about someone's plans: Will you be using...?",
+      "fr": "Question polie sur les projets de quelqu'un : Will you be using...?"
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "When you arrive, I ___ at the entrance.",
+     "options": [
+      {
+       "text": "'ll be waiting",
+       "correct": true
+      },
+      {
+       "text": "'ll wait",
+       "correct": false,
+       "mistake": "future_continuous_needed"
+      },
+      {
+       "text": "wait",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "'ll be wait",
+       "correct": false,
+       "mistake": "missing_be"
+      }
+     ],
+     "explanation": {
+      "en": "Already in progress when you arrive: will be waiting.",
+      "fr": "Déjà en cours au moment de votre arrivée : will be waiting."
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc05",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Tomorrow at 9 I will be knowing the results.",
+     "answers": [
+      "Tomorrow at 9 I will know the results.",
+      "Tomorrow at 9 I'll know the results."
+     ],
+     "mistake": "stative_continuous",
+     "explanation": {
+      "en": "'Know' is stative: will know.",
+      "fr": "« Know » est un verbe d'état : will know."
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "At midnight I will working on the report.",
+     "answers": [
+      "At midnight I will be working on the report.",
+      "At midnight I'll be working on the report."
+     ],
+     "mistake": "missing_be",
+     "explanation": {
+      "en": "will + be + -ing.",
+      "fr": "will + be + -ing."
+     },
+     "tense": "future_continuous"
+    },
+    {
+     "id": "fc07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Passengers ___ for Gate 12 shortly. Please have your boarding passes ready.",
+     "options": [
+      {
+       "text": "will be boarding",
+       "correct": true
+      },
+      {
+       "text": "board",
+       "correct": false,
+       "mistake": "future_continuous_needed"
+      },
+      {
+       "text": "will have boarded",
+       "correct": false,
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "are boarded",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "An event that will be happening soon as part of the normal schedule: will be boarding (formal announcement).",
+      "fr": "Un événement qui va se dérouler bientôt selon le déroulement normal : will be boarding (annonce formelle)."
+     },
+     "tense": "future_continuous"
+    }
+   ]
+  },
+  {
+   "id": "future_perfect",
+   "name": {
+    "en": "Future perfect",
+    "fr": "Futur antérieur (will have + participe)"
+   },
+   "group": "future",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": "before_future",
+   "summary": {
+    "en": "For an action that will be completed before a time in the future.",
+    "fr": "Pour une action qui sera terminée avant un moment du futur."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + will have + past participle",
+      "fr": "sujet + will have + participe passé"
+     },
+     "examples": [
+      "I'll have finished the report by Friday."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + won't have + past participle",
+      "fr": "sujet + won't have + participe passé"
+     },
+     "examples": [
+      "They won't have arrived by 6."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Will + subject + have + past participle?",
+      "fr": "Will + sujet + have + participe passé?"
+     },
+     "examples": [
+      "Will you have finished by lunchtime?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "will have + past participle for all persons (never 'will has'). Very often with 'by' + time.",
+    "fr": "will have + participe passé à toutes les personnes (jamais « will has »). Très souvent avec « by » + moment."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Completed before a future time",
+      "fr": "Terminé avant un moment futur"
+     },
+     "example": "By 2030, we'll have opened ten new stores."
+    },
+    {
+     "label": {
+      "en": "Assumption about the past (formal)",
+      "fr": "Supposition sur le passé (soutenu)"
+     },
+     "example": "You'll have heard the news by now."
+    }
+   ],
+   "signalWords": [
+    "by Friday",
+    "by the end of...",
+    "by the time",
+    "before",
+    "in two years' time",
+    "by then"
+   ],
+   "frenchTip": {
+    "en": "It works like the French futur antérieur (j'aurai fini). Watch out after 'when/by the time': 'Quand tu auras fini' → When you've finished (present perfect, not will have).",
+    "fr": "Il fonctionne comme le futur antérieur (j'aurai fini). Attention après « when / by the time » : « Quand tu auras fini » → When you've finished (present perfect, pas will have)."
+   },
+   "commonMistakes": [
+    "future_perfect_needed",
+    "will_have_form",
+    "future_in_time_clause",
+    "wrong_participle"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'aurai fini d'ici vendredi'?",
+       "fr": "« J'aurai fini d'ici vendredi » ?"
+      },
+      "back": "I'll have finished by Friday."
+     },
+     {
+      "front": {
+       "en": "'Quand tu auras fini, appelle-moi'?",
+       "fr": "« Quand tu auras fini, appelle-moi » ?"
+      },
+      "back": "When you've finished, call me."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things you will have done by the end of the year.",
+      "fr": "Écrivez deux choses que vous aurez faites d'ici la fin de l'année."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fp01",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Don't worry, I ___ (finish) the slides by tomorrow morning.",
+     "answers": [
+      "'ll have finished",
+      "will have finished"
+     ],
+     "commonWrong": [
+      {
+       "text": "will finish",
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "will have finish",
+       "mistake": "wrong_participle"
+      },
+      {
+       "text": "will has finished",
+       "mistake": "will_have_form"
+      }
+     ],
+     "explanation": {
+      "en": "Completed before a future time ('by tomorrow morning'): will have finished.",
+      "fr": "Terminé avant un moment futur (« by tomorrow morning ») : will have finished."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp02",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "By the end of the year, the company ___ (open) 20 new branches.",
+     "answers": [
+      "will have opened"
+     ],
+     "commonWrong": [
+      {
+       "text": "will open",
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "has opened",
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "will has opened",
+       "mistake": "will_have_form"
+      }
+     ],
+     "explanation": {
+      "en": "'By the end of the year' + completed: will have opened.",
+      "fr": "« By the end of the year » + terminé : will have opened."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "When you get this message, I ___ for Singapore.",
+     "options": [
+      {
+       "text": "will have left",
+       "correct": true
+      },
+      {
+       "text": "will leave",
+       "correct": false,
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "have left",
+       "correct": false,
+       "mistake": "wrong_tense"
+      },
+      {
+       "text": "will has left",
+       "correct": false,
+       "mistake": "will_have_form"
+      }
+     ],
+     "explanation": {
+      "en": "Completed before you read the message: will have left.",
+      "fr": "Terminé avant que vous lisiez le message : will have left."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Call me as soon as you ___ the contract.",
+     "options": [
+      {
+       "text": "have read",
+       "correct": true
+      },
+      {
+       "text": "will have read",
+       "correct": false,
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "will read",
+       "correct": false,
+       "mistake": "future_in_time_clause"
+      },
+      {
+       "text": "had read",
+       "correct": false,
+       "mistake": "wrong_tense"
+      }
+     ],
+     "explanation": {
+      "en": "After 'as soon as', use the present perfect (not will have) for a completed future action.",
+      "fr": "Après « as soon as », on utilise le present perfect (et non will have) pour une action future terminée."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp05",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "By June she will has completed her MBA.",
+     "answers": [
+      "By June she will have completed her MBA.",
+      "By June she'll have completed her MBA."
+     ],
+     "mistake": "will_have_form",
+     "explanation": {
+      "en": "Always will have, never will has.",
+      "fr": "Toujours will have, jamais will has."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "By the time we arrive, the film will start.",
+     "answers": [
+      "By the time we arrive, the film will have started."
+     ],
+     "mistake": "future_perfect_needed",
+     "explanation": {
+      "en": "The film starts before we arrive, so by then it will be completed: will have started.",
+      "fr": "Le film aura commencé avant notre arrivée : will have started."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "It's 6 pm. The team ___ the news by now, surely.",
+     "options": [
+      {
+       "text": "will have heard",
+       "correct": true
+      },
+      {
+       "text": "will hear",
+       "correct": false,
+       "mistake": "future_perfect_needed"
+      },
+      {
+       "text": "will have hear",
+       "correct": false,
+       "mistake": "wrong_participle"
+      },
+      {
+       "text": "heard will",
+       "correct": false,
+       "mistake": "word_order_question"
+      }
+     ],
+     "explanation": {
+      "en": "Assumption about something that has probably already happened: will have heard.",
+      "fr": "Supposition sur une chose probablement déjà arrivée : will have heard."
+     },
+     "tense": "future_perfect"
+    },
+    {
+     "id": "fp08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'by' and the future perfect.",
+      "fr": "Réécrivez avec « by » et le future perfect."
+     },
+     "prompt": "The renovation will be finished before next March.",
+     "answers": [
+      "They will have finished the renovation by next March.",
+      "The renovation will have been finished by next March.",
+      "We will have finished the renovation by next March.",
+      "The renovation will have finished by next March."
+     ],
+     "commonWrong": [
+      {
+       "text": "The renovation will finish by next March.",
+       "mistake": "future_perfect_needed"
+      }
+     ],
+     "explanation": {
+      "en": "'Before next March' → by next March + will have + participle (active or passive).",
+      "fr": "« Before next March » → by next March + will have + participe (actif ou passif)."
+     },
+     "tense": "future_perfect"
+    }
+   ]
+  },
+  {
+   "id": "future_perfect_continuous",
+   "name": {
+    "en": "Future perfect continuous",
+    "fr": "Futur antérieur continu (will have been + -ing)"
+   },
+   "group": "future",
+   "levels": [
+    "C1",
+    "C1"
+   ],
+   "timeline": "span_to_future",
+   "summary": {
+    "en": "To say how long an activity will have lasted at a point in the future.",
+    "fr": "Pour dire combien de temps une activité aura duré à un moment du futur."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + will have been + verb-ing",
+      "fr": "sujet + will have been + verbe-ing"
+     },
+     "examples": [
+      "In May, I'll have been working here for ten years."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + won't have been + verb-ing",
+      "fr": "sujet + won't have been + verbe-ing"
+     },
+     "examples": [
+      "She won't have been waiting long."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "How long + will + subject + have been + verb-ing?",
+      "fr": "How long + will + sujet + have been + verbe-ing?"
+     },
+     "examples": [
+      "How long will you have been living abroad by then?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Four parts: will + have + been + -ing. Mostly with 'for' + a length of time.",
+    "fr": "Quatre éléments : will + have + been + -ing. Surtout avec « for » + une durée."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Duration up to a future point",
+      "fr": "Durée jusqu'à un moment futur"
+     },
+     "example": "By Christmas, we'll have been negotiating for six months."
+    }
+   ],
+   "signalWords": [
+    "by + time",
+    "for + duration",
+    "in (month/year)",
+    "by the time"
+   ],
+   "frenchTip": {
+    "en": "French says 'En mai, ça fera dix ans que je travaille ici'. English: In May, I'll have been working here for ten years.",
+    "fr": "Le français dit « En mai, ça fera dix ans que je travaille ici ». En anglais : In May, I'll have been working here for ten years."
+   },
+   "commonMistakes": [
+    "fpc_needed",
+    "present_for_duration",
+    "been_missing",
+    "will_have_form"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'En juin, ça fera 5 ans que je suis prof'?",
+       "fr": "« En juin, ça fera 5 ans que je suis prof » ?"
+      },
+      "back": "In June, I'll have been teaching for 5 years."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write how long you will have been working/studying by the end of next year.",
+      "fr": "Écrivez depuis combien de temps vous travaillerez/étudierez à la fin de l'année prochaine."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fpc01",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Next month I ___ (work) for this company for 15 years.",
+     "answers": [
+      "'ll have been working",
+      "will have been working"
+     ],
+     "commonWrong": [
+      {
+       "text": "work",
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "will work",
+       "mistake": "fpc_needed"
+      },
+      {
+       "text": "will have working",
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Duration up to a future point: will have been working.",
+      "fr": "Durée jusqu'à un moment futur : will have been working."
+     },
+     "tense": "future_perfect_continuous"
+    },
+    {
+     "id": "fpc02",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "By the time the plane lands, we ___ for 14 hours.",
+     "options": [
+      {
+       "text": "will have been flying",
+       "correct": true
+      },
+      {
+       "text": "will fly",
+       "correct": false,
+       "mistake": "fpc_needed"
+      },
+      {
+       "text": "are flying",
+       "correct": false,
+       "mistake": "present_for_duration"
+      },
+      {
+       "text": "will has been flying",
+       "correct": false,
+       "mistake": "will_have_form"
+      }
+     ],
+     "explanation": {
+      "en": "Duration ('for 14 hours') up to a future moment: will have been flying.",
+      "fr": "Durée (« for 14 hours ») jusqu'à un moment futur : will have been flying."
+     },
+     "tense": "future_perfect_continuous"
+    },
+    {
+     "id": "fpc03",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "In 2028 we will be living in this flat for twenty years.",
+     "answers": [
+      "In 2028 we will have been living in this flat for twenty years.",
+      "In 2028 we'll have been living in this flat for twenty years."
+     ],
+     "mistake": "fpc_needed",
+     "explanation": {
+      "en": "Duration up to 2028: will have been living.",
+      "fr": "Durée jusqu'en 2028 : will have been living."
+     },
+     "tense": "future_perfect_continuous"
+    },
+    {
+     "id": "fpc04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "By Friday, I ___ three of the five chapters.",
+     "options": [
+      {
+       "text": "will have translated",
+       "correct": true
+      },
+      {
+       "text": "will have been translating",
+       "correct": false,
+       "mistake": "ppc_for_quantity"
+      },
+      {
+       "text": "will translate",
+       "correct": false,
+       "mistake": "future_perfect_needed"
+      }
+     ],
+     "explanation": {
+      "en": "A number of completed things: future perfect simple, not continuous.",
+      "fr": "Un nombre de choses terminées : future perfect simple, pas continu."
+     },
+     "tense": "future_perfect_continuous"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2774 @@
+{
+ "meta": {
+  "topic": "comparatives",
+  "title": {
+   "en": "English comparatives and superlatives: content bank",
+   "fr": "Les comparatifs et les superlatifs en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "forms": {
+    "en": "Forming comparisons",
+    "fr": "Former la comparaison"
+   },
+   "beyond": {
+    "en": "Going further",
+    "fr": "Pour aller plus loin"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_comparison' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 20,
+   "byLevel": {
+    "A1": 2,
+    "A2": 13,
+    "B1": 20,
+    "B2": 15,
+    "C1": 6
+   },
+   "byType": {
+    "gap": 12,
+    "mcq": 25,
+    "fix": 12,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_comparison": {
+   "en": "Check what you are comparing: two things (comparative: bigger, more expensive + than), one thing against all the others (superlative: the biggest, the most expensive), or two equal things (as ... as).",
+   "fr": "Regardez ce que vous comparez : deux éléments (comparatif : bigger, more expensive + than), un élément par rapport à tous les autres (superlatif : the biggest, the most expensive), ou deux éléments égaux (as ... as)."
+  },
+  "double_comparative": {
+   "en": "Use -er OR more, never both: faster (not 'more faster'), easier (not 'more easier'). The same for superlatives: the biggest (not 'the most biggest').",
+   "fr": "On emploie -er OU more, jamais les deux : faster (et non « more faster »), easier (et non « more easier »). De même au superlatif : the biggest (et non « the most biggest »)."
+  },
+  "er_vs_more": {
+   "en": "One-syllable adjectives take -er / -est (cheap, cheaper, the cheapest). Two syllables ending in -y take -ier / -iest (easy, easier). Most other adjectives of two or more syllables take more / the most (more expensive, the most modern).",
+   "fr": "Les adjectifs d'une syllabe prennent -er / -est (cheap, cheaper, the cheapest). Ceux de deux syllabes en -y prennent -ier / -iest (easy, easier). La plupart des autres adjectifs de deux syllabes ou plus prennent more / the most (more expensive, the most modern)."
+  },
+  "spelling_er": {
+   "en": "Spelling: double the final consonant after one short vowel (big → bigger, hot → hottest), add only -r after -e (nice → nicer), change -y to -i (happy → happier, easy → the easiest).",
+   "fr": "Orthographe : on double la consonne finale après une seule voyelle brève (big → bigger, hot → hottest), on ajoute seulement -r après un -e (nice → nicer), le -y devient -i (happy → happier, easy → the easiest)."
+  },
+  "irregular_forms": {
+   "en": "Irregular forms: good / well → better → the best; bad / badly → worse → the worst; far → further / farther → the furthest; little → less → the least; much / many → more → the most.",
+   "fr": "Formes irrégulières : good / well → better → the best ; bad / badly → worse → the worst ; far → further / farther → the furthest ; little → less → the least ; much / many → more → the most."
+  },
+  "than_not_that": {
+   "en": "After a comparative, use than: bigger than, more expensive than, less interesting than. Not that, as or of.",
+   "fr": "Après un comparatif, on emploie than : bigger than, more expensive than, less interesting than. Pas that, as ni of."
+  },
+  "as_as_form": {
+   "en": "For equal things, use as + adjective (base form) + as: as old as, not as good as. Not 'as old than', 'as older as' or 'so old as' in a positive sentence.",
+   "fr": "Pour l'égalité, on emploie as + adjectif (forme de base) + as : as old as, not as good as. Pas « as old than », « as older as » ni « so old as » dans une phrase affirmative."
+  },
+  "the_superlative": {
+   "en": "Superlatives need the (or a possessive): the cheapest hotel, the most difficult exam, my best friend.",
+   "fr": "Le superlatif a besoin de the (ou d'un possessif) : the cheapest hotel, the most difficult exam, my best friend."
+  },
+  "superlative_in_of": {
+   "en": "After a superlative, use in for places and groups (the highest mountain in Europe, the best player in the team) and of for a period or a list (the best day of my life, the cheapest of the three).",
+   "fr": "Après un superlatif, on emploie in pour un lieu ou un groupe (the highest mountain in Europe, the best player in the team) et of pour une période ou une liste (the best day of my life, the cheapest of the three)."
+  },
+  "superlative_ever": {
+   "en": "Superlative + present perfect + ever: It's the best film I've ever seen. French says jamais, but here English needs ever (not never).",
+   "fr": "Superlatif + present perfect + ever : It's the best film I've ever seen. Le français dit « jamais », mais ici l'anglais emploie ever (et non never)."
+  },
+  "very_comparative": {
+   "en": "Very can't go with a comparative. Use much, far, a lot, a bit or slightly: much cheaper, far more expensive, slightly better. With a superlative, use by far: by far the best.",
+   "fr": "Very ne s'emploie pas avec un comparatif. On utilise much, far, a lot, a bit ou slightly : much cheaper, far more expensive, slightly better. Avec un superlatif, by far : by far the best."
+  },
+  "much_many_modifier": {
+   "en": "Before more + plural noun, use many: many more people, many more chairs. Before more + uncountable or an adjective, use much: much more time, much more expensive.",
+   "fr": "Devant more + nom pluriel, on emploie many : many more people, many more chairs. Devant more + indénombrable ou un adjectif, much : much more time, much more expensive."
+  },
+  "same_as": {
+   "en": "Use the same as, similar to, different from: Your phone is the same as mine. It's similar to yours. (Not 'the same than', 'similar as'.)",
+   "fr": "On dit the same as, similar to, different from : Your phone is the same as mine. It's similar to yours. (Pas « the same than », « similar as ».)"
+  },
+  "the_more_the": {
+   "en": "To say that two things change together, use the + comparative ..., the + comparative: The more you practise, the better you get. Keep both the, and put the adjective straight after the more: the more tired I am.",
+   "fr": "Pour dire que deux choses évoluent ensemble, on emploie the + comparatif ..., the + comparatif : The more you practise, the better you get. Gardez les deux the, et placez l'adjectif juste après the more : the more tired I am."
+  },
+  "and_comparative": {
+   "en": "To show a change that continues, repeat the comparative with and: bigger and bigger, worse and worse, more and more difficult (not 'more difficult and more difficult').",
+   "fr": "Pour exprimer une évolution continue, on répète le comparatif avec and : bigger and bigger, worse and worse, more and more difficult (et non « more difficult and more difficult »)."
+  },
+  "adverb_form": {
+   "en": "Adverbs ending in -ly take more: more slowly, more carefully. Short adverbs that look like adjectives take -er: faster, harder, earlier. Well → better, badly → worse. Hardly means 'almost not'.",
+   "fr": "Les adverbes en -ly prennent more : more slowly, more carefully. Les adverbes courts identiques à l'adjectif prennent -er : faster, harder, earlier. Well → better, badly → worse. Hardly signifie « à peine »."
+  },
+  "fewer_less": {
+   "en": "Fewer + plural nouns (fewer cars, fewer people), less + uncountable nouns (less money, less time). In everyday speech you may hear less with plurals, but write fewer.",
+   "fr": "Fewer + nom pluriel (fewer cars, fewer people), less + nom indénombrable (less money, less time). À l'oral, on entend parfois less avec un pluriel, mais à l'écrit employez fewer."
+  },
+  "french_que": {
+   "en": "French que becomes than after a comparative (plus grand que = taller than) and as in an equal comparison (aussi grand que = as tall as).",
+   "fr": "Le « que » français devient than après un comparatif (plus grand que = taller than) et as dans une comparaison d'égalité (aussi grand que = as tall as)."
+  },
+  "french_le_plus": {
+   "en": "Le plus is the most only with long adjectives: le plus cher = the most expensive, but le plus grand = the biggest. Du monde = in the world. Le plus vite possible = as quickly as possible.",
+   "fr": "Le plus se dit the most seulement avec les adjectifs longs : le plus cher = the most expensive, mais le plus grand = the biggest. Du monde = in the world. Le plus vite possible = as quickly as possible."
+  },
+  "french_plus_plus": {
+   "en": "Plus ..., plus ... becomes the ..., the ... with a comparative: Plus on attend, plus c'est cher = The longer we wait, the more expensive it gets. Don't drop the, and keep the adjective next to more.",
+   "fr": "Plus ..., plus ... devient the ..., the ... avec un comparatif : Plus on attend, plus c'est cher = The longer we wait, the more expensive it gets. Ne supprimez pas the, et gardez l'adjectif à côté de more."
+  }
+ },
+ "units": [
+  {
+   "id": "short_comparatives",
+   "name": {
+    "en": "Short adjectives: -er than",
+    "fr": "Adjectifs courts : -er than"
+   },
+   "group": "forms",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To compare two things with a short adjective, add -er and use than: taller than, cheaper than. A few adjectives are irregular: good → better, bad → worse, far → further.",
+    "fr": "Pour comparer deux éléments avec un adjectif court, on ajoute -er et on emploie than : taller than, cheaper than. Quelques adjectifs sont irréguliers : good → better, bad → worse, far → further."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Short adjectives: -er",
+      "fr": "Adjectifs courts : -er"
+     },
+     "pattern": {
+      "en": "adjective-er + than",
+      "fr": "adjectif-er + than"
+     },
+     "examples": [
+      "My brother is taller than me.",
+      "The train is faster than the bus."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Spelling",
+      "fr": "Orthographe"
+     },
+     "pattern": {
+      "en": "big → bigger · nice → nicer · easy → easier",
+      "fr": "big → bigger · nice → nicer · easy → easier"
+     },
+     "examples": [
+      "Paris is bigger than Lyon.",
+      "This exercise is easier than the last one."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Irregular",
+      "fr": "Irréguliers"
+     },
+     "pattern": {
+      "en": "good → better · bad → worse · far → further / farther",
+      "fr": "good → better · bad → worse · far → further / farther"
+     },
+     "examples": [
+      "Her new job is better than her old one.",
+      "Is the weather worse than yesterday?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Use -er or more, never both: faster, not 'more faster'. After the comparative, use than (not that, as or of).",
+    "fr": "On emploie -er ou more, jamais les deux : faster, et non « more faster ». Après le comparatif, on emploie than (pas that, as ni of)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Comparing people",
+      "fr": "Comparer des personnes"
+     },
+     "example": "My brother is taller than me."
+    },
+    {
+     "label": {
+      "en": "Comparing places",
+      "fr": "Comparer des lieux"
+     },
+     "example": "Paris is bigger than Lyon."
+    },
+    {
+     "label": {
+      "en": "Comparing prices",
+      "fr": "Comparer des prix"
+     },
+     "example": "The red bag is cheaper than the blue one."
+    },
+    {
+     "label": {
+      "en": "Saying something has changed",
+      "fr": "Dire que quelque chose a changé"
+     },
+     "example": "The weather is worse than yesterday."
+    }
+   ],
+   "signalWords": [
+    "than",
+    "-er",
+    "better",
+    "worse"
+   ],
+   "frenchTip": {
+    "en": "French uses plus ... que with every adjective (plus grand que, plus cher que). English adds -er to short adjectives and uses than: taller than, cheaper than. Plus bon does not exist in French either: meilleur = better.",
+    "fr": "Le français emploie plus ... que avec tous les adjectifs (plus grand que, plus cher que). L'anglais ajoute -er aux adjectifs courts et emploie than : taller than, cheaper than. On ne dit pas « plus bon » en français non plus : meilleur = better."
+   },
+   "commonMistakes": [
+    "er_vs_more",
+    "double_comparative",
+    "spelling_er",
+    "irregular_forms",
+    "french_que"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'plus grand que'",
+       "fr": "« plus grand que »"
+      },
+      "back": "taller than / bigger than"
+     },
+     {
+      "front": {
+       "en": "good → ? / bad → ?",
+       "fr": "good → ? / bad → ?"
+      },
+      "back": "better / worse"
+     },
+     {
+      "front": {
+       "en": "big → ? / easy → ?",
+       "fr": "big → ? / easy → ?"
+      },
+      "back": "bigger / easier"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare yourself with a friend or family member: write four sentences with short adjectives (old, tall, fast, good at...).",
+      "fr": "Comparez-vous à un ami ou un membre de votre famille : écrivez quatre phrases avec des adjectifs courts (old, tall, fast, good at...)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sc01",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "My brother is ___ (tall) than me.",
+     "answers": [
+      "taller"
+     ],
+     "commonWrong": [
+      {
+       "text": "more tall",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "more taller",
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "tallest",
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "Short adjective: tall → taller.",
+      "fr": "Adjectif court : tall → taller."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc02",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Paris is ___ than Lyon.",
+     "options": [
+      {
+       "text": "bigger",
+       "correct": true
+      },
+      {
+       "text": "biger",
+       "correct": false,
+       "mistake": "spelling_er"
+      },
+      {
+       "text": "more big",
+       "correct": false,
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "more bigger",
+       "correct": false,
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "big → bigger (double the g).",
+      "fr": "big → bigger (on double le g)."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "This exercise is more easy than the last one.",
+     "answers": [
+      "This exercise is easier than the last one."
+     ],
+     "mistake": "er_vs_more",
+     "explanation": {
+      "en": "easy → easier.",
+      "fr": "easy → easier."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Today's weather is ___ than yesterday's.",
+     "options": [
+      {
+       "text": "worse",
+       "correct": true
+      },
+      {
+       "text": "badder",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "more bad",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "worst",
+       "correct": false,
+       "mistake": "irregular_forms"
+      }
+     ],
+     "explanation": {
+      "en": "bad → worse.",
+      "fr": "bad → worse."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc05",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Her new job is ___ (good) than her old one.",
+     "answers": [
+      "better"
+     ],
+     "commonWrong": [
+      {
+       "text": "gooder",
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "more good",
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "best",
+       "mistake": "irregular_forms"
+      }
+     ],
+     "explanation": {
+      "en": "good → better.",
+      "fr": "good → better."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "'Il est plus grand que moi.' In English: He's taller ___ me.",
+     "options": [
+      {
+       "text": "than",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "french_que"
+      },
+      {
+       "text": "as",
+       "correct": false,
+       "mistake": "french_que"
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "french_que"
+      }
+     ],
+     "explanation": {
+      "en": "que after a comparative = than.",
+      "fr": "que après un comparatif = than."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc07",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The train is more faster than the bus.",
+     "answers": [
+      "The train is faster than the bus."
+     ],
+     "mistake": "double_comparative",
+     "explanation": {
+      "en": "faster already means 'more fast'.",
+      "fr": "faster veut déjà dire « plus rapide »."
+     },
+     "unit": "short_comparatives"
+    },
+    {
+     "id": "sc08",
+     "type": "transform",
+     "level": "A2",
+     "context": "daily",
+     "instruction": {
+      "en": "Compare the two using the adjective in brackets.",
+      "fr": "Comparez les deux avec l'adjectif entre parenthèses."
+     },
+     "prompt": "The red bag costs 30 euros. The blue bag costs 50 euros. (cheap)",
+     "answers": [
+      "The red bag is cheaper than the blue bag.",
+      "The red bag is cheaper than the blue one.",
+      "The red bag is cheaper."
+     ],
+     "commonWrong": [
+      {
+       "text": "The red bag is more cheap than the blue bag.",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "The red bag is cheaper that the blue bag.",
+       "mistake": "than_not_that"
+      }
+     ],
+     "explanation": {
+      "en": "cheap → cheaper than.",
+      "fr": "cheap → cheaper than."
+     },
+     "unit": "short_comparatives"
+    }
+   ]
+  },
+  {
+   "id": "long_comparatives",
+   "name": {
+    "en": "Long adjectives: more and less",
+    "fr": "Adjectifs longs : more et less"
+   },
+   "group": "forms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Adjectives with two or more syllables usually take more + adjective + than: more expensive than. Two-syllable adjectives ending in -y take -ier: happier, easier. Less + adjective is the opposite of more.",
+    "fr": "Les adjectifs de deux syllabes ou plus prennent en général more + adjectif + than : more expensive than. Ceux de deux syllabes en -y prennent -ier : happier, easier. Less + adjectif est le contraire de more."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "more + adjective",
+      "fr": "more + adjectif"
+     },
+     "pattern": {
+      "en": "more + adjective + than",
+      "fr": "more + adjectif + than"
+     },
+     "examples": [
+      "Flying is more expensive than taking the train.",
+      "This hotel is more comfortable than the last one."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "less + adjective",
+      "fr": "less + adjectif"
+     },
+     "pattern": {
+      "en": "less + adjective + than",
+      "fr": "less + adjectif + than"
+     },
+     "examples": [
+      "This year's results are less impressive than last year's.",
+      "The second course was less interesting than the first."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Two syllables ending in -y",
+      "fr": "Deux syllabes en -y"
+     },
+     "pattern": {
+      "en": "happy → happier · easy → easier · busy → busier",
+      "fr": "happy → happier · easy → easier · busy → busier"
+     },
+     "examples": [
+      "I'm much happier in my new flat.",
+      "Is this week busier than last week?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Long adjectives never take -er: more expensive, not 'expensiver'. And never use more with -er: easier, not 'more easier'. A few two-syllable adjectives can take both (quieter / more quiet, simpler / more simple).",
+    "fr": "Les adjectifs longs ne prennent jamais -er : more expensive, et non « expensiver ». Et on ne met jamais more devant -er : easier, et non « more easier ». Quelques adjectifs de deux syllabes acceptent les deux (quieter / more quiet, simpler / more simple)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Comparing costs and quality",
+      "fr": "Comparer prix et qualité"
+     },
+     "example": "Flying is more expensive than taking the train."
+    },
+    {
+     "label": {
+      "en": "Comparing experiences",
+      "fr": "Comparer des expériences"
+     },
+     "example": "The second course was less interesting."
+    },
+    {
+     "label": {
+      "en": "Feelings",
+      "fr": "Sentiments"
+     },
+     "example": "I'm happier in my new job."
+    },
+    {
+     "label": {
+      "en": "Work and results",
+      "fr": "Travail et résultats"
+     },
+     "example": "The new software is easier to use."
+    }
+   ],
+   "signalWords": [
+    "more ... than",
+    "less ... than",
+    "-ier"
+   ],
+   "frenchTip": {
+    "en": "French plus works with every adjective, so learners say 'more big' or 'more easy'. In English the length decides: short → -er (bigger), -y → -ier (easier), long → more (more expensive). Moins ... que = less ... than.",
+    "fr": "Le « plus » français s'emploie avec tous les adjectifs, d'où « more big » ou « more easy ». En anglais, la longueur décide : court → -er (bigger), en -y → -ier (easier), long → more (more expensive). Moins ... que = less ... than."
+   },
+   "commonMistakes": [
+    "er_vs_more",
+    "double_comparative",
+    "spelling_er",
+    "than_not_that"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'plus cher que'",
+       "fr": "« plus cher que »"
+      },
+      "back": "more expensive than"
+     },
+     {
+      "front": {
+       "en": "'plus facile'",
+       "fr": "« plus facile »"
+      },
+      "back": "easier (not 'more easy')"
+     },
+     {
+      "front": {
+       "en": "'moins intéressant que'",
+       "fr": "« moins intéressant que »"
+      },
+      "back": "less interesting than"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare two cities, two jobs or two phones you know: write two sentences with more, one with -ier and one with less.",
+      "fr": "Comparez deux villes, deux métiers ou deux téléphones que vous connaissez : écrivez deux phrases avec more, une avec -ier et une avec less."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "lc01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "This hotel is ___ than the one we stayed in last year.",
+     "options": [
+      {
+       "text": "more comfortable",
+       "correct": true
+      },
+      {
+       "text": "comfortabler",
+       "correct": false,
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "more comfortabler",
+       "correct": false,
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "most comfortable",
+       "correct": false,
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "Long adjective: more comfortable than.",
+      "fr": "Adjectif long : more comfortable than."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Flying is ___ (expensive) than taking the train.",
+     "answers": [
+      "more expensive"
+     ],
+     "commonWrong": [
+      {
+       "text": "expensiver",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "more expensiver",
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "most expensive",
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "Long adjective: more expensive.",
+      "fr": "Adjectif long : more expensive."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc03",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm much ___ (happy) in my new flat.",
+     "answers": [
+      "happier"
+     ],
+     "commonWrong": [
+      {
+       "text": "more happy",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "happyer",
+       "mistake": "spelling_er"
+      },
+      {
+       "text": "more happier",
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "Two syllables ending in -y: happier.",
+      "fr": "Deux syllabes en -y : happier."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The new software is more easier to use.",
+     "answers": [
+      "The new software is easier to use."
+     ],
+     "mistake": "double_comparative",
+     "explanation": {
+      "en": "easier already includes 'more'.",
+      "fr": "easier contient déjà « plus »."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Their offices are ___ than ours.",
+     "options": [
+      {
+       "text": "more modern",
+       "correct": true
+      },
+      {
+       "text": "moderner",
+       "correct": false,
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "modernier",
+       "correct": false,
+       "mistake": "spelling_er"
+      },
+      {
+       "text": "more moderner",
+       "correct": false,
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "modern doesn't end in -y: more modern.",
+      "fr": "modern ne finit pas en -y : more modern."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "This year's results are ___ than last year's.",
+     "options": [
+      {
+       "text": "less impressive",
+       "correct": true
+      },
+      {
+       "text": "less impressiver",
+       "correct": false,
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "lesser impressive",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "fewer impressive",
+       "correct": false,
+       "mistake": "fewer_less"
+      }
+     ],
+     "explanation": {
+      "en": "less + adjective (base form).",
+      "fr": "less + adjectif (forme de base)."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc07",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite starting with 'The second course was less...'.",
+      "fr": "Réécrivez en commençant par « The second course was less... »."
+     },
+     "prompt": "The first course was more interesting than the second one.",
+     "answers": [
+      "The second course was less interesting than the first one.",
+      "The second course was less interesting than the first.",
+      "The second course was less interesting than the first course."
+     ],
+     "commonWrong": [
+      {
+       "text": "The second course was less interestinger than the first one.",
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "The second course was less interesting that the first one.",
+       "mistake": "than_not_that"
+      }
+     ],
+     "explanation": {
+      "en": "less + interesting + than.",
+      "fr": "less + interesting + than."
+     },
+     "unit": "long_comparatives"
+    },
+    {
+     "id": "lc08",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "My new commute is more short than my old one.",
+     "answers": [
+      "My new commute is shorter than my old one."
+     ],
+     "mistake": "er_vs_more",
+     "explanation": {
+      "en": "Short adjective: shorter.",
+      "fr": "Adjectif court : shorter."
+     },
+     "unit": "long_comparatives"
+    }
+   ]
+  },
+  {
+   "id": "superlatives",
+   "name": {
+    "en": "Superlatives: the -est, the most",
+    "fr": "Superlatifs : the -est, the most"
+   },
+   "group": "forms",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To say one thing is more than all the others, use the + -est (the cheapest) or the most + long adjective (the most difficult). Use in for places and groups, and ever with the present perfect.",
+    "fr": "Pour dire qu'un élément dépasse tous les autres, on emploie the + -est (the cheapest) ou the most + adjectif long (the most difficult). On emploie in pour les lieux et les groupes, et ever avec le present perfect."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "the -est",
+      "fr": "the -est"
+     },
+     "pattern": {
+      "en": "the + adjective-est (+ in / of)",
+      "fr": "the + adjectif-est (+ in / of)"
+     },
+     "examples": [
+      "It's the cheapest hotel in town.",
+      "Mont Blanc is the highest mountain in Western Europe."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "the most / the least",
+      "fr": "the most / the least"
+     },
+     "pattern": {
+      "en": "the most / the least + long adjective",
+      "fr": "the most / the least + adjectif long"
+     },
+     "examples": [
+      "This is the most difficult exam I've ever taken.",
+      "It's the least expensive option."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Irregular, and ever",
+      "fr": "Irréguliers, et ever"
+     },
+     "pattern": {
+      "en": "the best · the worst · the furthest + I've ever...",
+      "fr": "the best · the worst · the furthest + I've ever..."
+     },
+     "examples": [
+      "That was the best meal I've ever had.",
+      "What's the worst job you've ever done?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Always use the (or a possessive: my best friend). In + a place or a group (in the world, in the team); of + a period or a list (of my life, of the three). Superlative + I've ever + past participle.",
+    "fr": "Employez toujours the (ou un possessif : my best friend). In + un lieu ou un groupe (in the world, in the team) ; of + une période ou une liste (of my life, of the three). Superlatif + I've ever + participe passé."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Records and facts",
+      "fr": "Records et faits"
+     },
+     "example": "It's the highest mountain in Europe."
+    },
+    {
+     "label": {
+      "en": "Personal experience",
+      "fr": "Expérience personnelle"
+     },
+     "example": "It's the best film I've ever seen."
+    },
+    {
+     "label": {
+      "en": "Choosing between options",
+      "fr": "Choisir entre des options"
+     },
+     "example": "This is the cheapest of the three."
+    },
+    {
+     "label": {
+      "en": "People in a group",
+      "fr": "Des personnes dans un groupe"
+     },
+     "example": "She's the most experienced person in the team."
+    }
+   ],
+   "signalWords": [
+    "the -est",
+    "the most",
+    "in the world",
+    "ever"
+   ],
+   "frenchTip": {
+    "en": "Le plus grand du monde = the biggest in the world: -est for short adjectives, in (not of) for the place. Le meilleur film que j'aie jamais vu = the best film I've ever seen: jamais becomes ever here.",
+    "fr": "Le plus grand du monde = the biggest in the world : -est pour les adjectifs courts, in (et non of) pour le lieu. Le meilleur film que j'aie jamais vu = the best film I've ever seen : jamais devient ever ici."
+   },
+   "commonMistakes": [
+    "the_superlative",
+    "superlative_in_of",
+    "superlative_ever",
+    "irregular_forms",
+    "french_le_plus"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'le plus grand pays du monde'",
+       "fr": "« le plus grand pays du monde »"
+      },
+      "back": "the biggest country in the world"
+     },
+     {
+      "front": {
+       "en": "'le meilleur film que j'aie jamais vu'",
+       "fr": "« le meilleur film que j'aie jamais vu »"
+      },
+      "back": "the best film I've ever seen"
+     },
+     {
+      "front": {
+       "en": "'le moins cher des trois'",
+       "fr": "« le moins cher des trois »"
+      },
+      "back": "the cheapest of the three"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about the best trip, the worst meal and the most interesting person you've ever met, using I've ever.",
+      "fr": "Écrivez sur le meilleur voyage, le pire repas et la personne la plus intéressante que vous ayez jamais rencontrée, avec I've ever."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "su01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "It's ___ (cheap) hotel in town.",
+     "answers": [
+      "the cheapest"
+     ],
+     "commonWrong": [
+      {
+       "text": "cheapest",
+       "mistake": "the_superlative"
+      },
+      {
+       "text": "the most cheap",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "the cheaper",
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "the + cheapest.",
+      "fr": "the + cheapest."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Mont Blanc is the highest mountain ___ Western Europe.",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "superlative_in_of"
+      },
+      {
+       "text": "from",
+       "correct": false,
+       "mistake": "superlative_in_of"
+      },
+      {
+       "text": "than",
+       "correct": false,
+       "mistake": "superlative_in_of"
+      }
+     ],
+     "explanation": {
+      "en": "A place: in.",
+      "fr": "Un lieu : in."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "That was ___ meal I've ever had.",
+     "options": [
+      {
+       "text": "the best",
+       "correct": true
+      },
+      {
+       "text": "the goodest",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "the most good",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "the better",
+       "correct": false,
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "good → the best.",
+      "fr": "good → the best."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She's the most intelligent person of the team.",
+     "answers": [
+      "She's the most intelligent person in the team.",
+      "She is the most intelligent person in the team.",
+      "She's the most intelligent person on the team.",
+      "She is the most intelligent person on the team."
+     ],
+     "mistake": "superlative_in_of",
+     "explanation": {
+      "en": "A group: in the team (on the team in American English).",
+      "fr": "Un groupe : in the team (on the team en anglais américain)."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "This is ___ (difficult) exam I've ever taken.",
+     "answers": [
+      "the most difficult"
+     ],
+     "commonWrong": [
+      {
+       "text": "the difficultest",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "most difficult",
+       "mistake": "the_superlative"
+      },
+      {
+       "text": "the more difficult",
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "Long adjective: the most difficult.",
+      "fr": "Adjectif long : the most difficult."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'C'est le meilleur film que j'aie jamais vu.' In English: It's the best film I've ___ seen.",
+     "options": [
+      {
+       "text": "ever",
+       "correct": true
+      },
+      {
+       "text": "never",
+       "correct": false,
+       "mistake": "superlative_ever"
+      },
+      {
+       "text": "already",
+       "correct": false,
+       "mistake": "superlative_ever"
+      },
+      {
+       "text": "once",
+       "correct": false,
+       "mistake": "superlative_ever"
+      }
+     ],
+     "explanation": {
+      "en": "Superlative + I've ever.",
+      "fr": "Superlatif + I've ever."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'le plus grand pays du monde' In English: ___",
+     "options": [
+      {
+       "text": "the biggest country in the world",
+       "correct": true
+      },
+      {
+       "text": "the most big country of the world",
+       "correct": false,
+       "mistake": "french_le_plus"
+      },
+      {
+       "text": "the bigger country in the world",
+       "correct": false,
+       "mistake": "wrong_comparison"
+      },
+      {
+       "text": "the biggest country of the world",
+       "correct": false,
+       "mistake": "superlative_in_of"
+      }
+     ],
+     "explanation": {
+      "en": "big → the biggest; du monde = in the world.",
+      "fr": "big → the biggest ; du monde = in the world."
+     },
+     "unit": "superlatives"
+    },
+    {
+     "id": "su08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with a superlative and 'ever'.",
+      "fr": "Réécrivez avec un superlatif et « ever »."
+     },
+     "prompt": "I have never stayed in such a beautiful hotel.",
+     "answers": [
+      "It's the most beautiful hotel I've ever stayed in.",
+      "It is the most beautiful hotel I have ever stayed in.",
+      "It's the most beautiful hotel I have ever stayed in.",
+      "It is the most beautiful hotel I've ever stayed in.",
+      "This is the most beautiful hotel I've ever stayed in.",
+      "This is the most beautiful hotel I have ever stayed in."
+     ],
+     "commonWrong": [
+      {
+       "text": "It's the most beautiful hotel I've never stayed in.",
+       "mistake": "superlative_ever"
+      },
+      {
+       "text": "It's the beautifulest hotel I've ever stayed in.",
+       "mistake": "er_vs_more"
+      }
+     ],
+     "explanation": {
+      "en": "the most beautiful + I've ever stayed in.",
+      "fr": "the most beautiful + I've ever stayed in."
+     },
+     "unit": "superlatives"
+    }
+   ]
+  },
+  {
+   "id": "as_as",
+   "name": {
+    "en": "As ... as, the same as",
+    "fr": "Aussi ... que, le même que"
+   },
+   "group": "forms",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To say two things are equal, use as + adjective + as: as old as. Not as ... as means 'less'. Also: the same as, similar to, twice as ... as.",
+    "fr": "Pour dire que deux éléments sont égaux, on emploie as + adjectif + as : as old as. Not as ... as signifie « moins ». Et aussi : the same as, similar to, twice as ... as."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "as ... as",
+      "fr": "as ... as"
+     },
+     "pattern": {
+      "en": "as + adjective / adverb + as",
+      "fr": "as + adjectif / adverbe + as"
+     },
+     "examples": [
+      "My car is as old as yours.",
+      "Call me as soon as possible."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "not as ... as",
+      "fr": "not as ... as"
+     },
+     "pattern": {
+      "en": "not as / so + adjective + as",
+      "fr": "not as / so + adjectif + as"
+     },
+     "examples": [
+      "The film wasn't as good as the book.",
+      "Grenoble isn't as big as Lyon."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "the same as, similar to",
+      "fr": "the same as, similar to"
+     },
+     "pattern": {
+      "en": "the same (+ noun) as · similar to · twice / three times as ... as",
+      "fr": "the same (+ nom) as · similar to · twice / three times as ... as"
+     },
+     "examples": [
+      "Your phone is the same as mine.",
+      "This flat is twice as big as the one we saw."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Keep the adjective in its base form between the two as: as big as (not 'as bigger as'). So is possible only in negatives: not so big as. Aussi ... que = as ... as; le même que = the same as.",
+    "fr": "L'adjectif reste à la forme de base entre les deux as : as big as (et non « as bigger as »). So n'est possible qu'à la forme négative : not so big as. Aussi ... que = as ... as ; le même que = the same as."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Equal things",
+      "fr": "Égalité"
+     },
+     "example": "He works as hard as his colleagues."
+    },
+    {
+     "label": {
+      "en": "Less (polite)",
+      "fr": "Moins (de façon polie)"
+     },
+     "example": "The film wasn't as good as the book."
+    },
+    {
+     "label": {
+      "en": "Multiples",
+      "fr": "Multiples"
+     },
+     "example": "It's twice as big as our old flat."
+    },
+    {
+     "label": {
+      "en": "Requests",
+      "fr": "Demandes"
+     },
+     "example": "Please reply as quickly as possible."
+    }
+   ],
+   "signalWords": [
+    "as ... as",
+    "not as ... as",
+    "the same as",
+    "similar to",
+    "twice as"
+   ],
+   "frenchTip": {
+    "en": "French uses que after both aussi and plus. English changes: aussi grand que = as tall as, plus grand que = taller than, le même que = the same as. Never 'as tall than' or 'the same than'.",
+    "fr": "Le français emploie que après aussi et après plus. L'anglais change : aussi grand que = as tall as, plus grand que = taller than, le même que = the same as. Jamais « as tall than » ni « the same than »."
+   },
+   "commonMistakes": [
+    "as_as_form",
+    "same_as",
+    "french_que",
+    "french_le_plus"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'aussi vieux que'",
+       "fr": "« aussi vieux que »"
+      },
+      "back": "as old as"
+     },
+     {
+      "front": {
+       "en": "'le même que le mien'",
+       "fr": "« le même que le mien »"
+      },
+      "back": "the same as mine"
+     },
+     {
+      "front": {
+       "en": "'deux fois plus grand que'",
+       "fr": "« deux fois plus grand que »"
+      },
+      "back": "twice as big as"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare two people or places that are almost the same: write sentences with as ... as, not as ... as and the same as.",
+      "fr": "Comparez deux personnes ou deux lieux presque identiques : écrivez des phrases avec as ... as, not as ... as et the same as."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "aa01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "My car is as old ___ yours.",
+     "options": [
+      {
+       "text": "as",
+       "correct": true
+      },
+      {
+       "text": "than",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "like",
+       "correct": false,
+       "mistake": "as_as_form"
+      }
+     ],
+     "explanation": {
+      "en": "as old as.",
+      "fr": "as old as."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The film wasn't as ___ (good) as the book.",
+     "answers": [
+      "good"
+     ],
+     "commonWrong": [
+      {
+       "text": "better",
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "well",
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "best",
+       "mistake": "as_as_form"
+      }
+     ],
+     "explanation": {
+      "en": "Base form between the two as: as good as.",
+      "fr": "Forme de base entre les deux as : as good as."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Your phone is the same than mine.",
+     "answers": [
+      "Your phone is the same as mine."
+     ],
+     "mistake": "same_as",
+     "explanation": {
+      "en": "the same as.",
+      "fr": "the same as."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa04",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'not as ... as'.",
+      "fr": "Réécrivez avec « not as ... as »."
+     },
+     "prompt": "Lyon is bigger than Grenoble.",
+     "answers": [
+      "Grenoble is not as big as Lyon.",
+      "Grenoble isn't as big as Lyon.",
+      "Grenoble is not so big as Lyon.",
+      "Grenoble isn't so big as Lyon."
+     ],
+     "commonWrong": [
+      {
+       "text": "Grenoble is not as bigger as Lyon.",
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "Grenoble is not as big than Lyon.",
+       "mistake": "as_as_form"
+      }
+     ],
+     "explanation": {
+      "en": "Grenoble + isn't as big as + Lyon.",
+      "fr": "Grenoble + isn't as big as + Lyon."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Aussi vite que possible' In English: ___",
+     "options": [
+      {
+       "text": "as quickly as possible",
+       "correct": true
+      },
+      {
+       "text": "as quick than possible",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "so quickly as possible",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "the most quickly possible",
+       "correct": false,
+       "mistake": "french_le_plus"
+      }
+     ],
+     "explanation": {
+      "en": "as + adverb + as possible.",
+      "fr": "as + adverbe + as possible."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "This flat is twice ___ the one we saw yesterday.",
+     "options": [
+      {
+       "text": "as big as",
+       "correct": true
+      },
+      {
+       "text": "bigger as",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "as bigger as",
+       "correct": false,
+       "mistake": "as_as_form"
+      },
+      {
+       "text": "more big than",
+       "correct": false,
+       "mistake": "er_vs_more"
+      }
+     ],
+     "explanation": {
+      "en": "twice + as big as.",
+      "fr": "twice + as big as."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Your jacket is very similar ___ mine.",
+     "options": [
+      {
+       "text": "to",
+       "correct": true
+      },
+      {
+       "text": "as",
+       "correct": false,
+       "mistake": "same_as"
+      },
+      {
+       "text": "than",
+       "correct": false,
+       "mistake": "same_as"
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "same_as"
+      }
+     ],
+     "explanation": {
+      "en": "similar to.",
+      "fr": "similar to."
+     },
+     "unit": "as_as"
+    },
+    {
+     "id": "aa08",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He works as hard than his colleagues.",
+     "answers": [
+      "He works as hard as his colleagues.",
+      "He works harder than his colleagues."
+     ],
+     "mistake": "as_as_form",
+     "explanation": {
+      "en": "as hard as (equal) or harder than (more).",
+      "fr": "as hard as (égalité) ou harder than (supériorité)."
+     },
+     "unit": "as_as"
+    }
+   ]
+  },
+  {
+   "id": "modifying",
+   "name": {
+    "en": "Much bigger, slightly better",
+    "fr": "Beaucoup plus, un peu plus"
+   },
+   "group": "beyond",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To say how big the difference is, put much, far, a lot (big difference) or a bit, slightly (small difference) before a comparative. Very doesn't work with comparatives. With superlatives, use by far.",
+    "fr": "Pour indiquer l'ampleur de la différence, on place much, far, a lot (grande différence) ou a bit, slightly (petite différence) devant le comparatif. Very ne s'emploie pas avec un comparatif. Avec un superlatif, on emploie by far."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Big difference",
+      "fr": "Grande différence"
+     },
+     "pattern": {
+      "en": "much / far / a lot + comparative",
+      "fr": "much / far / a lot + comparatif"
+     },
+     "examples": [
+      "The new model is much faster.",
+      "Prices are far higher this year."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Small difference",
+      "fr": "Petite différence"
+     },
+     "pattern": {
+      "en": "a bit / a little / slightly + comparative · not nearly as ... as",
+      "fr": "a bit / a little / slightly + comparatif · not nearly as ... as"
+     },
+     "examples": [
+      "The second test was slightly more difficult.",
+      "The old office wasn't nearly as big."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "With superlatives",
+      "fr": "Avec les superlatifs"
+     },
+     "pattern": {
+      "en": "by far + the -est / the most · many more + plural",
+      "fr": "by far + the -est / the most · many more + pluriel"
+     },
+     "examples": [
+      "It's by far the best restaurant in town.",
+      "We need many more chairs."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Very + comparative is wrong: much cheaper, not 'very cheaper'. Before more + plural noun, use many: many more people. Not nearly as ... as = much less.",
+    "fr": "Very + comparatif est incorrect : much cheaper, et non « very cheaper ». Devant more + nom pluriel, on emploie many : many more people. Not nearly as ... as = beaucoup moins."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Big differences",
+      "fr": "Grandes différences"
+     },
+     "example": "Flying is much faster than driving."
+    },
+    {
+     "label": {
+      "en": "Small differences",
+      "fr": "Petites différences"
+     },
+     "example": "Sales are slightly lower than last year."
+    },
+    {
+     "label": {
+      "en": "The clear winner",
+      "fr": "Le grand gagnant"
+     },
+     "example": "It's by far the best option."
+    },
+    {
+     "label": {
+      "en": "Quantities",
+      "fr": "Quantités"
+     },
+     "example": "There were many more people than we expected."
+    }
+   ],
+   "signalWords": [
+    "much",
+    "far",
+    "a lot",
+    "slightly",
+    "a bit",
+    "by far"
+   ],
+   "frenchTip": {
+    "en": "Beaucoup plus = much / far / a lot + comparative (much cheaper), never 'very cheaper'. Beaucoup plus de gens = many more people. De loin le meilleur = by far the best.",
+    "fr": "Beaucoup plus = much / far / a lot + comparatif (much cheaper), jamais « very cheaper ». Beaucoup plus de gens = many more people. De loin le meilleur = by far the best."
+   },
+   "commonMistakes": [
+    "very_comparative",
+    "much_many_modifier",
+    "double_comparative",
+    "as_as_form"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'beaucoup moins cher'",
+       "fr": "« beaucoup moins cher »"
+      },
+      "back": "much / far / a lot cheaper"
+     },
+     {
+      "front": {
+       "en": "'beaucoup plus de gens'",
+       "fr": "« beaucoup plus de gens »"
+      },
+      "back": "many more people"
+     },
+     {
+      "front": {
+       "en": "'de loin le meilleur'",
+       "fr": "« de loin le meilleur »"
+      },
+      "back": "by far the best"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare this year and last year at work or in your life: two big differences (much, far) and two small ones (slightly, a bit).",
+      "fr": "Comparez cette année et l'an dernier au travail ou dans votre vie : deux grandes différences (much, far) et deux petites (slightly, a bit)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "md01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The new model is ___ faster than the old one.",
+     "options": [
+      {
+       "text": "much",
+       "correct": true
+      },
+      {
+       "text": "very",
+       "correct": false,
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "more",
+       "correct": false,
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "many",
+       "correct": false,
+       "mistake": "much_many_modifier"
+      }
+     ],
+     "explanation": {
+      "en": "much + comparative.",
+      "fr": "much + comparatif."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "This hotel is very cheaper than the other one.",
+     "answers": [
+      "This hotel is much cheaper than the other one.",
+      "This hotel is far cheaper than the other one.",
+      "This hotel is a lot cheaper than the other one.",
+      "This hotel is cheaper than the other one."
+     ],
+     "mistake": "very_comparative",
+     "explanation": {
+      "en": "much / far / a lot + cheaper.",
+      "fr": "much / far / a lot + cheaper."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md03",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "There were ___ (many / much) more people than we expected.",
+     "answers": [
+      "many"
+     ],
+     "commonWrong": [
+      {
+       "text": "much",
+       "mistake": "much_many_modifier"
+      },
+      {
+       "text": "very",
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "more",
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "more + plural noun (people): many more.",
+      "fr": "more + nom pluriel (people) : many more."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's ___ the best restaurant in town.",
+     "options": [
+      {
+       "text": "by far",
+       "correct": true
+      },
+      {
+       "text": "very",
+       "correct": false,
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "so",
+       "correct": false,
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "far more",
+       "correct": false,
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "by far + superlative.",
+      "fr": "by far + superlatif."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The second test was ___ more difficult than the first, but only a little.",
+     "options": [
+      {
+       "text": "slightly",
+       "correct": true
+      },
+      {
+       "text": "much",
+       "correct": false,
+       "mistake": "wrong_comparison"
+      },
+      {
+       "text": "very",
+       "correct": false,
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "far",
+       "correct": false,
+       "mistake": "wrong_comparison"
+      }
+     ],
+     "explanation": {
+      "en": "Only a little: slightly.",
+      "fr": "Seulement un peu : slightly."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'not nearly as ... as'.",
+      "fr": "Réécrivez avec « not nearly as ... as »."
+     },
+     "prompt": "The old office was much smaller than the new one.",
+     "answers": [
+      "The old office was not nearly as big as the new one.",
+      "The old office wasn't nearly as big as the new one.",
+      "The old office was not nearly as large as the new one.",
+      "The old office wasn't nearly as large as the new one."
+     ],
+     "commonWrong": [],
+     "explanation": {
+      "en": "much smaller = not nearly as big.",
+      "fr": "much smaller = not nearly as big."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Prices are a lot more higher this year.",
+     "answers": [
+      "Prices are a lot higher this year.",
+      "Prices are much higher this year.",
+      "Prices are far higher this year."
+     ],
+     "mistake": "double_comparative",
+     "explanation": {
+      "en": "higher already means 'more high': a lot higher.",
+      "fr": "higher veut déjà dire « plus haut » : a lot higher."
+     },
+     "unit": "modifying"
+    },
+    {
+     "id": "md08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We need ___ chairs: at least twenty.",
+     "options": [
+      {
+       "text": "many more",
+       "correct": true
+      },
+      {
+       "text": "much more",
+       "correct": false,
+       "mistake": "much_many_modifier"
+      },
+      {
+       "text": "very more",
+       "correct": false,
+       "mistake": "very_comparative"
+      },
+      {
+       "text": "more many",
+       "correct": false,
+       "mistake": "much_many_modifier"
+      }
+     ],
+     "explanation": {
+      "en": "chairs is plural: many more.",
+      "fr": "chairs est pluriel : many more."
+     },
+     "unit": "modifying"
+    }
+   ]
+  },
+  {
+   "id": "double_comparatives",
+   "name": {
+    "en": "The more ... the better, bigger and bigger",
+    "fr": "Plus ... plus, de plus en plus"
+   },
+   "group": "beyond",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "The + comparative ..., the + comparative shows two things changing together: The more you practise, the better you get. Comparative and comparative shows a continuing change: bigger and bigger, more and more difficult.",
+    "fr": "The + comparatif ..., the + comparatif exprime deux évolutions liées : The more you practise, the better you get. Comparatif and comparatif exprime une évolution continue : bigger and bigger, more and more difficult."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "the ... the",
+      "fr": "the ... the"
+     },
+     "pattern": {
+      "en": "the + comparative (+ subject + verb), the + comparative (+ subject + verb)",
+      "fr": "the + comparatif (+ sujet + verbe), the + comparatif (+ sujet + verbe)"
+     },
+     "examples": [
+      "The more you practise, the better you get.",
+      "The sooner, the better."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "-er and -er",
+      "fr": "-er and -er"
+     },
+     "pattern": {
+      "en": "short adjective-er + and + adjective-er",
+      "fr": "adjectif court-er + and + adjectif-er"
+     },
+     "examples": [
+      "The traffic is getting worse and worse.",
+      "Prices keep getting higher and higher."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "more and more",
+      "fr": "more and more"
+     },
+     "pattern": {
+      "en": "more and more / less and less + long adjective",
+      "fr": "more and more / less and less + adjectif long"
+     },
+     "examples": [
+      "English is becoming more and more important.",
+      "It's getting more and more difficult to find a flat."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Keep both the: The more you read, the more you learn (not 'More you read, more you learn'). Put the adjective straight after the more: the more tired I am (not 'the more I'm tired').",
+    "fr": "Gardez les deux the : The more you read, the more you learn (et non « More you read, more you learn »). Placez l'adjectif juste après the more : the more tired I am (et non « the more I'm tired »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Cause and effect",
+      "fr": "Cause et effet"
+     },
+     "example": "The longer we wait, the more expensive it gets."
+    },
+    {
+     "label": {
+      "en": "Short fixed phrases",
+      "fr": "Expressions figées"
+     },
+     "example": "The sooner, the better."
+    },
+    {
+     "label": {
+      "en": "Trends",
+      "fr": "Tendances"
+     },
+     "example": "Remote work is becoming more and more common."
+    },
+    {
+     "label": {
+      "en": "Complaints",
+      "fr": "Plaintes"
+     },
+     "example": "The traffic is getting worse and worse."
+    }
+   ],
+   "signalWords": [
+    "the more ... the more",
+    "the sooner, the better",
+    "more and more",
+    "-er and -er"
+   ],
+   "frenchTip": {
+    "en": "Plus ..., plus ... = the ..., the ... with the comparative: Plus on attend, plus c'est cher = The longer we wait, the more expensive it gets. De plus en plus = more and more, or -er and -er (de plus en plus grand = bigger and bigger).",
+    "fr": "Plus ..., plus ... = the ..., the ... avec le comparatif : Plus on attend, plus c'est cher = The longer we wait, the more expensive it gets. De plus en plus = more and more, ou -er and -er (de plus en plus grand = bigger and bigger)."
+   },
+   "commonMistakes": [
+    "the_more_the",
+    "and_comparative",
+    "french_plus_plus",
+    "irregular_forms"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Plus tu t'entraînes, plus tu progresses.'",
+       "fr": "« Plus tu t'entraînes, plus tu progresses. »"
+      },
+      "back": "The more you practise, the better you get."
+     },
+     {
+      "front": {
+       "en": "'de plus en plus difficile'",
+       "fr": "« de plus en plus difficile »"
+      },
+      "back": "more and more difficult"
+     },
+     {
+      "front": {
+       "en": "'Le plus tôt sera le mieux.'",
+       "fr": "« Le plus tôt sera le mieux. »"
+      },
+      "back": "The sooner, the better."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two the ... the sentences about learning English and two sentences about trends in your job with more and more or -er and -er.",
+      "fr": "Écrivez deux phrases en the ... the sur l'apprentissage de l'anglais et deux phrases sur les tendances de votre métier avec more and more ou -er and -er."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "dc01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The more you practise, ___ you get.",
+     "options": [
+      {
+       "text": "the better",
+       "correct": true
+      },
+      {
+       "text": "better",
+       "correct": false,
+       "mistake": "the_more_the"
+      },
+      {
+       "text": "the more better",
+       "correct": false,
+       "mistake": "double_comparative"
+      },
+      {
+       "text": "the best",
+       "correct": false,
+       "mistake": "the_more_the"
+      }
+     ],
+     "explanation": {
+      "en": "the more ..., the better.",
+      "fr": "the more ..., the better."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc02",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "More you read, more you learn.",
+     "answers": [
+      "The more you read, the more you learn."
+     ],
+     "mistake": "the_more_the",
+     "explanation": {
+      "en": "Keep both the.",
+      "fr": "Gardez les deux the."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The traffic is getting ___ (bad) and ___ (bad).",
+     "answers": [
+      "worse / worse"
+     ],
+     "commonWrong": [
+      {
+       "text": "badder / badder",
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "more bad / more bad",
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "worst / worst",
+       "mistake": "irregular_forms"
+      }
+     ],
+     "explanation": {
+      "en": "bad → worse: worse and worse.",
+      "fr": "bad → worse : worse and worse."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "English is becoming ___ important for my job.",
+     "options": [
+      {
+       "text": "more and more",
+       "correct": true
+      },
+      {
+       "text": "most and most",
+       "correct": false,
+       "mistake": "and_comparative"
+      },
+      {
+       "text": "the more",
+       "correct": false,
+       "mistake": "and_comparative"
+      },
+      {
+       "text": "more important and more",
+       "correct": false,
+       "mistake": "and_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "Continuing change, long adjective: more and more important.",
+      "fr": "Évolution continue, adjectif long : more and more important."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "'Plus on attend, plus c'est cher.' In English: ___",
+     "options": [
+      {
+       "text": "The longer we wait, the more expensive it gets.",
+       "correct": true
+      },
+      {
+       "text": "More we wait, more it's expensive.",
+       "correct": false,
+       "mistake": "french_plus_plus"
+      },
+      {
+       "text": "The more we wait, the more it's expensive.",
+       "correct": false,
+       "mistake": "french_plus_plus"
+      },
+      {
+       "text": "The longer we wait, the expensiver it gets.",
+       "correct": false,
+       "mistake": "er_vs_more"
+      }
+     ],
+     "explanation": {
+      "en": "the + comparative, the + comparative; the adjective goes next to more.",
+      "fr": "the + comparatif, the + comparatif ; l'adjectif se place à côté de more."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc06",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'the ... the'.",
+      "fr": "Réécrivez avec « the ... the »."
+     },
+     "prompt": "If the meeting is shorter, it is better.",
+     "answers": [
+      "The shorter the meeting, the better.",
+      "The shorter the meeting is, the better it is.",
+      "The shorter the meeting, the better it is.",
+      "The shorter the meeting is, the better."
+     ],
+     "commonWrong": [
+      {
+       "text": "Shorter the meeting, better.",
+       "mistake": "the_more_the"
+      },
+      {
+       "text": "The more short the meeting, the more good.",
+       "mistake": "er_vs_more"
+      }
+     ],
+     "explanation": {
+      "en": "The shorter ..., the better.",
+      "fr": "The shorter ..., the better."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc07",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "It's getting ___ (difficult) to find a flat in Paris.",
+     "answers": [
+      "more and more difficult"
+     ],
+     "commonWrong": [
+      {
+       "text": "difficulter and difficulter",
+       "mistake": "er_vs_more"
+      },
+      {
+       "text": "more difficult and more difficult",
+       "mistake": "and_comparative"
+      },
+      {
+       "text": "the more difficult",
+       "mistake": "and_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "Long adjective: more and more difficult.",
+      "fr": "Adjectif long : more and more difficult."
+     },
+     "unit": "double_comparatives"
+    },
+    {
+     "id": "dc08",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The older I get, the more I'm tired.",
+     "answers": [
+      "The older I get, the more tired I am.",
+      "The older I get, the more tired I get.",
+      "The older I get, the more tired I feel."
+     ],
+     "mistake": "the_more_the",
+     "explanation": {
+      "en": "The adjective goes straight after the more: the more tired I am.",
+      "fr": "L'adjectif suit directement the more : the more tired I am."
+     },
+     "unit": "double_comparatives"
+    }
+   ]
+  },
+  {
+   "id": "adverbs_quantities",
+   "name": {
+    "en": "Adverbs and quantities",
+    "fr": "Adverbes et quantités"
+   },
+   "group": "beyond",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Adverbs compare too: -ly adverbs take more (more slowly), short ones take -er (faster, harder), and well / badly become better / worse. For quantities, use more, fewer (plural) and less (uncountable).",
+    "fr": "Les adverbes se comparent aussi : ceux en -ly prennent more (more slowly), les courts prennent -er (faster, harder), et well / badly deviennent better / worse. Pour les quantités, on emploie more, fewer (pluriel) et less (indénombrable)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Adverbs",
+      "fr": "Adverbes"
+     },
+     "pattern": {
+      "en": "more + adverb-ly · short adverb-er (fast, hard, early)",
+      "fr": "more + adverbe-ly · adverbe court-er (fast, hard, early)"
+     },
+     "examples": [
+      "Could you speak more slowly?",
+      "She works harder than anyone."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Irregular adverbs",
+      "fr": "Adverbes irréguliers"
+     },
+     "pattern": {
+      "en": "well → better · badly → worse · far → further",
+      "fr": "well → better · badly → worse · far → further"
+     },
+     "examples": [
+      "He plays the piano better than me.",
+      "I slept worse than last night."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Quantities",
+      "fr": "Quantités"
+     },
+     "pattern": {
+      "en": "more / fewer + plural noun · more / less + uncountable noun",
+      "fr": "more / fewer + nom pluriel · more / less + nom indénombrable"
+     },
+     "examples": [
+      "There are fewer cars in the centre now.",
+      "We need to spend less money on travel."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Not 'more fast', 'more well' or 'more hardly' (hardly means 'almost not'). Than me is normal in speech; than I do is more formal: She works harder than me / than I do.",
+    "fr": "Pas de « more fast », « more well » ni « more hardly » (hardly signifie « à peine »). Than me est courant à l'oral ; than I do est plus soutenu : She works harder than me / than I do."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "How people do things",
+      "fr": "La façon de faire"
+     },
+     "example": "Marc drives more carefully than Paul."
+    },
+    {
+     "label": {
+      "en": "Ability",
+      "fr": "Capacité"
+     },
+     "example": "I can run faster than my sister."
+    },
+    {
+     "label": {
+      "en": "Fewer + plural",
+      "fr": "Fewer + pluriel"
+     },
+     "example": "Fewer people came this year."
+    },
+    {
+     "label": {
+      "en": "Less + uncountable",
+      "fr": "Less + indénombrable"
+     },
+     "example": "I have less time than before."
+    }
+   ],
+   "signalWords": [
+    "more slowly",
+    "faster",
+    "better",
+    "fewer",
+    "less"
+   ],
+   "frenchTip": {
+    "en": "Mieux is better, never 'more well': Il joue mieux que moi = He plays better than me. Moins de has two forms: moins de voitures = fewer cars, moins d'argent = less money.",
+    "fr": "Mieux se dit better, jamais « more well » : Il joue mieux que moi = He plays better than me. Moins de a deux formes : moins de voitures = fewer cars, moins d'argent = less money."
+   },
+   "commonMistakes": [
+    "adverb_form",
+    "fewer_less",
+    "irregular_forms",
+    "than_not_that"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Parlez plus lentement.'",
+       "fr": "« Parlez plus lentement. »"
+      },
+      "back": "Speak more slowly."
+     },
+     {
+      "front": {
+       "en": "'Il joue mieux que moi.'",
+       "fr": "« Il joue mieux que moi. »"
+      },
+      "back": "He plays better than me."
+     },
+     {
+      "front": {
+       "en": "'moins de voitures / moins d'argent'",
+       "fr": "« moins de voitures / moins d'argent »"
+      },
+      "back": "fewer cars / less money"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Compare how two colleagues or friends work or play a sport: use more + -ly, an -er adverb, better or worse, and fewer or less.",
+      "fr": "Comparez la façon de travailler ou de faire du sport de deux collègues ou amis : employez more + -ly, un adverbe en -er, better ou worse, et fewer ou less."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "av01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Could you speak ___, please?",
+     "options": [
+      {
+       "text": "more slowly",
+       "correct": true
+      },
+      {
+       "text": "more slow",
+       "correct": false,
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "slowlier",
+       "correct": false,
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "more slowlier",
+       "correct": false,
+       "mistake": "double_comparative"
+      }
+     ],
+     "explanation": {
+      "en": "-ly adverb: more slowly.",
+      "fr": "Adverbe en -ly : more slowly."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She works ___ (hard) than anyone in the office.",
+     "answers": [
+      "harder"
+     ],
+     "commonWrong": [
+      {
+       "text": "more hard",
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "more hardly",
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "hardlier",
+       "mistake": "adverb_form"
+      }
+     ],
+     "explanation": {
+      "en": "hard → harder.",
+      "fr": "hard → harder."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "He plays the piano more well than me.",
+     "answers": [
+      "He plays the piano better than me.",
+      "He plays the piano better than I do."
+     ],
+     "mistake": "adverb_form",
+     "explanation": {
+      "en": "well → better.",
+      "fr": "well → better."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I can run ___ than my sister.",
+     "options": [
+      {
+       "text": "faster",
+       "correct": true
+      },
+      {
+       "text": "more fast",
+       "correct": false,
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "more fastly",
+       "correct": false,
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "fastlier",
+       "correct": false,
+       "mistake": "adverb_form"
+      }
+     ],
+     "explanation": {
+      "en": "fast → faster.",
+      "fr": "fast → faster."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "There are ___ cars in the city centre since the new law.",
+     "options": [
+      {
+       "text": "fewer",
+       "correct": true
+      },
+      {
+       "text": "less",
+       "correct": false,
+       "mistake": "fewer_less"
+      },
+      {
+       "text": "lesser",
+       "correct": false,
+       "mistake": "fewer_less"
+      },
+      {
+       "text": "fewest",
+       "correct": false,
+       "mistake": "fewer_less"
+      }
+     ],
+     "explanation": {
+      "en": "cars is plural: fewer.",
+      "fr": "cars est pluriel : fewer."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We need to spend ___ (little) money on travel this year.",
+     "answers": [
+      "less"
+     ],
+     "commonWrong": [
+      {
+       "text": "fewer",
+       "mistake": "fewer_less"
+      },
+      {
+       "text": "littler",
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "lesser",
+       "mistake": "irregular_forms"
+      }
+     ],
+     "explanation": {
+      "en": "money is uncountable: less.",
+      "fr": "money est indénombrable : less."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av07",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with a comparative adverb.",
+      "fr": "Réécrivez avec un adverbe au comparatif."
+     },
+     "prompt": "Marc drives carefully. Paul doesn't drive so carefully.",
+     "answers": [
+      "Marc drives more carefully than Paul.",
+      "Marc drives more carefully than Paul does."
+     ],
+     "commonWrong": [
+      {
+       "text": "Marc drives more careful than Paul.",
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "Marc drives carefullier than Paul.",
+       "mistake": "adverb_form"
+      }
+     ],
+     "explanation": {
+      "en": "more + carefully + than.",
+      "fr": "more + carefully + than."
+     },
+     "unit": "adverbs_quantities"
+    },
+    {
+     "id": "av08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Elle travaille mieux que moi.' In English: She works ___ me.",
+     "options": [
+      {
+       "text": "better than",
+       "correct": true
+      },
+      {
+       "text": "more good than",
+       "correct": false,
+       "mistake": "irregular_forms"
+      },
+      {
+       "text": "more well than",
+       "correct": false,
+       "mistake": "adverb_form"
+      },
+      {
+       "text": "better that",
+       "correct": false,
+       "mistake": "than_not_that"
+      }
+     ],
+     "explanation": {
+      "en": "mieux = better, que = than.",
+      "fr": "mieux = better, que = than."
+     },
+     "unit": "adverbs_quantities"
+    }
+   ]
+  }
+ ]
+}

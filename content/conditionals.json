@@ -1,0 +1,2966 @@
+{
+ "meta": {
+  "topic": "conditionals",
+  "title": {
+   "en": "English conditionals: content bank",
+   "fr": "Les conditionnels en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "real": {
+    "en": "Real conditions",
+    "fr": "Conditions réelles"
+   },
+   "unreal": {
+    "en": "Unreal conditions",
+    "fr": "Conditions irréelles"
+   },
+   "wishes": {
+    "en": "Wishes and regrets",
+    "fr": "Souhaits et regrets"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "scaleKinds": {
+   "likelihood": {
+    "en": "How real?",
+    "fr": "Quel degré de réalité ?"
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_conditional' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 62,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 0,
+    "A2": 7,
+    "B1": 24,
+    "B2": 19,
+    "C1": 12
+   },
+   "byType": {
+    "gap": 18,
+    "mcq": 25,
+    "fix": 12,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_conditional": {
+   "en": "This form doesn't fit the meaning here. Ask: is it always true (zero), a real future possibility (first), imaginary or unlikely now (second), or about a past that didn't happen (third)?",
+   "fr": "Cette forme ne correspond pas au sens ici. Demandez-vous : est-ce toujours vrai (zéro), une possibilité réelle dans le futur (premier), imaginaire ou peu probable (deuxième), ou un passé qui ne s'est pas produit (troisième) ?"
+  },
+  "will_in_if_clause": {
+   "en": "Don't use will in the if-clause, even about the future: If it rains tomorrow, we'll stay in (not 'If it will rain'). The same rule applies after when, unless, as soon as, provided and in case.",
+   "fr": "On n'emploie pas will dans la proposition en if, même pour le futur : If it rains tomorrow, we'll stay in (et non « If it will rain »). La même règle s'applique après when, unless, as soon as, provided et in case."
+  },
+  "missing_will_result": {
+   "en": "In the first conditional, the result is in the future: will (or can, may, might, should, an imperative) + base verb. If you finish early, you'll have time for lunch.",
+   "fr": "Dans le premier conditionnel, la conséquence est au futur : will (ou can, may, might, should, un impératif) + base verbale. If you finish early, you'll have time for lunch."
+  },
+  "zero_will": {
+   "en": "For things that are always true (facts, rules, habits), use the present in both parts: If you press this button, the machine stops. If I drink coffee late, I don't sleep.",
+   "fr": "Pour ce qui est toujours vrai (faits, règles, habitudes), on emploie le présent dans les deux parties : If you press this button, the machine stops. If I drink coffee late, I don't sleep."
+  },
+  "if_vs_when": {
+   "en": "Use when for something you're sure will happen, and if for something that may or may not happen: When I get home, I'll call you (I will get home). If I get the job, I'll call you (maybe).",
+   "fr": "On utilise when pour ce qui va forcément arriver, et if pour ce qui arrivera peut-être : When I get home, I'll call you (je vais rentrer). If I get the job, I'll call you (peut-être)."
+  },
+  "would_in_if_clause": {
+   "en": "Don't put would in the if-clause. Second conditional: If I had more time (not 'If I would have more time'). Third conditional: If I had known (not 'If I would have known'). French has the same rule: si j'avais, jamais « si j'aurais ».",
+   "fr": "On ne met pas would dans la proposition en if. Deuxième conditionnel : If I had more time (et non « If I would have more time »). Troisième : If I had known (et non « If I would have known »). Le français suit la même règle : si j'avais, jamais « si j'aurais »."
+  },
+  "second_form": {
+   "en": "Second conditional: if + past simple, would + base verb. The past here doesn't mean past time, it means 'imaginary': If I lived in London, I would cycle to work.",
+   "fr": "Deuxième conditionnel : if + prétérit, would + base verbale. Le prétérit n'indique pas ici le passé mais l'imaginaire : If I lived in London, I would cycle to work."
+  },
+  "were_after_if": {
+   "en": "After if in the second conditional, were is used for all persons in careful English, and always in 'If I were you': If I were you, I'd accept. (If I was is common in speech, but not in this fixed phrase or in formal writing.)",
+   "fr": "Après if dans le deuxième conditionnel, on emploie were à toutes les personnes en anglais soigné, et toujours dans « If I were you » : If I were you, I'd accept. (If I was est courant à l'oral, mais pas dans cette expression figée ni à l'écrit soutenu.)"
+  },
+  "first_vs_second": {
+   "en": "Choose by how likely it is. Real, possible future: first conditional (If we win the contract, we'll hire two people). Unlikely or imaginary: second (If we won the lottery, we'd stop working).",
+   "fr": "Choisissez selon la probabilité. Futur réel et possible : premier conditionnel (If we win the contract, we'll hire two people). Peu probable ou imaginaire : deuxième (If we won the lottery, we'd stop working)."
+  },
+  "third_form": {
+   "en": "Third conditional: if + had + past participle, would have + past participle. If I had left earlier, I would have caught the train.",
+   "fr": "Troisième conditionnel : if + had + participe passé, would have + participe passé. If I had left earlier, I would have caught the train."
+  },
+  "third_participle": {
+   "en": "Use the past participle (3rd column) after had and after would have: had known, would have gone, had taken (not 'had knew', 'would have went').",
+   "fr": "On utilise le participe passé (3e colonne) après had et après would have : had known, would have gone, had taken (et non « had knew », « would have went »)."
+  },
+  "third_missing_have": {
+   "en": "For a result in the past, would needs have + past participle: I would have called you (not 'I would call you' or 'I would called you').",
+   "fr": "Pour une conséquence dans le passé, would doit être suivi de have + participe passé : I would have called you (et non « I would call you » ou « I would called you »)."
+  },
+  "past_for_third": {
+   "en": "When you imagine a different past, the if-clause needs the past perfect (had + past participle), not the past simple: If I had seen the email, I would have replied.",
+   "fr": "Quand on imagine un passé différent, la proposition en if demande le past perfect (had + participe passé), et non le prétérit : If I had seen the email, I would have replied."
+  },
+  "mixed_time": {
+   "en": "Mixed conditional: match each half to its own time. Past condition → present result: If I had studied medicine, I would be a doctor now. Present situation → past result: If I spoke Japanese, I would have understood the presentation.",
+   "fr": "Conditionnel mixte : chaque partie suit son propre temps. Condition passée → conséquence présente : If I had studied medicine, I would be a doctor now. Situation présente → conséquence passée : If I spoke Japanese, I would have understood the presentation."
+  },
+  "unless_double_negative": {
+   "en": "Unless already means 'if not', so don't add another negative: Unless you hurry, you'll miss the bus (= If you don't hurry). Not 'Unless you don't hurry'.",
+   "fr": "Unless signifie déjà « si... ne... pas » : n'ajoutez pas de deuxième négation. Unless you hurry, you'll miss the bus (= If you don't hurry). Et non « Unless you don't hurry »."
+  },
+  "in_case_vs_if": {
+   "en": "In case means 'as a precaution, because it might happen': Take an umbrella in case it rains (take it now, whatever happens). If means the action depends on the condition: Take a taxi if it rains (only if it rains).",
+   "fr": "In case signifie « par précaution, au cas où » : Take an umbrella in case it rains (prenez-le maintenant, quoi qu'il arrive). If signifie que l'action dépend de la condition : Take a taxi if it rains (seulement s'il pleut)."
+  },
+  "provided_meaning": {
+   "en": "Provided (that), providing, as long as and on condition that mean 'only if': You can work from home as long as you're available on Teams. They are followed by a present tense for the future.",
+   "fr": "Provided (that), providing, as long as et on condition that signifient « seulement si » : You can work from home as long as you're available on Teams. Ils sont suivis d'un présent pour parler du futur."
+  },
+  "wish_present": {
+   "en": "To wish a present situation were different, use wish / if only + past simple (were for be): I wish I had more time. I wish I were taller. Not 'I wish I have'.",
+   "fr": "Pour souhaiter qu'une situation présente soit différente, on emploie wish / if only + prétérit (were pour be) : I wish I had more time. I wish I were taller. Et non « I wish I have »."
+  },
+  "wish_past": {
+   "en": "To regret the past, use wish / if only + past perfect (had + past participle): I wish I had studied harder. I wish I hadn't said that.",
+   "fr": "Pour regretter le passé, on emploie wish / if only + past perfect (had + participe passé) : I wish I had studied harder. I wish I hadn't said that."
+  },
+  "wish_would": {
+   "en": "Wish + would is for other people's annoying habits or things you want to change but can't control: I wish you would stop interrupting. Don't use it about yourself ('I wish I would') or for states ('I wish I would have a car' → I wish I had a car).",
+   "fr": "Wish + would sert à exprimer l'agacement face aux habitudes des autres ou à ce qu'on ne contrôle pas : I wish you would stop interrupting. On ne l'emploie ni pour soi-même (« I wish I would ») ni pour un état (« I wish I would have a car » → I wish I had a car)."
+  },
+  "si_transfer": {
+   "en": "The French pattern is the same: si + présent → futur (first), si + imparfait → conditionnel (second), si + plus-que-parfait → conditionnel passé (third). Imparfait = past simple, plus-que-parfait = past perfect, conditionnel = would.",
+   "fr": "Le schéma est le même qu'en français : si + présent → futur (premier), si + imparfait → conditionnel (deuxième), si + plus-que-parfait → conditionnel passé (troisième). Imparfait = prétérit, plus-que-parfait = past perfect, conditionnel = would."
+  },
+  "regretter_transfer": {
+   "en": "French 'regretter' or 'j'aimerais que' becomes wish: Je regrette de ne pas être venu = I wish I had come. J'aimerais avoir plus de temps = I wish I had more time. Note the tense goes one step back into the past.",
+   "fr": "« Regretter » ou « j'aimerais que » se traduit par wish : Je regrette de ne pas être venu = I wish I had come. J'aimerais avoir plus de temps = I wish I had more time. Le temps recule d'un cran vers le passé."
+  }
+ },
+ "units": [
+  {
+   "id": "zero_conditional",
+   "name": {
+    "en": "Zero conditional: facts and habits",
+    "fr": "Conditionnel zéro : faits et habitudes"
+   },
+   "group": "real",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "likelihood",
+    "points": [
+     {
+      "word": "zero: always true",
+      "value": 100
+     },
+     {
+      "word": "first: real possibility",
+      "value": 60
+     },
+     {
+      "word": "second: unlikely / imaginary",
+      "value": 15
+     },
+     {
+      "word": "third: past, didn't happen",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "If + present, present: for things that are always true when the condition happens: facts, rules, instructions and habits.",
+    "fr": "If + présent, présent : pour ce qui est toujours vrai quand la condition se réalise : faits, règles, consignes et habitudes."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "If / When + present simple, present simple",
+      "fr": "If / When + présent simple, présent simple"
+     },
+     "examples": [
+      "If you heat water to 100°C, it boils.",
+      "If I work late, I take a taxi home."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "If + present simple, don't/doesn't + base verb",
+      "fr": "If + présent simple, don't/doesn't + base verbale"
+     },
+     "examples": [
+      "If the badge doesn't work, the door doesn't open."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "What happens if + present simple?",
+      "fr": "What happens if + présent simple?"
+     },
+     "examples": [
+      "What happens if I press this?",
+      "Do you get a bonus if you hit your target?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "In the zero conditional, if can usually be replaced by when or whenever without changing the meaning. Instructions use an imperative: If the alarm rings, leave the building.",
+    "fr": "Dans le conditionnel zéro, if peut généralement être remplacé par when ou whenever sans changer le sens. Les consignes utilisent l'impératif : If the alarm rings, leave the building."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Scientific facts",
+      "fr": "Faits scientifiques"
+     },
+     "example": "If you mix blue and yellow, you get green."
+    },
+    {
+     "label": {
+      "en": "Rules and procedures",
+      "fr": "Règles et procédures"
+     },
+     "example": "If a client cancels within 24 hours, they pay a fee."
+    },
+    {
+     "label": {
+      "en": "Personal habits",
+      "fr": "Habitudes personnelles"
+     },
+     "example": "If I'm stressed, I go for a run."
+    },
+    {
+     "label": {
+      "en": "Instructions (imperative)",
+      "fr": "Consignes (impératif)"
+     },
+     "example": "If the screen freezes, restart the computer."
+    }
+   ],
+   "signalWords": [
+    "if",
+    "when",
+    "whenever",
+    "every time",
+    "always",
+    "usually"
+   ],
+   "frenchTip": {
+    "en": "It works like French: Si on chauffe l'eau, elle bout = If you heat water, it boils. Just remember the -s with he/she/it in both halves.",
+    "fr": "Il fonctionne comme en français : Si on chauffe l'eau, elle bout = If you heat water, it boils. N'oubliez pas le -s avec he/she/it dans les deux parties."
+   },
+   "commonMistakes": [
+    "zero_will",
+    "will_in_if_clause",
+    "wrong_conditional"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Zero conditional form?",
+       "fr": "Forme du conditionnel zéro ?"
+      },
+      "back": "If + present, present: If you press it, it stops."
+     },
+     {
+      "front": {
+       "en": "Zero conditional: what can replace if?",
+       "fr": "Conditionnel zéro : par quoi remplacer if ?"
+      },
+      "back": "when / whenever"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one rule at your workplace or school with the zero conditional.",
+      "fr": "Écrivez une règle de votre lieu de travail ou d'études au conditionnel zéro."
+     },
+     {
+      "en": "Write a habit of yours: 'If I..., I...'.",
+      "fr": "Écrivez une de vos habitudes : « If I..., I... »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cz01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "If you ___ (heat) ice, it melts.",
+     "answers": [
+      "heat"
+     ],
+     "commonWrong": [
+      {
+       "text": "will heat",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "heated",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "heats",
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "A fact: if + present (you heat), present (it melts).",
+      "fr": "Un fait : if + présent (you heat), présent (it melts)."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "If the printer ___ (run) out of paper, a red light comes on.",
+     "answers": [
+      "runs"
+     ],
+     "commonWrong": [
+      {
+       "text": "run",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "will run",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "is running",
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "'The printer' = it: runs. Present in both halves.",
+      "fr": "« The printer » = it : runs. Présent dans les deux parties."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "If I drink coffee after 4 pm, I ___ sleep well.",
+     "options": [
+      {
+       "text": "don't",
+       "correct": true
+      },
+      {
+       "text": "won't",
+       "correct": false,
+       "mistake": "zero_will"
+      },
+      {
+       "text": "wouldn't",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "doesn't",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "A personal habit (every time): present in both halves, don't.",
+      "fr": "Une habitude personnelle (à chaque fois) : présent dans les deux parties, don't."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If a client will pay late, we send a reminder.",
+     "answers": [
+      "If a client pays late, we send a reminder."
+     ],
+     "mistake": "will_in_if_clause",
+     "explanation": {
+      "en": "No will after if: if a client pays late.",
+      "fr": "Pas de will après if : if a client pays late."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If the fire alarm ___, leave the building by the nearest exit.",
+     "options": [
+      {
+       "text": "rings",
+       "correct": true
+      },
+      {
+       "text": "will ring",
+       "correct": false,
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "rang",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "would ring",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "Instructions: if + present, imperative.",
+      "fr": "Consigne : if + présent, impératif."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz06",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'If' instead of 'When'.",
+      "fr": "Réécrivez avec « If » au lieu de « When »."
+     },
+     "prompt": "When it's sunny, we eat outside.",
+     "answers": [
+      "If it's sunny, we eat outside.",
+      "If it is sunny, we eat outside."
+     ],
+     "commonWrong": [
+      {
+       "text": "If it will be sunny, we eat outside.",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "If it's sunny, we will eat outside.",
+       "mistake": "zero_will"
+      }
+     ],
+     "explanation": {
+      "en": "In the zero conditional, if and when mean almost the same.",
+      "fr": "Au conditionnel zéro, if et when ont presque le même sens."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz07",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If an employee ___ (not / take) their holidays by March, they lose them.",
+     "answers": [
+      "doesn't take",
+      "does not take"
+     ],
+     "commonWrong": [
+      {
+       "text": "won't take",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "don't take",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "didn't take",
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "A rule: present simple, doesn't + base verb with 'an employee'.",
+      "fr": "Une règle : présent simple, doesn't + base verbale avec « an employee »."
+     },
+     "unit": "zero_conditional"
+    },
+    {
+     "id": "cz08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Plants die if they ___ get enough light.",
+     "options": [
+      {
+       "text": "don't",
+       "correct": true
+      },
+      {
+       "text": "won't",
+       "correct": false,
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "didn't",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "wouldn't",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "A general fact; the if-clause can come second: plants die if they don't get...",
+      "fr": "Un fait général ; la proposition en if peut venir en second : plants die if they don't get..."
+     },
+     "unit": "zero_conditional"
+    }
+   ]
+  },
+  {
+   "id": "first_conditional",
+   "name": {
+    "en": "First conditional: real future possibilities",
+    "fr": "Premier conditionnel : possibilités réelles"
+   },
+   "group": "real",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "likelihood",
+    "points": [
+     {
+      "word": "zero: always true",
+      "value": 100
+     },
+     {
+      "word": "first: real possibility",
+      "value": 60
+     },
+     {
+      "word": "second: unlikely / imaginary",
+      "value": 15
+     },
+     {
+      "word": "third: past, didn't happen",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "If + present, will + base verb: for a real possibility in the future and its likely result. Also for warnings, promises and offers.",
+    "fr": "If + présent, will + base verbale : pour une possibilité réelle dans le futur et sa conséquence probable. Aussi pour les avertissements, promesses et offres."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "If + present simple, will ('ll) + base verb",
+      "fr": "If + présent simple, will ('ll) + base verbale"
+     },
+     "examples": [
+      "If it rains, we'll move the party inside.",
+      "If you need help, I'll stay late."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "If + don't/doesn't..., won't + base verb",
+      "fr": "If + don't/doesn't..., won't + base verbale"
+     },
+     "examples": [
+      "If we don't leave now, we'll miss the train.",
+      "If you're late, they won't wait."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "What will + subject + do if + present?",
+      "fr": "What will + sujet + do if + présent?"
+     },
+     "examples": [
+      "What will you do if they say no?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Never will after if. The result can also use can, may, might, should, be going to or an imperative: If you see Anna, tell her to call me.",
+    "fr": "Jamais de will après if. La conséquence peut aussi utiliser can, may, might, should, be going to ou un impératif : If you see Anna, tell her to call me."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Real future possibility",
+      "fr": "Possibilité future réelle"
+     },
+     "example": "If the client agrees, we'll start in March."
+    },
+    {
+     "label": {
+      "en": "Warnings and threats",
+      "fr": "Avertissements et menaces"
+     },
+     "example": "If you touch that, you'll get a shock."
+    },
+    {
+     "label": {
+      "en": "Promises and offers",
+      "fr": "Promesses et offres"
+     },
+     "example": "If you finish early, I'll buy you lunch."
+    },
+    {
+     "label": {
+      "en": "With might / can / should",
+      "fr": "Avec might / can / should"
+     },
+     "example": "If it's quiet tomorrow, I might leave early."
+    }
+   ],
+   "signalWords": [
+    "if",
+    "when",
+    "as soon as",
+    "before",
+    "after",
+    "until",
+    "tomorrow",
+    "next week"
+   ],
+   "frenchTip": {
+    "en": "Same as French 'si + présent → futur': S'il pleut, on restera à l'intérieur = If it rains, we'll stay inside. But be careful after quand, dès que, avant que: French uses the future (quand j'arriverai), English uses the present (when I arrive).",
+    "fr": "Comme en français « si + présent → futur » : S'il pleut, on restera à l'intérieur = If it rains, we'll stay inside. Attention après quand, dès que, avant que : le français met le futur (quand j'arriverai), l'anglais le présent (when I arrive)."
+   },
+   "commonMistakes": [
+    "will_in_if_clause",
+    "missing_will_result",
+    "if_vs_when",
+    "first_vs_second",
+    "si_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "First conditional form?",
+       "fr": "Forme du premier conditionnel ?"
+      },
+      "back": "If + present, will + base verb"
+     },
+     {
+      "front": {
+       "en": "'Quand j'arriverai, je t'appellerai' in English?",
+       "fr": "« Quand j'arriverai, je t'appellerai » en anglais ?"
+      },
+      "back": "When I arrive, I'll call you."
+     },
+     {
+      "front": {
+       "en": "Can you say 'If it will rain'?",
+       "fr": "Peut-on dire « If it will rain » ?"
+      },
+      "back": "No: If it rains, ..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you'll do this weekend if the weather is good, and if it isn't.",
+      "fr": "Écrivez ce que vous ferez ce week-end s'il fait beau, et s'il ne fait pas beau."
+     },
+     {
+      "en": "Write a promise to a colleague with 'If you..., I'll...'.",
+      "fr": "Écrivez une promesse à un collègue avec « If you..., I'll... »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cf01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "If it ___ (rain) tomorrow, we'll stay at home.",
+     "answers": [
+      "rains"
+     ],
+     "commonWrong": [
+      {
+       "text": "will rain",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "rain",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "rained",
+       "mistake": "first_vs_second"
+      }
+     ],
+     "explanation": {
+      "en": "No will after if: if it rains.",
+      "fr": "Pas de will après if : if it rains."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "If you send me the file, I ___ (check) it this afternoon.",
+     "answers": [
+      "'ll check",
+      "will check"
+     ],
+     "commonWrong": [
+      {
+       "text": "check",
+       "mistake": "missing_will_result"
+      },
+      {
+       "text": "would check",
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "checked",
+       "mistake": "missing_will_result"
+      }
+     ],
+     "explanation": {
+      "en": "A real future result: will + base verb.",
+      "fr": "Une conséquence future réelle : will + base verbale."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "If we ___ now, we'll miss the train.",
+     "options": [
+      {
+       "text": "don't leave",
+       "correct": true
+      },
+      {
+       "text": "won't leave",
+       "correct": false,
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "didn't leave",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "not leave",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "If-clause in the present: if we don't leave.",
+      "fr": "Proposition en if au présent : if we don't leave."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf04",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "If you will come to Lyon, I'll show you around.",
+     "answers": [
+      "If you come to Lyon, I'll show you around.",
+      "If you come to Lyon, I will show you around."
+     ],
+     "mistake": "will_in_if_clause",
+     "explanation": {
+      "en": "No will after if: if you come.",
+      "fr": "Pas de will après if : if you come."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'll send you the contract ___ I get back to the office. (I'm sure I'll go back.)",
+     "options": [
+      {
+       "text": "when",
+       "correct": true
+      },
+      {
+       "text": "if",
+       "correct": false,
+       "mistake": "if_vs_when"
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      }
+     ],
+     "explanation": {
+      "en": "You're sure it will happen: when.",
+      "fr": "C'est sûr que cela va arriver : when."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "As soon as I will hear from the client, I'll let you know.",
+     "answers": [
+      "As soon as I hear from the client, I'll let you know.",
+      "As soon as I hear from the client, I will let you know."
+     ],
+     "mistake": "will_in_if_clause",
+     "explanation": {
+      "en": "No will after as soon as: as soon as I hear.",
+      "fr": "Pas de will après as soon as : as soon as I hear."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf07",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Join the two sentences with 'If'.",
+      "fr": "Reliez les deux phrases avec « If »."
+     },
+     "prompt": "Maybe the price goes up. We'll look for another supplier.",
+     "answers": [
+      "If the price goes up, we'll look for another supplier.",
+      "If the price goes up, we will look for another supplier.",
+      "We'll look for another supplier if the price goes up.",
+      "We will look for another supplier if the price goes up."
+     ],
+     "commonWrong": [
+      {
+       "text": "If the price will go up, we'll look for another supplier.",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "If the price goes up, we look for another supplier.",
+       "mistake": "missing_will_result"
+      }
+     ],
+     "explanation": {
+      "en": "If + present, will + base verb.",
+      "fr": "If + présent, will + base verbale."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "If you see Marc, ___ him I said hello.",
+     "options": [
+      {
+       "text": "tell",
+       "correct": true
+      },
+      {
+       "text": "you tell",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "you would tell",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "telling",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "The result can be an imperative: tell him.",
+      "fr": "La conséquence peut être un impératif : tell him."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf09",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If the meeting finishes early, I ___ (might / go) to the gym.",
+     "answers": [
+      "might go"
+     ],
+     "commonWrong": [
+      {
+       "text": "might going",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "might to go",
+       "mistake": "wrong_conditional"
+      },
+      {
+       "text": "will might go",
+       "mistake": "missing_will_result"
+      }
+     ],
+     "explanation": {
+      "en": "The result can use might + base verb for a possibility.",
+      "fr": "La conséquence peut utiliser might + base verbale pour une possibilité."
+     },
+     "unit": "first_conditional"
+    },
+    {
+     "id": "cf10",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Si nous gagnons ce contrat, nous embaucherons deux personnes.' In English: If we win this contract, we ___ two people.",
+     "options": [
+      {
+       "text": "will hire",
+       "correct": true
+      },
+      {
+       "text": "hire",
+       "correct": false,
+       "mistake": "missing_will_result"
+      },
+      {
+       "text": "would hire",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "will to hire",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "Si + présent → futur = if + present, will.",
+      "fr": "Si + présent → futur = if + présent, will."
+     },
+     "unit": "first_conditional"
+    }
+   ]
+  },
+  {
+   "id": "unless_provided",
+   "name": {
+    "en": "Unless, in case, as long as, provided",
+    "fr": "Unless, in case, as long as, provided"
+   },
+   "group": "real",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Other ways to introduce a condition: unless (= if not), as long as / provided (that) (= only if), in case (= as a precaution). All take a present tense for the future.",
+    "fr": "D'autres façons d'introduire une condition : unless (= si... ne... pas), as long as / provided (that) (= seulement si), in case (= au cas où, par précaution). Tous sont suivis d'un présent pour le futur."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "unless / as long as / provided (that) / in case + present, result",
+      "fr": "unless / as long as / provided (that) / in case + présent, conséquence"
+     },
+     "examples": [
+      "We'll start at 9 unless the train is late.",
+      "You can borrow it as long as you bring it back."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "Unless + affirmative verb (= if + negative)",
+      "fr": "Unless + verbe affirmatif (= if + négation)"
+     },
+     "examples": [
+      "Unless you hurry, you'll be late. (= If you don't hurry...)"
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Will + subject + ... unless ...?",
+      "fr": "Will + sujet + ... unless ...?"
+     },
+     "examples": [
+      "Can I come, provided I'm quiet?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Unless already contains the negative, so the verb after it is usually affirmative. In case is not the same as if: it describes a precaution you take now.",
+    "fr": "Unless contient déjà la négation : le verbe qui suit est donc généralement à l'affirmatif. In case n'est pas équivalent à if : il décrit une précaution qu'on prend maintenant."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "unless = if not",
+      "fr": "unless = si... ne... pas"
+     },
+     "example": "I won't call unless there's a problem."
+    },
+    {
+     "label": {
+      "en": "as long as / provided = only if",
+      "fr": "as long as / provided = seulement si"
+     },
+     "example": "You can work remotely provided you attend Monday meetings."
+    },
+    {
+     "label": {
+      "en": "in case = as a precaution",
+      "fr": "in case = au cas où, par précaution"
+     },
+     "example": "Bring a charger in case your battery dies."
+    },
+    {
+     "label": {
+      "en": "otherwise = if not (in a new sentence)",
+      "fr": "otherwise = sinon (dans une nouvelle phrase)"
+     },
+     "example": "Save your work. Otherwise, you might lose it."
+    }
+   ],
+   "signalWords": [
+    "unless",
+    "as long as",
+    "provided (that)",
+    "providing",
+    "on condition that",
+    "in case",
+    "otherwise"
+   ],
+   "frenchTip": {
+    "en": "Unless = à moins que (but with no 'ne' and no extra negative). As long as = du moment que / tant que. Provided that = à condition que. In case = au cas où (but no conditional after it: in case it rains, not 'in case it would rain').",
+    "fr": "Unless = à moins que (mais sans « ne » ni négation supplémentaire). As long as = du moment que / tant que. Provided that = à condition que. In case = au cas où (mais pas de conditionnel derrière : in case it rains, et non « in case it would rain »)."
+   },
+   "commonMistakes": [
+    "unless_double_negative",
+    "in_case_vs_if",
+    "provided_meaning",
+    "will_in_if_clause"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "unless = ?",
+       "fr": "unless = ?"
+      },
+      "back": "if not: Unless you hurry = If you don't hurry"
+     },
+     {
+      "front": {
+       "en": "in case vs if?",
+       "fr": "in case ou if ?"
+      },
+      "back": "in case = precaution (do it anyway) · if = only when the condition happens"
+     },
+     {
+      "front": {
+       "en": "'À condition que tu sois à l'heure' in English?",
+       "fr": "« À condition que tu sois à l'heure » en anglais ?"
+      },
+      "back": "Provided (that) / As long as you're on time"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you always take with you 'in case'.",
+      "fr": "Écrivez ce que vous emportez toujours « in case »."
+     },
+     {
+      "en": "Write a condition for lending something: 'as long as...'.",
+      "fr": "Écrivez une condition pour prêter quelque chose : « as long as... »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cu01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "You'll miss the bus ___ you hurry.",
+     "options": [
+      {
+       "text": "unless",
+       "correct": true
+      },
+      {
+       "text": "if",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      },
+      {
+       "text": "as long as",
+       "correct": false,
+       "mistake": "provided_meaning"
+      }
+     ],
+     "explanation": {
+      "en": "Unless = if not: you'll miss it if you don't hurry.",
+      "fr": "Unless = si... ne... pas : vous le raterez si vous ne vous dépêchez pas."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu02",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We can't start the project unless the budget isn't approved.",
+     "answers": [
+      "We can't start the project unless the budget is approved.",
+      "We cannot start the project unless the budget is approved."
+     ],
+     "mistake": "unless_double_negative",
+     "explanation": {
+      "en": "Unless is already negative: unless the budget is approved.",
+      "fr": "Unless est déjà négatif : unless the budget is approved."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu03",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'unless'.",
+      "fr": "Réécrivez avec « unless »."
+     },
+     "prompt": "If you don't book now, there won't be any seats left.",
+     "answers": [
+      "Unless you book now, there won't be any seats left.",
+      "Unless you book now, there will not be any seats left."
+     ],
+     "commonWrong": [
+      {
+       "text": "Unless you don't book now, there won't be any seats left.",
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "Unless you will book now, there won't be any seats left.",
+       "mistake": "will_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "If you don't = unless you.",
+      "fr": "If you don't = unless you."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Take some cash ___ the restaurant doesn't accept cards.",
+     "options": [
+      {
+       "text": "in case",
+       "correct": true
+      },
+      {
+       "text": "if",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "provided",
+       "correct": false,
+       "mistake": "provided_meaning"
+      }
+     ],
+     "explanation": {
+      "en": "A precaution (take it now, just in case): in case.",
+      "fr": "Une précaution (prenez-en maintenant, au cas où) : in case."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "You can work from home on Fridays ___ you're available on the phone.",
+     "options": [
+      {
+       "text": "as long as",
+       "correct": true
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "in case",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      },
+      {
+       "text": "otherwise",
+       "correct": false,
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "Only if = as long as (or provided that).",
+      "fr": "Seulement si = as long as (ou provided that)."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'll sign the contract provided that you ___ (include) a cancellation clause.",
+     "answers": [
+      "include"
+     ],
+     "commonWrong": [
+      {
+       "text": "will include",
+       "mistake": "will_in_if_clause"
+      },
+      {
+       "text": "would include",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "included",
+       "mistake": "wrong_conditional"
+      }
+     ],
+     "explanation": {
+      "en": "Provided that + present for the future.",
+      "fr": "Provided that + présent pour le futur."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Save your work regularly. ___, you might lose everything.",
+     "options": [
+      {
+       "text": "Otherwise",
+       "correct": true
+      },
+      {
+       "text": "Unless",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      },
+      {
+       "text": "In case",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      },
+      {
+       "text": "Provided",
+       "correct": false,
+       "mistake": "provided_meaning"
+      }
+     ],
+     "explanation": {
+      "en": "Otherwise = if not, at the start of a new sentence.",
+      "fr": "Otherwise = sinon, en début de nouvelle phrase."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu08",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "I'll write the number down in case I will forget it.",
+     "answers": [
+      "I'll write the number down in case I forget it.",
+      "I will write the number down in case I forget it."
+     ],
+     "mistake": "will_in_if_clause",
+     "explanation": {
+      "en": "No will after in case: in case I forget.",
+      "fr": "Pas de will après in case : in case I forget."
+     },
+     "unit": "unless_provided"
+    },
+    {
+     "id": "cu09",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Which sentence means 'I'll take the umbrella only if it's raining'?",
+     "options": [
+      {
+       "text": "I'll take an umbrella if it rains.",
+       "correct": true
+      },
+      {
+       "text": "I'll take an umbrella in case it rains.",
+       "correct": false,
+       "mistake": "in_case_vs_if"
+      },
+      {
+       "text": "I'll take an umbrella unless it rains.",
+       "correct": false,
+       "mistake": "unless_double_negative"
+      }
+     ],
+     "explanation": {
+      "en": "If = only when it happens. In case = take it anyway, as a precaution.",
+      "fr": "If = seulement si cela arrive. In case = je le prends quand même, par précaution."
+     },
+     "unit": "unless_provided"
+    }
+   ]
+  },
+  {
+   "id": "second_conditional",
+   "name": {
+    "en": "Second conditional: imaginary situations",
+    "fr": "Deuxième conditionnel : situations imaginaires"
+   },
+   "group": "unreal",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "likelihood",
+    "points": [
+     {
+      "word": "zero: always true",
+      "value": 100
+     },
+     {
+      "word": "first: real possibility",
+      "value": 60
+     },
+     {
+      "word": "second: unlikely / imaginary",
+      "value": 15
+     },
+     {
+      "word": "third: past, didn't happen",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "If + past simple, would + base verb: for imaginary, unlikely or impossible situations now or in the future, and for advice (If I were you...).",
+    "fr": "If + prétérit, would + base verbale : pour les situations imaginaires, peu probables ou impossibles, maintenant ou dans le futur, et pour conseiller (If I were you...)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "If + past simple, would ('d) + base verb",
+      "fr": "If + prétérit, would ('d) + base verbale"
+     },
+     "examples": [
+      "If I had more time, I'd learn Italian.",
+      "If she lived closer, she would cycle to work."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "If + didn't..., wouldn't + base verb",
+      "fr": "If + didn't..., wouldn't + base verbale"
+     },
+     "examples": [
+      "If we didn't have a car, we wouldn't go out much."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "What would + subject + do if + past simple?",
+      "fr": "What would + sujet + do if + prétérit?"
+     },
+     "examples": [
+      "What would you do if you lost your job?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The past simple here means 'not real', not past time. Use were for be (If I were you). No would in the if-clause. Could and might can replace would: If I had a car, I could drive you.",
+    "fr": "Le prétérit exprime ici l'irréel, pas le passé. On utilise were pour be (If I were you). Pas de would dans la proposition en if. Could et might peuvent remplacer would : If I had a car, I could drive you."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Imaginary present",
+      "fr": "Présent imaginaire"
+     },
+     "example": "If I spoke Chinese, I'd apply for the Shanghai job."
+    },
+    {
+     "label": {
+      "en": "Unlikely future",
+      "fr": "Futur peu probable"
+     },
+     "example": "If we won the lottery, we'd buy a boat."
+    },
+    {
+     "label": {
+      "en": "Advice (If I were you)",
+      "fr": "Conseil (If I were you)"
+     },
+     "example": "If I were you, I'd ask for a raise."
+    },
+    {
+     "label": {
+      "en": "Polite requests",
+      "fr": "Demandes polies"
+     },
+     "example": "Would you mind if I opened the window?"
+    }
+   ],
+   "signalWords": [
+    "If I were you",
+    "imagine",
+    "suppose",
+    "what if",
+    "in an ideal world"
+   ],
+   "frenchTip": {
+    "en": "Same pattern as French si + imparfait → conditionnel: Si j'avais le temps, j'apprendrais l'italien = If I had time, I'd learn Italian. And just as French never says 'si j'aurais', English never says 'if I would have'.",
+    "fr": "Même schéma que si + imparfait → conditionnel : Si j'avais le temps, j'apprendrais l'italien = If I had time, I'd learn Italian. Et de même qu'on ne dit pas « si j'aurais », l'anglais ne dit jamais « if I would have »."
+   },
+   "commonMistakes": [
+    "second_form",
+    "would_in_if_clause",
+    "were_after_if",
+    "first_vs_second",
+    "si_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Second conditional form?",
+       "fr": "Forme du deuxième conditionnel ?"
+      },
+      "back": "If + past simple, would + base verb"
+     },
+     {
+      "front": {
+       "en": "Give advice with a conditional?",
+       "fr": "Conseiller avec un conditionnel ?"
+      },
+      "back": "If I were you, I'd..."
+     },
+     {
+      "front": {
+       "en": "'Si j'étais riche, j'arrêterais de travailler' in English?",
+       "fr": "« Si j'étais riche, j'arrêterais de travailler » en anglais ?"
+      },
+      "back": "If I were rich, I'd stop working."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what you would do if you didn't have to work for a year.",
+      "fr": "Écrivez ce que vous feriez si vous n'aviez pas à travailler pendant un an."
+     },
+     {
+      "en": "Write one piece of advice starting 'If I were you...'.",
+      "fr": "Écrivez un conseil qui commence par « If I were you... »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cs01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "If I ___ (have) more money, I'd travel more.",
+     "answers": [
+      "had"
+     ],
+     "commonWrong": [
+      {
+       "text": "have",
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "would have",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "will have",
+       "mistake": "will_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "Imaginary present: if + past simple (had).",
+      "fr": "Présent imaginaire : if + prétérit (had)."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If she lived closer, she ___ (walk) to work.",
+     "answers": [
+      "would walk",
+      "'d walk"
+     ],
+     "commonWrong": [
+      {
+       "text": "will walk",
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "walks",
+       "mistake": "second_form"
+      },
+      {
+       "text": "would walked",
+       "mistake": "second_form"
+      }
+     ],
+     "explanation": {
+      "en": "Result: would + base verb.",
+      "fr": "Conséquence : would + base verbale."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "If I ___ you, I'd accept the offer.",
+     "options": [
+      {
+       "text": "were",
+       "correct": true
+      },
+      {
+       "text": "am",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "would be",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "be",
+       "correct": false,
+       "mistake": "were_after_if"
+      }
+     ],
+     "explanation": {
+      "en": "Advice: If I were you (fixed phrase).",
+      "fr": "Conseil : If I were you (expression figée)."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If I would know the answer, I would tell you.",
+     "answers": [
+      "If I knew the answer, I would tell you.",
+      "If I knew the answer, I'd tell you."
+     ],
+     "mistake": "would_in_if_clause",
+     "explanation": {
+      "en": "No would after if: if I knew.",
+      "fr": "Pas de would après if : if I knew."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We probably won't get the contract, but if we ___ it, we'd need to hire two people.",
+     "options": [
+      {
+       "text": "got",
+       "correct": true
+      },
+      {
+       "text": "get",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "would get",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "will get",
+       "correct": false,
+       "mistake": "will_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "Unlikely ('probably won't'): second conditional, if + past simple.",
+      "fr": "Peu probable (« probably won't ») : deuxième conditionnel, if + prétérit."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Our deadline is tomorrow and it's possible. If we ___ tonight, we'll finish on time.",
+     "options": [
+      {
+       "text": "work",
+       "correct": true
+      },
+      {
+       "text": "worked",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "would work",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "will work",
+       "correct": false,
+       "mistake": "will_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "A real possibility: first conditional, if + present.",
+      "fr": "Une possibilité réelle : premier conditionnel, if + présent."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs07",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite as a second conditional.",
+      "fr": "Réécrivez au deuxième conditionnel."
+     },
+     "prompt": "I don't have a car, so I can't drive you to the airport.",
+     "answers": [
+      "If I had a car, I could drive you to the airport.",
+      "If I had a car, I would drive you to the airport.",
+      "If I had a car, I'd drive you to the airport."
+     ],
+     "commonWrong": [
+      {
+       "text": "If I would have a car, I could drive you to the airport.",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "If I have a car, I can drive you to the airport.",
+       "mistake": "first_vs_second"
+      }
+     ],
+     "explanation": {
+      "en": "Imagine the opposite: if I had (past simple), I could / would drive.",
+      "fr": "Imaginez le contraire : if I had (prétérit), I could / would drive."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs08",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "What ___ you ___ (do) if your company moved to another city?",
+     "answers": [
+      "would / do",
+      "would do"
+     ],
+     "commonWrong": [
+      {
+       "text": "will / do",
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "would / did",
+       "mistake": "second_form"
+      },
+      {
+       "text": "did / do",
+       "mistake": "second_form"
+      }
+     ],
+     "explanation": {
+      "en": "Question: What would + subject + base verb?",
+      "fr": "Question : What would + sujet + base verbale ?"
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs09",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Si j'étais à ta place, je ne signerais pas.' In English: If I were you, I ___ sign.",
+     "options": [
+      {
+       "text": "wouldn't",
+       "correct": true
+      },
+      {
+       "text": "won't",
+       "correct": false,
+       "mistake": "first_vs_second"
+      },
+      {
+       "text": "didn't",
+       "correct": false,
+       "mistake": "second_form"
+      },
+      {
+       "text": "wouldn't to",
+       "correct": false,
+       "mistake": "second_form"
+      }
+     ],
+     "explanation": {
+      "en": "Si + imparfait → conditionnel: wouldn't + base verb.",
+      "fr": "Si + imparfait → conditionnel : wouldn't + base verbale."
+     },
+     "unit": "second_conditional"
+    },
+    {
+     "id": "cs10",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "If I had more time, I will learn to play the piano.",
+     "answers": [
+      "If I had more time, I would learn to play the piano.",
+      "If I had more time, I'd learn to play the piano."
+     ],
+     "mistake": "second_form",
+     "explanation": {
+      "en": "If + past simple goes with would, not will.",
+      "fr": "If + prétérit va avec would, et non will."
+     },
+     "unit": "second_conditional"
+    }
+   ]
+  },
+  {
+   "id": "third_conditional",
+   "name": {
+    "en": "Third conditional: the past that didn't happen",
+    "fr": "Troisième conditionnel : le passé qui n'a pas eu lieu"
+   },
+   "group": "unreal",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": {
+    "kind": "likelihood",
+    "points": [
+     {
+      "word": "zero: always true",
+      "value": 100
+     },
+     {
+      "word": "first: real possibility",
+      "value": 60
+     },
+     {
+      "word": "second: unlikely / imaginary",
+      "value": 15
+     },
+     {
+      "word": "third: past, didn't happen",
+      "value": 0
+     }
+    ]
+   },
+   "summary": {
+    "en": "If + had + past participle, would have + past participle: to imagine a different past and its result. Often for regrets, criticism and relief.",
+    "fr": "If + had + participe passé, would have + participe passé : pour imaginer un passé différent et sa conséquence. Souvent pour les regrets, les reproches et le soulagement."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "If + had + past participle, would have + past participle",
+      "fr": "If + had + participe passé, would have + participe passé"
+     },
+     "examples": [
+      "If I had left earlier, I would have caught the train."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "If + hadn't + past participle, wouldn't have + past participle",
+      "fr": "If + hadn't + participe passé, wouldn't have + participe passé"
+     },
+     "examples": [
+      "If you hadn't reminded me, I would have forgotten.",
+      "We wouldn't have won without her."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "What would + subject + have done if + had + past participle?",
+      "fr": "What would + sujet + have done if + had + participe passé?"
+     },
+     "examples": [
+      "What would you have done if they had said no?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Careful with 'd: in the if-clause it means had (If I'd known), in the result it means would (I'd have come). Could have and might have can replace would have.",
+    "fr": "Attention à 'd : dans la proposition en if, il signifie had (If I'd known), dans la conséquence would (I'd have come). Could have et might have peuvent remplacer would have."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Regrets",
+      "fr": "Regrets"
+     },
+     "example": "If I had saved the file, I wouldn't have lost my work."
+    },
+    {
+     "label": {
+      "en": "Criticism",
+      "fr": "Reproches"
+     },
+     "example": "If you had told me, I could have helped."
+    },
+    {
+     "label": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "example": "If the driver hadn't stopped, someone would have been hurt."
+    },
+    {
+     "label": {
+      "en": "Explaining past events",
+      "fr": "Expliquer des événements passés"
+     },
+     "example": "We wouldn't have met if I hadn't missed that flight."
+    }
+   ],
+   "signalWords": [
+    "If I had known",
+    "if only",
+    "luckily",
+    "yesterday",
+    "last year",
+    "at the time"
+   ],
+   "frenchTip": {
+    "en": "Same as French si + plus-que-parfait → conditionnel passé: Si j'étais parti plus tôt, j'aurais eu le train = If I had left earlier, I would have caught the train. Again: never would in the if-clause (no 'si j'aurais su').",
+    "fr": "Comme si + plus-que-parfait → conditionnel passé : Si j'étais parti plus tôt, j'aurais eu le train = If I had left earlier, I would have caught the train. Encore une fois : jamais de would après if (pas de « si j'aurais su »)."
+   },
+   "commonMistakes": [
+    "third_form",
+    "third_participle",
+    "third_missing_have",
+    "past_for_third",
+    "would_in_if_clause",
+    "si_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Third conditional form?",
+       "fr": "Forme du troisième conditionnel ?"
+      },
+      "back": "If + had + past participle, would have + past participle"
+     },
+     {
+      "front": {
+       "en": "'Si j'avais su, je serais venu' in English?",
+       "fr": "« Si j'avais su, je serais venu » en anglais ?"
+      },
+      "back": "If I had known, I would have come."
+     },
+     {
+      "front": {
+       "en": "If I'd known: 'd = ?",
+       "fr": "If I'd known : 'd = ?"
+      },
+      "back": "had (in the if-clause). I'd have come: 'd = would"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about a small decision that changed your life: 'If I hadn't..., I wouldn't have...'.",
+      "fr": "Écrivez sur une petite décision qui a changé votre vie : « If I hadn't..., I wouldn't have... »."
+     },
+     {
+      "en": "Write a card for a past participle you often get wrong.",
+      "fr": "Créez une carte pour un participe passé sur lequel vous vous trompez souvent."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ct01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "If I ___ (know) about the party, I would have come.",
+     "answers": [
+      "had known",
+      "'d known"
+     ],
+     "commonWrong": [
+      {
+       "text": "knew",
+       "mistake": "past_for_third"
+      },
+      {
+       "text": "would have known",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "had knew",
+       "mistake": "third_participle"
+      }
+     ],
+     "explanation": {
+      "en": "A different past: if + had + past participle (known).",
+      "fr": "Un passé différent : if + had + participe passé (known)."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If we had left earlier, we ___ (catch) the train.",
+     "answers": [
+      "would have caught",
+      "'d have caught"
+     ],
+     "commonWrong": [
+      {
+       "text": "would catch",
+       "mistake": "third_missing_have"
+      },
+      {
+       "text": "would have catched",
+       "mistake": "third_participle"
+      },
+      {
+       "text": "will have caught",
+       "mistake": "third_form"
+      }
+     ],
+     "explanation": {
+      "en": "Past result: would have + past participle (caught).",
+      "fr": "Conséquence passée : would have + participe passé (caught)."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "If you would have asked me, I would have helped you.",
+     "answers": [
+      "If you had asked me, I would have helped you.",
+      "If you'd asked me, I would have helped you.",
+      "If you had asked me, I'd have helped you."
+     ],
+     "mistake": "would_in_if_clause",
+     "explanation": {
+      "en": "No would after if: if you had asked.",
+      "fr": "Pas de would après if : if you had asked."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "If she ___ the email, she would have replied.",
+     "options": [
+      {
+       "text": "had seen",
+       "correct": true
+      },
+      {
+       "text": "saw",
+       "correct": false,
+       "mistake": "past_for_third"
+      },
+      {
+       "text": "has seen",
+       "correct": false,
+       "mistake": "third_form"
+      },
+      {
+       "text": "had saw",
+       "correct": false,
+       "mistake": "third_participle"
+      }
+     ],
+     "explanation": {
+      "en": "If + had + past participle (seen).",
+      "fr": "If + had + participe passé (seen)."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct05",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "If I hadn't missed the bus, I would have went to the concert.",
+     "answers": [
+      "If I hadn't missed the bus, I would have gone to the concert.",
+      "If I hadn't missed the bus, I'd have gone to the concert."
+     ],
+     "mistake": "third_participle",
+     "explanation": {
+      "en": "Past participle of go: gone.",
+      "fr": "Participe passé de go : gone."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite as a third conditional.",
+      "fr": "Réécrivez au troisième conditionnel."
+     },
+     "prompt": "I didn't check the figures, so I made a mistake.",
+     "answers": [
+      "If I had checked the figures, I wouldn't have made a mistake.",
+      "If I'd checked the figures, I wouldn't have made a mistake.",
+      "If I had checked the figures, I would not have made a mistake."
+     ],
+     "commonWrong": [
+      {
+       "text": "If I checked the figures, I wouldn't make a mistake.",
+       "mistake": "past_for_third"
+      },
+      {
+       "text": "If I would have checked the figures, I wouldn't have made a mistake.",
+       "mistake": "would_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "Imagine the opposite past: if I had checked..., I wouldn't have made...",
+      "fr": "Imaginez le passé inverse : if I had checked..., I wouldn't have made..."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Luckily the driver braked. If he ___, someone could have been hurt.",
+     "options": [
+      {
+       "text": "hadn't",
+       "correct": true
+      },
+      {
+       "text": "didn't",
+       "correct": false,
+       "mistake": "past_for_third"
+      },
+      {
+       "text": "wouldn't have",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "hasn't",
+       "correct": false,
+       "mistake": "third_form"
+      }
+     ],
+     "explanation": {
+      "en": "If + hadn't (+ braked, understood): a different past.",
+      "fr": "If + hadn't (+ braked, sous-entendu) : un passé différent."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Si nous avions signé plus tôt, nous aurions économisé 10 %.' In English: If we had signed earlier, we ___ 10%.",
+     "options": [
+      {
+       "text": "would have saved",
+       "correct": true
+      },
+      {
+       "text": "would save",
+       "correct": false,
+       "mistake": "third_missing_have"
+      },
+      {
+       "text": "had saved",
+       "correct": false,
+       "mistake": "third_form"
+      },
+      {
+       "text": "will have saved",
+       "correct": false,
+       "mistake": "third_form"
+      }
+     ],
+     "explanation": {
+      "en": "Conditionnel passé = would have + past participle.",
+      "fr": "Conditionnel passé = would have + participe passé."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct09",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We ___ (not / win) the contract if Sara hadn't stayed up all night.",
+     "answers": [
+      "wouldn't have won",
+      "would not have won"
+     ],
+     "commonWrong": [
+      {
+       "text": "wouldn't win",
+       "mistake": "third_missing_have"
+      },
+      {
+       "text": "didn't win",
+       "mistake": "third_form"
+      },
+      {
+       "text": "wouldn't have winned",
+       "mistake": "third_participle"
+      }
+     ],
+     "explanation": {
+      "en": "The result can come first: wouldn't have + won.",
+      "fr": "La conséquence peut venir en premier : wouldn't have + won."
+     },
+     "unit": "third_conditional"
+    },
+    {
+     "id": "ct10",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "In 'If I'd known, I'd have told you', the two 'd mean:",
+     "options": [
+      {
+       "text": "had ... would",
+       "correct": true
+      },
+      {
+       "text": "would ... would",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "had ... had",
+       "correct": false,
+       "mistake": "third_form"
+      },
+      {
+       "text": "would ... had",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "In the if-clause 'd = had; in the result 'd = would.",
+      "fr": "Dans la proposition en if 'd = had ; dans la conséquence 'd = would."
+     },
+     "unit": "third_conditional"
+    }
+   ]
+  },
+  {
+   "id": "mixed_conditional",
+   "name": {
+    "en": "Mixed conditionals",
+    "fr": "Conditionnels mixtes"
+   },
+   "group": "unreal",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "When the condition and the result are at different times: a past condition with a present result (If I had taken the job, I'd be in Paris now), or a present state with a past result (If I weren't so shy, I'd have spoken to her).",
+    "fr": "Quand la condition et la conséquence ne sont pas au même moment : condition passée et conséquence présente (If I had taken the job, I'd be in Paris now), ou état présent et conséquence passée (If I weren't so shy, I'd have spoken to her)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "If + had + past participle, would + base verb (now) · If + past simple, would have + past participle",
+      "fr": "If + had + participe passé, would + base verbale (présent) · If + prétérit, would have + participe passé"
+     },
+     "examples": [
+      "If I had studied law, I would be a lawyer now.",
+      "If I spoke Spanish, I would have understood the call."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "If + hadn't..., wouldn't + base verb · If + didn't/weren't..., wouldn't have...",
+      "fr": "If + hadn't..., wouldn't + base verbale · If + didn't/weren't..., wouldn't have..."
+     },
+     "examples": [
+      "If we hadn't moved, we wouldn't know our neighbours.",
+      "If he weren't so busy, he would have come."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Where would you be now if + had + past participle?",
+      "fr": "Where would you be now if + had + participe passé?"
+     },
+     "examples": [
+      "Where would you be now if you hadn't taken that job?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Look at each half separately. A past time (yesterday, in 2015, when I was 18) → had + past participle or would have. A present time or permanent state (now, today, I'm shy) → past simple or would + base verb.",
+    "fr": "Regardez chaque partie séparément. Un moment passé (yesterday, in 2015, when I was 18) → had + participe passé ou would have. Un moment présent ou un état permanent (now, today, I'm shy) → prétérit ou would + base verbale."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Past cause → present result",
+      "fr": "Cause passée → conséquence présente"
+     },
+     "example": "If I hadn't broken my leg, I would be on holiday now."
+    },
+    {
+     "label": {
+      "en": "Present state → past result",
+      "fr": "État présent → conséquence passée"
+     },
+     "example": "If I weren't afraid of flying, I would have gone to the conference."
+    }
+   ],
+   "signalWords": [
+    "now",
+    "today",
+    "still",
+    "at the moment",
+    "yesterday",
+    "in 2018",
+    "when I was young"
+   ],
+   "frenchTip": {
+    "en": "French mixes the same way: Si j'avais accepté ce poste, je serais à Paris maintenant = If I had accepted that job, I would be in Paris now. Translate each half with its own time.",
+    "fr": "Le français mélange de la même façon : Si j'avais accepté ce poste, je serais à Paris maintenant = If I had accepted that job, I would be in Paris now. Traduisez chaque partie avec son propre temps."
+   },
+   "commonMistakes": [
+    "mixed_time",
+    "third_missing_have",
+    "would_in_if_clause"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Past cause, present result?",
+       "fr": "Cause passée, conséquence présente ?"
+      },
+      "back": "If + had + past participle, would + base verb: If I had studied, I'd be a doctor now."
+     },
+     {
+      "front": {
+       "en": "Present state, past result?",
+       "fr": "État présent, conséquence passée ?"
+      },
+      "back": "If + past simple, would have + past participle: If I were braver, I'd have said something."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write how your life would be different now if you had made one different choice.",
+      "fr": "Écrivez en quoi votre vie serait différente aujourd'hui si vous aviez fait un autre choix."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cm01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "If I had taken that job in London, I ___ in the UK now.",
+     "options": [
+      {
+       "text": "would be living",
+       "correct": true
+      },
+      {
+       "text": "would have lived",
+       "correct": false,
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "will live",
+       "correct": false,
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "had lived",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      }
+     ],
+     "explanation": {
+      "en": "Past condition, present result ('now'): would + be living.",
+      "fr": "Condition passée, conséquence présente (« now ») : would + be living."
+     },
+     "unit": "mixed_conditional"
+    },
+    {
+     "id": "cm02",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "If I ___ (not / eat) so much at lunch, I wouldn't feel sick now.",
+     "answers": [
+      "hadn't eaten",
+      "had not eaten"
+     ],
+     "commonWrong": [
+      {
+       "text": "didn't eat",
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "wouldn't have eaten",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "hadn't ate",
+       "mistake": "third_participle"
+      }
+     ],
+     "explanation": {
+      "en": "The cause is in the past (at lunch): hadn't eaten. The result is now: wouldn't feel.",
+      "fr": "La cause est passée (at lunch) : hadn't eaten. La conséquence est présente : wouldn't feel."
+     },
+     "unit": "mixed_conditional"
+    },
+    {
+     "id": "cm03",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "If she had accepted the promotion, she would have been my boss now.",
+     "answers": [
+      "If she had accepted the promotion, she would be my boss now.",
+      "If she'd accepted the promotion, she would be my boss now.",
+      "If she had accepted the promotion, she'd be my boss now."
+     ],
+     "mistake": "mixed_time",
+     "explanation": {
+      "en": "'Now' = present result: would be.",
+      "fr": "« Now » = conséquence présente : would be."
+     },
+     "unit": "mixed_conditional"
+    },
+    {
+     "id": "cm04",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "If I ___ (speak) German, I would have understood the presentation yesterday.",
+     "answers": [
+      "spoke"
+     ],
+     "commonWrong": [
+      {
+       "text": "had spoken",
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "would speak",
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "speak",
+       "mistake": "first_vs_second"
+      }
+     ],
+     "explanation": {
+      "en": "A present ability (I don't speak German) → past result: if + past simple, would have.",
+      "fr": "Une capacité présente (je ne parle pas allemand) → conséquence passée : if + prétérit, would have."
+     },
+     "unit": "mixed_conditional"
+    },
+    {
+     "id": "cm05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "He's very shy. If he ___ so shy, he would have spoken to her at the party.",
+     "options": [
+      {
+       "text": "weren't",
+       "correct": true
+      },
+      {
+       "text": "hadn't been",
+       "correct": false,
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "wouldn't be",
+       "correct": false,
+       "mistake": "would_in_if_clause"
+      },
+      {
+       "text": "isn't",
+       "correct": false,
+       "mistake": "first_vs_second"
+      }
+     ],
+     "explanation": {
+      "en": "A permanent state (he is shy): past simple, weren't.",
+      "fr": "Un état permanent (he is shy) : prétérit, weren't."
+     },
+     "unit": "mixed_conditional"
+    },
+    {
+     "id": "cm06",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite as a mixed conditional.",
+      "fr": "Réécrivez au conditionnel mixte."
+     },
+     "prompt": "I didn't save any money last year, so I can't buy a car now.",
+     "answers": [
+      "If I had saved some money last year, I could buy a car now.",
+      "If I'd saved some money last year, I could buy a car now.",
+      "If I had saved money last year, I could buy a car now.",
+      "If I had saved some money last year, I would be able to buy a car now."
+     ],
+     "commonWrong": [
+      {
+       "text": "If I had saved some money last year, I could have bought a car now.",
+       "mistake": "mixed_time"
+      },
+      {
+       "text": "If I saved some money last year, I could buy a car now.",
+       "mistake": "past_for_third"
+      }
+     ],
+     "explanation": {
+      "en": "Past condition (had saved) → present result (could buy now).",
+      "fr": "Condition passée (had saved) → conséquence présente (could buy now)."
+     },
+     "unit": "mixed_conditional"
+    }
+   ]
+  },
+  {
+   "id": "wish",
+   "name": {
+    "en": "Wishes and regrets: wish, if only",
+    "fr": "Souhaits et regrets : wish, if only"
+   },
+   "group": "wishes",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Wish / if only + past simple for a present you'd like to change, + past perfect for a past you regret, + would for other people's habits you'd like to change.",
+    "fr": "Wish / if only + prétérit pour un présent qu'on voudrait changer, + past perfect pour un passé qu'on regrette, + would pour les habitudes des autres qu'on aimerait voir changer."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "wish + past simple (now) · wish + had + past participle (past) · wish + would (habits)",
+      "fr": "wish + prétérit (présent) · wish + had + participe passé (passé) · wish + would (habitudes)"
+     },
+     "examples": [
+      "I wish I had more time.",
+      "I wish I had studied harder.",
+      "I wish you would stop interrupting."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "wish + didn't / weren't · wish + hadn't + past participle · wish + wouldn't",
+      "fr": "wish + didn't / weren't · wish + hadn't + participe passé · wish + wouldn't"
+     },
+     "examples": [
+      "I wish I didn't live so far away.",
+      "I wish I hadn't said that."
+     ]
+    },
+    "question": {
+     "pattern": "Do you ever wish (that) + ...?",
+     "examples": [
+      "Do you ever wish you had a different job?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The verb after wish goes one step back: present → past simple, past → past perfect. Use were for be: I wish I were taller. If only is the same, but stronger: If only I had listened!",
+    "fr": "Le verbe après wish recule d'un cran : présent → prétérit, passé → past perfect. On utilise were pour be : I wish I were taller. If only fonctionne de la même façon, en plus fort : If only I had listened!"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Present situation you'd like to change",
+      "fr": "Situation présente qu'on aimerait changer"
+     },
+     "example": "I wish I spoke better English."
+    },
+    {
+     "label": {
+      "en": "Past regret",
+      "fr": "Regret passé"
+     },
+     "example": "I wish I had accepted the offer."
+    },
+    {
+     "label": {
+      "en": "Annoying habits of others",
+      "fr": "Habitudes agaçantes des autres"
+     },
+     "example": "I wish my neighbours would turn the music down."
+    },
+    {
+     "label": {
+      "en": "Strong regret (if only)",
+      "fr": "Regret fort (if only)"
+     },
+     "example": "If only we had left five minutes earlier!"
+    }
+   ],
+   "signalWords": [
+    "I wish",
+    "if only",
+    "I regret",
+    "it's a pity",
+    "I'd love to"
+   ],
+   "frenchTip": {
+    "en": "French often uses 'j'aimerais' or 'je regrette': J'aimerais avoir plus de temps = I wish I had more time. Je regrette de ne pas être venu = I wish I had come. Don't translate with 'I would like that I have'.",
+    "fr": "Le français emploie souvent « j'aimerais » ou « je regrette » : J'aimerais avoir plus de temps = I wish I had more time. Je regrette de ne pas être venu = I wish I had come. Ne traduisez pas par « I would like that I have »."
+   },
+   "commonMistakes": [
+    "wish_present",
+    "wish_past",
+    "wish_would",
+    "regretter_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Wish about now?",
+       "fr": "Wish au sujet du présent ?"
+      },
+      "back": "wish + past simple: I wish I had a car."
+     },
+     {
+      "front": {
+       "en": "Wish about the past?",
+       "fr": "Wish au sujet du passé ?"
+      },
+      "back": "wish + had + past participle: I wish I had listened."
+     },
+     {
+      "front": {
+       "en": "'Je regrette de l'avoir dit' in English?",
+       "fr": "« Je regrette de l'avoir dit » en anglais ?"
+      },
+      "back": "I wish I hadn't said it."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one wish about your present and one regret about the past.",
+      "fr": "Écrivez un souhait sur votre présent et un regret sur le passé."
+     },
+     {
+      "en": "Write a 'wish + would' sentence about something that annoys you at work.",
+      "fr": "Écrivez une phrase avec « wish + would » sur quelque chose qui vous agace au travail."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cw01",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I wish I ___ (have) more free time.",
+     "answers": [
+      "had"
+     ],
+     "commonWrong": [
+      {
+       "text": "have",
+       "mistake": "wish_present"
+      },
+      {
+       "text": "would have",
+       "mistake": "wish_would"
+      },
+      {
+       "text": "will have",
+       "mistake": "wish_present"
+      }
+     ],
+     "explanation": {
+      "en": "Present wish: wish + past simple (had).",
+      "fr": "Souhait sur le présent : wish + prétérit (had)."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I wish I ___ taller.",
+     "options": [
+      {
+       "text": "were",
+       "correct": true
+      },
+      {
+       "text": "am",
+       "correct": false,
+       "mistake": "wish_present"
+      },
+      {
+       "text": "would be",
+       "correct": false,
+       "mistake": "wish_would"
+      },
+      {
+       "text": "will be",
+       "correct": false,
+       "mistake": "wish_present"
+      }
+     ],
+     "explanation": {
+      "en": "Wish + were for be.",
+      "fr": "Wish + were pour be."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw03",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I wish I didn't send that email yesterday.",
+     "answers": [
+      "I wish I hadn't sent that email yesterday.",
+      "I wish I had not sent that email yesterday."
+     ],
+     "mistake": "wish_past",
+     "explanation": {
+      "en": "A past regret ('yesterday'): wish + had(n't) + past participle.",
+      "fr": "Un regret passé (« yesterday ») : wish + had(n't) + participe passé."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw04",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "If only we ___ (book) the tickets earlier! Now they're sold out.",
+     "answers": [
+      "had booked",
+      "'d booked"
+     ],
+     "commonWrong": [
+      {
+       "text": "booked",
+       "mistake": "wish_past"
+      },
+      {
+       "text": "would book",
+       "mistake": "wish_would"
+      },
+      {
+       "text": "have booked",
+       "mistake": "wish_past"
+      }
+     ],
+     "explanation": {
+      "en": "Past regret: if only + had + past participle.",
+      "fr": "Regret passé : if only + had + participe passé."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "My colleague keeps tapping his pen. I wish he ___ stop.",
+     "options": [
+      {
+       "text": "would",
+       "correct": true
+      },
+      {
+       "text": "will",
+       "correct": false,
+       "mistake": "wish_present"
+      },
+      {
+       "text": "had",
+       "correct": false,
+       "mistake": "wish_past"
+      },
+      {
+       "text": "does",
+       "correct": false,
+       "mistake": "wish_present"
+      }
+     ],
+     "explanation": {
+      "en": "Someone else's annoying habit: wish + would.",
+      "fr": "Habitude agaçante de quelqu'un d'autre : wish + would."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw06",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I wish I would have a bigger flat.",
+     "answers": [
+      "I wish I had a bigger flat."
+     ],
+     "mistake": "wish_would",
+     "explanation": {
+      "en": "A state about yourself: wish + past simple, not would.",
+      "fr": "Un état qui vous concerne : wish + prétérit, et non would."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Je regrette de ne pas avoir accepté le poste.' In English: I wish I ___ the job.",
+     "options": [
+      {
+       "text": "had accepted",
+       "correct": true
+      },
+      {
+       "text": "accepted",
+       "correct": false,
+       "mistake": "wish_past"
+      },
+      {
+       "text": "would accept",
+       "correct": false,
+       "mistake": "wish_would"
+      },
+      {
+       "text": "have accepted",
+       "correct": false,
+       "mistake": "regretter_transfer"
+      }
+     ],
+     "explanation": {
+      "en": "Regret about the past: wish + had + past participle.",
+      "fr": "Regret sur le passé : wish + had + participe passé."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'I wish'.",
+      "fr": "Réécrivez avec « I wish »."
+     },
+     "prompt": "It's a pity I can't speak Italian.",
+     "answers": [
+      "I wish I could speak Italian.",
+      "I wish I spoke Italian."
+     ],
+     "commonWrong": [
+      {
+       "text": "I wish I can speak Italian.",
+       "mistake": "wish_present"
+      },
+      {
+       "text": "I wish I would speak Italian.",
+       "mistake": "wish_would"
+      }
+     ],
+     "explanation": {
+      "en": "Present situation: wish + could / past simple.",
+      "fr": "Situation présente : wish + could / prétérit."
+     },
+     "unit": "wish"
+    },
+    {
+     "id": "cw09",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "I wish you ___ (not / keep) interrupting me in meetings.",
+     "answers": [
+      "wouldn't keep",
+      "would not keep"
+     ],
+     "commonWrong": [
+      {
+       "text": "don't keep",
+       "mistake": "wish_present"
+      },
+      {
+       "text": "won't keep",
+       "mistake": "wish_present"
+      },
+      {
+       "text": "hadn't kept",
+       "mistake": "wish_past"
+      }
+     ],
+     "explanation": {
+      "en": "Annoyance at someone's repeated behaviour: wish + wouldn't.",
+      "fr": "Agacement face au comportement répété de quelqu'un : wish + wouldn't."
+     },
+     "unit": "wish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2683 @@
+{
+ "meta": {
+  "topic": "participles",
+  "title": {
+   "en": "English participle clauses and ellipsis: content bank",
+   "fr": "Les participiales et l'ellipse en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "part": {
+    "en": "Participle clauses",
+    "fr": "Les propositions participiales"
+   },
+   "ell": {
+    "en": "Ellipsis and substitution",
+    "fr": "Ellipse et substitution"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_participle' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 14,
+   "byLevel": {
+    "A1": 0,
+    "A2": 2,
+    "B1": 8,
+    "B2": 27,
+    "C1": 19
+   },
+   "byType": {
+    "mcq": 21,
+    "fix": 14,
+    "gap": 14,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_participle": {
+   "en": "Check the form: -ing for an active action at the same time, Having + past participle for an earlier action, past participle for a passive meaning. For short answers, repeat only the auxiliary or use so / not.",
+   "fr": "Vérifiez la forme : -ing pour une action active simultanée, Having + participe passé pour une action antérieure, participe passé pour un sens passif. Pour les réponses courtes, on reprend seulement l'auxiliaire ou on emploie so / not."
+  },
+  "dangling_participle": {
+   "en": "The subject of the participle clause must be the subject of the main clause: Walking home, I saw an accident (I was walking). Not 'Walking home, an accident happened' (the accident wasn't walking).",
+   "fr": "Le sujet de la participiale doit être celui de la principale : Walking home, I saw an accident (c'est moi qui marchais). Pas « Walking home, an accident happened » (l'accident ne marchait pas)."
+  },
+  "ing_vs_ed": {
+   "en": "-ing = active (the subject does it): Feeling tired, she went to bed. Past participle = passive (the subject receives it): Built in 1900, the house needs repairs.",
+   "fr": "-ing = actif (le sujet fait l'action) : Feeling tired, she went to bed. Participe passé = passif (le sujet subit l'action) : Built in 1900, the house needs repairs."
+  },
+  "having_pp": {
+   "en": "Having + past participle shows that one action finished before the other: Having finished the report, she went home. Not 'Having finish' or 'Have finished'.",
+   "fr": "Having + participe passé indique qu'une action est terminée avant l'autre : Having finished the report, she went home. Pas « Having finish » ni « Have finished »."
+  },
+  "not_position": {
+   "en": "Put not before the participle: Not knowing the way, we took a taxi. Not having seen the film, I couldn't comment. Never 'Don't knowing' or 'Knowing not'.",
+   "fr": "Not se place devant le participe : Not knowing the way, we took a taxi. Not having seen the film, I couldn't comment. Jamais « Don't knowing » ni « Knowing not »."
+  },
+  "conjunction_participle": {
+   "en": "After when, while, before, after, since, once, if, unless you can use a participle: While waiting, When asked, Once finished, After leaving. After a preposition (after, before, on, by) use -ing, never a past form: After leaving (not 'After left').",
+   "fr": "Après when, while, before, after, since, once, if, unless, on peut employer un participe : While waiting, When asked, Once finished, After leaving. Après une préposition (after, before, on, by), on emploie -ing, jamais un passé : After leaving (et non « After left »)."
+  },
+  "so_not": {
+   "en": "To avoid repeating a whole clause after think, hope, expect, suppose, guess, be afraid: I think so / I hope so. Negative: I hope not, I'm afraid not, I don't think so. Not 'I think it' or 'I hope no'.",
+   "fr": "Pour éviter de répéter toute une proposition après think, hope, expect, suppose, guess, be afraid : I think so / I hope so. Négation : I hope not, I'm afraid not, I don't think so. Pas « I think it » ni « I hope no »."
+  },
+  "dont_think_so": {
+   "en": "With think, believe, expect, the natural negative is I don't think so (I think not is formal). With hope and be afraid, use not: I hope not, I'm afraid not (not 'I don't hope so').",
+   "fr": "Avec think, believe, expect, la négation naturelle est I don't think so (I think not est soutenu). Avec hope et be afraid, on emploie not : I hope not, I'm afraid not (et non « I don't hope so »)."
+  },
+  "aux_ellipsis": {
+   "en": "To avoid repetition, keep only the auxiliary or modal: I can't swim, but my sister can. Have you finished? Yes, I have. If there's no auxiliary, use do / does / did: She likes jazz and so do I. He said he'd call, and he did.",
+   "fr": "Pour éviter de répéter, on garde seulement l'auxiliaire ou le modal : I can't swim, but my sister can. Have you finished? Yes, I have. S'il n'y a pas d'auxiliaire, on emploie do / does / did : She likes jazz and so do I. He said he'd call, and he did."
+  },
+  "to_ellipsis": {
+   "en": "You can drop the verb after to, but keep to: Would you like to come? I'd love to. I didn't want to, but I had to. Not 'I'd love' alone.",
+   "fr": "On peut supprimer le verbe après to, mais on garde to : Would you like to come? I'd love to. I didn't want to, but I had to. Pas « I'd love » tout seul."
+  },
+  "do_so": {
+   "en": "Do so (formal) or do that / do it replace a verb phrase: He was asked to leave, and he did so. Do the same = copy someone: I booked early and you should do the same.",
+   "fr": "Do so (soutenu) ou do that / do it remplacent un groupe verbal : He was asked to leave, and he did so. Do the same = faire pareil : I booked early and you should do the same."
+  },
+  "informal_ellipsis": {
+   "en": "In casual speech, the subject and auxiliary are often dropped: (Do you) Want a coffee? (It) Sounds good. (I) Told you so. Don't do this in formal writing.",
+   "fr": "À l'oral familier, on supprime souvent le sujet et l'auxiliaire : (Do you) Want a coffee? (It) Sounds good. (I) Told you so. À éviter à l'écrit soutenu."
+  },
+  "coordination_ellipsis": {
+   "en": "With and / but / or, you can leave out a repeated subject or auxiliary: She came in and sat down. I've read the report and sent my comments. Don't drop it if the subject changes.",
+   "fr": "Avec and / but / or, on peut supprimer un sujet ou un auxiliaire répété : She came in and sat down. I've read the report and sent my comments. On ne le supprime pas si le sujet change."
+  },
+  "french_le": {
+   "en": "French le / oui / non become so / not or an auxiliary: Je pense que oui = I think so. Je l'espère = I hope so. Je crois que non = I don't think so. Oui, je peux = Yes, I can. Je veux bien = I'd like to.",
+   "fr": "Le / oui / non français deviennent so / not ou un auxiliaire : Je pense que oui = I think so. Je l'espère = I hope so. Je crois que non = I don't think so. Oui, je peux = Yes, I can. Je veux bien = I'd like to."
+  }
+ },
+ "units": [
+  {
+   "id": "ing_clauses",
+   "name": {
+    "en": "Walking home, I saw...: -ing clauses",
+    "fr": "Walking home, I saw... : les participiales en -ing"
+   },
+   "group": "part",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "An -ing clause can replace when, while, because or and + verb, when its subject is the same as the main clause: Walking home, I saw an accident. Feeling tired, she left early.",
+    "fr": "Une participiale en -ing peut remplacer when, while, because ou and + verbe, quand son sujet est celui de la principale : Walking home, I saw an accident. Feeling tired, she left early."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "At the same time",
+      "fr": "En même temps"
+     },
+     "pattern": {
+      "en": "-ing ..., subject + verb",
+      "fr": "-ing ..., sujet + verbe"
+     },
+     "examples": [
+      "Walking home, I saw an accident."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Reason",
+      "fr": "Cause"
+     },
+     "pattern": {
+      "en": "-ing (= because / as) ..., subject + verb",
+      "fr": "-ing (= because / as) ..., sujet + verbe"
+     },
+     "examples": [
+      "Feeling tired, she went to bed early."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Result, after the main clause",
+      "fr": "Conséquence, après la principale"
+     },
+     "pattern": {
+      "en": "main clause, -ing ...",
+      "fr": "principale, -ing ..."
+     },
+     "examples": [
+      "The train was late, leaving us stranded."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Same subject in both parts, or the sentence becomes absurd: Walking home, the rain started (the rain walking?). Mostly written English.",
+    "fr": "Même sujet dans les deux parties, sinon la phrase devient absurde : Walking home, the rain started (la pluie qui marche ?). Surtout à l'écrit."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Stories",
+      "fr": "Récits"
+     },
+     "example": "Opening the door, he saw the mess."
+    },
+    {
+     "label": {
+      "en": "Reasons in reports",
+      "fr": "Causes dans un rapport"
+     },
+     "example": "Wanting to cut costs, the firm moved."
+    },
+    {
+     "label": {
+      "en": "Consequences",
+      "fr": "Conséquences"
+     },
+     "example": "Sales fell, forcing us to rethink."
+    },
+    {
+     "label": {
+      "en": "Formal emails",
+      "fr": "E-mails soutenus"
+     },
+     "example": "Referring to your letter, ..."
+    }
+   ],
+   "signalWords": [
+    "-ing",
+    "walking",
+    "feeling",
+    "knowing",
+    "leaving"
+   ],
+   "frenchTip": {
+    "en": "En rentrant à pied, j'ai vu... = Walking home, I saw... (gérondif français = -ing, but the subject must match). Se sentant fatiguée = Feeling tired.",
+    "fr": "En rentrant à pied, j'ai vu... = Walking home, I saw... (le gérondif français = -ing, mais le sujet doit être le même). Se sentant fatiguée = Feeling tired."
+   },
+   "commonMistakes": [
+    "dangling_participle",
+    "ing_vs_ed"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'En rentrant, j'ai vu...'",
+       "fr": "« En rentrant, j'ai vu... »"
+      },
+      "back": "Walking home, I saw..."
+     },
+     {
+      "front": {
+       "en": "'Se sentant fatiguée, elle...'",
+       "fr": "« Se sentant fatiguée, elle... »"
+      },
+      "back": "Feeling tired, she..."
+     },
+     {
+      "front": {
+       "en": "'... ce qui nous a obligés à...'",
+       "fr": "« ... ce qui nous a obligés à... »"
+      },
+      "back": "..., forcing us to..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Rewrite three sentences from a recent email or story using an -ing clause, checking the subject each time.",
+      "fr": "Réécrivez trois phrases d'un e-mail ou d'un récit récent avec une participiale en -ing, en vérifiant le sujet à chaque fois."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ig01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ home, I saw an accident.",
+     "options": [
+      {
+       "text": "Walking",
+       "correct": true
+      },
+      {
+       "text": "Walked",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "I walking",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "To walk",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Active, same time: Walking.",
+      "fr": "Actif, simultané : Walking."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig02",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Walking to the station, the rain started.",
+     "answers": [
+      "Walking to the station, I got caught in the rain.",
+      "While I was walking to the station, the rain started.",
+      "As I was walking to the station, the rain started.",
+      "When I was walking to the station, the rain started."
+     ],
+     "mistake": "dangling_participle",
+     "explanation": {
+      "en": "The rain wasn't walking: give the clause the right subject.",
+      "fr": "La pluie ne marchait pas : donnez le bon sujet."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ (feel) tired, she went to bed early.",
+     "answers": [
+      "Feeling"
+     ],
+     "commonWrong": [
+      {
+       "text": "Felt",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "She feeling",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "To feel",
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Reason, active: Feeling.",
+      "fr": "Cause, actif : Feeling."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The train was cancelled, ___ hundreds of passengers stranded.",
+     "options": [
+      {
+       "text": "leaving",
+       "correct": true
+      },
+      {
+       "text": "left",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "it leaving",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "to leave",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Result: -ing after the main clause.",
+      "fr": "Conséquence : -ing après la principale."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "___ (want) to reduce costs, the company moved to a smaller office.",
+     "answers": [
+      "Wanting"
+     ],
+     "commonWrong": [
+      {
+       "text": "Wanted",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Want",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Having want",
+       "mistake": "having_pp"
+      }
+     ],
+     "explanation": {
+      "en": "Reason: Wanting.",
+      "fr": "Cause : Wanting."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Opening the file, ___.",
+     "options": [
+      {
+       "text": "she noticed several errors",
+       "correct": true
+      },
+      {
+       "text": "several errors were noticed",
+       "correct": false,
+       "mistake": "dangling_participle"
+      },
+      {
+       "text": "there were several errors",
+       "correct": false,
+       "mistake": "dangling_participle"
+      },
+      {
+       "text": "the errors appeared",
+       "correct": false,
+       "mistake": "dangling_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Same subject: she opened, she noticed.",
+      "fr": "Même sujet : she opened, she noticed."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig07",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Felt hungry, we stopped at a café.",
+     "answers": [
+      "Feeling hungry, we stopped at a café."
+     ],
+     "mistake": "ing_vs_ed",
+     "explanation": {
+      "en": "Active: Feeling.",
+      "fr": "Actif : Feeling."
+     },
+     "unit": "ing_clauses"
+    },
+    {
+     "id": "ig08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with an -ing clause.",
+      "fr": "Réécrivez avec une participiale en -ing."
+     },
+     "prompt": "Because she knew the client well, Sara led the meeting.",
+     "answers": [
+      "Knowing the client well, Sara led the meeting."
+     ],
+     "commonWrong": [
+      {
+       "text": "Known the client well, Sara led the meeting.",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Knowing the client well, the meeting was led by Sara.",
+       "mistake": "dangling_participle"
+      }
+     ],
+     "explanation": {
+      "en": "because + verb → -ing.",
+      "fr": "because + verbe → -ing."
+     },
+     "unit": "ing_clauses"
+    }
+   ]
+  },
+  {
+   "id": "having_not_clauses",
+   "name": {
+    "en": "Having finished, not knowing",
+    "fr": "Having finished, not knowing"
+   },
+   "group": "part",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Having + past participle shows that one action was complete before the next. Not goes before the participle: Not knowing the way, we took a taxi.",
+    "fr": "Having + participe passé indique qu'une action était terminée avant la suivante. Not se place devant le participe : Not knowing the way, we took a taxi."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Earlier action",
+      "fr": "Action antérieure"
+     },
+     "pattern": {
+      "en": "Having + past participle ..., subject + verb",
+      "fr": "Having + participe passé ..., sujet + verbe"
+     },
+     "examples": [
+      "Having finished the report, she went home."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Negative",
+      "fr": "Négation"
+     },
+     "pattern": {
+      "en": "Not + -ing / Not having + past participle ...",
+      "fr": "Not + -ing / Not having + participe passé ..."
+     },
+     "examples": [
+      "Not knowing the way, we took a taxi.",
+      "Not having seen the film, I couldn't comment."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Passive, earlier",
+      "fr": "Passif, antérieur"
+     },
+     "pattern": {
+      "en": "Having been + past participle ...",
+      "fr": "Having been + participe passé ..."
+     },
+     "examples": [
+      "Having been told the news, he called his family."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Having + participle sounds formal; in speech, say After she had finished... or Because I didn't know...",
+    "fr": "Having + participe est soutenu ; à l'oral, on dit After she had finished... ou Because I didn't know..."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Sequences",
+      "fr": "Enchaînements"
+     },
+     "example": "Having checked in, we went to the beach."
+    },
+    {
+     "label": {
+      "en": "Reasons",
+      "fr": "Causes"
+     },
+     "example": "Not having a car, I cycle to work."
+    },
+    {
+     "label": {
+      "en": "Reports",
+      "fr": "Rapports"
+     },
+     "example": "Having analysed the data, we recommend..."
+    },
+    {
+     "label": {
+      "en": "Passive",
+      "fr": "Passif"
+     },
+     "example": "Having been warned, they stayed inside."
+    }
+   ],
+   "signalWords": [
+    "having",
+    "not knowing",
+    "not having",
+    "having been"
+   ],
+   "frenchTip": {
+    "en": "Après avoir fini = Having finished / After finishing. Ne sachant pas = Not knowing (not 'Don't knowing'). Ayant été prévenus = Having been warned.",
+    "fr": "Après avoir fini = Having finished / After finishing. Ne sachant pas = Not knowing (et non « Don't knowing »). Ayant été prévenus = Having been warned."
+   },
+   "commonMistakes": [
+    "having_pp",
+    "not_position"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Après avoir fini, ...'",
+       "fr": "« Après avoir fini, ... »"
+      },
+      "back": "Having finished, ..."
+     },
+     {
+      "front": {
+       "en": "'Ne sachant pas quoi dire, ...'",
+       "fr": "« Ne sachant pas quoi dire, ... »"
+      },
+      "back": "Not knowing what to say, ..."
+     },
+     {
+      "front": {
+       "en": "'Ayant été prévenus, ...'",
+       "fr": "« Ayant été prévenus, ... »"
+      },
+      "back": "Having been warned, ..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your morning in three sentences starting with Having..., and one starting with Not knowing / Not having.",
+      "fr": "Décrivez votre matinée en trois phrases qui commencent par Having..., et une par Not knowing / Not having."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "hv01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ the report, she went home.",
+     "options": [
+      {
+       "text": "Having finished",
+       "correct": true
+      },
+      {
+       "text": "Having finish",
+       "correct": false,
+       "mistake": "having_pp"
+      },
+      {
+       "text": "Have finished",
+       "correct": false,
+       "mistake": "having_pp"
+      },
+      {
+       "text": "Finished",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Having + past participle.",
+      "fr": "Having + participe passé."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv02",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Don't knowing the way, we took a taxi.",
+     "answers": [
+      "Not knowing the way, we took a taxi."
+     ],
+     "mistake": "not_position",
+     "explanation": {
+      "en": "Not + -ing.",
+      "fr": "Not + -ing."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv03",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "___ (not / see) the film, I couldn't join the conversation.",
+     "answers": [
+      "Not having seen"
+     ],
+     "commonWrong": [
+      {
+       "text": "Having not seen",
+       "mistake": "not_position"
+      },
+      {
+       "text": "Not seen",
+       "mistake": "having_pp"
+      },
+      {
+       "text": "Not having saw",
+       "mistake": "having_pp"
+      }
+     ],
+     "explanation": {
+      "en": "Not having + past participle.",
+      "fr": "Not having + participe passé."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv04",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "___ about the storm, they stayed inside.",
+     "options": [
+      {
+       "text": "Having been warned",
+       "correct": true
+      },
+      {
+       "text": "Having warned",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Being warning",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Having been warning",
+       "correct": false,
+       "mistake": "having_pp"
+      }
+     ],
+     "explanation": {
+      "en": "Passive, earlier: Having been warned.",
+      "fr": "Passif, antérieur : Having been warned."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ (check) in, we went straight to the beach.",
+     "answers": [
+      "Having checked"
+     ],
+     "commonWrong": [
+      {
+       "text": "Having check",
+       "mistake": "having_pp"
+      },
+      {
+       "text": "Checked",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Have checked",
+       "mistake": "having_pp"
+      }
+     ],
+     "explanation": {
+      "en": "Earlier action: Having checked.",
+      "fr": "Action antérieure : Having checked."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv06",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Knowing not what to say, he left the room.",
+     "answers": [
+      "Not knowing what to say, he left the room."
+     ],
+     "mistake": "not_position",
+     "explanation": {
+      "en": "Not before the participle.",
+      "fr": "Not devant le participe."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Having analysed the data, ___.",
+     "options": [
+      {
+       "text": "we recommend a new strategy",
+       "correct": true
+      },
+      {
+       "text": "a new strategy is recommended",
+       "correct": false,
+       "mistake": "dangling_participle"
+      },
+      {
+       "text": "the results are clear",
+       "correct": false,
+       "mistake": "dangling_participle"
+      },
+      {
+       "text": "it shows a new strategy",
+       "correct": false,
+       "mistake": "dangling_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Same subject: we analysed, we recommend.",
+      "fr": "Même sujet : we analysed, we recommend."
+     },
+     "unit": "having_not_clauses"
+    },
+    {
+     "id": "hv08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'Having'.",
+      "fr": "Réécrivez avec « Having »."
+     },
+     "prompt": "After she had read the contract, she signed it.",
+     "answers": [
+      "Having read the contract, she signed it."
+     ],
+     "commonWrong": [
+      {
+       "text": "Having readed the contract, she signed it.",
+       "mistake": "having_pp"
+      },
+      {
+       "text": "Having read the contract, it was signed.",
+       "mistake": "dangling_participle"
+      }
+     ],
+     "explanation": {
+      "en": "After + past perfect → Having + p.p.",
+      "fr": "After + past perfect → Having + p.p."
+     },
+     "unit": "having_not_clauses"
+    }
+   ]
+  },
+  {
+   "id": "past_participle_clauses",
+   "name": {
+    "en": "Built in 1900, when asked: past participle clauses",
+    "fr": "Built in 1900, when asked : participiales au participe passé"
+   },
+   "group": "part",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A past participle clause has a passive meaning: Built in 1900, the house needs repairs. Conjunctions can come first: when asked, once finished, while waiting, after leaving.",
+    "fr": "Une participiale au participe passé a un sens passif : Built in 1900, the house needs repairs. Une conjonction peut précéder : when asked, once finished, while waiting, after leaving."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Passive meaning",
+      "fr": "Sens passif"
+     },
+     "pattern": {
+      "en": "Past participle ..., subject + verb",
+      "fr": "Participe passé ..., sujet + verbe"
+     },
+     "examples": [
+      "Built in 1900, the house needs repairs.",
+      "Asked about the delay, he apologised."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Conjunction + participle",
+      "fr": "Conjonction + participe"
+     },
+     "pattern": {
+      "en": "when / once / if / unless + past participle",
+      "fr": "when / once / if / unless + participe passé"
+     },
+     "examples": [
+      "When asked, she refused to comment.",
+      "Once finished, send it to me."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Preposition + -ing",
+      "fr": "Préposition + -ing"
+     },
+     "pattern": {
+      "en": "after / before / while / on / by + -ing",
+      "fr": "after / before / while / on / by + -ing"
+     },
+     "examples": [
+      "After leaving school, he joined the army.",
+      "While waiting, I read the news."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Passive (the subject receives the action): past participle. Active: -ing. After a preposition, never a past form: after leaving (not 'after left').",
+    "fr": "Passif (le sujet subit l'action) : participe passé. Actif : -ing. Après une préposition, jamais de forme passée : after leaving (et non « after left »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Describing objects",
+      "fr": "Décrire des objets"
+     },
+     "example": "Made in Italy, these shoes last for years."
+    },
+    {
+     "label": {
+      "en": "Instructions",
+      "fr": "Consignes"
+     },
+     "example": "If used correctly, the device is safe."
+    },
+    {
+     "label": {
+      "en": "News",
+      "fr": "Actualités"
+     },
+     "example": "Asked about the strike, the minister said nothing."
+    },
+    {
+     "label": {
+      "en": "Time",
+      "fr": "Temps"
+     },
+     "example": "On arriving, please sign in."
+    }
+   ],
+   "signalWords": [
+    "when asked",
+    "once finished",
+    "if used",
+    "while waiting",
+    "after leaving",
+    "on arriving"
+   ],
+   "frenchTip": {
+    "en": "Construite en 1900, ... = Built in 1900, ... Une fois terminé = Once finished. Interrogé sur... = Asked about... En attendant = While waiting. Après avoir quitté = After leaving.",
+    "fr": "Construite en 1900, ... = Built in 1900, ... Une fois terminé = Once finished. Interrogé sur... = Asked about... En attendant = While waiting. Après avoir quitté = After leaving."
+   },
+   "commonMistakes": [
+    "ing_vs_ed",
+    "conjunction_participle",
+    "dangling_participle"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Fabriqué en Italie, ...'",
+       "fr": "« Fabriqué en Italie, ... »"
+      },
+      "back": "Made in Italy, ..."
+     },
+     {
+      "front": {
+       "en": "'Une fois terminé, envoie-le.'",
+       "fr": "« Une fois terminé, envoie-le. »"
+      },
+      "back": "Once finished, send it."
+     },
+     {
+      "front": {
+       "en": "'En arrivant, ...'",
+       "fr": "« En arrivant, ... »"
+      },
+      "back": "On arriving, ..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write the instructions for a machine or app with If used..., Once installed... and Before starting....",
+      "fr": "Écrivez le mode d'emploi d'un appareil ou d'une appli avec If used..., Once installed... et Before starting...."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pp01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "___ in 1900, the house now needs major repairs.",
+     "options": [
+      {
+       "text": "Built",
+       "correct": true
+      },
+      {
+       "text": "Building",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Having building",
+       "correct": false,
+       "mistake": "having_pp"
+      },
+      {
+       "text": "It built",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Passive: Built.",
+      "fr": "Passif : Built."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp02",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "When ___ (ask) about the delay, the manager apologised.",
+     "answers": [
+      "asked"
+     ],
+     "commonWrong": [
+      {
+       "text": "asking",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "ask",
+       "mistake": "conjunction_participle"
+      },
+      {
+       "text": "he asked",
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Passive: when asked.",
+      "fr": "Passif : when asked."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp03",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "After left school, he joined the army.",
+     "answers": [
+      "After leaving school, he joined the army.",
+      "After he left school, he joined the army."
+     ],
+     "mistake": "conjunction_participle",
+     "explanation": {
+      "en": "Preposition + -ing: after leaving.",
+      "fr": "Préposition + -ing : after leaving."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Once ___, please send the form back to HR.",
+     "options": [
+      {
+       "text": "completed",
+       "correct": true
+      },
+      {
+       "text": "completing",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "complete",
+       "correct": false,
+       "mistake": "conjunction_participle"
+      },
+      {
+       "text": "it completed",
+       "correct": false,
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Passive: once completed.",
+      "fr": "Passif : once completed."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp05",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "If ___ (use) correctly, this device is completely safe.",
+     "answers": [
+      "used"
+     ],
+     "commonWrong": [
+      {
+       "text": "using",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "use",
+       "mistake": "conjunction_participle"
+      },
+      {
+       "text": "it used",
+       "mistake": "ing_vs_ed"
+      }
+     ],
+     "explanation": {
+      "en": "Passive: if used.",
+      "fr": "Passif : if used."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "While ___ for the bus, I read the news on my phone.",
+     "options": [
+      {
+       "text": "waiting",
+       "correct": true
+      },
+      {
+       "text": "waited",
+       "correct": false,
+       "mistake": "conjunction_participle"
+      },
+      {
+       "text": "wait",
+       "correct": false,
+       "mistake": "conjunction_participle"
+      },
+      {
+       "text": "I waiting",
+       "correct": false,
+       "mistake": "conjunction_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Active: while waiting.",
+      "fr": "Actif : while waiting."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Making in Italy, these shoes last for years.",
+     "answers": [
+      "Made in Italy, these shoes last for years."
+     ],
+     "mistake": "ing_vs_ed",
+     "explanation": {
+      "en": "Passive: Made.",
+      "fr": "Passif : Made."
+     },
+     "unit": "past_participle_clauses"
+    },
+    {
+     "id": "pp08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with a participle clause.",
+      "fr": "Réécrivez avec une participiale."
+     },
+     "prompt": "The report, which was written in a hurry, contained several errors.",
+     "answers": [
+      "Written in a hurry, the report contained several errors.",
+      "The report, written in a hurry, contained several errors."
+     ],
+     "commonWrong": [
+      {
+       "text": "Writing in a hurry, the report contained several errors.",
+       "mistake": "ing_vs_ed"
+      },
+      {
+       "text": "Having written in a hurry, the report contained several errors.",
+       "mistake": "dangling_participle"
+      }
+     ],
+     "explanation": {
+      "en": "which was written → written.",
+      "fr": "which was written → written."
+     },
+     "unit": "past_participle_clauses"
+    }
+   ]
+  },
+  {
+   "id": "so_not_substitution",
+   "name": {
+    "en": "I think so, I hope not",
+    "fr": "I think so, I hope not"
+   },
+   "group": "ell",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "After think, hope, expect, suppose, guess and be afraid, so replaces a positive clause and not a negative one: Will it rain? I hope not. Is she coming? I think so.",
+    "fr": "Après think, hope, expect, suppose, guess et be afraid, so remplace une proposition affirmative et not une négative : Will it rain? I hope not. Is she coming? I think so."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Positive",
+      "fr": "Affirmatif"
+     },
+     "pattern": {
+      "en": "I think / hope / expect / suppose / guess + so",
+      "fr": "I think / hope / expect / suppose / guess + so"
+     },
+     "examples": [
+      "Is the shop open? I think so.",
+      "Will you pass? I hope so."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Negative with not",
+      "fr": "Négatif avec not"
+     },
+     "pattern": {
+      "en": "I hope not · I'm afraid not · I guess not",
+      "fr": "I hope not · I'm afraid not · I guess not"
+     },
+     "examples": [
+      "Is it going to rain? I hope not.",
+      "Can you come? I'm afraid not."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Negative with don't",
+      "fr": "Négatif avec don't"
+     },
+     "pattern": {
+      "en": "I don't think so · I don't expect so · I don't suppose so",
+      "fr": "I don't think so · I don't expect so · I don't suppose so"
+     },
+     "examples": [
+      "Is he ready? I don't think so."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Never 'I think it', 'I hope yes' or 'I hope no'. Hope and be afraid take not, never 'I don't hope so'.",
+    "fr": "Jamais « I think it », « I hope yes » ni « I hope no ». Hope et be afraid prennent not, jamais « I don't hope so »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Answering questions",
+      "fr": "Répondre"
+     },
+     "example": "Is the meeting still on? I believe so."
+    },
+    {
+     "label": {
+      "en": "Bad news",
+      "fr": "Mauvaise nouvelle"
+     },
+     "example": "Is there any coffee left? I'm afraid not."
+    },
+    {
+     "label": {
+      "en": "Hopes",
+      "fr": "Espoirs"
+     },
+     "example": "Will it be sunny? I hope so!"
+    },
+    {
+     "label": {
+      "en": "Doubt",
+      "fr": "Doute"
+     },
+     "example": "Will they agree? I don't think so."
+    }
+   ],
+   "signalWords": [
+    "I think so",
+    "I hope so",
+    "I hope not",
+    "I'm afraid not",
+    "I don't think so"
+   ],
+   "frenchTip": {
+    "en": "Je pense que oui = I think so. Je crois que non = I don't think so. J'espère que non = I hope not. J'ai bien peur que non = I'm afraid not.",
+    "fr": "Je pense que oui = I think so. Je crois que non = I don't think so. J'espère que non = I hope not. J'ai bien peur que non = I'm afraid not."
+   },
+   "commonMistakes": [
+    "so_not",
+    "dont_think_so",
+    "french_le"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je pense que oui.'",
+       "fr": "« Je pense que oui. »"
+      },
+      "back": "I think so."
+     },
+     {
+      "front": {
+       "en": "'J'espère que non.'",
+       "fr": "« J'espère que non. »"
+      },
+      "back": "I hope not."
+     },
+     {
+      "front": {
+       "en": "'J'ai bien peur que non.'",
+       "fr": "« J'ai bien peur que non. »"
+      },
+      "back": "I'm afraid not."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Ask yourself five questions about next week and answer each with so or not (I hope so, I'm afraid not...).",
+      "fr": "Posez-vous cinq questions sur la semaine prochaine et répondez avec so ou not (I hope so, I'm afraid not...)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sn01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Is the shop open on Sundays? – I think ___.",
+     "options": [
+      {
+       "text": "so",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "so_not"
+      },
+      {
+       "text": "yes",
+       "correct": false,
+       "mistake": "french_le"
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "so_not"
+      }
+     ],
+     "explanation": {
+      "en": "I think so.",
+      "fr": "I think so."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Is it going to rain tomorrow? – I hope ___ (not).",
+     "answers": [
+      "not"
+     ],
+     "commonWrong": [
+      {
+       "text": "no",
+       "mistake": "so_not"
+      },
+      {
+       "text": "so not",
+       "mistake": "so_not"
+      },
+      {
+       "text": "don't",
+       "mistake": "dont_think_so"
+      }
+     ],
+     "explanation": {
+      "en": "Negative hope: I hope not.",
+      "fr": "Espoir négatif : I hope not."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Can you come to the meeting? – I'm afraid no.",
+     "answers": [
+      "Can you come to the meeting? – I'm afraid not."
+     ],
+     "mistake": "so_not",
+     "explanation": {
+      "en": "I'm afraid not.",
+      "fr": "I'm afraid not."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Will the client accept the price? – I don't ___.",
+     "options": [
+      {
+       "text": "think so",
+       "correct": true
+      },
+      {
+       "text": "think it",
+       "correct": false,
+       "mistake": "so_not"
+      },
+      {
+       "text": "think not so",
+       "correct": false,
+       "mistake": "dont_think_so"
+      },
+      {
+       "text": "think",
+       "correct": false,
+       "mistake": "so_not"
+      }
+     ],
+     "explanation": {
+      "en": "I don't think so.",
+      "fr": "I don't think so."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn05",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Will the train be late? – I don't hope so.",
+     "answers": [
+      "Will the train be late? – I hope not."
+     ],
+     "mistake": "dont_think_so",
+     "explanation": {
+      "en": "hope + not.",
+      "fr": "hope + not."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Is the meeting still on? – I believe ___.",
+     "answers": [
+      "so"
+     ],
+     "commonWrong": [
+      {
+       "text": "it",
+       "mistake": "so_not"
+      },
+      {
+       "text": "yes",
+       "mistake": "french_le"
+      },
+      {
+       "text": "that",
+       "mistake": "so_not"
+      }
+     ],
+     "explanation": {
+      "en": "I believe so.",
+      "fr": "I believe so."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Will you pass the exam? – I ___!",
+     "options": [
+      {
+       "text": "hope so",
+       "correct": true
+      },
+      {
+       "text": "hope it",
+       "correct": false,
+       "mistake": "so_not"
+      },
+      {
+       "text": "hope yes",
+       "correct": false,
+       "mistake": "french_le"
+      },
+      {
+       "text": "wish so",
+       "correct": false,
+       "mistake": "so_not"
+      }
+     ],
+     "explanation": {
+      "en": "Positive hope: I hope so.",
+      "fr": "Espoir positif : I hope so."
+     },
+     "unit": "so_not_substitution"
+    },
+    {
+     "id": "sn08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Shorten the answer with 'so' or 'not'.",
+      "fr": "Abrégez la réponse avec « so » ou « not »."
+     },
+     "prompt": "Is there any coffee left? – I'm afraid there isn't any coffee left.",
+     "answers": [
+      "Is there any coffee left? – I'm afraid not.",
+      "I'm afraid not."
+     ],
+     "commonWrong": [
+      {
+       "text": "Is there any coffee left? – I'm afraid no.",
+       "mistake": "so_not"
+      },
+      {
+       "text": "Is there any coffee left? – I'm not afraid so.",
+       "mistake": "dont_think_so"
+      }
+     ],
+     "explanation": {
+      "en": "I'm afraid not.",
+      "fr": "I'm afraid not."
+     },
+     "unit": "so_not_substitution"
+    }
+   ]
+  },
+  {
+   "id": "auxiliary_ellipsis",
+   "name": {
+    "en": "I can't, but she can. I'd love to.",
+    "fr": "I can't, but she can. I'd love to."
+   },
+   "group": "ell",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To avoid repetition, English keeps only the auxiliary or modal (Yes, I have. She can.), uses do / does / did when there is none, and keeps to without the verb (I'd love to).",
+    "fr": "Pour éviter les répétitions, l'anglais garde seulement l'auxiliaire ou le modal (Yes, I have. She can.), emploie do / does / did s'il n'y en a pas, et garde to sans le verbe (I'd love to)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Auxiliary only",
+      "fr": "L'auxiliaire seul"
+     },
+     "pattern": {
+      "en": "subject + auxiliary / modal (verb understood)",
+      "fr": "sujet + auxiliaire / modal (verbe sous-entendu)"
+     },
+     "examples": [
+      "I can't swim, but my sister can.",
+      "Have you finished? Yes, I have."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "do / does / did",
+      "fr": "do / does / did"
+     },
+     "pattern": {
+      "en": "no auxiliary → do / does / did",
+      "fr": "pas d'auxiliaire → do / does / did"
+     },
+     "examples": [
+      "She likes jazz and I do too.",
+      "He said he'd call, and he did."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Keep to",
+      "fr": "Garder to"
+     },
+     "pattern": {
+      "en": "want / like / love / have / need + to (no verb)",
+      "fr": "want / like / love / have / need + to (sans verbe)"
+     },
+     "examples": [
+      "Would you like to come? I'd love to.",
+      "I didn't want to, but I had to."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Short answers repeat the auxiliary of the question: Do you...? Yes, I do. Are you...? Yes, I am. Not just 'Yes' + main verb ('Yes, I like').",
+    "fr": "Les réponses courtes reprennent l'auxiliaire de la question : Do you...? Yes, I do. Are you...? Yes, I am. Pas « Yes, I like »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Short answers",
+      "fr": "Réponses courtes"
+     },
+     "example": "Do you like it? Yes, I do."
+    },
+    {
+     "label": {
+      "en": "Contrasts",
+      "fr": "Contrastes"
+     },
+     "example": "I don't smoke, but he does."
+    },
+    {
+     "label": {
+      "en": "Invitations",
+      "fr": "Invitations"
+     },
+     "example": "Do you want to join us? I'd love to."
+    },
+    {
+     "label": {
+      "en": "Obligation",
+      "fr": "Obligation"
+     },
+     "example": "I didn't want to go, but I had to."
+    }
+   ],
+   "signalWords": [
+    "yes, I do",
+    "I can",
+    "she does",
+    "I'd love to",
+    "I have to"
+   ],
+   "frenchTip": {
+    "en": "Oui, je peux = Yes, I can. Moi aussi (j'aime) = I do too / So do I. Avec plaisir (= je veux bien venir) = I'd love to. Je n'ai pas voulu, mais j'ai dû = I didn't want to, but I had to.",
+    "fr": "Oui, je peux = Yes, I can. Moi aussi (j'aime) = I do too / So do I. Avec plaisir (= je veux bien venir) = I'd love to. Je n'ai pas voulu, mais j'ai dû = I didn't want to, but I had to."
+   },
+   "commonMistakes": [
+    "aux_ellipsis",
+    "to_ellipsis",
+    "french_le"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Oui, j'aime ça.' (réponse courte)",
+       "fr": "« Oui, j'aime ça. » (réponse courte)"
+      },
+      "back": "Yes, I do."
+     },
+     {
+      "front": {
+       "en": "'Avec plaisir !' (à une invitation)",
+       "fr": "« Avec plaisir ! » (à une invitation)"
+      },
+      "back": "I'd love to!"
+     },
+     {
+      "front": {
+       "en": "'Je ne nage pas, mais elle oui.'",
+       "fr": "« Je ne nage pas, mais elle oui. »"
+      },
+      "back": "I don't swim, but she does."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five yes/no questions about your habits and answer each with a short answer (Yes, I do / No, I haven't...).",
+      "fr": "Écrivez cinq questions fermées sur vos habitudes et répondez par une réponse courte (Yes, I do / No, I haven't...)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ae01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Do you like jazz? – Yes, I ___.",
+     "options": [
+      {
+       "text": "do",
+       "correct": true
+      },
+      {
+       "text": "like",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "am",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "like it do",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Short answer: Yes, I do.",
+      "fr": "Réponse courte : Yes, I do."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I can't swim, but my sister ___.",
+     "answers": [
+      "can"
+     ],
+     "commonWrong": [
+      {
+       "text": "swims",
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "does",
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "can swim it",
+       "mistake": "aux_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Keep the modal: can.",
+      "fr": "On garde le modal : can."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Would you like to come to the party? – I'd love ___!",
+     "options": [
+      {
+       "text": "to",
+       "correct": true
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      },
+      {
+       "text": "so",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Keep to: I'd love to.",
+      "fr": "On garde to : I'd love to."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Have you sent the invoice? – Yes, I sent.",
+     "answers": [
+      "Have you sent the invoice? – Yes, I have."
+     ],
+     "mistake": "aux_ellipsis",
+     "explanation": {
+      "en": "Repeat the auxiliary: Yes, I have.",
+      "fr": "On reprend l'auxiliaire : Yes, I have."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I don't smoke, but my brother ___.",
+     "answers": [
+      "does"
+     ],
+     "commonWrong": [
+      {
+       "text": "smoke",
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "do",
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "is",
+       "mistake": "aux_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "No auxiliary: does.",
+      "fr": "Pas d'auxiliaire : does."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I didn't want to work on Saturday, but I had ___.",
+     "options": [
+      {
+       "text": "to",
+       "correct": true
+      },
+      {
+       "text": "do",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      },
+      {
+       "text": "to do",
+       "correct": false,
+       "mistake": "to_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Keep to: I had to.",
+      "fr": "On garde to : I had to."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae07",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "He promised he would call, and he called it.",
+     "answers": [
+      "He promised he would call, and he did."
+     ],
+     "mistake": "aux_ellipsis",
+     "explanation": {
+      "en": "and he did.",
+      "fr": "and he did."
+     },
+     "unit": "auxiliary_ellipsis"
+    },
+    {
+     "id": "ae08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Shorten the second part.",
+      "fr": "Abrégez la seconde partie."
+     },
+     "prompt": "Tom has finished his report, but Anna hasn't finished her report.",
+     "answers": [
+      "Tom has finished his report, but Anna hasn't.",
+      "Tom has finished his report but Anna hasn't."
+     ],
+     "commonWrong": [
+      {
+       "text": "Tom has finished his report, but Anna doesn't.",
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "Tom has finished his report, but Anna not.",
+       "mistake": "aux_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Keep only the auxiliary: Anna hasn't.",
+      "fr": "On garde seulement l'auxiliaire : Anna hasn't."
+     },
+     "unit": "auxiliary_ellipsis"
+    }
+   ]
+  },
+  {
+   "id": "do_so_same",
+   "name": {
+    "en": "Do so, do the same, so do I",
+    "fr": "Do so, do the same, so do I"
+   },
+   "group": "ell",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Do so (formal), do that and do it replace a whole verb phrase. Do the same means 'copy what someone did'. So / neither + auxiliary + subject says 'me too / me neither'.",
+    "fr": "Do so (soutenu), do that et do it remplacent tout un groupe verbal. Do the same signifie « faire pareil ». So / neither + auxiliaire + sujet = « moi aussi / moi non plus »."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Replace a verb phrase",
+      "fr": "Remplacer un groupe verbal"
+     },
+     "pattern": {
+      "en": "do so (formal) · do that / do it (informal)",
+      "fr": "do so (soutenu) · do that / do it (familier)"
+     },
+     "examples": [
+      "He was asked to leave, and he did so.",
+      "I'll fix it. – Can you do that today?"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Copy someone",
+      "fr": "Faire pareil"
+     },
+     "pattern": {
+      "en": "do the same · the same goes for",
+      "fr": "do the same · the same goes for"
+     },
+     "examples": [
+      "I booked early; you should do the same."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Me too / me neither",
+      "fr": "Moi aussi / moi non plus"
+     },
+     "pattern": {
+      "en": "so + auxiliary + subject · neither / nor + auxiliary + subject",
+      "fr": "so + auxiliaire + sujet · neither / nor + auxiliaire + sujet"
+     },
+     "examples": [
+      "I love it. – So do I.",
+      "I can't come. – Neither can I."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Do so is mostly written: Should you wish to do so, ... After so / neither, invert: So do I (not 'So I do', which means 'yes, I really do').",
+    "fr": "Do so est surtout écrit : Should you wish to do so, ... Après so / neither, on inverse : So do I (et non « So I do », qui signifie « en effet »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Formal instructions",
+      "fr": "Consignes officielles"
+     },
+     "example": "If you wish to cancel, you may do so online."
+    },
+    {
+     "label": {
+      "en": "Advice",
+      "fr": "Conseiller"
+     },
+     "example": "I switched banks. You should do the same."
+    },
+    {
+     "label": {
+      "en": "Agreeing",
+      "fr": "Être d'accord"
+     },
+     "example": "I'm tired. – So am I."
+    },
+    {
+     "label": {
+      "en": "Negative agreement",
+      "fr": "Accord négatif"
+     },
+     "example": "I don't eat meat. – Neither do I."
+    }
+   ],
+   "signalWords": [
+    "do so",
+    "do the same",
+    "so do I",
+    "neither do I"
+   ],
+   "frenchTip": {
+    "en": "Vous pouvez le faire en ligne = You can do so online (formal) / do it online. Fais pareil = do the same. Moi aussi = So do I / Me too; moi non plus = Neither do I / Me neither.",
+    "fr": "Vous pouvez le faire en ligne = You can do so online (soutenu) / do it online. Fais pareil = do the same. Moi aussi = So do I / Me too ; moi non plus = Neither do I / Me neither."
+   },
+   "commonMistakes": [
+    "do_so",
+    "aux_ellipsis",
+    "french_le"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Vous pouvez le faire en ligne.'",
+       "fr": "« Vous pouvez le faire en ligne. »"
+      },
+      "back": "You can do so online."
+     },
+     {
+      "front": {
+       "en": "'Tu devrais faire pareil.'",
+       "fr": "« Tu devrais faire pareil. »"
+      },
+      "back": "You should do the same."
+     },
+     {
+      "front": {
+       "en": "'Moi non plus.'",
+       "fr": "« Moi non plus. »"
+      },
+      "back": "Neither do I. / Me neither."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a formal instruction with do so, a piece of advice with do the same, and two replies with So ... I and Neither ... I.",
+      "fr": "Écrivez une consigne soutenue avec do so, un conseil avec do the same, et deux réponses avec So ... I et Neither ... I."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ds01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "If you wish to cancel your order, you may ___ online.",
+     "options": [
+      {
+       "text": "do so",
+       "correct": true
+      },
+      {
+       "text": "do",
+       "correct": false,
+       "mistake": "do_so"
+      },
+      {
+       "text": "make so",
+       "correct": false,
+       "mistake": "do_so"
+      },
+      {
+       "text": "do it so",
+       "correct": false,
+       "mistake": "do_so"
+      }
+     ],
+     "explanation": {
+      "en": "Formal: do so.",
+      "fr": "Soutenu : do so."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds02",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I booked my tickets early. You should do ___ (same).",
+     "answers": [
+      "the same"
+     ],
+     "commonWrong": [
+      {
+       "text": "same",
+       "mistake": "do_so"
+      },
+      {
+       "text": "so",
+       "mistake": "do_so"
+      },
+      {
+       "text": "it same",
+       "mistake": "do_so"
+      }
+     ],
+     "explanation": {
+      "en": "do the same.",
+      "fr": "do the same."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I don't eat meat. – ___.",
+     "options": [
+      {
+       "text": "Neither do I",
+       "correct": true
+      },
+      {
+       "text": "So don't I",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "Neither I do",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      },
+      {
+       "text": "Me too",
+       "correct": false,
+       "mistake": "aux_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Negative agreement: Neither do I.",
+      "fr": "Accord négatif : Neither do I."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds04",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I'm really tired. – So I am.",
+     "answers": [
+      "I'm really tired. – So am I."
+     ],
+     "mistake": "aux_ellipsis",
+     "explanation": {
+      "en": "So + am + I.",
+      "fr": "So + am + I."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The minister was asked to resign, and he ___ (do so) the next day.",
+     "answers": [
+      "did so"
+     ],
+     "commonWrong": [
+      {
+       "text": "made so",
+       "mistake": "do_so"
+      },
+      {
+       "text": "did it so",
+       "mistake": "do_so"
+      },
+      {
+       "text": "does so",
+       "mistake": "do_so"
+      }
+     ],
+     "explanation": {
+      "en": "Past: did so.",
+      "fr": "Passé : did so."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Staff may work from home, but those who ___ must inform their manager.",
+     "options": [
+      {
+       "text": "do so",
+       "correct": true
+      },
+      {
+       "text": "make so",
+       "correct": false,
+       "mistake": "do_so"
+      },
+      {
+       "text": "do it so",
+       "correct": false,
+       "mistake": "do_so"
+      },
+      {
+       "text": "so do",
+       "correct": false,
+       "mistake": "do_so"
+      }
+     ],
+     "explanation": {
+      "en": "Formal: those who do so.",
+      "fr": "Soutenu : those who do so."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Applicants who wish to apply online can make so before Friday.",
+     "answers": [
+      "Applicants who wish to apply online can do so before Friday."
+     ],
+     "mistake": "do_so",
+     "explanation": {
+      "en": "do so, not make so.",
+      "fr": "do so, et non make so."
+     },
+     "unit": "do_so_same"
+    },
+    {
+     "id": "ds08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Replace the repeated part with 'do so'.",
+      "fr": "Remplacez la répétition par « do so »."
+     },
+     "prompt": "If you want to change your password, you can change your password in Settings.",
+     "answers": [
+      "If you want to change your password, you can do so in Settings."
+     ],
+     "commonWrong": [
+      {
+       "text": "If you want to change your password, you can make so in Settings.",
+       "mistake": "do_so"
+      },
+      {
+       "text": "If you want to change your password, you can so in Settings.",
+       "mistake": "do_so"
+      }
+     ],
+     "explanation": {
+      "en": "do so replaces 'change your password'.",
+      "fr": "do so remplace « change your password »."
+     },
+     "unit": "do_so_same"
+    }
+   ]
+  },
+  {
+   "id": "leaving_words_out",
+   "name": {
+    "en": "Sounds good, came in and sat down: leaving words out",
+    "fr": "Sounds good, came in and sat down : supprimer des mots"
+   },
+   "group": "ell",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "With and, but and or, a repeated subject or auxiliary can be left out. In casual speech, people also drop the subject and auxiliary at the start: Sounds good. Want a coffee?",
+    "fr": "Avec and, but et or, on peut supprimer un sujet ou un auxiliaire répété. À l'oral familier, on supprime aussi le sujet et l'auxiliaire en début de phrase : Sounds good. Want a coffee?"
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "After and / but / or",
+      "fr": "Après and / but / or"
+     },
+     "pattern": {
+      "en": "subject + verb and (subject) verb · have + p.p. and (have) p.p.",
+      "fr": "sujet + verbe and (sujet) verbe · have + p.p. and (have) p.p."
+     },
+     "examples": [
+      "She came in and sat down.",
+      "I've read it and sent my comments."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Casual speech",
+      "fr": "Oral familier"
+     },
+     "pattern": {
+      "en": "(It) sounds good · (Do you) want...? · (I'm) not sure",
+      "fr": "(It) sounds good · (Do you) want...? · (I'm) not sure"
+     },
+     "examples": [
+      "Sounds great!",
+      "Want a coffee?"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Short formal phrases",
+      "fr": "Formules courtes"
+     },
+     "pattern": {
+      "en": "if necessary · when possible · where appropriate · if so / if not",
+      "fr": "if necessary · when possible · where appropriate · if so / if not"
+     },
+     "examples": [
+      "Reply when possible.",
+      "Are you free? If so, call me."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Only leave out the subject when it's the same; and keep formal writing complete: It sounds good (email to a client), Sounds good (message to a friend).",
+    "fr": "On ne supprime le sujet que s'il est identique ; à l'écrit soutenu, on garde la phrase complète : It sounds good (e-mail client), Sounds good (message à un ami)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Stories",
+      "fr": "Récits"
+     },
+     "example": "He opened the door and walked out."
+    },
+    {
+     "label": {
+      "en": "Texts and chats",
+      "fr": "SMS et messageries"
+     },
+     "example": "Sounds good. See you at 8."
+    },
+    {
+     "label": {
+      "en": "Instructions",
+      "fr": "Consignes"
+     },
+     "example": "Call if necessary."
+    },
+    {
+     "label": {
+      "en": "Conditions",
+      "fr": "Conditions"
+     },
+     "example": "Is it ready? If not, let me know."
+    }
+   ],
+   "signalWords": [
+    "and",
+    "if so",
+    "if not",
+    "when possible",
+    "sounds good"
+   ],
+   "frenchTip": {
+    "en": "Si nécessaire = if necessary; si oui / si non = if so / if not; dès que possible = as soon as possible / when possible. Ça marche = Sounds good.",
+    "fr": "Si nécessaire = if necessary ; si oui / si non = if so / if not ; dès que possible = as soon as possible / when possible. Ça marche = Sounds good."
+   },
+   "commonMistakes": [
+    "coordination_ellipsis",
+    "informal_ellipsis",
+    "french_le"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ça me va.'",
+       "fr": "« Ça me va. »"
+      },
+      "back": "Sounds good."
+     },
+     {
+      "front": {
+       "en": "'Si oui, appelle-moi.'",
+       "fr": "« Si oui, appelle-moi. »"
+      },
+      "back": "If so, call me."
+     },
+     {
+      "front": {
+       "en": "'si nécessaire'",
+       "fr": "« si nécessaire »"
+      },
+      "back": "if necessary"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a short chat message and a formal email saying the same thing: compare what you can leave out.",
+      "fr": "Écrivez un court message de chat et un e-mail soutenu qui disent la même chose : comparez ce qu'on peut supprimer."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "lw01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She came in and ___ down.",
+     "options": [
+      {
+       "text": "sat",
+       "correct": true
+      },
+      {
+       "text": "she sitting",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "sitting",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "sit",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Same subject, same tense: sat.",
+      "fr": "Même sujet, même temps : sat."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "(text to a friend) Dinner at 8? – ___ (sound) good!",
+     "answers": [
+      "Sounds"
+     ],
+     "commonWrong": [
+      {
+       "text": "Sound",
+       "mistake": "informal_ellipsis"
+      },
+      {
+       "text": "It sound",
+       "mistake": "informal_ellipsis"
+      },
+      {
+       "text": "Sounding",
+       "mistake": "informal_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "(It) sounds good.",
+      "fr": "(It) sounds good."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Are you free on Friday? If ___, let's meet.",
+     "options": [
+      {
+       "text": "so",
+       "correct": true
+      },
+      {
+       "text": "yes",
+       "correct": false,
+       "mistake": "french_le"
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "so_not"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "french_le"
+      }
+     ],
+     "explanation": {
+      "en": "if so = si oui.",
+      "fr": "if so = si oui."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw04",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Is the room booked? If no, please book it.",
+     "answers": [
+      "Is the room booked? If not, please book it."
+     ],
+     "mistake": "so_not",
+     "explanation": {
+      "en": "if not = si non.",
+      "fr": "if not = si non."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Please reply when ___ (possible).",
+     "answers": [
+      "possible"
+     ],
+     "commonWrong": [
+      {
+       "text": "it possible",
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "is possible",
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "possibly",
+       "mistake": "coordination_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "when possible.",
+      "fr": "when possible."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I've read the report and ___ my comments.",
+     "options": [
+      {
+       "text": "sent",
+       "correct": true
+      },
+      {
+       "text": "I sending",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "send",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      },
+      {
+       "text": "sending",
+       "correct": false,
+       "mistake": "coordination_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "(have) sent: same auxiliary.",
+      "fr": "(have) sent : même auxiliaire."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "(email to a new client) Sounds good, will send the contract tomorrow.",
+     "answers": [
+      "That sounds good. I will send the contract tomorrow.",
+      "That sounds good, and I will send the contract tomorrow.",
+      "It sounds good. I will send the contract tomorrow.",
+      "That sounds good. I'll send the contract tomorrow."
+     ],
+     "mistake": "informal_ellipsis",
+     "explanation": {
+      "en": "Formal email: keep subjects.",
+      "fr": "E-mail soutenu : gardez les sujets."
+     },
+     "unit": "leaving_words_out"
+    },
+    {
+     "id": "lw08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Leave out the repeated words.",
+      "fr": "Supprimez les mots répétés."
+     },
+     "prompt": "He opened the door, he looked around and he walked out.",
+     "answers": [
+      "He opened the door, looked around and walked out.",
+      "He opened the door, looked around, and walked out."
+     ],
+     "commonWrong": [
+      {
+       "text": "Opened the door, looked around and walked out.",
+       "mistake": "informal_ellipsis"
+      },
+      {
+       "text": "He opened the door, looking around and walked out.",
+       "mistake": "coordination_ellipsis"
+      }
+     ],
+     "explanation": {
+      "en": "Same subject: say it once.",
+      "fr": "Même sujet : une seule fois."
+     },
+     "unit": "leaving_words_out"
+    }
+   ]
+  }
+ ]
+}

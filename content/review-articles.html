@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>English articles and quantifiers content bank</title>
+<meta name="claude:search" content="A review page for a bilingual English articles and quantifiers content bank used by a grammar practice module. Browse seven units on a/an, the and no article, countable and uncountable nouns, some and any, much and many, and all, most, none and each, each with a form table, uses, signal words, a tip for French speakers, flashcard starters and a pool of quiz questions tagged by CEFR level, with answers and mistake explanations in English or French. Clean light design with square white boxes, thin lines, soft shadows and a blue highlight for the current tense.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Light learning-material style: white pages on a pale ground, thin lines, simple boxes, soft shadow-box cards, one blue accent for "where you are" */
+:root{color-scheme:light;
+  --bg:#f4f5f7;--page:#ffffff;--ink:#1d232b;--mut:#5b6573;--line:#dde1e7;--line2:#c3c9d2;
+  --soft:#f0f3f7;--acc:#1f5fbf;--accs:#e8effa;--ok:#1d7a4f;--oks:#e7f4ed;--bad:#b23a2a;--bads:#fbeeec;
+  --sh:0 1px 2px rgba(20,30,45,.06),0 4px 14px rgba(20,30,45,.07);--sh2:0 2px 4px rgba(20,30,45,.06),0 10px 28px rgba(20,30,45,.10)}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.01em}
+code{font-family:'JetBrains Mono',ui-monospace,monospace}
+.num{font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit}
+::selection{background:var(--accs);color:var(--ink)}
+html{scrollbar-color:var(--line2) transparent}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:2px}
+.scroll{overflow-x:auto}
+
+header{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px max(3vw,16px)}
+.wm{font-size:18px;font-weight:700;white-space:nowrap}
+header .t{flex:1;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg{display:flex;border:1px solid var(--line2);overflow:hidden;background:var(--page)}
+.seg button{border:0;background:transparent;font-weight:600;font-size:14px;padding:0 14px;min-height:40px;min-width:44px;cursor:pointer;color:var(--mut)}
+.seg button+button{border-left:1px solid var(--line2)}
+.seg button:hover{background:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.sq{width:44px;height:44px;border:1px solid var(--line2);background:var(--page);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.sq:hover{background:var(--soft)}
+.sq svg{width:22px;height:22px}
+
+.band{padding:clamp(22px,4vw,40px) max(3vw,16px);max-width:1180px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(28px,4vw,40px);line-height:1.1;text-wrap:balance}
+.hero p{color:var(--mut);max-width:60ch;margin:12px 0 0;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--page);border:1px solid var(--line);box-shadow:var(--sh)}
+.stat{padding:14px 18px}.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13.5px;color:var(--mut)}
+
+.box{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh)}
+h2.s{font-size:16px;margin:0 0 10px}
+table{border-collapse:collapse;width:100%}
+table.cov{font-size:14px}
+.cov th{background:var(--soft);color:var(--mut);font-weight:600;font-size:13px;height:40px;padding:0 10px;text-align:center;border-bottom:1px solid var(--line)}
+.cov td{border-top:1px solid var(--line);height:42px;padding:0 8px;text-align:center;font-variant-numeric:tabular-nums}
+.cov th:first-child,.cov td:first-child{text-align:left;white-space:nowrap;padding-left:16px}
+.cov td span{display:inline-block;min-width:30px;padding:2px 6px;}
+.cov a{color:var(--ink);text-decoration:none;font-weight:500}
+.cov a:hover{color:var(--acc);text-decoration:underline}
+.cov tr.cur td{background:var(--accs);border-top:1px solid var(--acc);border-bottom:1px solid var(--acc)}
+.cov tr.cur a{color:var(--acc);font-weight:700}
+.cov tr.tot td{border-top:2px solid var(--line2);font-weight:700}
+.cov td.n{font-weight:600}
+
+.wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+nav.tl{position:sticky;top:80px;max-height:calc(100vh - 100px);overflow:auto;padding:6px 0}
+.tl details+details{border-top:1px solid var(--line)}
+.tl summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 16px;cursor:pointer;list-style:none;font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+.tl summary::-webkit-details-marker{display:none}
+.tl summary:hover{background:var(--soft);color:var(--ink)}
+.tl summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 4px 0 0;flex:none}
+.tl details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.tl h3{font-size:12px;font-weight:700;color:var(--mut);padding:12px 16px 4px;text-transform:uppercase;letter-spacing:.05em}
+.tl a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:6px 16px;color:var(--ink);text-decoration:none;font-size:15px;}
+.tl a i{font-size:13px;font-style:normal;color:var(--mut);font-variant-numeric:tabular-nums}
+.tl a:hover{background:var(--soft)}
+.tl a[aria-current=true]{background:var(--acc);color:#fff;font-weight:600}
+.tl a[aria-current=true] i{background:transparent;color:#fff}
+
+.card{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh2);margin-bottom:28px;overflow:hidden}
+.card>.head{padding:20px 22px 16px;border-bottom:1px solid var(--line)}
+.tname{font-size:clamp(26px,3vw,30px);line-height:1.15}
+.sub{font-size:14px;color:var(--mut);margin-top:4px}
+.card>.body{padding:4px 22px 24px}
+.sum{font-size:17.5px;margin:16px 0 0}
+h3.s{font-size:13px;color:var(--mut);margin:24px 0 8px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.form div{padding:12px 14px;border:1px solid var(--line);background:var(--soft)}
+.form b{display:block;font-size:13px;color:var(--mut)}
+.form code{display:block;font-weight:600;font-size:13.5px;margin:6px 0;overflow-wrap:anywhere;color:var(--acc)}
+.form i{display:block;font-style:normal;font-size:15px}
+.note{font-size:15px;color:var(--mut);margin:10px 0 0}
+ul.uses{list-style:none;padding:0;margin:0;border:1px solid var(--line);overflow:hidden}
+ul.uses li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:10px 14px}
+ul.uses li+li{border-top:1px solid var(--line)}
+ul.uses em{font-style:normal;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line2);padding:3px 12px;font-size:14px;background:var(--page)}
+.tip{background:var(--accs);border:1px solid color-mix(in srgb,var(--acc) 25%,transparent);padding:12px 16px;font-size:15.5px}
+.mist{display:grid;border:1px solid var(--line);overflow:hidden}
+.mist div{padding:10px 14px;font-size:15px}
+.mist div+div{border-top:1px solid var(--line)}
+.mist code{display:inline-block;font-size:12px;font-weight:600;background:var(--soft);border:1px solid var(--line);color:var(--mut);padding:0 6px;margin-bottom:4px}
+.fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.fc div{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh);padding:12px 14px;font-size:15px}
+.fc div b{display:block;margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.fc.own div{border:1px dashed var(--line2);box-shadow:none;background:var(--soft)}
+
+.ph2{display:flex;align-items:baseline;gap:10px;margin:0 0 12px}
+.ph2 h2{font-size:24px}
+.ph2 .num{color:var(--mut);font-size:16px;font-variant-numeric:tabular-nums}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.filters .seg button{padding:0 12px;font-size:13.5px}
+.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-size:14.5px;cursor:pointer;margin-left:auto}
+.chk input{width:20px;height:20px;margin:0;accent-color:var(--acc);cursor:pointer}
+.q{background:var(--page);border:1px solid var(--line);padding:16px 18px;margin-bottom:12px;box-shadow:var(--sh)}
+.qh{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px;margin-bottom:8px;align-items:center}
+.lv{background:var(--acc);color:#fff;padding:1px 7px;font-weight:600}
+.ty{border:1px solid var(--line2);padding:0 6px}
+.cx{color:var(--mut)}
+.id{margin-left:auto;color:var(--mut);font-family:'JetBrains Mono',monospace}
+.pr{font-size:17.5px;font-weight:600}
+.ins{font-size:14.5px;color:var(--mut)}
+.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.opts span{border:1px solid var(--line2);padding:1px 9px;font-size:14px}
+.ans{margin-top:10px;font-size:14.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ans .ok{background:var(--oks);color:var(--ok);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);padding:1px 8px;font-weight:600}
+.wr{margin:8px 0 0;padding:0;list-style:none;font-size:14.5px;border:1px solid var(--line);overflow:hidden}
+.wr li{padding:8px 12px;background:var(--bads)}
+.wr li+li{border-top:1px solid var(--line)}
+.wr li s{color:var(--bad);font-weight:600;text-decoration-thickness:2px;margin-right:4px}
+.ex{margin-top:10px;font-size:14.5px;border-top:1px solid var(--line);padding-top:8px}
+.hide .ans,.hide .wr,.hide .ex{display:none}
+footer{font-size:13px;color:var(--mut);text-align:center;padding:26px 16px;border-top:1px solid var(--line);background:var(--page)}
+
+.veil{position:fixed;inset:0;background:rgba(20,30,45,.35);z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:560px;max-height:78vh;overflow:auto;z-index:21;background:var(--page);box-shadow:0 -8px 30px rgba(20,30,45,.18);transform:translateY(105%);transition:transform .25s ease-out}
+.sheet .sh{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--page)}
+.sheet .sh b{font-size:17px}
+body.open .veil{opacity:1;pointer-events:auto}
+body.open .sheet{transform:none}
+
+.enter{animation:fade .3s ease-out}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.pop{animation:pop .3s ease-out backwards}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media(max-width:860px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .wrap{grid-template-columns:minmax(0,1fr)}
+ nav.tl{display:none}
+ .form{grid-template-columns:minmax(0,1fr)}
+ ul.uses li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media(min-width:861px){#menu{display:none}}
+@media(max-width:600px){header .t{display:none}.cov{font-size:13px}.cov td span{min-width:22px;padding:2px 3px}.card>.head{padding:16px 16px 12px}.card>.body{padding:2px 16px 18px}.chk{margin-left:0}.stat b{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wm" data-i18n="list">Articles and quantifiers</div>
+  <div class="t" data-i18n="bar">Grammar module · content bank</div>
+  <div class="seg lang" role="group" aria-label="Language">
+    <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button>
+  </div>
+  <button type="button" class="sq" id="menu" aria-label="Tense list" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</header>
+<main>
+  <section class="band hero">
+    <div>
+      <h1 data-i18n="h1">English articles and quantifiers: content bank</h1>
+      <p data-i18n="intro">Review copy of the data that the explainer pages and the practice quizzes will load. Every explanation is written in English and French.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+  <section class="band" style="padding-top:0">
+    <h2 class="s" data-i18n="cov">Questions per unit and level</h2>
+    <div class="scroll box"><table class="cov" id="cov"></table></div>
+  </section>
+  <section class="band wrap">
+    <nav class="tl box" id="nav" aria-label="Articles and quantifiers"></nav>
+    <div id="main"><p data-i18n="loading">Loading…</p></div>
+  </section>
+</main>
+<footer data-i18n="foot">Data file: articles.json · version 1.0 · 13 Dec 2026</footer>
+<div class="veil" id="veil"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+  <div class="sh"><b id="shT" data-i18n="list">Tenses</b><button type="button" class="sq" id="close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="tl" id="nav2"></div>
+</div>
+<script>
+{
+const STR={
+ en:{bar:"Grammar module · content bank",h1:"English articles and quantifiers: content bank",intro:"Review copy of the data that the explainer pages and the practice quizzes will load. Every explanation is written in English and French.",cov:"Questions per unit and level",loading:"Loading…",foot:"Data file: articles.json · version 1.0 · 13 Dec 2026",list:"Articles and quantifiers",
+  tenses:"units",items:"questions",mistakes:"mistake notes",total:"Total",
+  form:"Form",aff:"Affirmative",neg:"Negative",que:"Question",uses:"Uses",sig:"Signal words",tip:"Tip for French speakers",fc:"Flashcards: starters",mine:"Flashcards: learners make their own",cm:"Common mistakes",pool:"Question pool",all:"All",showAns:"Show answers",levels:"Levels",
+  gap:"Gap fill",mcq:"Multiple choice",fix:"Correct the mistake",transform:"Rewrite",accepted:"Accepted",wrongs:"Likely wrong answers",why:"Why",none:"No questions match these filters.",err:"Could not load articles.json.",
+  present:"Present",past:"Past",future:"Future"},
+ fr:{bar:"Module de grammaire · banque de contenus",h1:"Les articles et quantificateurs en anglais\u00a0: banque de contenus",intro:"Version de relecture des données que chargeront les pages d'explication et les quiz d'entraînement. Toutes les explications sont rédigées en anglais et en français.",cov:"Questions par unité et par niveau",loading:"Chargement…",foot:"Fichier de données : articles.json · version 1.0 · 13 déc. 2026",list:"Articles et quantificateurs",
+  tenses:"unités",items:"questions",mistakes:"fiches erreurs",total:"Total",
+  form:"Forme",aff:"Affirmative",neg:"Négative",que:"Question",uses:"Emplois",sig:"Marqueurs de temps",tip:"Conseil pour les francophones",fc:"Flashcards : exemples de départ",mine:"Flashcards : à créer par l'apprenant",cm:"Erreurs fréquentes",pool:"Banque de questions",all:"Tous",showAns:"Afficher les réponses",levels:"Niveaux",
+  gap:"Texte à trous",mcq:"QCM",fix:"Corriger l'erreur",transform:"Réécriture",accepted:"Réponses acceptées",wrongs:"Erreurs probables",why:"Pourquoi",none:"Aucune question ne correspond à ces filtres.",err:"Impossible de charger articles.json.",
+  present:"Présent",past:"Passé",future:"Futur"}};
+let lang="en";try{lang=localStorage.getItem("tt-lang")==="fr"?"fr":"en"}catch(e){}
+const T=k=>STR[lang][k]??k;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tr=o=>esc(o?.[lang]??"");
+const OX=t=>lang==="fr"?String(t??"").split("(no article)").join("(pas d'article)"):t;
+const $=id=>document.getElementById(id);
+const still=matchMedia("(prefers-reduced-motion: reduce)");
+let D=null,cur=null,lvF="all",tyF="all",show=true,counted=false;
+const LV=["A1","A2","B1","B2","C1"];
+const hashOf=id=>id.replace(/_/g,"-");
+function applyStatic(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=T(e.dataset.i18n));document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang))}
+function countUp(){
+ document.querySelectorAll("#stats b[data-n]").forEach(b=>{const n=+b.dataset.n;
+  if(counted||still.matches){b.textContent=n;return}
+  const t0=performance.now();const step=t=>{const p=Math.min((t-t0)/700,1);b.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ counted=true;
+}
+function top(){
+ const c=D.meta.counts;
+ $("stats").innerHTML=[[c.tenses,"tenses"],[c.items,"items"],[c.mistakes,"mistakes"]].map(([n,k])=>`<div class="stat"><b data-n="${+n}">${counted?+n:0}</b><span>${T(k)}</span></div>`).join("");
+ countUp();
+ const max=Math.max(...D.tenses.flatMap(t=>LV.map(l=>t.items.filter(i=>i.level===l).length)),1);
+ const rows=D.tenses.map(t=>{const n=LV.map(l=>t.items.filter(i=>i.level===l).length);
+  return `<tr class="${t===cur?"cur":""}"><td><a href="#${hashOf(t.id)}">${tr(t.name)}</a></td>${n.map(x=>{const p=x?Math.round(12+x/max*78):0;return `<td><span style="background:${x?`color-mix(in srgb,var(--acc) ${p}%,transparent)`:"transparent"};color:${p>45?"#fff":"inherit"}">${x||"·"}</span></td>`}).join("")}<td class="n">${t.items.length}</td></tr>`}).join("");
+ const tot=LV.map(l=>c.byLevel[l]);
+ $("cov").innerHTML=`<tr><th></th>${LV.map(l=>`<th>${l}</th>`).join("")}<th>${T("total")}</th></tr>${rows}<tr class="tot"><td>${T("total")}</td>${tot.map(x=>`<td>${x}</td>`).join("")}<td>${c.items}</td></tr>`;
+}
+const SKEY="rv-open-articles";
+let OPEN=[];try{OPEN=JSON.parse(localStorage.getItem(SKEY)||"[]")}catch(e){}
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset||!d.dataset.grp)return;const k=d.dataset.grp,was=OPEN.includes(k);if(d.open===was)return;
+ OPEN=d.open?[...OPEN,k]:OPEN.filter(x=>x!==k);try{localStorage.setItem(SKEY,JSON.stringify(OPEN))}catch(x){}
+ document.querySelectorAll(`details[data-grp="${k}"]`).forEach(x=>{if(x!==d)x.open=d.open})},true);
+function nav(){
+ const g={};D.tenses.forEach(t=>(g[t.group]=g[t.group]||[]).push(t));
+ const h=Object.keys(g).map(k=>`<details data-grp="${k}" ${OPEN.includes(k)?"open":""}><summary>${D.meta.groups?.[k]?tr(D.meta.groups[k]):T(k)}</summary>`+g[k].map(t=>`<a href="#${hashOf(t.id)}" aria-current="${t===cur}">${tr(t.name)}<i>${t.items.length}</i></a>`).join("")+`</details>`).join("");
+ $("nav").innerHTML=h;$("nav2").innerHTML=h;
+}
+function item(i,k){
+ const wrong=(i.commonWrong||[]).map(w=>[w.text,w.mistake]).concat((i.options||[]).filter(o=>!o.correct).map(o=>[o.text,o.mistake]));
+ if(i.type==="fix")wrong.unshift([i.prompt,i.mistake]);
+ const right=i.type==="mcq"?i.options.filter(o=>o.correct).map(o=>o.text):i.answers;
+ const opts=i.type==="mcq"?`<div class="opts">${i.options.map(o=>`<span>${esc(OX(o.text))}</span>`).join("")}</div>`:"";
+ return `<div class="q pop" style="animation-delay:${Math.min(k,8)*70}ms"><div class="qh"><span class="lv">${esc(i.level)}</span><span class="ty">${T(i.type)}</span><span class="cx">${esc(D.meta.contexts[i.context]?.[lang]||i.context)}</span><span class="id">${esc(i.id)}</span></div>
+ ${i.instruction?`<div class="ins">${tr(i.instruction)}</div>`:""}<div class="pr">${esc(i.prompt)}</div>${opts}
+ <div class="ans">${T("accepted")}: ${right.map(a=>`<span class="ok">${esc(OX(a))}</span>`).join("")}</div>
+ ${wrong.length?`<ul class="wr">${wrong.map(([t,m])=>`<li><s>${esc(t)}</s> ${tr(D.mistakes[m])}</li>`).join("")}</ul>`:""}
+ <div class="ex"><b>${T("why")}:</b> ${tr(i.explanation)}</div></div>`;
+}
+function pool(){
+ const its=cur.items.filter(i=>(lvF==="all"||i.level===lvF)&&(tyF==="all"||i.type===tyF));
+ $("pool").innerHTML=its.length?its.map(item).join(""):`<p>${T("none")}</p>`;
+ $("pool").classList.toggle("hide",!show);
+}
+function page(anim){
+ const t=cur,f=t.form;
+ const lvls=[...new Set(t.items.map(i=>i.level))].sort(),tys=[...new Set(t.items.map(i=>i.type))];
+ if(!lvls.includes(lvF))lvF="all";if(!tys.includes(tyF))tyF="all";
+ const btn=(k,v,lab)=>`<button type="button" data-f="${k}" data-v="${v}" aria-pressed="${(k==="lv"?lvF:tyF)===v}">${lab}</button>`;
+ $("main").innerHTML=`<article class="card${anim?" enter":""}"><div class="head"><h2 class="tname">${tr(t.name)}</h2><div class="sub">${T(t.group)} · ${esc(t.levels[0])}${t.levels[1]!==t.levels[0]?"–"+esc(t.levels[1]):""}</div></div><div class="body">
+ <p class="sum">${tr(t.summary)}</p>
+ <h3 class="s">${T("form")}</h3><div class="form">${[["affirmative","aff"],["negative","neg"],["question","que"]].map(([k,l])=>`<div><b>${T(l)}</b><code>${typeof f[k].pattern==="string"?esc(f[k].pattern):tr(f[k].pattern)}</code>${f[k].examples.map(e=>`<i>${esc(e)}</i>`).join("")}</div>`).join("")}</div>
+ <p class="note">${tr(t.formNote)}</p>
+ <h3 class="s">${T("uses")}</h3><ul class="uses">${t.uses.map(u=>`<li><span>${tr(u.label)}</span><em>${esc(u.example)}</em></li>`).join("")}</ul>
+ <h3 class="s">${T("sig")}</h3><div class="chips">${t.signalWords.map(w=>`<span class="chip">${esc(w)}</span>`).join("")}</div>
+ <h3 class="s">${T("tip")}</h3><div class="tip">${tr(t.frenchTip)}</div>
+ <h3 class="s">${T("cm")}</h3><div class="mist">${t.commonMistakes.map(m=>`<div><code>${esc(m)}</code><br>${tr(D.mistakes[m])}</div>`).join("")}</div>
+ <h3 class="s">${T("fc")}</h3><div class="fc">${t.flashcards.starter.map(c=>`<div><b>${tr(c.front)}</b>${esc(c.back)}</div>`).join("")}</div>
+ <h3 class="s">${T("mine")}</h3><div class="fc own">${t.flashcards.makeYourOwn.map(c=>`<div>${tr(c)}</div>`).join("")}</div></div></article>
+ <div class="ph2"><h2>${T("pool")}</h2><span class="num">${t.items.length}</span></div>
+ <div class="filters"><div class="seg" role="group" aria-label="${T("levels")}">${btn("lv","all",T("all"))}${lvls.map(l=>btn("lv",l,l)).join("")}</div></div>
+ <div class="filters"><div class="seg" role="group">${btn("ty","all",T("all"))}${tys.map(y=>btn("ty",y,T(y))).join("")}</div><label class="chk"><input type="checkbox" id="sa" ${show?"checked":""}> ${T("showAns")}</label></div>
+ <div id="pool"></div>`;
+ pool();
+}
+function route(anim){const h=location.hash.slice(1);cur=D.tenses.find(t=>hashOf(t.id)===h)||cur||D.tenses[0];nav();top();page(anim)}
+function render(){applyStatic();if(!D)return;route(false)}
+function sheet(o){document.body.classList.toggle("open",o);$("menu").setAttribute("aria-expanded",o);if(o)$("close").focus()}
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;try{localStorage.setItem("tt-lang",lang)}catch(x){}render()});
+$("main").addEventListener("click",e=>{const b=e.target.closest("button[data-f]");if(!b)return;if(b.dataset.f==="lv")lvF=b.dataset.v;else tyF=b.dataset.v;page(false)});
+$("main").addEventListener("change",e=>{if(e.target.id==="sa"){show=e.target.checked;pool()}});
+$("menu").addEventListener("click",()=>sheet(true));
+$("close").addEventListener("click",()=>{sheet(false);$("menu").focus()});
+$("veil").addEventListener("click",()=>sheet(false));
+$("nav2").addEventListener("click",e=>{if(e.target.closest("a"))sheet(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("open")){sheet(false);$("menu").focus()}});
+addEventListener("hashchange",()=>{if(D){route(true);$("main").scrollIntoView({block:"start"})}});
+applyStatic();
+fetch("articles.json").then(r=>r.json()).then(j=>{j.tenses=j.units;j.meta.counts.tenses=j.meta.counts.units;D=j;render()}).catch(()=>{$("main").innerHTML=`<p>${T("err")}</p>`});
+}
+</script>
+</body>
+</html>

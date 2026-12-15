@@ -1,0 +1,2757 @@
+{
+ "meta": {
+  "topic": "adjectives",
+  "title": {
+   "en": "English adjectives and adverbs: content bank",
+   "fr": "Les adjectifs et adverbes en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "adj": {
+    "en": "Adjectives",
+    "fr": "Les adjectifs"
+   },
+   "adv": {
+    "en": "Adverbs",
+    "fr": "Les adverbes"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_modifier' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 4,
+    "A2": 13,
+    "B1": 24,
+    "B2": 13,
+    "C1": 2
+   },
+   "byType": {
+    "mcq": 21,
+    "fix": 14,
+    "gap": 14,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_modifier": {
+   "en": "Ask what the word describes: a noun (adjective: a careful driver) or a verb, an adjective or a whole sentence (adverb: she drives carefully). Then check its place in the sentence.",
+   "fr": "Demandez-vous ce que le mot décrit : un nom (adjectif : a careful driver) ou un verbe, un adjectif, une phrase entière (adverbe : she drives carefully). Vérifiez ensuite sa place dans la phrase."
+  },
+  "adj_plural": {
+   "en": "English adjectives never change: no -s for plurals and no feminine form. Two big houses, three important meetings (not 'importants').",
+   "fr": "Les adjectifs anglais sont invariables : pas de -s au pluriel ni de féminin. Two big houses, three important meetings (et non « importants »)."
+  },
+  "adj_before_noun": {
+   "en": "The adjective goes BEFORE the noun: a red car, an interesting job, a French company. Not 'a car red'.",
+   "fr": "L'adjectif se place AVANT le nom : a red car, an interesting job, a French company. Pas « a car red »."
+  },
+  "linking_verb_adj": {
+   "en": "After be, look, seem, feel, sound, smell, taste, become and get, use an ADJECTIVE, because it describes the subject: You look tired. It sounds good. The soup tastes delicious (not 'tastes deliciously').",
+   "fr": "Après be, look, seem, feel, sound, smell, taste, become et get, on emploie un ADJECTIF, car il décrit le sujet : You look tired. It sounds good. The soup tastes delicious (et non « deliciously »)."
+  },
+  "adj_order": {
+   "en": "Usual order: opinion, size, age, shape, colour, origin, material, purpose + noun: a lovely big old house, a small black leather bag, a new Italian coffee machine. Two or three adjectives is plenty.",
+   "fr": "Ordre habituel : opinion, taille, âge, forme, couleur, origine, matière, usage + nom : a lovely big old house, a small black leather bag, a new Italian coffee machine. Deux ou trois adjectifs suffisent."
+  },
+  "ed_ing": {
+   "en": "-ed = how a person feels (I'm bored, interested, tired). -ing = what causes the feeling (The film is boring, interesting, tiring). I'm boring = other people find me boring!",
+   "fr": "-ed = ce que ressent une personne (I'm bored, interested, tired). -ing = ce qui provoque ce sentiment (The film is boring, interesting, tiring). I'm boring = je suis ennuyeux !"
+  },
+  "adj_preposition": {
+   "en": "Many adjectives take a fixed preposition: afraid of, proud of, keen on, responsible for, famous for, worried about, excited about, married to, similar to, different from / to. Learn them as a block.",
+   "fr": "Beaucoup d'adjectifs se construisent avec une préposition fixe : afraid of, proud of, keen on, responsible for, famous for, worried about, excited about, married to, similar to, different from / to. Apprenez-les en bloc."
+  },
+  "good_at": {
+   "en": "Good at / bad at / better at + noun or -ing (bon en, doué pour): She's good at maths. I'm bad at remembering names. Not 'good in'.",
+   "fr": "Good at / bad at / better at + nom ou -ing (bon en, doué pour) : She's good at maths. I'm bad at remembering names. Pas « good in »."
+  },
+  "interested_in": {
+   "en": "Interested in + noun or -ing: I'm interested in history. Are you interested in joining us? (Not 'interested by' or 'interested to' for a topic.)",
+   "fr": "Interested in + nom ou -ing : I'm interested in history. Are you interested in joining us? (Pas « interested by » ni « interested to » pour un sujet.)"
+  },
+  "adverb_ly": {
+   "en": "To describe HOW someone does something, use an adverb, usually adjective + -ly: careful → carefully, quick → quickly, easy → easily. She drives carefully (not 'careful').",
+   "fr": "Pour dire COMMENT on fait quelque chose, on emploie un adverbe, en général adjectif + -ly : careful → carefully, quick → quickly, easy → easily. She drives carefully (et non « careful »)."
+  },
+  "good_well": {
+   "en": "Good is an adjective (a good job, it looks good). Well is the adverb (You did it well) and also means 'in good health' (I'm well, thanks).",
+   "fr": "Good est un adjectif (a good job, it looks good). Well est l'adverbe (You did it well) et veut aussi dire « en bonne santé » (I'm well, thanks)."
+  },
+  "irregular_adverb": {
+   "en": "Some adverbs have the same form as the adjective: fast, hard, late, early, straight, daily. He works hard. The train arrived late. Fastly does not exist.",
+   "fr": "Certains adverbes ont la même forme que l'adjectif : fast, hard, late, early, straight, daily. He works hard. The train arrived late. « Fastly » n'existe pas."
+  },
+  "hard_hardly": {
+   "en": "Hardly = almost not (I can hardly hear you), lately = recently (Have you seen him lately?), nearly = almost. They are NOT the adverbs of hard, late and near.",
+   "fr": "Hardly = à peine, presque pas (I can hardly hear you), lately = récemment (Have you seen him lately?), nearly = presque. Ce ne sont PAS les adverbes de hard, late et near."
+  },
+  "friendly_adj": {
+   "en": "Friendly, lovely, lonely, silly, likely, costly end in -ly but are ADJECTIVES. There is no adverb: use 'in a friendly way': She spoke to me in a friendly way.",
+   "fr": "Friendly, lovely, lonely, silly, likely, costly finissent par -ly mais sont des ADJECTIFS. Ils n'ont pas d'adverbe : on dit « in a friendly way » : She spoke to me in a friendly way."
+  },
+  "frequency_position": {
+   "en": "Always, usually, often, sometimes, rarely, never go BEFORE the main verb but AFTER be: I often work late. She is always on time. With an auxiliary: I have never been there.",
+   "fr": "Always, usually, often, sometimes, rarely, never se placent AVANT le verbe principal mais APRÈS be : I often work late. She is always on time. Avec un auxiliaire : I have never been there."
+  },
+  "manner_position": {
+   "en": "Don't put an adverb between the verb and its object: I speak English well (not 'I speak well English'). She read the report carefully. Manner adverbs usually go at the end.",
+   "fr": "On ne place pas d'adverbe entre le verbe et son complément : I speak English well (et non « I speak well English »). She read the report carefully. Les adverbes de manière vont en général à la fin."
+  },
+  "already_yet_still": {
+   "en": "Already = sooner than expected (positive, before the main verb): I've already finished. Yet = up to now, in questions and negatives, at the end: Have you finished yet? I haven't finished yet. Still = continuing: I'm still working.",
+   "fr": "Already = déjà (affirmatif, avant le verbe principal) : I've already finished. Yet = déjà / encore, dans les questions et négations, en fin de phrase : Have you finished yet? I haven't finished yet. Still = toujours, encore : I'm still working."
+  },
+  "too_enough": {
+   "en": "Too goes BEFORE an adjective (too expensive). Enough goes AFTER an adjective or adverb (old enough, fast enough) but BEFORE a noun (enough money). Too / enough + to + verb: too tired to drive.",
+   "fr": "Too se place AVANT l'adjectif (too expensive). Enough se place APRÈS l'adjectif ou l'adverbe (old enough, fast enough) mais AVANT le nom (enough money). Too / enough + to + verbe : too tired to drive."
+  },
+  "too_very": {
+   "en": "Very = a lot (It's very hot, but I like it). Too = more than is good or possible, a problem (It's too hot to work). Not 'too' just for emphasis.",
+   "fr": "Very = très (It's very hot, but I like it). Too = trop, plus que nécessaire, c'est un problème (It's too hot to work). Ne pas employer too pour dire simplement « très »."
+  },
+  "extreme_adj": {
+   "en": "Extreme adjectives (freezing, boiling, huge, tiny, exhausted, delighted, fantastic, terrible) already mean 'very': use absolutely or really, not very. Absolutely freezing, really exhausted (not 'very exhausted').",
+   "fr": "Les adjectifs « extrêmes » (freezing, boiling, huge, tiny, exhausted, delighted, fantastic, terrible) signifient déjà « très » : on emploie absolutely ou really, pas very. Absolutely freezing, really exhausted (et non « very exhausted »)."
+  },
+  "quite_rather": {
+   "en": "Quite and fairly = moderately (assez): The film was quite good. Rather = more than expected, often negative: It's rather expensive. Quite + extreme adjective = completely: You're quite right. A quite / quite a: It's quite a long way.",
+   "fr": "Quite et fairly = assez, moyennement : The film was quite good. Rather = plus que prévu, souvent négatif : It's rather expensive. Quite + adjectif extrême = complètement : You're quite right. Ordre : It's quite a long way."
+  },
+  "french_assez": {
+   "en": "Assez has two meanings: 'moderately' = quite / fairly (quite good) and 'sufficiently' = enough, after the adjective (good enough). C'est assez = That's enough.",
+   "fr": "Assez a deux sens : « moyennement » = quite / fairly (quite good) et « suffisamment » = enough, après l'adjectif (good enough). C'est assez = That's enough."
+  }
+ },
+ "units": [
+  {
+   "id": "adjective_position",
+   "name": {
+    "en": "Where adjectives go",
+    "fr": "La place de l'adjectif"
+   },
+   "group": "adj",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Adjectives go before the noun and never change: a red car, two red cars. After be, look, feel, sound, smell, taste and seem, use an adjective too, because it describes the subject.",
+    "fr": "L'adjectif se place avant le nom et reste invariable : a red car, two red cars. Après be, look, feel, sound, smell, taste et seem, on emploie aussi un adjectif, car il décrit le sujet."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Before a noun",
+      "fr": "Devant un nom"
+     },
+     "pattern": {
+      "en": "a / the + adjective + noun",
+      "fr": "a / the + adjectif + nom"
+     },
+     "examples": [
+      "She has a new job.",
+      "We have two important meetings."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "After be and sense verbs",
+      "fr": "Après be et les verbes de perception"
+     },
+     "pattern": {
+      "en": "be · look · feel · sound · smell · taste · seem + adjective",
+      "fr": "be · look · feel · sound · smell · taste · seem + adjectif"
+     },
+     "examples": [
+      "You look tired.",
+      "This soup tastes delicious."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Nationality and colour",
+      "fr": "Nationalité et couleur"
+     },
+     "pattern": {
+      "en": "a + nationality / colour + noun (capital for nationality)",
+      "fr": "a + nationalité / couleur + nom (majuscule pour la nationalité)"
+     },
+     "examples": [
+      "She works for a French company.",
+      "I bought a black coat."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No -s and no feminine: important meetings, a tall woman. Nationalities take a capital letter: an Italian restaurant.",
+    "fr": "Ni -s ni féminin : important meetings, a tall woman. Les nationalités prennent une majuscule : an Italian restaurant."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Describing things",
+      "fr": "Décrire des choses"
+     },
+     "example": "It's a small, quiet office."
+    },
+    {
+     "label": {
+      "en": "Describing people",
+      "fr": "Décrire des personnes"
+     },
+     "example": "My manager is very patient."
+    },
+    {
+     "label": {
+      "en": "Impressions",
+      "fr": "Impressions"
+     },
+     "example": "That sounds great!"
+    },
+    {
+     "label": {
+      "en": "Senses",
+      "fr": "Les sens"
+     },
+     "example": "The bread smells good."
+    }
+   ],
+   "signalWords": [
+    "look",
+    "feel",
+    "sound",
+    "smell",
+    "taste",
+    "seem",
+    "become"
+   ],
+   "frenchTip": {
+    "en": "Une voiture rouge = a red car (adjective first). Des réunions importantes = important meetings (no -s). Ça a l'air bien = It sounds good / It looks good (adjective, not well).",
+    "fr": "Une voiture rouge = a red car (adjectif d'abord). Des réunions importantes = important meetings (pas de -s). Ça a l'air bien = It sounds good / It looks good (adjectif, pas well)."
+   },
+   "commonMistakes": [
+    "adj_before_noun",
+    "adj_plural",
+    "linking_verb_adj"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'une voiture rouge'",
+       "fr": "« une voiture rouge »"
+      },
+      "back": "a red car"
+     },
+     {
+      "front": {
+       "en": "'des réunions importantes'",
+       "fr": "« des réunions importantes »"
+      },
+      "back": "important meetings"
+     },
+     {
+      "front": {
+       "en": "'Tu as l'air fatigué.'",
+       "fr": "« Tu as l'air fatigué. »"
+      },
+      "back": "You look tired."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your office or your kitchen in four sentences, with an adjective before a noun in each, and one sentence with look or smell.",
+      "fr": "Décrivez votre bureau ou votre cuisine en quatre phrases, avec un adjectif devant un nom dans chacune, et une phrase avec look ou smell."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ap01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "She drives a ___.",
+     "options": [
+      {
+       "text": "red car",
+       "correct": true
+      },
+      {
+       "text": "car red",
+       "correct": false,
+       "mistake": "adj_before_noun"
+      },
+      {
+       "text": "reds car",
+       "correct": false,
+       "mistake": "adj_plural"
+      },
+      {
+       "text": "car is red",
+       "correct": false,
+       "mistake": "adj_before_noun"
+      }
+     ],
+     "explanation": {
+      "en": "Adjective before the noun: a red car.",
+      "fr": "Adjectif devant le nom : a red car."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap02",
+     "type": "fix",
+     "level": "A1",
+     "context": "work",
+     "prompt": "We have two importants meetings today.",
+     "answers": [
+      "We have two important meetings today."
+     ],
+     "mistake": "adj_plural",
+     "explanation": {
+      "en": "Adjectives take no -s.",
+      "fr": "Les adjectifs ne prennent pas de -s."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap03",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "You look ___ (tired / tiredly). Go to bed!",
+     "answers": [
+      "tired"
+     ],
+     "commonWrong": [
+      {
+       "text": "tiredly",
+       "mistake": "linking_verb_adj"
+      },
+      {
+       "text": "tiring",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "tireds",
+       "mistake": "adj_plural"
+      }
+     ],
+     "explanation": {
+      "en": "look + adjective: tired.",
+      "fr": "look + adjectif : tired."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "This soup tastes ___.",
+     "options": [
+      {
+       "text": "delicious",
+       "correct": true
+      },
+      {
+       "text": "deliciously",
+       "correct": false,
+       "mistake": "linking_verb_adj"
+      },
+      {
+       "text": "well",
+       "correct": false,
+       "mistake": "good_well"
+      },
+      {
+       "text": "delicious taste",
+       "correct": false,
+       "mistake": "linking_verb_adj"
+      }
+     ],
+     "explanation": {
+      "en": "taste + adjective: delicious.",
+      "fr": "taste + adjectif : delicious."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap05",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She works for a company French.",
+     "answers": [
+      "She works for a French company."
+     ],
+     "mistake": "adj_before_noun",
+     "explanation": {
+      "en": "Nationality before the noun, with a capital.",
+      "fr": "Nationalité devant le nom, avec une majuscule."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Your idea sounds ___ (good / well).",
+     "answers": [
+      "good"
+     ],
+     "commonWrong": [
+      {
+       "text": "well",
+       "mistake": "good_well"
+      },
+      {
+       "text": "goodly",
+       "mistake": "irregular_adverb"
+      },
+      {
+       "text": "goods",
+       "mistake": "adj_plural"
+      }
+     ],
+     "explanation": {
+      "en": "sound + adjective: good.",
+      "fr": "sound + adjectif : good."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The new manager seems very ___.",
+     "options": [
+      {
+       "text": "friendly",
+       "correct": true
+      },
+      {
+       "text": "friendlily",
+       "correct": false,
+       "mistake": "friendly_adj"
+      },
+      {
+       "text": "in a friendly",
+       "correct": false,
+       "mistake": "friendly_adj"
+      },
+      {
+       "text": "friendly way",
+       "correct": false,
+       "mistake": "friendly_adj"
+      }
+     ],
+     "explanation": {
+      "en": "seem + adjective: friendly.",
+      "fr": "seem + adjectif : friendly."
+     },
+     "unit": "adjective_position"
+    },
+    {
+     "id": "ap08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'look'.",
+      "fr": "Réécrivez avec « look »."
+     },
+     "prompt": "From her face, I think she is happy.",
+     "answers": [
+      "She looks happy."
+     ],
+     "commonWrong": [
+      {
+       "text": "She looks happily.",
+       "mistake": "linking_verb_adj"
+      },
+      {
+       "text": "She looks like happy.",
+       "mistake": "linking_verb_adj"
+      }
+     ],
+     "explanation": {
+      "en": "look + adjective: She looks happy.",
+      "fr": "look + adjectif : She looks happy."
+     },
+     "unit": "adjective_position"
+    }
+   ]
+  },
+  {
+   "id": "adjective_order",
+   "name": {
+    "en": "A lovely big old house: adjective order",
+    "fr": "A lovely big old house : l'ordre des adjectifs"
+   },
+   "group": "adj",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "With two or more adjectives, opinion comes first, then facts in a fixed order: size, age, shape, colour, origin, material, purpose. A nice small leather bag.",
+    "fr": "Avec deux adjectifs ou plus, l'opinion vient d'abord, puis les faits dans un ordre fixe : taille, âge, forme, couleur, origine, matière, usage. A nice small leather bag."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Opinion, then facts",
+      "fr": "Opinion, puis faits"
+     },
+     "pattern": {
+      "en": "opinion + size + age + noun",
+      "fr": "opinion + taille + âge + nom"
+     },
+     "examples": [
+      "a lovely big old house",
+      "an interesting new project"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Facts",
+      "fr": "Faits"
+     },
+     "pattern": {
+      "en": "colour + origin + material + noun",
+      "fr": "couleur + origine + matière + nom"
+     },
+     "examples": [
+      "a black Italian leather jacket",
+      "a red plastic chair"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Purpose last",
+      "fr": "L'usage en dernier"
+     },
+     "pattern": {
+      "en": "... + purpose + noun",
+      "fr": "... + usage + nom"
+     },
+     "examples": [
+      "a new coffee machine",
+      "comfortable running shoes"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Commas go between two opinion adjectives (a long, boring meeting), not between fact adjectives. In practice, two or three adjectives is natural; more sounds heavy.",
+    "fr": "On met une virgule entre deux adjectifs d'opinion (a long, boring meeting), pas entre des adjectifs de fait. En pratique, deux ou trois adjectifs suffisent ; au-delà, la phrase s'alourdit."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Describing objects",
+      "fr": "Décrire des objets"
+     },
+     "example": "She bought a small black handbag."
+    },
+    {
+     "label": {
+      "en": "Adverts and descriptions",
+      "fr": "Annonces et descriptions"
+     },
+     "example": "A beautiful old stone cottage."
+    },
+    {
+     "label": {
+      "en": "Product details",
+      "fr": "Détails d'un produit"
+     },
+     "example": "a new German electric car"
+    },
+    {
+     "label": {
+      "en": "Giving your opinion",
+      "fr": "Donner son avis"
+     },
+     "example": "It was a really nice little restaurant."
+    }
+   ],
+   "signalWords": [
+    "opinion",
+    "size",
+    "age",
+    "shape",
+    "colour",
+    "origin",
+    "material",
+    "purpose"
+   ],
+   "frenchTip": {
+    "en": "French splits adjectives around the noun (une belle voiture rouge); English puts them all before it, opinion first: a beautiful red car.",
+    "fr": "Le français répartit les adjectifs autour du nom (une belle voiture rouge) ; l'anglais les place tous devant, l'opinion d'abord : a beautiful red car."
+   },
+   "commonMistakes": [
+    "adj_order",
+    "adj_before_noun"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'une belle voiture rouge'",
+       "fr": "« une belle voiture rouge »"
+      },
+      "back": "a beautiful red car"
+     },
+     {
+      "front": {
+       "en": "'un petit sac en cuir noir'",
+       "fr": "« un petit sac en cuir noir »"
+      },
+      "back": "a small black leather bag"
+     },
+     {
+      "front": {
+       "en": "'une nouvelle machine à café'",
+       "fr": "« une nouvelle machine à café »"
+      },
+      "back": "a new coffee machine"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe three objects you own with two or three adjectives each, in the right order.",
+      "fr": "Décrivez trois objets qui vous appartiennent avec deux ou trois adjectifs chacun, dans le bon ordre."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ao01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "They live in a ___ house.",
+     "options": [
+      {
+       "text": "lovely big old",
+       "correct": true
+      },
+      {
+       "text": "big old lovely",
+       "correct": false,
+       "mistake": "adj_order"
+      },
+      {
+       "text": "old lovely big",
+       "correct": false,
+       "mistake": "adj_order"
+      },
+      {
+       "text": "big lovely old",
+       "correct": false,
+       "mistake": "adj_order"
+      }
+     ],
+     "explanation": {
+      "en": "Opinion, size, age: lovely big old.",
+      "fr": "Opinion, taille, âge : lovely big old."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She bought a ___ (black / small) bag.",
+     "answers": [
+      "small black"
+     ],
+     "commonWrong": [
+      {
+       "text": "black small",
+       "mistake": "adj_order"
+      },
+      {
+       "text": "small and black",
+       "mistake": "adj_order"
+      },
+      {
+       "text": "smalls black",
+       "mistake": "adj_plural"
+      }
+     ],
+     "explanation": {
+      "en": "Size before colour: small black.",
+      "fr": "Taille avant couleur : small black."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "He was wearing a leather black jacket.",
+     "answers": [
+      "He was wearing a black leather jacket."
+     ],
+     "mistake": "adj_order",
+     "explanation": {
+      "en": "Colour before material.",
+      "fr": "Couleur avant matière."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We've ordered a ___ machine.",
+     "options": [
+      {
+       "text": "new Italian coffee",
+       "correct": true
+      },
+      {
+       "text": "coffee new Italian",
+       "correct": false,
+       "mistake": "adj_order"
+      },
+      {
+       "text": "Italian new coffee",
+       "correct": false,
+       "mistake": "adj_order"
+      },
+      {
+       "text": "new coffee Italian",
+       "correct": false,
+       "mistake": "adj_order"
+      }
+     ],
+     "explanation": {
+      "en": "Age, origin, purpose: new Italian coffee.",
+      "fr": "Âge, origine, usage : new Italian coffee."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It's a ___ (wooden / beautiful / old) table.",
+     "answers": [
+      "beautiful old wooden"
+     ],
+     "commonWrong": [
+      {
+       "text": "old beautiful wooden",
+       "mistake": "adj_order"
+      },
+      {
+       "text": "wooden old beautiful",
+       "mistake": "adj_order"
+      },
+      {
+       "text": "beautiful wooden old",
+       "mistake": "adj_order"
+      }
+     ],
+     "explanation": {
+      "en": "Opinion, age, material.",
+      "fr": "Opinion, âge, matière."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "They hired a German young engineer.",
+     "answers": [
+      "They hired a young German engineer."
+     ],
+     "mistake": "adj_order",
+     "explanation": {
+      "en": "Age before origin: young German.",
+      "fr": "Âge avant origine : young German."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I need some ___ shoes for the marathon.",
+     "options": [
+      {
+       "text": "comfortable running",
+       "correct": true
+      },
+      {
+       "text": "running comfortable",
+       "correct": false,
+       "mistake": "adj_order"
+      },
+      {
+       "text": "comfortables running",
+       "correct": false,
+       "mistake": "adj_plural"
+      },
+      {
+       "text": "comfortable shoes running",
+       "correct": false,
+       "mistake": "adj_before_noun"
+      }
+     ],
+     "explanation": {
+      "en": "Opinion first, purpose (running) last.",
+      "fr": "Opinion d'abord, usage (running) en dernier."
+     },
+     "unit": "adjective_order"
+    },
+    {
+     "id": "ao08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Put all the adjectives before 'car'.",
+      "fr": "Placez tous les adjectifs devant « car »."
+     },
+     "prompt": "It's a car. It's electric, it's German and it's new.",
+     "answers": [
+      "It's a new German electric car.",
+      "It is a new German electric car."
+     ],
+     "commonWrong": [
+      {
+       "text": "It's a German new electric car.",
+       "mistake": "adj_order"
+      },
+      {
+       "text": "It's an electric new German car.",
+       "mistake": "adj_order"
+      }
+     ],
+     "explanation": {
+      "en": "Age, origin, then type: new German electric.",
+      "fr": "Âge, origine, puis type : new German electric."
+     },
+     "unit": "adjective_order"
+    }
+   ]
+  },
+  {
+   "id": "ed_ing_adjectives",
+   "name": {
+    "en": "Bored or boring? -ed and -ing",
+    "fr": "Bored ou boring ? -ed et -ing"
+   },
+   "group": "adj",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "-ed adjectives say how a person feels (bored, interested, tired). -ing adjectives describe the thing or person that causes the feeling (boring, interesting, tiring).",
+    "fr": "Les adjectifs en -ed disent ce que ressent une personne (bored, interested, tired). Ceux en -ing décrivent ce qui provoque ce sentiment (boring, interesting, tiring)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "How you feel",
+      "fr": "Ce qu'on ressent"
+     },
+     "pattern": {
+      "en": "person + be / feel + -ed",
+      "fr": "personne + be / feel + -ed"
+     },
+     "examples": [
+      "I'm bored.",
+      "She was surprised by the news."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "What causes it",
+      "fr": "Ce qui le provoque"
+     },
+     "pattern": {
+      "en": "thing / person + be + -ing",
+      "fr": "chose / personne + be + -ing"
+     },
+     "examples": [
+      "The meeting was boring.",
+      "The news was surprising."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Common pairs",
+      "fr": "Paires courantes"
+     },
+     "pattern": {
+      "en": "bored / boring · tired / tiring · interested / interesting · confused / confusing · embarrassed / embarrassing",
+      "fr": "bored / boring · tired / tiring · interested / interesting · confused / confusing · embarrassed / embarrassing"
+     },
+     "examples": [
+      "I was confused because the instructions were confusing."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Careful with people: I'm boring = I make others bored. I'm interested in art = art interests me. -ed adjectives often take a preposition: interested in, excited about, worried about.",
+    "fr": "Attention avec les personnes : I'm boring = je suis ennuyeux. I'm interested in art = l'art m'intéresse. Les adjectifs en -ed prennent souvent une préposition : interested in, excited about, worried about."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Feelings",
+      "fr": "Sentiments"
+     },
+     "example": "I'm really excited about the trip."
+    },
+    {
+     "label": {
+      "en": "Opinions on things",
+      "fr": "Avis sur les choses"
+     },
+     "example": "The presentation was fascinating."
+    },
+    {
+     "label": {
+      "en": "Work and effort",
+      "fr": "Travail et effort"
+     },
+     "example": "It was a tiring week, so I'm exhausted."
+    },
+    {
+     "label": {
+      "en": "Reactions",
+      "fr": "Réactions"
+     },
+     "example": "That's so embarrassing!"
+    }
+   ],
+   "signalWords": [
+    "bored",
+    "boring",
+    "tired",
+    "tiring",
+    "interested",
+    "interesting",
+    "confused",
+    "confusing"
+   ],
+   "frenchTip": {
+    "en": "Je m'ennuie = I'm bored (not 'I'm boring' = je suis ennuyeux). Ça m'intéresse = I'm interested / It's interesting. Ce film est décevant = This film is disappointing.",
+    "fr": "Je m'ennuie = I'm bored (et non « I'm boring » = je suis ennuyeux). Ça m'intéresse = I'm interested / It's interesting. Ce film est décevant = This film is disappointing."
+   },
+   "commonMistakes": [
+    "ed_ing",
+    "interested_in"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je m'ennuie.'",
+       "fr": "« Je m'ennuie. »"
+      },
+      "back": "I'm bored."
+     },
+     {
+      "front": {
+       "en": "'C'était fatigant.'",
+       "fr": "« C'était fatigant. »"
+      },
+      "back": "It was tiring."
+     },
+     {
+      "front": {
+       "en": "'Je suis déçu.'",
+       "fr": "« Je suis déçu. »"
+      },
+      "back": "I'm disappointed."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Think about your last week. Write three pairs: how you felt (-ed) and what caused it (-ing).",
+      "fr": "Pensez à votre semaine. Écrivez trois paires : ce que vous avez ressenti (-ed) et ce qui l'a provoqué (-ing)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ei01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The film was so long. I was really ___.",
+     "options": [
+      {
+       "text": "bored",
+       "correct": true
+      },
+      {
+       "text": "boring",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "bore",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "boredly",
+       "correct": false,
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "How I felt: bored.",
+      "fr": "Ce que j'ai ressenti : bored."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The meeting was very ___ (bore). Nothing happened.",
+     "answers": [
+      "boring"
+     ],
+     "commonWrong": [
+      {
+       "text": "bored",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "bore",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "boringly",
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "The meeting caused the feeling: boring.",
+      "fr": "La réunion provoque le sentiment : boring."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I'm very interesting in history.",
+     "answers": [
+      "I'm very interested in history.",
+      "I am very interested in history."
+     ],
+     "mistake": "ed_ing",
+     "explanation": {
+      "en": "How I feel: interested in.",
+      "fr": "Ce que je ressens : interested in."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "It was a ___ week, so I'm exhausted.",
+     "options": [
+      {
+       "text": "tiring",
+       "correct": true
+      },
+      {
+       "text": "tired",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "tire",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "tiringly",
+       "correct": false,
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "The week caused it: tiring.",
+      "fr": "La semaine en est la cause : tiring."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We were ___ (surprise) by the results.",
+     "answers": [
+      "surprised"
+     ],
+     "commonWrong": [
+      {
+       "text": "surprising",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "surprise",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "surprisingly",
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "How we felt: surprised.",
+      "fr": "Ce que nous avons ressenti : surprised."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The instructions were really ___. Nobody understood them.",
+     "options": [
+      {
+       "text": "confusing",
+       "correct": true
+      },
+      {
+       "text": "confused",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "confuse",
+       "correct": false,
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "confusingly",
+       "correct": false,
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "The instructions caused it: confusing.",
+      "fr": "Les instructions en sont la cause : confusing."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei07",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I was so embarrassing when I forgot her name.",
+     "answers": [
+      "I was so embarrassed when I forgot her name."
+     ],
+     "mistake": "ed_ing",
+     "explanation": {
+      "en": "How I felt: embarrassed.",
+      "fr": "Ce que j'ai ressenti : embarrassed."
+     },
+     "unit": "ed_ing_adjectives"
+    },
+    {
+     "id": "ei08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'disappointed'.",
+      "fr": "Réécrivez avec « disappointed »."
+     },
+     "prompt": "The results disappointed us.",
+     "answers": [
+      "We were disappointed by the results.",
+      "We were disappointed with the results.",
+      "We were disappointed at the results."
+     ],
+     "commonWrong": [
+      {
+       "text": "We were disappointing by the results.",
+       "mistake": "ed_ing"
+      },
+      {
+       "text": "The results were disappointed.",
+       "mistake": "ed_ing"
+      }
+     ],
+     "explanation": {
+      "en": "How we felt: we were disappointed.",
+      "fr": "Ce que nous avons ressenti : we were disappointed."
+     },
+     "unit": "ed_ing_adjectives"
+    }
+   ]
+  },
+  {
+   "id": "adjective_prepositions",
+   "name": {
+    "en": "Good at, keen on: adjective + preposition",
+    "fr": "Good at, keen on : adjectif + préposition"
+   },
+   "group": "adj",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Many adjectives are followed by a fixed preposition, then a noun or -ing: good at, interested in, afraid of, keen on, responsible for. The French preposition is often different.",
+    "fr": "Beaucoup d'adjectifs sont suivis d'une préposition fixe, puis d'un nom ou de -ing : good at, interested in, afraid of, keen on, responsible for. La préposition française est souvent différente."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Abilities and interests",
+      "fr": "Capacités et intérêts"
+     },
+     "pattern": {
+      "en": "good / bad at · interested in · keen on · fond of",
+      "fr": "good / bad at · interested in · keen on · fond of"
+     },
+     "examples": [
+      "She's good at negotiating.",
+      "I'm not keen on spicy food."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Feelings",
+      "fr": "Sentiments"
+     },
+     "pattern": {
+      "en": "afraid / scared / proud / tired of · worried / excited / angry about · angry with + person",
+      "fr": "afraid / scared / proud / tired of · worried / excited / angry about · angry with + personne"
+     },
+     "examples": [
+      "He's afraid of flying.",
+      "We're excited about the launch."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Other common ones",
+      "fr": "Autres fréquents"
+     },
+     "pattern": {
+      "en": "responsible / famous for · similar / married / used to · different from · aware of",
+      "fr": "responsible / famous for · similar / married / used to · different from · aware of"
+     },
+     "examples": [
+      "Who is responsible for marketing?",
+      "Lyon is famous for its food."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "After the preposition, use a noun or -ing, never to + verb: I'm interested in learning (not 'interested to learn' for a general interest). Married to, not 'married with'.",
+    "fr": "Après la préposition, on emploie un nom ou -ing, jamais to + verbe : I'm interested in learning. Married to, et non « married with »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Talking about skills",
+      "fr": "Parler de ses compétences"
+     },
+     "example": "I'm quite good at data analysis."
+    },
+    {
+     "label": {
+      "en": "Job roles",
+      "fr": "Rôles au travail"
+     },
+     "example": "She's responsible for the budget."
+    },
+    {
+     "label": {
+      "en": "Feelings and fears",
+      "fr": "Sentiments et peurs"
+     },
+     "example": "Are you worried about the deadline?"
+    },
+    {
+     "label": {
+      "en": "Comparing",
+      "fr": "Comparer"
+     },
+     "example": "The new version is very different from the old one."
+    }
+   ],
+   "signalWords": [
+    "good at",
+    "interested in",
+    "afraid of",
+    "keen on",
+    "responsible for",
+    "different from",
+    "married to"
+   ],
+   "frenchTip": {
+    "en": "Bon en = good at. Intéressé par = interested in. Marié avec = married to. Responsable de = responsible for. Différent de = different from (or to). Fier de = proud of.",
+    "fr": "Bon en = good at. Intéressé par = interested in. Marié avec = married to. Responsable de = responsible for. Différent de = different from (ou to). Fier de = proud of."
+   },
+   "commonMistakes": [
+    "adj_preposition",
+    "good_at",
+    "interested_in"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Elle est bonne en maths.'",
+       "fr": "« Elle est bonne en maths. »"
+      },
+      "back": "She's good at maths."
+     },
+     {
+      "front": {
+       "en": "'marié avec'",
+       "fr": "« marié avec »"
+      },
+      "back": "married to"
+     },
+     {
+      "front": {
+       "en": "'responsable du budget'",
+       "fr": "« responsable du budget »"
+      },
+      "back": "responsible for the budget"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five true sentences about you with good at, interested in, afraid of, keen on and tired of.",
+      "fr": "Écrivez cinq phrases vraies sur vous avec good at, interested in, afraid of, keen on et tired of."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "aq01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She's very good ___ negotiating.",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "good_at"
+      },
+      {
+       "text": "for",
+       "correct": false,
+       "mistake": "good_at"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "good_at"
+      }
+     ],
+     "explanation": {
+      "en": "good at + -ing.",
+      "fr": "good at + -ing."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "He's afraid ___ (of / from) flying.",
+     "answers": [
+      "of"
+     ],
+     "commonWrong": [
+      {
+       "text": "from",
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "to",
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "about",
+       "mistake": "adj_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "afraid of.",
+      "fr": "afraid of."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She's married with an engineer.",
+     "answers": [
+      "She's married to an engineer.",
+      "She is married to an engineer."
+     ],
+     "mistake": "adj_preposition",
+     "explanation": {
+      "en": "married to.",
+      "fr": "married to."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Who is responsible ___ the marketing budget?",
+     "options": [
+      {
+       "text": "for",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "about",
+       "correct": false,
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "adj_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "responsible for.",
+      "fr": "responsible for."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I'm not very keen ___ (on) spicy food.",
+     "answers": [
+      "on"
+     ],
+     "commonWrong": [
+      {
+       "text": "of",
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "for",
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "about",
+       "mistake": "adj_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "keen on.",
+      "fr": "keen on."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Are you interested to join the project team?",
+     "answers": [
+      "Are you interested in joining the project team?"
+     ],
+     "mistake": "interested_in",
+     "explanation": {
+      "en": "interested in + -ing.",
+      "fr": "interested in + -ing."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The new system is quite different ___ the old one.",
+     "options": [
+      {
+       "text": "from",
+       "correct": true
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "than",
+       "correct": false,
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "with",
+       "correct": false,
+       "mistake": "adj_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "different from (or to).",
+      "fr": "different from (ou to)."
+     },
+     "unit": "adjective_prepositions"
+    },
+    {
+     "id": "aq08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'aware'.",
+      "fr": "Réécrivez avec « aware »."
+     },
+     "prompt": "Do you know about the new rules?",
+     "answers": [
+      "Are you aware of the new rules?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Are you aware about the new rules?",
+       "mistake": "adj_preposition"
+      },
+      {
+       "text": "Are you aware the new rules?",
+       "mistake": "adj_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "be aware of + noun.",
+      "fr": "be aware of + nom."
+     },
+     "unit": "adjective_prepositions"
+    }
+   ]
+  },
+  {
+   "id": "adverb_forms",
+   "name": {
+    "en": "Quickly, well, hard: making adverbs",
+    "fr": "Quickly, well, hard : former l'adverbe"
+   },
+   "group": "adv",
+   "levels": [
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Adverbs say how something is done. Most add -ly to the adjective (quick → quickly). Some are irregular: good → well, and fast, hard, late, early don't change. Hardly and lately have different meanings.",
+    "fr": "L'adverbe dit comment on fait quelque chose. La plupart ajoutent -ly à l'adjectif (quick → quickly). Certains sont irréguliers : good → well, et fast, hard, late, early ne changent pas. Hardly et lately ont un autre sens."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Regular",
+      "fr": "Régulier"
+     },
+     "pattern": {
+      "en": "adjective + -ly · -y → -ily · -le → -ly",
+      "fr": "adjectif + -ly · -y → -ily · -le → -ly"
+     },
+     "examples": [
+      "She speaks slowly.",
+      "easy → easily, gentle → gently"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Irregular",
+      "fr": "Irrégulier"
+     },
+     "pattern": {
+      "en": "good → well · fast, hard, late, early → same form",
+      "fr": "good → well · fast, hard, late, early → même forme"
+     },
+     "examples": [
+      "You did it well.",
+      "He works hard and drives fast."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Different meanings",
+      "fr": "Sens différents"
+     },
+     "pattern": {
+      "en": "hardly = almost not · lately = recently · nearly = almost",
+      "fr": "hardly = à peine · lately = récemment · nearly = presque"
+     },
+     "examples": [
+      "I can hardly hear you.",
+      "Have you been busy lately?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Friendly, lovely, lonely, silly are adjectives: say in a friendly way. Fastly and goodly don't exist.",
+    "fr": "Friendly, lovely, lonely, silly sont des adjectifs : on dit in a friendly way. « Fastly » et « goodly » n'existent pas."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "How someone does something",
+      "fr": "Comment on fait quelque chose"
+     },
+     "example": "Please drive carefully."
+    },
+    {
+     "label": {
+      "en": "Feedback",
+      "fr": "Retour sur le travail"
+     },
+     "example": "You handled that call really well."
+    },
+    {
+     "label": {
+      "en": "Effort and speed",
+      "fr": "Effort et vitesse"
+     },
+     "example": "We worked hard and finished early."
+    },
+    {
+     "label": {
+      "en": "Almost not",
+      "fr": "Presque pas"
+     },
+     "example": "There's hardly any coffee left."
+    }
+   ],
+   "signalWords": [
+    "-ly",
+    "well",
+    "fast",
+    "hard",
+    "late",
+    "hardly",
+    "lately"
+   ],
+   "frenchTip": {
+    "en": "-ment = -ly (rapidement = quickly). Bien = well (adverb) but good after be / look (C'est bien = It's good). Dur = hard; à peine = hardly; dernièrement = lately.",
+    "fr": "-ment = -ly (rapidement = quickly). Bien = well (adverbe) mais good après be / look (C'est bien = It's good). Dur = hard ; à peine = hardly ; dernièrement = lately."
+   },
+   "commonMistakes": [
+    "adverb_ly",
+    "good_well",
+    "irregular_adverb",
+    "hard_hardly",
+    "friendly_adj"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il travaille dur.'",
+       "fr": "« Il travaille dur. »"
+      },
+      "back": "He works hard."
+     },
+     {
+      "front": {
+       "en": "'Tu l'as bien fait.'",
+       "fr": "« Tu l'as bien fait. »"
+      },
+      "back": "You did it well."
+     },
+     {
+      "front": {
+       "en": "'Je t'entends à peine.'",
+       "fr": "« Je t'entends à peine. »"
+      },
+      "back": "I can hardly hear you."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe how three colleagues or friends work, with one adverb each: one regular -ly, one irregular, and well.",
+      "fr": "Décrivez comment travaillent trois collègues ou amis, avec un adverbe chacun : un en -ly, un irrégulier, et well."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "af01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Please drive ___. The road is icy.",
+     "options": [
+      {
+       "text": "carefully",
+       "correct": true
+      },
+      {
+       "text": "careful",
+       "correct": false,
+       "mistake": "adverb_ly"
+      },
+      {
+       "text": "carefuly",
+       "correct": false,
+       "mistake": "adverb_ly"
+      },
+      {
+       "text": "with careful",
+       "correct": false,
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "How to drive: carefully.",
+      "fr": "Comment conduire : carefully."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "You did the presentation very ___ (good).",
+     "answers": [
+      "well"
+     ],
+     "commonWrong": [
+      {
+       "text": "good",
+       "mistake": "good_well"
+      },
+      {
+       "text": "goodly",
+       "mistake": "good_well"
+      },
+      {
+       "text": "nice",
+       "mistake": "good_well"
+      }
+     ],
+     "explanation": {
+      "en": "Adverb of good: well.",
+      "fr": "Adverbe de good : well."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "He runs very fastly.",
+     "answers": [
+      "He runs very fast."
+     ],
+     "mistake": "irregular_adverb",
+     "explanation": {
+      "en": "fast doesn't change.",
+      "fr": "fast ne change pas."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She works very ___ and never complains.",
+     "options": [
+      {
+       "text": "hard",
+       "correct": true
+      },
+      {
+       "text": "hardly",
+       "correct": false,
+       "mistake": "hard_hardly"
+      },
+      {
+       "text": "hardy",
+       "correct": false,
+       "mistake": "irregular_adverb"
+      },
+      {
+       "text": "harder",
+       "correct": false,
+       "mistake": "irregular_adverb"
+      }
+     ],
+     "explanation": {
+      "en": "Lots of effort: hard (hardly = almost not).",
+      "fr": "Beaucoup d'effort : hard (hardly = à peine)."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The music was so loud I could ___ (hard) hear you.",
+     "answers": [
+      "hardly"
+     ],
+     "commonWrong": [
+      {
+       "text": "hard",
+       "mistake": "hard_hardly"
+      },
+      {
+       "text": "hardily",
+       "mistake": "hard_hardly"
+      },
+      {
+       "text": "not hardly",
+       "mistake": "hard_hardly"
+      }
+     ],
+     "explanation": {
+      "en": "Almost not: hardly.",
+      "fr": "Presque pas : hardly."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She smiled at me ___.",
+     "options": [
+      {
+       "text": "in a friendly way",
+       "correct": true
+      },
+      {
+       "text": "friendlily",
+       "correct": false,
+       "mistake": "friendly_adj"
+      },
+      {
+       "text": "friendly",
+       "correct": false,
+       "mistake": "friendly_adj"
+      },
+      {
+       "text": "friendily",
+       "correct": false,
+       "mistake": "friendly_adj"
+      }
+     ],
+     "explanation": {
+      "en": "friendly is an adjective: in a friendly way.",
+      "fr": "friendly est un adjectif : in a friendly way."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Tom always arrives lately to meetings.",
+     "answers": [
+      "Tom always arrives late to meetings.",
+      "Tom always arrives late for meetings."
+     ],
+     "mistake": "hard_hardly",
+     "explanation": {
+      "en": "Not on time: late (lately = recently).",
+      "fr": "En retard : late (lately = récemment)."
+     },
+     "unit": "adverb_forms"
+    },
+    {
+     "id": "af08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with an adverb.",
+      "fr": "Réécrivez avec un adverbe."
+     },
+     "prompt": "She is a fluent speaker of German.",
+     "answers": [
+      "She speaks German fluently.",
+      "She speaks fluent German."
+     ],
+     "commonWrong": [
+      {
+       "text": "She speaks fluently German.",
+       "mistake": "manner_position"
+      },
+      {
+       "text": "She speaks German fluent.",
+       "mistake": "adverb_ly"
+      }
+     ],
+     "explanation": {
+      "en": "speak + object + fluently.",
+      "fr": "speak + complément + fluently."
+     },
+     "unit": "adverb_forms"
+    }
+   ]
+  },
+  {
+   "id": "adverb_position",
+   "name": {
+    "en": "Always, still, already: where adverbs go",
+    "fr": "Always, still, already : la place de l'adverbe"
+   },
+   "group": "adv",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Frequency adverbs (always, often, never) go before the main verb but after be. Manner adverbs usually go at the end, never between the verb and its object. Already, still and yet each have their own place.",
+    "fr": "Les adverbes de fréquence (always, often, never) se placent avant le verbe principal mais après be. Les adverbes de manière vont en général à la fin, jamais entre le verbe et son complément. Already, still et yet ont chacun leur place."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Frequency",
+      "fr": "Fréquence"
+     },
+     "pattern": {
+      "en": "subject + always / often / never + verb · be + always...",
+      "fr": "sujet + always / often / never + verbe · be + always..."
+     },
+     "examples": [
+      "I often work late.",
+      "She is always on time."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Manner",
+      "fr": "Manière"
+     },
+     "pattern": {
+      "en": "verb + object + adverb (not between them)",
+      "fr": "verbe + complément + adverbe (jamais entre les deux)"
+     },
+     "examples": [
+      "I speak English well.",
+      "She read the contract carefully."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Already, still, yet",
+      "fr": "Already, still, yet"
+     },
+     "pattern": {
+      "en": "have + already + p.p. · still + verb / be + still · ... yet? (end)",
+      "fr": "have + already + p.p. · still + verbe / be + still · ... yet ? (fin)"
+     },
+     "examples": [
+      "I've already sent it.",
+      "Are you still working? Have you finished yet?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "With an auxiliary or a modal, the frequency adverb goes after it: I have never been there. You can always call me. Sometimes can also go at the start.",
+    "fr": "Avec un auxiliaire ou un modal, l'adverbe de fréquence se place après : I have never been there. You can always call me. Sometimes peut aussi se placer en début de phrase."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Routines",
+      "fr": "Habitudes"
+     },
+     "example": "I usually start at nine."
+    },
+    {
+     "label": {
+      "en": "How well",
+      "fr": "À quel point"
+     },
+     "example": "He explained the problem clearly."
+    },
+    {
+     "label": {
+      "en": "Progress at work",
+      "fr": "Avancement au travail"
+     },
+     "example": "I haven't replied yet, but I've already read it."
+    },
+    {
+     "label": {
+      "en": "Something continuing",
+      "fr": "Quelque chose qui continue"
+     },
+     "example": "It's still raining."
+    }
+   ],
+   "signalWords": [
+    "always",
+    "usually",
+    "often",
+    "sometimes",
+    "never",
+    "already",
+    "still",
+    "yet"
+   ],
+   "frenchTip": {
+    "en": "Je parle bien anglais = I speak English well (well at the end). Je suis toujours en retard = I'm always late (habit) but Il est toujours là = He's still here (continuing). Déjà = already / yet.",
+    "fr": "Je parle bien anglais = I speak English well (well à la fin). Je suis toujours en retard = I'm always late (habitude) mais Il est toujours là = He's still here (continuité). Déjà = already / yet."
+   },
+   "commonMistakes": [
+    "frequency_position",
+    "manner_position",
+    "already_yet_still"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je parle bien anglais.'",
+       "fr": "« Je parle bien anglais. »"
+      },
+      "back": "I speak English well."
+     },
+     {
+      "front": {
+       "en": "'Il est toujours là.' (encore)",
+       "fr": "« Il est toujours là. » (encore)"
+      },
+      "back": "He's still here."
+     },
+     {
+      "front": {
+       "en": "'Tu as déjà fini ?'",
+       "fr": "« Tu as déjà fini ? »"
+      },
+      "back": "Have you finished yet? / Have you already finished?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your working week with always, often, never, and one sentence each with already, still and yet.",
+      "fr": "Décrivez votre semaine de travail avec always, often, never, et une phrase avec already, still et yet."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "av01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Which is correct?",
+     "options": [
+      {
+       "text": "I often work late.",
+       "correct": true
+      },
+      {
+       "text": "I work often late.",
+       "correct": false,
+       "mistake": "frequency_position"
+      },
+      {
+       "text": "Often I work late always.",
+       "correct": false,
+       "mistake": "frequency_position"
+      },
+      {
+       "text": "I late often work.",
+       "correct": false,
+       "mistake": "frequency_position"
+      }
+     ],
+     "explanation": {
+      "en": "often before the main verb.",
+      "fr": "often avant le verbe principal."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av02",
+     "type": "fix",
+     "level": "A1",
+     "context": "work",
+     "prompt": "She always is on time.",
+     "answers": [
+      "She is always on time.",
+      "She's always on time."
+     ],
+     "mistake": "frequency_position",
+     "explanation": {
+      "en": "After be: is always.",
+      "fr": "Après be : is always."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Which is correct?",
+     "options": [
+      {
+       "text": "I speak English quite well.",
+       "correct": true
+      },
+      {
+       "text": "I speak quite well English.",
+       "correct": false,
+       "mistake": "manner_position"
+      },
+      {
+       "text": "I quite well speak English.",
+       "correct": false,
+       "mistake": "manner_position"
+      },
+      {
+       "text": "I speak English quite good.",
+       "correct": false,
+       "mistake": "good_well"
+      }
+     ],
+     "explanation": {
+      "en": "Not between the verb and its object.",
+      "fr": "Jamais entre le verbe et son complément."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av04",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I have ___ (never / be) to Japan.",
+     "answers": [
+      "never been"
+     ],
+     "commonWrong": [
+      {
+       "text": "been never",
+       "mistake": "frequency_position"
+      },
+      {
+       "text": "never was",
+       "mistake": "frequency_position"
+      },
+      {
+       "text": "not never been",
+       "mistake": "frequency_position"
+      }
+     ],
+     "explanation": {
+      "en": "Auxiliary + never + past participle.",
+      "fr": "Auxiliaire + never + participe passé."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Have you sent the invoice ___?",
+     "options": [
+      {
+       "text": "yet",
+       "correct": true
+      },
+      {
+       "text": "already yet",
+       "correct": false,
+       "mistake": "already_yet_still"
+      },
+      {
+       "text": "still",
+       "correct": false,
+       "mistake": "already_yet_still"
+      },
+      {
+       "text": "just yet",
+       "correct": false,
+       "mistake": "already_yet_still"
+      }
+     ],
+     "explanation": {
+      "en": "Question, at the end: yet.",
+      "fr": "Question, en fin de phrase : yet."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's ten o'clock and he's ___ (still / yet) in bed.",
+     "answers": [
+      "still"
+     ],
+     "commonWrong": [
+      {
+       "text": "yet",
+       "mistake": "already_yet_still"
+      },
+      {
+       "text": "already",
+       "mistake": "already_yet_still"
+      },
+      {
+       "text": "always",
+       "mistake": "already_yet_still"
+      }
+     ],
+     "explanation": {
+      "en": "Continuing: still.",
+      "fr": "Continuité : still."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She read carefully the contract.",
+     "answers": [
+      "She read the contract carefully.",
+      "She carefully read the contract."
+     ],
+     "mistake": "manner_position",
+     "explanation": {
+      "en": "Not between the verb and its object.",
+      "fr": "Jamais entre le verbe et son complément."
+     },
+     "unit": "adverb_position"
+    },
+    {
+     "id": "av08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'already'.",
+      "fr": "Réécrivez avec « already »."
+     },
+     "prompt": "I sent the report earlier than you expected.",
+     "answers": [
+      "I've already sent the report.",
+      "I have already sent the report.",
+      "I already sent the report.",
+      "I've sent the report already.",
+      "I have sent the report already."
+     ],
+     "commonWrong": [
+      {
+       "text": "I've sent already the report.",
+       "mistake": "manner_position"
+      },
+      {
+       "text": "I've yet sent the report.",
+       "mistake": "already_yet_still"
+      }
+     ],
+     "explanation": {
+      "en": "have + already + past participle.",
+      "fr": "have + already + participe passé."
+     },
+     "unit": "adverb_position"
+    }
+   ]
+  },
+  {
+   "id": "degree_adverbs",
+   "name": {
+    "en": "Too, enough, quite, absolutely",
+    "fr": "Too, enough, quite, absolutely"
+   },
+   "group": "adv",
+   "levels": [
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Too = more than is good (a problem). Enough = as much as needed, after an adjective but before a noun. Quite and rather soften; absolutely goes with extreme adjectives like freezing or exhausted.",
+    "fr": "Too = trop (c'est un problème). Enough = assez, suffisamment : après l'adjectif mais avant le nom. Quite et rather nuancent ; absolutely accompagne les adjectifs extrêmes comme freezing ou exhausted."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Too and enough",
+      "fr": "Too et enough"
+     },
+     "pattern": {
+      "en": "too + adjective (+ to + verb) · adjective + enough · enough + noun",
+      "fr": "too + adjectif (+ to + verbe) · adjectif + enough · enough + nom"
+     },
+     "examples": [
+      "It's too expensive.",
+      "He isn't old enough to drive.",
+      "We don't have enough time."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Softer",
+      "fr": "Atténuer"
+     },
+     "pattern": {
+      "en": "quite / fairly / rather / pretty + adjective · quite a + adjective + noun",
+      "fr": "quite / fairly / rather / pretty + adjectif · quite a + adjectif + nom"
+     },
+     "examples": [
+      "The hotel was quite good.",
+      "It's quite a long way."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Extreme adjectives",
+      "fr": "Adjectifs extrêmes"
+     },
+     "pattern": {
+      "en": "absolutely / really + freezing, exhausted, huge, delighted...",
+      "fr": "absolutely / really + freezing, exhausted, huge, delighted..."
+     },
+     "examples": [
+      "It's absolutely freezing outside.",
+      "I'm really exhausted."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Very + normal adjective (very cold); absolutely + extreme adjective (absolutely freezing). Not 'very exhausted' or 'absolutely cold'. Too isn't just 'very': too hot means a problem.",
+    "fr": "Very + adjectif ordinaire (very cold) ; absolutely + adjectif extrême (absolutely freezing). Pas « very exhausted » ni « absolutely cold ». Too ne veut pas dire « très » : too hot signale un problème."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Problems and limits",
+      "fr": "Problèmes et limites"
+     },
+     "example": "The room is too small for twenty people."
+    },
+    {
+     "label": {
+      "en": "Is it sufficient?",
+      "fr": "Est-ce suffisant ?"
+     },
+     "example": "Is your English good enough for the job?"
+    },
+    {
+     "label": {
+      "en": "Polite, careful opinions",
+      "fr": "Avis nuancés"
+     },
+     "example": "The proposal is rather expensive."
+    },
+    {
+     "label": {
+      "en": "Strong reactions",
+      "fr": "Réactions fortes"
+     },
+     "example": "We were absolutely delighted with the result."
+    }
+   ],
+   "signalWords": [
+    "too",
+    "enough",
+    "very",
+    "quite",
+    "rather",
+    "fairly",
+    "absolutely"
+   ],
+   "frenchTip": {
+    "en": "Trop cher = too expensive. Assez grand (suffisamment) = big enough, after the adjective; assez bien (moyennement) = quite good. Pas assez de temps = not enough time. Gelé, épuisé = absolutely freezing, absolutely exhausted.",
+    "fr": "Trop cher = too expensive. Assez grand (suffisamment) = big enough, après l'adjectif ; assez bien (moyennement) = quite good. Pas assez de temps = not enough time. Gelé, épuisé = absolutely freezing, absolutely exhausted."
+   },
+   "commonMistakes": [
+    "too_enough",
+    "too_very",
+    "extreme_adj",
+    "quite_rather",
+    "french_assez"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il n'est pas assez âgé.'",
+       "fr": "« Il n'est pas assez âgé. »"
+      },
+      "back": "He isn't old enough."
+     },
+     {
+      "front": {
+       "en": "'C'est trop cher.'",
+       "fr": "« C'est trop cher. »"
+      },
+      "back": "It's too expensive."
+     },
+     {
+      "front": {
+       "en": "'Je suis épuisé.'",
+       "fr": "« Je suis épuisé. »"
+      },
+      "back": "I'm absolutely exhausted."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your flat or office with too, enough (with an adjective and with a noun), quite and one extreme adjective.",
+      "fr": "Décrivez votre appartement ou votre bureau avec too, enough (avec un adjectif et avec un nom), quite et un adjectif extrême."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "dg01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I can't buy this jacket. It's ___ expensive.",
+     "options": [
+      {
+       "text": "too",
+       "correct": true
+      },
+      {
+       "text": "enough",
+       "correct": false,
+       "mistake": "too_enough"
+      },
+      {
+       "text": "very much",
+       "correct": false,
+       "mistake": "too_very"
+      },
+      {
+       "text": "too much",
+       "correct": false,
+       "mistake": "too_enough"
+      }
+     ],
+     "explanation": {
+      "en": "More than I can pay: too.",
+      "fr": "Plus que je ne peux payer : too."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "He isn't ___ (old / enough) to drive.",
+     "answers": [
+      "old enough"
+     ],
+     "commonWrong": [
+      {
+       "text": "enough old",
+       "mistake": "too_enough"
+      },
+      {
+       "text": "too old",
+       "mistake": "too_very"
+      },
+      {
+       "text": "old sufficient",
+       "mistake": "french_assez"
+      }
+     ],
+     "explanation": {
+      "en": "Adjective + enough.",
+      "fr": "Adjectif + enough."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We don't have time enough to finish today.",
+     "answers": [
+      "We don't have enough time to finish today."
+     ],
+     "mistake": "too_enough",
+     "explanation": {
+      "en": "enough + noun.",
+      "fr": "enough + nom."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's ___ hot today, but I love it!",
+     "options": [
+      {
+       "text": "very",
+       "correct": true
+      },
+      {
+       "text": "too",
+       "correct": false,
+       "mistake": "too_very"
+      },
+      {
+       "text": "enough",
+       "correct": false,
+       "mistake": "too_enough"
+      },
+      {
+       "text": "absolutely",
+       "correct": false,
+       "mistake": "extreme_adj"
+      }
+     ],
+     "explanation": {
+      "en": "A lot, not a problem: very.",
+      "fr": "Beaucoup, sans problème : very."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The film was ___ (quite / enough) good, but not great.",
+     "answers": [
+      "quite",
+      "fairly",
+      "pretty"
+     ],
+     "commonWrong": [
+      {
+       "text": "enough",
+       "mistake": "french_assez"
+      },
+      {
+       "text": "good enough",
+       "mistake": "french_assez"
+      },
+      {
+       "text": "too",
+       "mistake": "too_very"
+      }
+     ],
+     "explanation": {
+      "en": "Moderately: quite.",
+      "fr": "Moyennement : quite."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "After the marathon I was ___ exhausted.",
+     "options": [
+      {
+       "text": "absolutely",
+       "correct": true
+      },
+      {
+       "text": "very",
+       "correct": false,
+       "mistake": "extreme_adj"
+      },
+      {
+       "text": "a bit very",
+       "correct": false,
+       "mistake": "extreme_adj"
+      },
+      {
+       "text": "too much",
+       "correct": false,
+       "mistake": "too_very"
+      }
+     ],
+     "explanation": {
+      "en": "Extreme adjective: absolutely.",
+      "fr": "Adjectif extrême : absolutely."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "It's a quite long way to the airport.",
+     "answers": [
+      "It's quite a long way to the airport.",
+      "It is quite a long way to the airport."
+     ],
+     "mistake": "quite_rather",
+     "explanation": {
+      "en": "quite a + adjective + noun.",
+      "fr": "quite a + adjectif + nom."
+     },
+     "unit": "degree_adverbs"
+    },
+    {
+     "id": "dg08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'too ... to'.",
+      "fr": "Réécrivez avec « too ... to »."
+     },
+     "prompt": "The report is so long that nobody can read it in an hour.",
+     "answers": [
+      "The report is too long to read in an hour.",
+      "The report is too long for anyone to read in an hour.",
+      "The report is too long to be read in an hour."
+     ],
+     "commonWrong": [
+      {
+       "text": "The report is too long that nobody can read it in an hour.",
+       "mistake": "too_enough"
+      },
+      {
+       "text": "The report is very long to read in an hour.",
+       "mistake": "too_very"
+      }
+     ],
+     "explanation": {
+      "en": "too + adjective + to + verb.",
+      "fr": "too + adjectif + to + verbe."
+     },
+     "unit": "degree_adverbs"
+    }
+   ]
+  }
+ ]
+}

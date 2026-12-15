@@ -1,0 +1,2849 @@
+{
+ "meta": {
+  "topic": "questions",
+  "title": {
+   "en": "English questions and question tags: content bank",
+   "fr": "Les questions et les question tags en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "forming": {
+    "en": "Making questions",
+    "fr": "Former des questions"
+   },
+   "other": {
+    "en": "Indirect questions, tags and short replies",
+    "fr": "Questions indirectes, tags et réponses courtes"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_question' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 21,
+   "byLevel": {
+    "A1": 4,
+    "A2": 9,
+    "B1": 18,
+    "B2": 19,
+    "C1": 6
+   },
+   "byType": {
+    "mcq": 27,
+    "gap": 10,
+    "fix": 11,
+    "transform": 8
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_question": {
+   "en": "Check the question pattern: (question word) + auxiliary + subject + base verb. Ask yourself: is the question word the subject? Is it a direct or an indirect question? Is it a tag?",
+   "fr": "Vérifiez la structure : (mot interrogatif) + auxiliaire + sujet + base verbale. Demandez-vous : le mot interrogatif est-il sujet ? La question est-elle directe ou indirecte ? Est-ce un tag ?"
+  },
+  "missing_aux": {
+   "en": "Ordinary verbs need do, does or did to make a question: Does she work in Lyon? Where do you live? (not 'She works in Lyon?', 'Where you live?').",
+   "fr": "Les verbes ordinaires ont besoin de do, does ou did pour former une question : Does she work in Lyon? Where do you live? (et non « She works in Lyon? », « Where you live? »)."
+  },
+  "word_order_q": {
+   "en": "In a question, the auxiliary comes before the subject: Why didn't you call? Have you finished? Who were you talking to? (not 'Why you didn't call?').",
+   "fr": "Dans une question, l'auxiliaire se place avant le sujet : Why didn't you call? Have you finished? Who were you talking to? (et non « Why you didn't call? »)."
+  },
+  "aux_agreement": {
+   "en": "Match the auxiliary to the subject and the time: does with he / she / it, do with I / you / we / they, did for the past; was with I / he / she / it, were with you / we / they.",
+   "fr": "Accordez l'auxiliaire avec le sujet et le temps : does avec he / she / it, do avec I / you / we / they, did pour le passé ; was avec I / he / she / it, were avec you / we / they."
+  },
+  "base_after_aux": {
+   "en": "After do, does or did, the main verb is in the base form: Did you go? Does she work? (not 'Did you went?', 'Does she works?'). After have, use the past participle: Have you finished?",
+   "fr": "Après do, does ou did, le verbe principal est à la base verbale : Did you go? Does she work? (et non « Did you went? », « Does she works? »). Après have, on emploie le participe passé : Have you finished?"
+  },
+  "aux_no_do": {
+   "en": "Be, perfect have and modals (can, will, should...) make questions on their own, without do: Are you ready? Has he left? Can you help? (not 'Do you are...', 'Do you can...').",
+   "fr": "Be, have (au present perfect) et les modaux (can, will, should...) forment seuls leurs questions, sans do : Are you ready? Has he left? Can you help? (et non « Do you are... », « Do you can... »)."
+  },
+  "how_phrases": {
+   "en": "How long = duration (depuis combien de temps, combien de temps). How often = frequency. How much + uncountable, how many + plural. Not 'since how long' or 'how many time'.",
+   "fr": "How long = la durée (depuis combien de temps, combien de temps). How often = la fréquence. How much + indénombrable, how many + pluriel. Pas de « since how long » ni de « how many time »."
+  },
+  "preposition_end_q": {
+   "en": "In everyday questions, the preposition goes at the end: Who did you send it to? What are you looking for? In formal English it can go first, but then use whom: To whom did you send it? Never 'to who'.",
+   "fr": "Dans les questions courantes, la préposition va à la fin : Who did you send it to? What are you looking for? En anglais soutenu, elle peut venir en tête, mais avec whom : To whom did you send it? Jamais « to who »."
+  },
+  "subject_question_do": {
+   "en": "When who, what or which is the subject (it did the action), don't use do / does / did: Who called you? What happened? Which team won? (not 'Who did call', 'What did happen').",
+   "fr": "Quand who, what ou which est sujet (il fait l'action), on n'emploie pas do / does / did : Who called you? What happened? Which team won? (et non « Who did call », « What did happen »)."
+  },
+  "object_question": {
+   "en": "When who or what is the object (someone else did the action to it), use auxiliary + subject + verb: Who did you see? What did she say? Check the meaning: Who called Anna? (Anna received the call) is not Who did Anna call? (Anna made the call).",
+   "fr": "Quand who ou what est complément (quelqu'un d'autre fait l'action), on emploie auxiliaire + sujet + verbe : Who did you see? What did she say? Attention au sens : Who called Anna? (Anna a reçu l'appel) n'est pas Who did Anna call? (Anna a appelé)."
+  },
+  "negative_q_form": {
+   "en": "Negative questions use the short form before the subject (Don't you...? Haven't you...? Isn't it...?) or the full form after it (Do you not...?). Not 'Do not you...?'.",
+   "fr": "Les questions négatives emploient la forme contractée devant le sujet (Don't you...? Haven't you...? Isn't it...?) ou la forme pleine après le sujet (Do you not...?). Pas de « Do not you...? »."
+  },
+  "negative_q_use": {
+   "en": "A negative question shows surprise (Haven't you finished yet?) or expects yes (Isn't it lovely? = I think it is). Answer about the facts: yes = it is true, no = it isn't. Didn't you get my email? No, I didn't. English has no word for si: Yes, I do!",
+   "fr": "Une question négative exprime la surprise (Haven't you finished yet?) ou attend un oui (Isn't it lovely? = je trouve que oui). On répond selon les faits : yes = c'est vrai, no = ce n'est pas vrai. Didn't you get my email? No, I didn't. L'anglais n'a pas de « si » : Yes, I do!"
+  },
+  "indirect_order": {
+   "en": "After Can you tell me, Do you know, I wonder, I'd like to know..., use statement order (subject + verb): Can you tell me where the station is? (not 'where is the station').",
+   "fr": "Après Can you tell me, Do you know, I wonder, I'd like to know..., on emploie l'ordre de l'affirmation (sujet + verbe) : Can you tell me where the station is? (et non « where is the station »)."
+  },
+  "indirect_do": {
+   "en": "Indirect questions have no do / does / did: the verb goes back to its normal form. What time does it open? → Do you know what time it opens? How much does it cost? → Could you tell me how much it costs?",
+   "fr": "Les questions indirectes n'ont pas de do / does / did : le verbe reprend sa forme normale. What time does it open? → Do you know what time it opens? How much does it cost? → Could you tell me how much it costs?"
+  },
+  "if_whether": {
+   "en": "A yes / no question becomes if or whether in an indirect question: Is she coming? → I wonder if / whether she's coming. Use whether with or, or in formal English.",
+   "fr": "Une question fermée devient if ou whether dans une question indirecte : Is she coming? → I wonder if / whether she's coming. On préfère whether avec or, ou dans un style soutenu."
+  },
+  "tag_form": {
+   "en": "A question tag repeats the auxiliary with the opposite form and a subject pronoun: positive sentence → negative tag (You're French, aren't you?), negative sentence → positive tag (They didn't come, did they?).",
+   "fr": "Un tag reprend l'auxiliaire à la forme inverse avec un pronom sujet : phrase affirmative → tag négatif (You're French, aren't you?), phrase négative → tag affirmatif (They didn't come, did they?)."
+  },
+  "tag_aux": {
+   "en": "Use the auxiliary of the sentence: be → be, have (perfect) → have, can → can. With no auxiliary, use do / does / did: She works here, doesn't she? You've met Paul, haven't you?",
+   "fr": "On reprend l'auxiliaire de la phrase : be → be, have (present perfect) → have, can → can. S'il n'y en a pas, on emploie do / does / did : She works here, doesn't she? You've met Paul, haven't you?"
+  },
+  "tag_special": {
+   "en": "Special tags: I am → aren't I? Let's → shall we? Imperatives → will you? / won't you? Nobody, somebody, everybody → they. Nothing, something → it. There is → isn't there? Words like never, nobody make the sentence negative, so the tag is positive.",
+   "fr": "Tags particuliers : I am → aren't I? Let's → shall we? Impératif → will you? / won't you? Nobody, somebody, everybody → they. Nothing, something → it. There is → isn't there? Never, nobody rendent la phrase négative : le tag est donc affirmatif."
+  },
+  "so_neither": {
+   "en": "To say 'me too', use so + auxiliary + subject: I love jazz. So do I. After a negative, use neither / nor + positive auxiliary + subject: I can't swim. Neither can I. Use the same auxiliary as the first sentence.",
+   "fr": "Pour dire « moi aussi », on emploie so + auxiliaire + sujet : I love jazz. So do I. Après une phrase négative, neither / nor + auxiliaire affirmatif + sujet : I can't swim. Neither can I (moi non plus). On reprend l'auxiliaire de la première phrase."
+  },
+  "reply_question": {
+   "en": "To show interest or surprise, reply with a short question using the same auxiliary and a pronoun: I'm getting married! Are you? She's left. Has she? (= she has left).",
+   "fr": "Pour montrer de l'intérêt ou de la surprise, on répond par une courte question avec le même auxiliaire et un pronom : I'm getting married! Are you? She's left. Has she? (= she has left)."
+  },
+  "french_questions": {
+   "en": "English has no word for est-ce que and no n'est-ce pas. Est-ce que tu viens ? = Are you coming? N'est-ce pas ? = a tag (isn't it?, don't you?...). In speech, intonation questions (You're ready?) exist, but the standard form puts the auxiliary first.",
+   "fr": "L'anglais n'a pas d'équivalent à « est-ce que » ni à « n'est-ce pas ». Est-ce que tu viens ? = Are you coming? N'est-ce pas ? = un tag (isn't it?, don't you?...). À l'oral, les questions par intonation (You're ready?) existent, mais la forme standard place l'auxiliaire en tête."
+  }
+ },
+ "units": [
+  {
+   "id": "yes_no",
+   "name": {
+    "en": "Yes / no questions",
+    "fr": "Questions fermées"
+   },
+   "group": "forming",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To ask a yes / no question, put the auxiliary before the subject. Be, have (perfect) and modals move to the front; other verbs need do, does or did.",
+    "fr": "Pour poser une question fermée, on place l'auxiliaire avant le sujet. Be, have (present perfect) et les modaux passent en tête ; les autres verbes ont besoin de do, does ou did."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "Do / Does / Did + subject + base verb?",
+      "fr": "Do / Does / Did + sujet + base verbale ?"
+     },
+     "examples": [
+      "Do you like coffee?",
+      "Did she call you back?"
+     ],
+     "label": {
+      "en": "With do / does / did",
+      "fr": "Avec do / does / did"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "Am / Is / Are / Was / Were + subject...? · Have / Has + subject + past participle?",
+      "fr": "Am / Is / Are / Was / Were + sujet... ? · Have / Has + sujet + participe passé ?"
+     },
+     "examples": [
+      "Are you ready?",
+      "Has he finished the report?"
+     ],
+     "label": {
+      "en": "With be and have",
+      "fr": "Avec be et have"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "Can / Will / Should... + subject + base verb? · short answers: Yes, I do. / No, she didn't.",
+      "fr": "Can / Will / Should... + sujet + base verbale ? · réponses courtes : Yes, I do. / No, she didn't."
+     },
+     "examples": [
+      "Can you help me?",
+      "Will they be there? Yes, they will."
+     ],
+     "label": {
+      "en": "With modals",
+      "fr": "Avec les modaux"
+     }
+    }
+   },
+   "formNote": {
+    "en": "The three rows show the three kinds of auxiliary: do / does / did for ordinary verbs, be and have, and modals. Short answers repeat the auxiliary: Do you work here? Yes, I do. (not just 'Yes, I work').",
+    "fr": "Les trois lignes montrent les trois sortes d'auxiliaires : do / does / did pour les verbes ordinaires, be et have, et les modaux. Les réponses courtes reprennent l'auxiliaire : Do you work here? Yes, I do. (et non « Yes, I work »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Facts and habits",
+      "fr": "Faits et habitudes"
+     },
+     "example": "Does she work in Lyon?"
+    },
+    {
+     "label": {
+      "en": "Past events",
+      "fr": "Événements passés"
+     },
+     "example": "Did you go to the meeting?"
+    },
+    {
+     "label": {
+      "en": "States with be",
+      "fr": "États avec be"
+     },
+     "example": "Were they at home last night?"
+    },
+    {
+     "label": {
+      "en": "Requests with modals",
+      "fr": "Demandes avec les modaux"
+     },
+     "example": "Could you send me the file?"
+    }
+   ],
+   "signalWords": [
+    "do",
+    "does",
+    "did",
+    "are",
+    "has",
+    "can"
+   ],
+   "frenchTip": {
+    "en": "French can ask with est-ce que or just intonation (Tu es prêt ?). English has no est-ce que: the auxiliary moves to the front. Est-ce que tu travailles demain ? = Are you working tomorrow?",
+    "fr": "Le français peut interroger avec est-ce que ou par l'intonation (Tu es prêt ?). L'anglais n'a pas d'équivalent à est-ce que : c'est l'auxiliaire qui passe en tête. Est-ce que tu travailles demain ? = Are you working tomorrow?"
+   },
+   "commonMistakes": [
+    "missing_aux",
+    "aux_agreement",
+    "base_after_aux",
+    "aux_no_do",
+    "french_questions"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Est-ce qu'elle travaille à Lyon ?'",
+       "fr": "« Est-ce qu'elle travaille à Lyon ? »"
+      },
+      "back": "Does she work in Lyon?"
+     },
+     {
+      "front": {
+       "en": "'Tu es prêt ?'",
+       "fr": "« Tu es prêt ? »"
+      },
+      "back": "Are you ready?"
+     },
+     {
+      "front": {
+       "en": "Did you went...?",
+       "fr": "Did you went... ?"
+      },
+      "back": "Did you go...? (base verb after did)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five yes / no questions you could ask a new colleague: two with do, one with be, one with have, one with can.",
+      "fr": "Écrivez cinq questions fermées à poser à un nouveau collègue : deux avec do, une avec be, une avec have, une avec can."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "yn01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ you like coffee?",
+     "options": [
+      {
+       "text": "Do",
+       "correct": true
+      },
+      {
+       "text": "Are",
+       "correct": false,
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "Does",
+       "correct": false,
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "Is",
+       "correct": false,
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "like is an ordinary verb, with you: Do.",
+      "fr": "like est un verbe ordinaire, avec you : Do."
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn02",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "___ (she / work) in Lyon?",
+     "answers": [
+      "Does she work"
+     ],
+     "commonWrong": [
+      {
+       "text": "Do she work",
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "Does she works",
+       "mistake": "base_after_aux"
+      },
+      {
+       "text": "She works",
+       "mistake": "missing_aux"
+      },
+      {
+       "text": "Is she work",
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "she + ordinary verb: Does she work...? (no -s on work).",
+      "fr": "she + verbe ordinaire : Does she work... ? (pas de -s à work)."
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn03",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Did you went to the meeting yesterday?",
+     "answers": [
+      "Did you go to the meeting yesterday?"
+     ],
+     "mistake": "base_after_aux",
+     "explanation": {
+      "en": "After did: base verb, go.",
+      "fr": "Après did : base verbale, go."
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ they at home last night?",
+     "options": [
+      {
+       "text": "Were",
+       "correct": true
+      },
+      {
+       "text": "Did",
+       "correct": false,
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "Was",
+       "correct": false,
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "Do",
+       "correct": false,
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "be in the past with they: Were.",
+      "fr": "be au passé avec they : Were."
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn05",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "He has finished the report.",
+     "answers": [
+      "Has he finished the report?"
+     ],
+     "commonWrong": [
+      {
+       "text": "He has finished the report?",
+       "mistake": "word_order_q"
+      },
+      {
+       "text": "Does he has finished the report?",
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "Does he have finished the report?",
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "Perfect have moves to the front: Has he finished...?",
+      "fr": "have du present perfect passe en tête : Has he finished... ?"
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn06",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Do you can help me?",
+     "answers": [
+      "Can you help me?"
+     ],
+     "mistake": "aux_no_do",
+     "explanation": {
+      "en": "Modals make questions without do: Can you...?",
+      "fr": "Les modaux forment la question sans do : Can you... ?"
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn07",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "'Tu es prêt ?' In English: ___",
+     "options": [
+      {
+       "text": "Are you ready?",
+       "correct": true
+      },
+      {
+       "text": "You are ready?",
+       "correct": false,
+       "mistake": "french_questions"
+      },
+      {
+       "text": "Do you are ready?",
+       "correct": false,
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "Are ready you?",
+       "correct": false,
+       "mistake": "word_order_q"
+      }
+     ],
+     "explanation": {
+      "en": "be goes before the subject: Are you ready?",
+      "fr": "be passe devant le sujet : Are you ready?"
+     },
+     "unit": "yes_no"
+    },
+    {
+     "id": "yn08",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "'Est-ce que tu travailles demain ?' In English: ___",
+     "options": [
+      {
+       "text": "Are you working tomorrow?",
+       "correct": true
+      },
+      {
+       "text": "Is it that you work tomorrow?",
+       "correct": false,
+       "mistake": "french_questions"
+      },
+      {
+       "text": "You work tomorrow?",
+       "correct": false,
+       "mistake": "french_questions"
+      },
+      {
+       "text": "Do you working tomorrow?",
+       "correct": false,
+       "mistake": "base_after_aux"
+      }
+     ],
+     "explanation": {
+      "en": "No word for est-ce que: the auxiliary goes first. A plan: Are you working...?",
+      "fr": "Pas d'équivalent à est-ce que : l'auxiliaire passe en tête. Un projet : Are you working... ?"
+     },
+     "unit": "yes_no"
+    }
+   ]
+  },
+  {
+   "id": "wh_questions",
+   "name": {
+    "en": "Wh- questions",
+    "fr": "Questions avec mot interrogatif"
+   },
+   "group": "forming",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Put the question word first, then the same order as a yes / no question: Where do you live? Why didn't you call? Prepositions usually go at the end: Who are you talking to?",
+    "fr": "Le mot interrogatif vient en tête, puis le même ordre qu'une question fermée : Where do you live? Why didn't you call? La préposition se place en général à la fin : Who are you talking to?"
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "Wh- word + do / does / did + subject + base verb?",
+      "fr": "mot en wh- + do / does / did + sujet + base verbale ?"
+     },
+     "examples": [
+      "Where do you live?",
+      "What time does the train leave?"
+     ],
+     "label": {
+      "en": "Wh- word + do",
+      "fr": "Mot en wh- + do"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "Why + don't / didn't / isn't... + subject + verb?",
+      "fr": "Why + don't / didn't / isn't... + sujet + verbe ?"
+     },
+     "examples": [
+      "Why didn't you call me?",
+      "Why isn't the printer working?"
+     ],
+     "label": {
+      "en": "Why + negative",
+      "fr": "Why + négation"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "Wh- word + auxiliary + subject + verb + preposition?",
+      "fr": "mot en wh- + auxiliaire + sujet + verbe + préposition ?"
+     },
+     "examples": [
+      "Who were you talking to?",
+      "What are you looking for?"
+     ],
+     "label": {
+      "en": "Preposition at the end",
+      "fr": "Préposition à la fin"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Useful how phrases: how long (duration), how often (frequency), how much + uncountable, how many + plural, how far, what kind of, what time. Depuis combien de temps = How long have you...? (not 'since how long').",
+    "fr": "Expressions utiles avec how : how long (durée), how often (fréquence), how much + indénombrable, how many + pluriel, how far, what kind of, what time. Depuis combien de temps = How long have you... ? (et non « since how long »)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Places, times, reasons",
+      "fr": "Lieux, moments, raisons"
+     },
+     "example": "Why did you leave early?"
+    },
+    {
+     "label": {
+      "en": "Duration and frequency",
+      "fr": "Durée et fréquence"
+     },
+     "example": "How often do you go to the gym?"
+    },
+    {
+     "label": {
+      "en": "With a preposition",
+      "fr": "Avec une préposition"
+     },
+     "example": "Who did you send the invoice to?"
+    },
+    {
+     "label": {
+      "en": "Polite requests for information",
+      "fr": "Demandes polies d'information"
+     },
+     "example": "What time does the meeting start?"
+    }
+   ],
+   "signalWords": [
+    "what",
+    "where",
+    "when",
+    "why",
+    "who",
+    "how long",
+    "how often"
+   ],
+   "frenchTip": {
+    "en": "French often keeps statement order (Tu habites où ? Pourquoi tu n'as pas appelé ?). English always needs the auxiliary before the subject: Where do you live? Why didn't you call?",
+    "fr": "Le français garde souvent l'ordre de l'affirmation (Tu habites où ? Pourquoi tu n'as pas appelé ?). L'anglais exige toujours l'auxiliaire avant le sujet : Where do you live? Why didn't you call?"
+   },
+   "commonMistakes": [
+    "word_order_q",
+    "missing_aux",
+    "how_phrases",
+    "preposition_end_q",
+    "base_after_aux"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Depuis combien de temps tu habites ici ?'",
+       "fr": "« Depuis combien de temps tu habites ici ? »"
+      },
+      "back": "How long have you lived here?"
+     },
+     {
+      "front": {
+       "en": "'Pourquoi tu n'as pas appelé ?'",
+       "fr": "« Pourquoi tu n'as pas appelé ? »"
+      },
+      "back": "Why didn't you call?"
+     },
+     {
+      "front": {
+       "en": "'À qui tu parlais ?'",
+       "fr": "« À qui tu parlais ? »"
+      },
+      "back": "Who were you talking to?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Prepare six questions to get to know someone: where, how long, how often, what kind of, why, and one with a preposition at the end.",
+      "fr": "Préparez six questions pour faire connaissance : where, how long, how often, what kind of, why, et une avec une préposition à la fin."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wq01",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Where ___ (you / live)?",
+     "answers": [
+      "do you live"
+     ],
+     "commonWrong": [
+      {
+       "text": "you live",
+       "mistake": "missing_aux"
+      },
+      {
+       "text": "you do live",
+       "mistake": "word_order_q"
+      },
+      {
+       "text": "does you live",
+       "mistake": "aux_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Where + do + you + live.",
+      "fr": "Where + do + you + live."
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "What time ___ the train leave?",
+     "options": [
+      {
+       "text": "does",
+       "correct": true
+      },
+      {
+       "text": "do",
+       "correct": false,
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "has",
+       "correct": false,
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "the train = it, ordinary verb leave: does.",
+      "fr": "the train = it, verbe ordinaire leave : does."
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Why you didn't call me?",
+     "answers": [
+      "Why didn't you call me?",
+      "Why did you not call me?"
+     ],
+     "mistake": "word_order_q",
+     "explanation": {
+      "en": "Auxiliary before the subject: Why didn't you...?",
+      "fr": "Auxiliaire avant le sujet : Why didn't you... ?"
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ have you lived here?",
+     "options": [
+      {
+       "text": "How long",
+       "correct": true
+      },
+      {
+       "text": "Since how long",
+       "correct": false,
+       "mistake": "how_phrases"
+      },
+      {
+       "text": "How many time",
+       "correct": false,
+       "mistake": "how_phrases"
+      },
+      {
+       "text": "How much long",
+       "correct": false,
+       "mistake": "how_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "Duration: How long have you...?",
+      "fr": "Durée : How long have you... ?"
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Who ___ (you / talk) to on the phone just now?",
+     "answers": [
+      "were you talking",
+      "did you talk"
+     ],
+     "commonWrong": [
+      {
+       "text": "you were talking",
+       "mistake": "word_order_q"
+      },
+      {
+       "text": "did you talking",
+       "mistake": "base_after_aux"
+      },
+      {
+       "text": "was you talking",
+       "mistake": "aux_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Who + were + you + talking + to.",
+      "fr": "Who + were + you + talking + to."
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "To who did you send the invoice?",
+     "answers": [
+      "Who did you send the invoice to?",
+      "To whom did you send the invoice?",
+      "Whom did you send the invoice to?"
+     ],
+     "mistake": "preposition_end_q",
+     "explanation": {
+      "en": "Everyday: preposition at the end. Formal: To whom.",
+      "fr": "Courant : préposition à la fin. Soutenu : To whom."
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq07",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ do you go to the gym? Once a week.",
+     "options": [
+      {
+       "text": "How often",
+       "correct": true
+      },
+      {
+       "text": "How many",
+       "correct": false,
+       "mistake": "how_phrases"
+      },
+      {
+       "text": "How much",
+       "correct": false,
+       "mistake": "how_phrases"
+      },
+      {
+       "text": "How long",
+       "correct": false,
+       "mistake": "how_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "Once a week = frequency: How often.",
+      "fr": "Once a week = fréquence : How often."
+     },
+     "unit": "wh_questions"
+    },
+    {
+     "id": "wq08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Write the question with the word in brackets.",
+      "fr": "Écrivez la question avec le mot entre parenthèses."
+     },
+     "prompt": "She works for a bank in Lyon. (Where?)",
+     "answers": [
+      "Where does she work?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Where she works?",
+       "mistake": "missing_aux"
+      },
+      {
+       "text": "Where does she works?",
+       "mistake": "base_after_aux"
+      },
+      {
+       "text": "Where do she work?",
+       "mistake": "aux_agreement"
+      }
+     ],
+     "explanation": {
+      "en": "Where + does + she + work.",
+      "fr": "Where + does + she + work."
+     },
+     "unit": "wh_questions"
+    }
+   ]
+  },
+  {
+   "id": "subject_object",
+   "name": {
+    "en": "Subject and object questions",
+    "fr": "Questions sur le sujet ou le complément"
+   },
+   "group": "forming",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "When who, what or which is the subject, there is no do: Who called you? What happened? When it is the object, use the normal question order: Who did you call?",
+    "fr": "Quand who, what ou which est sujet, il n'y a pas de do : Who called you? What happened? Quand il est complément, on garde l'ordre habituel de la question : Who did you call?"
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject question: Who / What / Which + verb (no do)?",
+      "fr": "question sur le sujet : Who / What / Which + verbe (sans do) ?"
+     },
+     "examples": [
+      "Who called you this morning?",
+      "What happened at the meeting?"
+     ],
+     "label": {
+      "en": "Subject question",
+      "fr": "Question sur le sujet"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "Who / What + didn't / doesn't + verb?",
+      "fr": "Who / What + didn't / doesn't + verbe ?"
+     },
+     "examples": [
+      "Who didn't sign the form?",
+      "What doesn't work?"
+     ],
+     "label": {
+      "en": "Negative subject question",
+      "fr": "Question négative sur le sujet"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "object question: Who / What + do / does / did + subject + verb?",
+      "fr": "question sur le complément : Who / What + do / does / did + sujet + verbe ?"
+     },
+     "examples": [
+      "Who did you call?",
+      "What did she say?"
+     ],
+     "label": {
+      "en": "Object question",
+      "fr": "Question sur le complément"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Ask: did the question word do the action? Somebody called me → Who called you? (subject). I called somebody → Who did you call? (object). How many people came? and Which team won? are subject questions too.",
+    "fr": "Demandez-vous : le mot interrogatif fait-il l'action ? Somebody called me → Who called you? (sujet). I called somebody → Who did you call? (complément). How many people came? et Which team won? sont aussi des questions sur le sujet."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Who did it?",
+      "fr": "Qui l'a fait ?"
+     },
+     "example": "Who broke the window?"
+    },
+    {
+     "label": {
+      "en": "What happened?",
+      "fr": "Que s'est-il passé ?"
+     },
+     "example": "What happened to your car?"
+    },
+    {
+     "label": {
+      "en": "Which one / how many",
+      "fr": "Lequel / combien"
+     },
+     "example": "How many people came to the conference?"
+    },
+    {
+     "label": {
+      "en": "Who received it?",
+      "fr": "Qui l'a reçu ?"
+     },
+     "example": "Who did Anna call?"
+    }
+   ],
+   "signalWords": [
+    "who + verb",
+    "what happened",
+    "which team",
+    "how many people"
+   ],
+   "frenchTip": {
+    "en": "French uses the same order for both (Qui t'a appelé ? / Qui as-tu appelé ?), so learners add did to every question. Qui t'a appelé ? = Who called you? Qui as-tu appelé ? = Who did you call?",
+    "fr": "Le français emploie la même structure pour les deux (Qui t'a appelé ? / Qui as-tu appelé ?), donc on ajoute souvent did partout. Qui t'a appelé ? = Who called you? Qui as-tu appelé ? = Who did you call?"
+   },
+   "commonMistakes": [
+    "subject_question_do",
+    "object_question",
+    "base_after_aux"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Qui t'a appelé ?'",
+       "fr": "« Qui t'a appelé ? »"
+      },
+      "back": "Who called you?"
+     },
+     {
+      "front": {
+       "en": "'Qui as-tu appelé ?'",
+       "fr": "« Qui as-tu appelé ? »"
+      },
+      "back": "Who did you call?"
+     },
+     {
+      "front": {
+       "en": "'Qu'est-ce qui s'est passé ?'",
+       "fr": "« Qu'est-ce qui s'est passé ? »"
+      },
+      "back": "What happened?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Think of a recent event at work. Write two subject questions (Who...? What happened?) and two object questions (Who did...? What did...?) about it.",
+      "fr": "Pensez à un événement récent au travail. Écrivez deux questions sur le sujet (Who...? What happened?) et deux sur le complément (Who did...? What did...?)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "so01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Quelqu'un t'a appelé ce matin. Qui ?' Who ___ you this morning?",
+     "options": [
+      {
+       "text": "called",
+       "correct": true
+      },
+      {
+       "text": "did call",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "does call",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "calling",
+       "correct": false,
+       "mistake": "wrong_question"
+      }
+     ],
+     "explanation": {
+      "en": "who did the calling: subject question, no did.",
+      "fr": "who a appelé : question sur le sujet, sans did."
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "What ___ (happen) at the meeting yesterday?",
+     "answers": [
+      "happened"
+     ],
+     "commonWrong": [
+      {
+       "text": "did happen",
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "did it happen",
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "happens",
+       "mistake": "wrong_question"
+      }
+     ],
+     "explanation": {
+      "en": "What is the subject: What happened?",
+      "fr": "What est sujet : What happened?"
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Who did break the window?",
+     "answers": [
+      "Who broke the window?"
+     ],
+     "mistake": "subject_question_do",
+     "explanation": {
+      "en": "Who is the subject: Who broke...?",
+      "fr": "Who est sujet : Who broke... ?"
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Who ___ at the party? I saw you talking to someone.",
+     "options": [
+      {
+       "text": "did you see",
+       "correct": true
+      },
+      {
+       "text": "you saw",
+       "correct": false,
+       "mistake": "object_question"
+      },
+      {
+       "text": "did you saw",
+       "correct": false,
+       "mistake": "base_after_aux"
+      },
+      {
+       "text": "you did see",
+       "correct": false,
+       "mistake": "word_order_q"
+      }
+     ],
+     "explanation": {
+      "en": "you saw someone: object question, did you see.",
+      "fr": "tu as vu quelqu'un : question sur le complément, did you see."
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so05",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Ask about the person who did the action.",
+      "fr": "Posez la question sur la personne qui a fait l'action."
+     },
+     "prompt": "Somebody sent you flowers.",
+     "answers": [
+      "Who sent you flowers?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Who did send you flowers?",
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "Who did you send flowers?",
+       "mistake": "object_question"
+      },
+      {
+       "text": "Who did you send flowers to?",
+       "mistake": "object_question"
+      }
+     ],
+     "explanation": {
+      "en": "Subject question: Who + past verb.",
+      "fr": "Question sur le sujet : Who + verbe au passé."
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Ask about the person who received the call.",
+      "fr": "Posez la question sur la personne qui a reçu l'appel."
+     },
+     "prompt": "Anna called somebody.",
+     "answers": [
+      "Who did Anna call?",
+      "Whom did Anna call?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Who Anna called?",
+       "mistake": "object_question"
+      },
+      {
+       "text": "Who called Anna?",
+       "mistake": "object_question"
+      },
+      {
+       "text": "Who did Anna called?",
+       "mistake": "base_after_aux"
+      }
+     ],
+     "explanation": {
+      "en": "Object question: Who + did + Anna + call.",
+      "fr": "Question sur le complément : Who + did + Anna + call."
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Which team ___ the match last night?",
+     "options": [
+      {
+       "text": "won",
+       "correct": true
+      },
+      {
+       "text": "did win",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "did it win",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "does won",
+       "correct": false,
+       "mistake": "base_after_aux"
+      }
+     ],
+     "explanation": {
+      "en": "Which team did the winning: subject question.",
+      "fr": "Which team a gagné : question sur le sujet."
+     },
+     "unit": "subject_object"
+    },
+    {
+     "id": "so08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "How many people ___ to the conference?",
+     "options": [
+      {
+       "text": "came",
+       "correct": true
+      },
+      {
+       "text": "did come",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "did they come",
+       "correct": false,
+       "mistake": "subject_question_do"
+      },
+      {
+       "text": "did came",
+       "correct": false,
+       "mistake": "base_after_aux"
+      }
+     ],
+     "explanation": {
+      "en": "How many people is the subject: came.",
+      "fr": "How many people est sujet : came."
+     },
+     "unit": "subject_object"
+    }
+   ]
+  },
+  {
+   "id": "negative_questions",
+   "name": {
+    "en": "Negative questions",
+    "fr": "Questions négatives"
+   },
+   "group": "forming",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Negative questions (Don't you...? Isn't it...?) show surprise or expect the answer yes. Answer about the facts: yes if it's true, no if it isn't.",
+    "fr": "Les questions négatives (Don't you...? Isn't it...?) expriment la surprise ou attendent un oui. On répond selon les faits : yes si c'est vrai, no si ça ne l'est pas."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "Don't / Doesn't / Didn't + subject + base verb?",
+      "fr": "Don't / Doesn't / Didn't + sujet + base verbale ?"
+     },
+     "examples": [
+      "Don't you like it?",
+      "Didn't you get my email?"
+     ],
+     "label": {
+      "en": "With do",
+      "fr": "Avec do"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "Isn't / Aren't / Haven't / Can't + subject...?",
+      "fr": "Isn't / Aren't / Haven't / Can't + sujet... ?"
+     },
+     "examples": [
+      "Isn't it a lovely day?",
+      "Haven't you finished yet?"
+     ],
+     "label": {
+      "en": "With be, have, can",
+      "fr": "Avec be, have, can"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "formal: Do / Have... + subject + not + verb? · Why + don't / didn't + subject + verb?",
+      "fr": "soutenu : Do / Have... + sujet + not + verbe ? · Why + don't / didn't + sujet + verbe ?"
+     },
+     "examples": [
+      "Do you not think it's too expensive?",
+      "Why don't you come with us?"
+     ],
+     "label": {
+      "en": "Formal, and why don't",
+      "fr": "Soutenu, et why don't"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Answers follow the facts, not the question: Didn't you get my email? No, I didn't (I didn't get it). / Yes, I did (I got it). English has no si: Tu n'aimes pas le café ? Si ! = Yes, I do!",
+    "fr": "La réponse suit les faits, pas la question : Didn't you get my email? No, I didn't (je ne l'ai pas reçu). / Yes, I did (je l'ai reçu). L'anglais n'a pas de « si » : Tu n'aimes pas le café ? Si ! = Yes, I do!"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Surprise",
+      "fr": "Surprise"
+     },
+     "example": "Haven't you finished yet?"
+    },
+    {
+     "label": {
+      "en": "Expecting yes",
+      "fr": "Attendre un oui"
+     },
+     "example": "Isn't it a lovely day?"
+    },
+    {
+     "label": {
+      "en": "Suggestions with why don't",
+      "fr": "Suggestions avec why don't"
+     },
+     "example": "Why don't we start at nine?"
+    },
+    {
+     "label": {
+      "en": "Polite disagreement",
+      "fr": "Désaccord poli"
+     },
+     "example": "Don't you think it's a bit expensive?"
+    }
+   ],
+   "signalWords": [
+    "don't you",
+    "isn't it",
+    "haven't you",
+    "why don't"
+   ],
+   "frenchTip": {
+    "en": "French answers a negative question with si or non. English uses yes / no + short answer, based on the facts: Tu n'es pas fatigué ? Si. = Yes, I am. Non. = No, I'm not.",
+    "fr": "En français, on répond à une question négative par si ou non. L'anglais emploie yes / no + réponse courte, selon les faits : Tu n'es pas fatigué ? Si. = Yes, I am. Non. = No, I'm not."
+   },
+   "commonMistakes": [
+    "negative_q_form",
+    "negative_q_use",
+    "word_order_q",
+    "base_after_aux"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Tu n'aimes pas le café ?' 'Si !'",
+       "fr": "« Tu n'aimes pas le café ? » « Si ! »"
+      },
+      "back": "Don't you like coffee? Yes, I do!"
+     },
+     {
+      "front": {
+       "en": "'Tu n'as pas encore fini ?'",
+       "fr": "« Tu n'as pas encore fini ? »"
+      },
+      "back": "Haven't you finished yet?"
+     },
+     {
+      "front": {
+       "en": "'Pourquoi on ne commencerait pas à 9 h ?'",
+       "fr": "« Pourquoi on ne commencerait pas à 9 h ? »"
+      },
+      "back": "Why don't we start at nine?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three negative questions you might ask a colleague: one showing surprise, one expecting yes, and one suggestion with Why don't we...?",
+      "fr": "Écrivez trois questions négatives à poser à un collègue : une qui exprime la surprise, une qui attend un oui, et une suggestion avec Why don't we... ?"
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "nq01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "___ you like it? I thought you'd love it!",
+     "options": [
+      {
+       "text": "Don't",
+       "correct": true
+      },
+      {
+       "text": "Do not",
+       "correct": false,
+       "mistake": "negative_q_form"
+      },
+      {
+       "text": "Not do",
+       "correct": false,
+       "mistake": "negative_q_form"
+      },
+      {
+       "text": "Aren't",
+       "correct": false,
+       "mistake": "aux_no_do"
+      }
+     ],
+     "explanation": {
+      "en": "Short form before the subject: Don't you...?",
+      "fr": "Forme contractée devant le sujet : Don't you... ?"
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Why you don't come with us?",
+     "answers": [
+      "Why don't you come with us?"
+     ],
+     "mistake": "word_order_q",
+     "explanation": {
+      "en": "Why + don't + you + come.",
+      "fr": "Why + don't + you + come."
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Didn't you get my email?' 'Non, je ne l'ai pas reçu.' In English: ___",
+     "options": [
+      {
+       "text": "No, I didn't.",
+       "correct": true
+      },
+      {
+       "text": "Yes, I didn't.",
+       "correct": false,
+       "mistake": "negative_q_use"
+      },
+      {
+       "text": "No, I did.",
+       "correct": false,
+       "mistake": "negative_q_use"
+      },
+      {
+       "text": "Yes.",
+       "correct": false,
+       "mistake": "negative_q_use"
+      }
+     ],
+     "explanation": {
+      "en": "You didn't get it: No, I didn't.",
+      "fr": "Vous ne l'avez pas reçu : No, I didn't."
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Isn't it a lovely day?' The speaker thinks ___",
+     "options": [
+      {
+       "text": "it is a lovely day.",
+       "correct": true
+      },
+      {
+       "text": "it is not a lovely day.",
+       "correct": false,
+       "mistake": "negative_q_use"
+      },
+      {
+       "text": "you don't know the weather.",
+       "correct": false,
+       "mistake": "negative_q_use"
+      }
+     ],
+     "explanation": {
+      "en": "A negative question that expects yes: the speaker thinks it is lovely.",
+      "fr": "Une question négative qui attend un oui : la personne trouve qu'il fait beau."
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ (you / not / finish) yet? It's been three hours!",
+     "answers": [
+      "Haven't you finished",
+      "Have you not finished"
+     ],
+     "commonWrong": [
+      {
+       "text": "Don't you finish",
+       "mistake": "aux_no_do"
+      },
+      {
+       "text": "You haven't finished",
+       "mistake": "word_order_q"
+      },
+      {
+       "text": "Haven't you finish",
+       "mistake": "base_after_aux"
+      }
+     ],
+     "explanation": {
+      "en": "Surprise with the present perfect: Haven't you finished...?",
+      "fr": "Surprise au present perfect : Haven't you finished... ?"
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq06",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Do not you think it's too expensive?",
+     "answers": [
+      "Don't you think it's too expensive?",
+      "Do you not think it's too expensive?"
+     ],
+     "mistake": "negative_q_form",
+     "explanation": {
+      "en": "Don't you...? or, more formal, Do you not...?",
+      "fr": "Don't you... ? ou, plus soutenu, Do you not... ?"
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq07",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Make it a negative question to show surprise.",
+      "fr": "Transformez en question négative pour exprimer la surprise."
+     },
+     "prompt": "You know the answer.",
+     "answers": [
+      "Don't you know the answer?",
+      "Do you not know the answer?"
+     ],
+     "commonWrong": [
+      {
+       "text": "You don't know the answer?",
+       "mistake": "word_order_q"
+      },
+      {
+       "text": "Don't you knowing the answer?",
+       "mistake": "base_after_aux"
+      },
+      {
+       "text": "Do not you know the answer?",
+       "mistake": "negative_q_form"
+      }
+     ],
+     "explanation": {
+      "en": "Don't + you + know.",
+      "fr": "Don't + you + know."
+     },
+     "unit": "negative_questions"
+    },
+    {
+     "id": "nq08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Tu n'aimes pas le café ?' 'Si !' In English: ___",
+     "options": [
+      {
+       "text": "Yes, I do!",
+       "correct": true
+      },
+      {
+       "text": "Si!",
+       "correct": false,
+       "mistake": "negative_q_use"
+      },
+      {
+       "text": "No, I do!",
+       "correct": false,
+       "mistake": "negative_q_use"
+      },
+      {
+       "text": "No, I don't!",
+       "correct": false,
+       "mistake": "negative_q_use"
+      }
+     ],
+     "explanation": {
+      "en": "You do like coffee: Yes, I do!",
+      "fr": "Vous aimez le café : Yes, I do!"
+     },
+     "unit": "negative_questions"
+    }
+   ]
+  },
+  {
+   "id": "indirect_questions",
+   "name": {
+    "en": "Indirect questions",
+    "fr": "Questions indirectes"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Indirect questions (Can you tell me where..., Do you know if...) are more polite. After the opening phrase, use statement order and no do: Can you tell me where the station is?",
+    "fr": "Les questions indirectes (Can you tell me where..., Do you know if...) sont plus polies. Après la formule d'introduction, on emploie l'ordre de l'affirmation, sans do : Can you tell me where the station is?"
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "Can you tell me / Do you know + wh- word + subject + verb?",
+      "fr": "Can you tell me / Do you know + mot en wh- + sujet + verbe ?"
+     },
+     "examples": [
+      "Can you tell me where the station is?",
+      "Do you know what time the shop opens?"
+     ],
+     "label": {
+      "en": "Wh- questions",
+      "fr": "Questions en wh-"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "I don't know / I'm not sure + if / whether + subject + verb",
+      "fr": "I don't know / I'm not sure + if / whether + sujet + verbe"
+     },
+     "examples": [
+      "I'm not sure whether the meeting is today or tomorrow.",
+      "I don't know if she's coming."
+     ],
+     "label": {
+      "en": "Yes / no: if, whether",
+      "fr": "Fermées : if, whether"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "Could you tell me + how much / when... + subject + verb?",
+      "fr": "Could you tell me + how much / when... + sujet + verbe ?"
+     },
+     "examples": [
+      "Could you tell me how much this costs?",
+      "Do you know when they'll arrive?"
+     ],
+     "label": {
+      "en": "Polite openings",
+      "fr": "Formules polies"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Direct: Where is the station? → Indirect: ...where the station is. Direct: What time does it open? → ...what time it opens (do disappears, the verb takes -s). Yes / no questions use if or whether: Is she coming? → ...if she's coming.",
+    "fr": "Directe : Where is the station? → Indirecte : ...where the station is. Directe : What time does it open? → ...what time it opens (do disparaît, le verbe prend -s). Les questions fermées prennent if ou whether : Is she coming? → ...if she's coming."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Polite requests to strangers",
+      "fr": "Demandes polies à des inconnus"
+     },
+     "example": "Excuse me, could you tell me where the toilets are?"
+    },
+    {
+     "label": {
+      "en": "Emails and phone calls",
+      "fr": "E-mails et appels"
+     },
+     "example": "I'd like to know whether the order has been sent."
+    },
+    {
+     "label": {
+      "en": "Saying what you don't know",
+      "fr": "Dire ce qu'on ne sait pas"
+     },
+     "example": "I'm not sure what he wants."
+    },
+    {
+     "label": {
+      "en": "Thinking aloud",
+      "fr": "Réfléchir à voix haute"
+     },
+     "example": "I wonder if she's coming to the party."
+    }
+   ],
+   "signalWords": [
+    "Can you tell me",
+    "Do you know",
+    "I wonder",
+    "I'd like to know",
+    "if",
+    "whether"
+   ],
+   "frenchTip": {
+    "en": "French indirect questions also use statement order (Je me demande ce qu'il veut), so the order feels natural; the trap is keeping do or the question order from the direct question: I wonder what he wants (not 'what does he want').",
+    "fr": "En français aussi, la question indirecte prend l'ordre de l'affirmation (Je me demande ce qu'il veut), donc l'ordre paraît naturel ; le piège est de garder do ou l'inversion de la question directe : I wonder what he wants (et non « what does he want »)."
+   },
+   "commonMistakes": [
+    "indirect_order",
+    "indirect_do",
+    "if_whether"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Pouvez-vous me dire où est la gare ?'",
+       "fr": "« Pouvez-vous me dire où est la gare ? »"
+      },
+      "back": "Can you tell me where the station is?"
+     },
+     {
+      "front": {
+       "en": "'Savez-vous à quelle heure ouvre le magasin ?'",
+       "fr": "« Savez-vous à quelle heure ouvre le magasin ? »"
+      },
+      "back": "Do you know what time the shop opens?"
+     },
+     {
+      "front": {
+       "en": "'Je me demande si elle vient.'",
+       "fr": "« Je me demande si elle vient. »"
+      },
+      "back": "I wonder if / whether she's coming."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "You are writing to a hotel. Turn three direct questions (price, check-in time, parking) into polite indirect questions.",
+      "fr": "Vous écrivez à un hôtel. Transformez trois questions directes (prix, heure d'arrivée, parking) en questions indirectes polies."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "iq01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Can you tell me where ___?",
+     "options": [
+      {
+       "text": "the station is",
+       "correct": true
+      },
+      {
+       "text": "is the station",
+       "correct": false,
+       "mistake": "indirect_order"
+      },
+      {
+       "text": "the station it is",
+       "correct": false,
+       "mistake": "indirect_order"
+      },
+      {
+       "text": "does the station be",
+       "correct": false,
+       "mistake": "indirect_do"
+      }
+     ],
+     "explanation": {
+      "en": "Indirect question: statement order, the station is.",
+      "fr": "Question indirecte : ordre de l'affirmation, the station is."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq02",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Do you know what time does the shop open?",
+     "answers": [
+      "Do you know what time the shop opens?"
+     ],
+     "mistake": "indirect_do",
+     "explanation": {
+      "en": "No does: the shop opens.",
+      "fr": "Pas de does : the shop opens."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq03",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I wonder ___ (if / she / come) to the party.",
+     "answers": [
+      "if she's coming",
+      "if she is coming",
+      "if she will come",
+      "if she'll come",
+      "whether she's coming",
+      "whether she is coming",
+      "whether she will come",
+      "whether she'll come"
+     ],
+     "commonWrong": [
+      {
+       "text": "is she coming",
+       "mistake": "indirect_order"
+      },
+      {
+       "text": "will she come",
+       "mistake": "indirect_order"
+      },
+      {
+       "text": "she is coming",
+       "mistake": "if_whether"
+      }
+     ],
+     "explanation": {
+      "en": "yes / no question: if + statement order.",
+      "fr": "question fermée : if + ordre de l'affirmation."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq04",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Begin with 'Could you tell me...'.",
+      "fr": "Commencez par « Could you tell me... »."
+     },
+     "prompt": "How much does this cost?",
+     "answers": [
+      "Could you tell me how much this costs?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Could you tell me how much does this cost?",
+       "mistake": "indirect_do"
+      },
+      {
+       "text": "Could you tell me how much this cost?",
+       "mistake": "indirect_do"
+      }
+     ],
+     "explanation": {
+      "en": "does disappears and cost takes -s: this costs.",
+      "fr": "does disparaît et cost prend -s : this costs."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'm not sure ___ the meeting is today or tomorrow.",
+     "options": [
+      {
+       "text": "whether",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "if_whether"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "if_whether"
+      },
+      {
+       "text": "does",
+       "correct": false,
+       "mistake": "indirect_do"
+      }
+     ],
+     "explanation": {
+      "en": "A choice with or: whether.",
+      "fr": "Une alternative avec or : whether."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq06",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Can you tell me where is the toilet?",
+     "answers": [
+      "Can you tell me where the toilet is?"
+     ],
+     "mistake": "indirect_order",
+     "explanation": {
+      "en": "Statement order: where the toilet is.",
+      "fr": "Ordre de l'affirmation : where the toilet is."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq07",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Begin with 'I'd like to know...'.",
+      "fr": "Commencez par « I'd like to know... »."
+     },
+     "prompt": "Did they sign the contract?",
+     "answers": [
+      "I'd like to know if they signed the contract.",
+      "I'd like to know whether they signed the contract.",
+      "I would like to know if they signed the contract.",
+      "I would like to know whether they signed the contract.",
+      "I'd like to know if they have signed the contract.",
+      "I'd like to know whether they have signed the contract.",
+      "I'd like to know whether or not they signed the contract."
+     ],
+     "commonWrong": [
+      {
+       "text": "I'd like to know did they sign the contract.",
+       "mistake": "indirect_order"
+      },
+      {
+       "text": "I'd like to know if did they sign the contract.",
+       "mistake": "indirect_do"
+      },
+      {
+       "text": "I'd like to know they signed the contract.",
+       "mistake": "if_whether"
+      }
+     ],
+     "explanation": {
+      "en": "yes / no question: if / whether, no did, past verb signed.",
+      "fr": "question fermée : if / whether, sans did, verbe au passé signed."
+     },
+     "unit": "indirect_questions"
+    },
+    {
+     "id": "iq08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "'Je me demande ce qu'il veut.' In English: I wonder ___",
+     "options": [
+      {
+       "text": "what he wants.",
+       "correct": true
+      },
+      {
+       "text": "what does he want.",
+       "correct": false,
+       "mistake": "indirect_do"
+      },
+      {
+       "text": "what he does want.",
+       "correct": false,
+       "mistake": "indirect_do"
+      },
+      {
+       "text": "what wants he.",
+       "correct": false,
+       "mistake": "indirect_order"
+      }
+     ],
+     "explanation": {
+      "en": "Statement order, no does: what he wants.",
+      "fr": "Ordre de l'affirmation, sans does : what he wants."
+     },
+     "unit": "indirect_questions"
+    }
+   ]
+  },
+  {
+   "id": "question_tags",
+   "name": {
+    "en": "Question tags",
+    "fr": "Les question tags"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A question tag (isn't it?, don't you?, did they?) turns a statement into a question, like n'est-ce pas. Repeat the auxiliary, change positive to negative or negative to positive, and use a pronoun.",
+    "fr": "Un question tag (isn't it?, don't you?, did they?) transforme une affirmation en question, comme n'est-ce pas. On reprend l'auxiliaire, on inverse affirmatif et négatif, et on emploie un pronom."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "positive sentence, negative tag?",
+      "fr": "phrase affirmative, tag négatif ?"
+     },
+     "examples": [
+      "You're French, aren't you?",
+      "She works in marketing, doesn't she?"
+     ],
+     "label": {
+      "en": "Positive → negative tag",
+      "fr": "Affirmatif → tag négatif"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "negative sentence, positive tag?",
+      "fr": "phrase négative, tag affirmatif ?"
+     },
+     "examples": [
+      "They didn't come, did they?",
+      "You can't swim, can you?"
+     ],
+     "label": {
+      "en": "Negative → positive tag",
+      "fr": "Négatif → tag affirmatif"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "special: I am → aren't I? · Let's → shall we? · imperative → will you? · nobody → they",
+      "fr": "particuliers : I am → aren't I? · Let's → shall we? · impératif → will you? · nobody → they"
+     },
+     "examples": [
+      "I'm late, aren't I?",
+      "Let's take a break, shall we?"
+     ],
+     "label": {
+      "en": "Special tags",
+      "fr": "Tags particuliers"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Use the auxiliary of the sentence (be, have, can, will...). With no auxiliary, use do / does / did: You live here, don't you? You've met Paul, haven't you? Falling intonation = checking; rising = a real question.",
+    "fr": "On reprend l'auxiliaire de la phrase (be, have, can, will...). S'il n'y en a pas, do / does / did : You live here, don't you? You've met Paul, haven't you? Intonation descendante = on vérifie ; montante = vraie question."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Checking something you think is true",
+      "fr": "Vérifier ce qu'on croit vrai"
+     },
+     "example": "The meeting's at ten, isn't it?"
+    },
+    {
+     "label": {
+      "en": "Making conversation",
+      "fr": "Engager la conversation"
+     },
+     "example": "It's cold today, isn't it?"
+    },
+    {
+     "label": {
+      "en": "Polite requests",
+      "fr": "Demandes polies"
+     },
+     "example": "You couldn't help me, could you?"
+    },
+    {
+     "label": {
+      "en": "Suggestions",
+      "fr": "Suggestions"
+     },
+     "example": "Let's take a break, shall we?"
+    }
+   ],
+   "signalWords": [
+    "isn't it",
+    "don't you",
+    "did they",
+    "aren't I",
+    "shall we"
+   ],
+   "frenchTip": {
+    "en": "French n'est-ce pas (or hein, non ?) never changes. English tags change with the auxiliary and the subject: It's sunny, isn't it? You work here, don't you? She can drive, can't she?",
+    "fr": "N'est-ce pas (ou hein, non ?) ne change jamais. En anglais, le tag change avec l'auxiliaire et le sujet : It's sunny, isn't it? You work here, don't you? She can drive, can't she?"
+   },
+   "commonMistakes": [
+    "tag_form",
+    "tag_aux",
+    "tag_special",
+    "french_questions"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Tu es français, n'est-ce pas ?'",
+       "fr": "« Tu es français, n'est-ce pas ? »"
+      },
+      "back": "You're French, aren't you?"
+     },
+     {
+      "front": {
+       "en": "'Ils ne sont pas venus, si ?'",
+       "fr": "« Ils ne sont pas venus, si ? »"
+      },
+      "back": "They didn't come, did they?"
+     },
+     {
+      "front": {
+       "en": "I'm late, ...?",
+       "fr": "I'm late, ... ?"
+      },
+      "back": "I'm late, aren't I?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write four sentences you could say to start a conversation with a colleague, each ending with a tag. Use be, do, have and a modal.",
+      "fr": "Écrivez quatre phrases pour engager la conversation avec un collègue, chacune avec un tag. Employez be, do, have et un modal."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "tg01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "You're French, ___?",
+     "options": [
+      {
+       "text": "aren't you",
+       "correct": true
+      },
+      {
+       "text": "are you",
+       "correct": false,
+       "mistake": "tag_form"
+      },
+      {
+       "text": "isn't it",
+       "correct": false,
+       "mistake": "tag_form"
+      },
+      {
+       "text": "don't you",
+       "correct": false,
+       "mistake": "tag_aux"
+      }
+     ],
+     "explanation": {
+      "en": "Positive be sentence: negative tag with be, aren't you.",
+      "fr": "Phrase affirmative avec be : tag négatif avec be, aren't you."
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She works in marketing, ___?",
+     "answers": [
+      "doesn't she",
+      "does she not"
+     ],
+     "commonWrong": [
+      {
+       "text": "isn't it",
+       "mistake": "tag_form"
+      },
+      {
+       "text": "isn't she",
+       "mistake": "tag_aux"
+      },
+      {
+       "text": "don't she",
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "does she",
+       "mistake": "tag_form"
+      }
+     ],
+     "explanation": {
+      "en": "No auxiliary, she, present: doesn't she.",
+      "fr": "Pas d'auxiliaire, she, présent : doesn't she."
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "They didn't come, ___?",
+     "options": [
+      {
+       "text": "did they",
+       "correct": true
+      },
+      {
+       "text": "didn't they",
+       "correct": false,
+       "mistake": "tag_form"
+      },
+      {
+       "text": "do they",
+       "correct": false,
+       "mistake": "tag_aux"
+      },
+      {
+       "text": "weren't they",
+       "correct": false,
+       "mistake": "tag_aux"
+      }
+     ],
+     "explanation": {
+      "en": "Negative sentence: positive tag, did they.",
+      "fr": "Phrase négative : tag affirmatif, did they."
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "You've met Paul, didn't you?",
+     "answers": [
+      "You've met Paul, haven't you?",
+      "You have met Paul, haven't you?"
+     ],
+     "mistake": "tag_aux",
+     "explanation": {
+      "en": "You've = you have: haven't you.",
+      "fr": "You've = you have : haven't you."
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I'm late, ___?",
+     "options": [
+      {
+       "text": "aren't I",
+       "correct": true
+      },
+      {
+       "text": "amn't I",
+       "correct": false,
+       "mistake": "tag_special"
+      },
+      {
+       "text": "isn't it",
+       "correct": false,
+       "mistake": "tag_form"
+      },
+      {
+       "text": "aren't you",
+       "correct": false,
+       "mistake": "tag_form"
+      }
+     ],
+     "explanation": {
+      "en": "I am → aren't I?",
+      "fr": "I am → aren't I?"
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Let's take a break, ___?",
+     "answers": [
+      "shall we"
+     ],
+     "commonWrong": [
+      {
+       "text": "don't we",
+       "mistake": "tag_special"
+      },
+      {
+       "text": "won't we",
+       "mistake": "tag_special"
+      },
+      {
+       "text": "let's we",
+       "mistake": "tag_special"
+      },
+      {
+       "text": "aren't we",
+       "mistake": "tag_special"
+      }
+     ],
+     "explanation": {
+      "en": "Let's → shall we?",
+      "fr": "Let's → shall we?"
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Nobody called, ___?",
+     "options": [
+      {
+       "text": "did they",
+       "correct": true
+      },
+      {
+       "text": "didn't they",
+       "correct": false,
+       "mistake": "tag_special"
+      },
+      {
+       "text": "did he",
+       "correct": false,
+       "mistake": "tag_special"
+      },
+      {
+       "text": "did nobody",
+       "correct": false,
+       "mistake": "tag_special"
+      }
+     ],
+     "explanation": {
+      "en": "nobody is negative and becomes they: did they.",
+      "fr": "nobody est négatif et devient they : did they."
+     },
+     "unit": "question_tags"
+    },
+    {
+     "id": "tg08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Il fait beau, n'est-ce pas ?' In English: It's sunny, ___",
+     "options": [
+      {
+       "text": "isn't it?",
+       "correct": true
+      },
+      {
+       "text": "is it?",
+       "correct": false,
+       "mistake": "tag_form"
+      },
+      {
+       "text": "no?",
+       "correct": false,
+       "mistake": "french_questions"
+      },
+      {
+       "text": "isn't this?",
+       "correct": false,
+       "mistake": "tag_form"
+      }
+     ],
+     "explanation": {
+      "en": "It is → isn't it?",
+      "fr": "It is → isn't it?"
+     },
+     "unit": "question_tags"
+    }
+   ]
+  },
+  {
+   "id": "short_replies",
+   "name": {
+    "en": "So do I, neither do I, and reply questions",
+    "fr": "So do I, neither do I, et questions en écho"
+   },
+   "group": "other",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Short replies reuse the auxiliary. So do I = me too; Neither do I = me neither. Reply questions (Are you? Has she?) show interest or surprise.",
+    "fr": "Les réponses courtes reprennent l'auxiliaire. So do I = moi aussi ; Neither do I = moi non plus. Les questions en écho (Are you? Has she?) montrent l'intérêt ou la surprise."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "So + auxiliary + subject",
+      "fr": "So + auxiliaire + sujet"
+     },
+     "examples": [
+      "I love jazz. So do I.",
+      "I went to Rome last year. So did my sister."
+     ],
+     "label": {
+      "en": "So: me too",
+      "fr": "So : moi aussi"
+     }
+    },
+    "negative": {
+     "pattern": {
+      "en": "Neither / Nor + auxiliary (positive) + subject",
+      "fr": "Neither / Nor + auxiliaire (affirmatif) + sujet"
+     },
+     "examples": [
+      "I can't swim. Neither can I.",
+      "I don't eat meat. Nor does my husband."
+     ],
+     "label": {
+      "en": "Neither / Nor: me neither",
+      "fr": "Neither / Nor : moi non plus"
+     }
+    },
+    "question": {
+     "pattern": {
+      "en": "reply question: auxiliary + pronoun?",
+      "fr": "question en écho : auxiliaire + pronom ?"
+     },
+     "examples": [
+      "I'm getting married! Are you?",
+      "She's left the company. Has she?"
+     ],
+     "label": {
+      "en": "Reply questions",
+      "fr": "Questions en écho"
+     }
+    }
+   },
+   "formNote": {
+    "en": "Use the auxiliary of the first sentence: I've never been. Neither have I. With no auxiliary, use do / does / did. After neither, the auxiliary is positive (Neither can I, not 'Neither can't I'). In speech, Me too and Me neither are fine.",
+    "fr": "On reprend l'auxiliaire de la première phrase : I've never been. Neither have I. S'il n'y en a pas, do / does / did. Après neither, l'auxiliaire est affirmatif (Neither can I, et non « Neither can't I »). À l'oral, Me too et Me neither conviennent."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Agreeing: me too",
+      "fr": "Être d'accord : moi aussi"
+     },
+     "example": "I'm tired. So am I."
+    },
+    {
+     "label": {
+      "en": "Agreeing: me neither",
+      "fr": "Être d'accord : moi non plus"
+     },
+     "example": "I wasn't at the meeting. Neither was I."
+    },
+    {
+     "label": {
+      "en": "Showing interest",
+      "fr": "Montrer de l'intérêt"
+     },
+     "example": "I've just been to Japan. Have you? How was it?"
+    },
+    {
+     "label": {
+      "en": "Talking about someone else",
+      "fr": "Parler de quelqu'un d'autre"
+     },
+     "example": "I don't eat meat. Nor does my husband."
+    }
+   ],
+   "signalWords": [
+    "So do I",
+    "Neither can I",
+    "Nor does she",
+    "Are you?",
+    "Has she?"
+   ],
+   "frenchTip": {
+    "en": "Moi aussi / moi non plus never change in French. In English, the auxiliary changes: So am I, So do I, So have I, Neither can I. Ah bon ? can be a reply question: Are you? Did she? Have they?",
+    "fr": "Moi aussi / moi non plus ne changent jamais en français. En anglais, l'auxiliaire change : So am I, So do I, So have I, Neither can I. « Ah bon ? » peut se dire avec une question en écho : Are you? Did she? Have they?"
+   },
+   "commonMistakes": [
+    "so_neither",
+    "reply_question",
+    "aux_agreement"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'adore le jazz.' 'Moi aussi.'",
+       "fr": "« J'adore le jazz. » « Moi aussi. »"
+      },
+      "back": "I love jazz. So do I."
+     },
+     {
+      "front": {
+       "en": "'Je ne sais pas nager.' 'Moi non plus.'",
+       "fr": "« Je ne sais pas nager. » « Moi non plus. »"
+      },
+      "back": "I can't swim. Neither can I."
+     },
+     {
+      "front": {
+       "en": "'Elle a quitté l'entreprise.' 'Ah bon ?'",
+       "fr": "« Elle a quitté l'entreprise. » « Ah bon ? »"
+      },
+      "back": "She's left the company. Has she?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five sentences about yourself (likes, abilities, past trips). For each one, write a reply with So... or Neither... and a reply question.",
+      "fr": "Écrivez cinq phrases sur vous (goûts, capacités, voyages). Pour chacune, écrivez une réponse avec So... ou Neither... et une question en écho."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rp01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'I love jazz.' '___ I.'",
+     "options": [
+      {
+       "text": "So do",
+       "correct": true
+      },
+      {
+       "text": "So am",
+       "correct": false,
+       "mistake": "so_neither"
+      },
+      {
+       "text": "Neither do",
+       "correct": false,
+       "mistake": "so_neither"
+      },
+      {
+       "text": "Too do",
+       "correct": false,
+       "mistake": "so_neither"
+      }
+     ],
+     "explanation": {
+      "en": "love has no auxiliary: So do I.",
+      "fr": "love n'a pas d'auxiliaire : So do I."
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'I can't swim.' '___'",
+     "options": [
+      {
+       "text": "Neither can I.",
+       "correct": true
+      },
+      {
+       "text": "So can't I.",
+       "correct": false,
+       "mistake": "so_neither"
+      },
+      {
+       "text": "Neither can't I.",
+       "correct": false,
+       "mistake": "so_neither"
+      },
+      {
+       "text": "Me too can't.",
+       "correct": false,
+       "mistake": "so_neither"
+      }
+     ],
+     "explanation": {
+      "en": "Negative with can: Neither can I.",
+      "fr": "Négatif avec can : Neither can I."
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'I've never been to Japan.' 'Neither ___ (I).'",
+     "answers": [
+      "have I"
+     ],
+     "commonWrong": [
+      {
+       "text": "I have",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "haven't I",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "do I",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "did I",
+       "mistake": "so_neither"
+      }
+     ],
+     "explanation": {
+      "en": "I've = I have: Neither have I.",
+      "fr": "I've = I have : Neither have I."
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp04",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I went to Rome last year, and so went my sister.",
+     "answers": [
+      "I went to Rome last year, and so did my sister."
+     ],
+     "mistake": "so_neither",
+     "explanation": {
+      "en": "Past simple, no auxiliary: so did.",
+      "fr": "Prétérit sans auxiliaire : so did."
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'I'm getting married!' '___ Congratulations!'",
+     "options": [
+      {
+       "text": "Are you?",
+       "correct": true
+      },
+      {
+       "text": "Do you?",
+       "correct": false,
+       "mistake": "reply_question"
+      },
+      {
+       "text": "Is it?",
+       "correct": false,
+       "mistake": "reply_question"
+      },
+      {
+       "text": "Really you are?",
+       "correct": false,
+       "mistake": "reply_question"
+      }
+     ],
+     "explanation": {
+      "en": "I'm = I am: Are you?",
+      "fr": "I'm = I am : Are you?"
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'She's left the company.' '___ (she)? When?'",
+     "answers": [
+      "Has she"
+     ],
+     "commonWrong": [
+      {
+       "text": "Is she",
+       "mistake": "reply_question"
+      },
+      {
+       "text": "Did she",
+       "mistake": "reply_question"
+      },
+      {
+       "text": "Does she",
+       "mistake": "reply_question"
+      }
+     ],
+     "explanation": {
+      "en": "She's left = she has left: Has she?",
+      "fr": "She's left = she has left : Has she?"
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "'I don't eat meat.' 'Nor ___ my husband.'",
+     "options": [
+      {
+       "text": "does",
+       "correct": true
+      },
+      {
+       "text": "do",
+       "correct": false,
+       "mistake": "aux_agreement"
+      },
+      {
+       "text": "doesn't",
+       "correct": false,
+       "mistake": "so_neither"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "so_neither"
+      }
+     ],
+     "explanation": {
+      "en": "my husband = he: Nor does.",
+      "fr": "my husband = he : Nor does."
+     },
+     "unit": "short_replies"
+    },
+    {
+     "id": "rp08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Agree with So or Neither.",
+      "fr": "Dites « moi aussi / moi non plus » avec So ou Neither."
+     },
+     "prompt": "I wasn't at the meeting.",
+     "answers": [
+      "Neither was I.",
+      "Nor was I.",
+      "Neither was I",
+      "Me neither."
+     ],
+     "commonWrong": [
+      {
+       "text": "Neither I was.",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "So wasn't I.",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "Neither wasn't I.",
+       "mistake": "so_neither"
+      },
+      {
+       "text": "So was I.",
+       "mistake": "so_neither"
+      }
+     ],
+     "explanation": {
+      "en": "Negative with was: Neither was I.",
+      "fr": "Négatif avec was : Neither was I."
+     },
+     "unit": "short_replies"
+    }
+   ]
+  }
+ ]
+}

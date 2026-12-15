@@ -1,0 +1,2828 @@
+{
+ "meta": {
+  "topic": "prepositions",
+  "title": {
+   "en": "English prepositions of time and place: content bank",
+   "fr": "Les prépositions de temps et de lieu en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "time": {
+    "en": "Time",
+    "fr": "Le temps"
+   },
+   "place": {
+    "en": "Place and movement",
+    "fr": "Lieu et mouvement"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_preposition' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 24,
+   "byLevel": {
+    "A1": 5,
+    "A2": 18,
+    "B1": 24,
+    "B2": 8,
+    "C1": 1
+   },
+   "byType": {
+    "gap": 13,
+    "mcq": 30,
+    "fix": 9,
+    "transform": 4
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_preposition": {
+   "en": "Check what kind of word follows: a clock time or a point (at), a day or a surface (on), a longer period or an enclosed space (in), a duration (for), a starting point (since), a deadline (by).",
+   "fr": "Regardez ce qui suit : une heure ou un point (at), un jour ou une surface (on), une période plus longue ou un espace fermé (in), une durée (for), un point de départ (since), une date limite (by)."
+  },
+  "at_clock": {
+   "en": "At + clock times and points in time: at 9 o'clock, at noon, at night, at the weekend (British; on the weekend in American English), at Christmas, at the moment.",
+   "fr": "At + une heure ou un moment précis : at 9 o'clock, at noon, at night, at the weekend (britannique ; on the weekend en américain), at Christmas, at the moment."
+  },
+  "on_days": {
+   "en": "On + days and dates: on Monday, on Friday mornings, on 12 March, on my birthday, on Christmas Day.",
+   "fr": "On + jours et dates : on Monday, on Friday mornings, on 12 March, on my birthday, on Christmas Day."
+  },
+  "in_periods": {
+   "en": "In + months, years, seasons, centuries and parts of the day: in August, in 1995, in summer, in the morning, in the 1990s.",
+   "fr": "In + mois, années, saisons, siècles et parties de la journée : in August, in 1995, in summer, in the morning, in the 1990s."
+  },
+  "no_prep_next_last": {
+   "en": "No preposition before next, last, this, every, tomorrow, yesterday: next Monday, last year, this morning, every Friday (not 'on next Monday').",
+   "fr": "Pas de préposition devant next, last, this, every, tomorrow, yesterday : next Monday, last year, this morning, every Friday (et non « on next Monday »)."
+  },
+  "for_since": {
+   "en": "For + a length of time (for ten years, for two hours). Since + the starting point (since 2019, since Monday, since I was a child). Both usually go with the present perfect.",
+   "fr": "For + une durée (for ten years, for two hours). Since + le point de départ (since 2019, since Monday, since I was a child). Les deux s'emploient en général avec le present perfect."
+  },
+  "during_while": {
+   "en": "During + a noun (during the film, during the meeting). While + subject + verb (while you were out, while I was working).",
+   "fr": "During + un nom (during the film, during the meeting). While + sujet + verbe (while you were out, while I was working)."
+  },
+  "ago_form": {
+   "en": "Ago goes after the period and takes the past simple: I met her ten years ago (not 'since ten years' or 'there are ten years').",
+   "fr": "Ago se place après la durée et s'emploie avec le prétérit : I met her ten years ago (et non « since ten years » ni « there are ten years »)."
+  },
+  "by_until": {
+   "en": "By = not later than, a deadline (send it by Friday). Until / till = up to that moment, something continues (the shop is open until 8; I'll wait until six).",
+   "fr": "By = au plus tard, une date limite (send it by Friday). Until / till = jusqu'à ce moment, une action qui continue (the shop is open until 8 ; I'll wait until six)."
+  },
+  "on_time_in_time": {
+   "en": "On time = at the planned time, punctual (the train left on time). In time = early enough, before it's too late (we got there just in time).",
+   "fr": "On time = à l'heure prévue, ponctuel (the train left on time). In time = assez tôt, avant qu'il soit trop tard (we got there just in time)."
+  },
+  "at_point": {
+   "en": "At + a point or a place where something happens: at home, at work, at the station, at the door, at the bus stop, at a meeting, at the doctor's.",
+   "fr": "At + un point ou un lieu où se passe quelque chose : at home, at work, at the station, at the door, at the bus stop, at a meeting, at the doctor's."
+  },
+  "in_enclosed": {
+   "en": "In + an enclosed space or an area: in the room, in the car, in Lyon, in France, in the city centre, in the garden.",
+   "fr": "In + un espace fermé ou une zone : in the room, in the car, in Lyon, in France, in the city centre, in the garden."
+  },
+  "on_surface": {
+   "en": "On + a surface or a line: on the table, on the wall, on the sofa, on the floor, on the third floor, on the coast. Also on public transport: on the bus, on the train, on a plane.",
+   "fr": "On + une surface ou une ligne : on the table, on the wall, on the sofa, on the floor, on the third floor, on the coast. Et pour les transports en commun : on the bus, on the train, on a plane."
+  },
+  "arrive_in_at": {
+   "en": "Arrive in + a city or country (arrive in Paris), arrive at + a building or a point (arrive at the hotel, at the airport). Never 'arrive to'.",
+   "fr": "Arrive in + une ville ou un pays (arrive in Paris), arrive at + un bâtiment ou un point (arrive at the hotel, at the airport). Jamais « arrive to »."
+  },
+  "go_home": {
+   "en": "Home takes no to after verbs of movement: go home, come home, get home (not 'go to home'). But: at home (no movement).",
+   "fr": "Home ne prend pas to après un verbe de mouvement : go home, come home, get home (et non « go to home »). Mais : at home (sans mouvement)."
+  },
+  "into_onto": {
+   "en": "Into and onto show movement from outside to inside or onto a surface: walk into the room, jump onto the stage. For a position with no movement, use in or on: the keys are on the table.",
+   "fr": "Into et onto expriment un mouvement vers l'intérieur ou sur une surface : walk into the room, jump onto the stage. Pour une position sans mouvement, on emploie in ou on : the keys are on the table."
+  },
+  "transport_by": {
+   "en": "By + transport, with no article: by car, by bike, by train, by plane. But on foot, and in my car / on the 8:15 train when there is an article or a possessive.",
+   "fr": "By + moyen de transport, sans article : by car, by bike, by train, by plane. Mais on foot, et in my car / on the 8:15 train avec un article ou un possessif."
+  },
+  "get_in_on": {
+   "en": "Get in / get out of a car or a taxi (small, you sit down). Get on / get off a bus, train, plane or bike (big, or you stand / sit on it).",
+   "fr": "Get in / get out of pour une voiture ou un taxi (petit, on s'assoit). Get on / get off pour un bus, un train, un avion ou un vélo (grand, ou on est dessus)."
+  },
+  "position_words": {
+   "en": "Next to (à côté de), between A and B (entre deux), among (parmi plusieurs), opposite (en face de, de l'autre côté), in front of (devant), behind (derrière), above (au-dessus de), under / below (sous).",
+   "fr": "Next to (à côté de), between A and B (entre deux), among (parmi plusieurs), opposite (en face de, de l'autre côté), in front of (devant), behind (derrière), above (au-dessus de), under / below (sous)."
+  },
+  "fixed_phrases": {
+   "en": "Some phrases are fixed: at the top / bottom / end / beginning (of), in the end (= finally), in the photo / picture, on the phone, on the internet, on TV, at university, at school.",
+   "fr": "Certaines expressions sont figées : at the top / bottom / end / beginning (of), in the end (= finalement), in the photo / picture, on the phone, on the internet, on TV, at university, at school."
+  },
+  "french_a": {
+   "en": "French à has several translations: at for a point (à la gare = at the station, à 9 h = at 9), in for a city or country (à Paris = in Paris), to for movement (je vais à Paris = I'm going to Paris).",
+   "fr": "Le « à » français a plusieurs traductions : at pour un point (à la gare = at the station, à 9 h = at 9), in pour une ville ou un pays (à Paris = in Paris), to pour un déplacement (je vais à Paris = I'm going to Paris)."
+  },
+  "french_dans": {
+   "en": "Dans is not always in: dans le bus / le train = on the bus / the train; dans deux semaines = in two weeks (after two weeks from now); dans la rue = in (or on) the street.",
+   "fr": "« Dans » ne se traduit pas toujours par in : dans le bus / le train = on the bus / the train ; dans deux semaines = in two weeks (d'ici deux semaines) ; dans la rue = in (ou on) the street."
+  },
+  "french_depuis": {
+   "en": "Depuis + present in French becomes the present perfect + for / since in English: J'attends depuis deux heures = I've been waiting for two hours. Depuis 2019 = since 2019. Never 'from' or the present simple.",
+   "fr": "Depuis + présent devient en anglais present perfect + for / since : J'attends depuis deux heures = I've been waiting for two hours. Depuis 2019 = since 2019. Jamais « from » ni le présent simple."
+  },
+  "french_pendant": {
+   "en": "Pendant + a length of time = for (pendant trois ans = for three years). Pendant + a noun = during (pendant le film = during the film). Pendant que + clause = while.",
+   "fr": "Pendant + une durée = for (pendant trois ans = for three years). Pendant + un nom = during (pendant le film = during the film). Pendant que + proposition = while."
+  }
+ },
+ "units": [
+  {
+   "id": "in_on_at_time",
+   "name": {
+    "en": "In, on and at for time",
+    "fr": "In, on et at pour le temps"
+   },
+   "group": "time",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "At for clock times and short points (at 9, at night), on for days and dates (on Monday, on 12 March), in for longer periods (in May, in 2024, in the morning). No preposition before next, last, this or every.",
+    "fr": "At pour l'heure et les moments précis (at 9, at night), on pour les jours et les dates (on Monday, on 12 March), in pour les périodes plus longues (in May, in 2024, in the morning). Pas de préposition devant next, last, this ou every."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "at",
+      "fr": "at"
+     },
+     "pattern": {
+      "en": "at + clock time · at night · at the weekend · at Christmas",
+      "fr": "at + heure · at night · at the weekend · at Christmas"
+     },
+     "examples": [
+      "The meeting starts at 9 o'clock.",
+      "I can't sleep at night."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "on",
+      "fr": "on"
+     },
+     "pattern": {
+      "en": "on + day · date · Friday morning · Christmas Day",
+      "fr": "on + jour · date · Friday morning · Christmas Day"
+     },
+     "examples": [
+      "My birthday is on 12 March.",
+      "I work from home on Friday mornings."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "in, or nothing",
+      "fr": "in, ou rien"
+     },
+     "pattern": {
+      "en": "in + month / year / season / the morning · next / last / this / every + no preposition",
+      "fr": "in + mois / année / saison / the morning · next / last / this / every + sans préposition"
+     },
+     "examples": [
+      "We go on holiday in August.",
+      "I'll see you next Monday."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "From small to big: at (a point), on (a day), in (a longer period). In the morning but on Monday morning, at night. At the weekend is British; Americans say on the weekend.",
+    "fr": "Du plus précis au plus large : at (un moment), on (un jour), in (une période plus longue). In the morning mais on Monday morning, at night. At the weekend est britannique ; les Américains disent on the weekend."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Appointments",
+      "fr": "Rendez-vous"
+     },
+     "example": "The meeting starts at 9 o'clock."
+    },
+    {
+     "label": {
+      "en": "Days and dates",
+      "fr": "Jours et dates"
+     },
+     "example": "My birthday is on 12 March."
+    },
+    {
+     "label": {
+      "en": "Months, years, seasons",
+      "fr": "Mois, années, saisons"
+     },
+     "example": "I was born in 1995."
+    },
+    {
+     "label": {
+      "en": "With next / last / every",
+      "fr": "Avec next / last / every"
+     },
+     "example": "We meet every Friday."
+    }
+   ],
+   "signalWords": [
+    "at 9",
+    "on Monday",
+    "in May",
+    "next week"
+   ],
+   "frenchTip": {
+    "en": "French uses à, le or en (à 9 h, le lundi, en mai). English has three words: at 9, on Monday, in May. Lundi prochain = next Monday, with no preposition.",
+    "fr": "Le français emploie à, le ou en (à 9 h, le lundi, en mai). L'anglais a trois mots : at 9, on Monday, in May. Lundi prochain = next Monday, sans préposition."
+   },
+   "commonMistakes": [
+    "at_clock",
+    "on_days",
+    "in_periods",
+    "no_prep_next_last",
+    "french_a"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'à 9 heures / le lundi / en mai'",
+       "fr": "« à 9 heures / le lundi / en mai »"
+      },
+      "back": "at 9 o'clock / on Monday / in May"
+     },
+     {
+      "front": {
+       "en": "'la nuit'",
+       "fr": "« la nuit »"
+      },
+      "back": "at night"
+     },
+     {
+      "front": {
+       "en": "'lundi prochain'",
+       "fr": "« lundi prochain »"
+      },
+      "back": "next Monday (no preposition)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your week: write five sentences with at, on, in and one with every or next.",
+      "fr": "Décrivez votre semaine : écrivez cinq phrases avec at, on, in et une avec every ou next."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "tm01",
+     "type": "gap",
+     "level": "A1",
+     "context": "work",
+     "prompt": "The meeting starts ___ 9 o'clock.",
+     "answers": [
+      "at"
+     ],
+     "commonWrong": [
+      {
+       "text": "on",
+       "mistake": "at_clock"
+      },
+      {
+       "text": "in",
+       "mistake": "at_clock"
+      },
+      {
+       "text": "to",
+       "mistake": "at_clock"
+      }
+     ],
+     "explanation": {
+      "en": "Clock time: at.",
+      "fr": "Une heure : at."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm02",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "My birthday is ___ 12 March.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "on_days"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "on_days"
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "on_days"
+      }
+     ],
+     "explanation": {
+      "en": "A date: on.",
+      "fr": "Une date : on."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm03",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "We usually go on holiday ___ August.",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "in_periods"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "in_periods"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "in_periods"
+      }
+     ],
+     "explanation": {
+      "en": "A month: in.",
+      "fr": "Un mois : in."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm04",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I'll see you on next Monday.",
+     "answers": [
+      "I'll see you next Monday.",
+      "I will see you next Monday."
+     ],
+     "mistake": "no_prep_next_last",
+     "explanation": {
+      "en": "No preposition before next.",
+      "fr": "Pas de préposition devant next."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I can't sleep ___ night.",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "at_clock"
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "at_clock"
+      },
+      {
+       "text": "by",
+       "correct": false,
+       "mistake": "at_clock"
+      }
+     ],
+     "explanation": {
+      "en": "at night (but in the morning).",
+      "fr": "at night (mais in the morning)."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm06",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I work from home ___ Friday mornings.",
+     "answers": [
+      "on"
+     ],
+     "commonWrong": [
+      {
+       "text": "in",
+       "mistake": "on_days"
+      },
+      {
+       "text": "at",
+       "mistake": "on_days"
+      }
+     ],
+     "explanation": {
+      "en": "A day + morning: on Friday mornings.",
+      "fr": "Un jour + morning : on Friday mornings."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm07",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "'Je suis né en 1995.' In English: I was born ___ 1995.",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "in_periods"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "in_periods"
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "in_periods"
+      }
+     ],
+     "explanation": {
+      "en": "A year: in.",
+      "fr": "Une année : in."
+     },
+     "unit": "in_on_at_time"
+    },
+    {
+     "id": "tm08",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We met in Christmas Day.",
+     "answers": [
+      "We met on Christmas Day."
+     ],
+     "mistake": "on_days",
+     "explanation": {
+      "en": "A specific day: on Christmas Day (but at Christmas).",
+      "fr": "Un jour précis : on Christmas Day (mais at Christmas)."
+     },
+     "unit": "in_on_at_time"
+    }
+   ]
+  },
+  {
+   "id": "for_since_during",
+   "name": {
+    "en": "For, since, during, ago",
+    "fr": "For, since, during, ago"
+   },
+   "group": "time",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "For + a length of time, since + the starting point, during + a noun, while + a clause, and ago after the period with the past simple.",
+    "fr": "For + une durée, since + le point de départ, during + un nom, while + une proposition, et ago après la durée, avec le prétérit."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "for and since",
+      "fr": "for et since"
+     },
+     "pattern": {
+      "en": "present perfect + for + duration / since + starting point",
+      "fr": "present perfect + for + durée / since + point de départ"
+     },
+     "examples": [
+      "I've lived here for ten years.",
+      "She has worked here since 2019."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "during and while",
+      "fr": "during et while"
+     },
+     "pattern": {
+      "en": "during + noun · while + subject + verb",
+      "fr": "during + nom · while + sujet + verbe"
+     },
+     "examples": [
+      "I fell asleep during the film.",
+      "Someone called while you were out."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "ago",
+      "fr": "ago"
+     },
+     "pattern": {
+      "en": "past simple + period + ago",
+      "fr": "prétérit + durée + ago"
+     },
+     "examples": [
+      "I met my wife ten years ago.",
+      "How long ago did you move?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Depuis has two translations: for (depuis deux heures) and since (depuis 2019), with the present perfect. Pendant has two too: for (pendant trois ans) and during (pendant le film). Il y a dix ans = ten years ago.",
+    "fr": "« Depuis » a deux traductions : for (depuis deux heures) et since (depuis 2019), avec le present perfect. « Pendant » aussi : for (pendant trois ans) et during (pendant le film). Il y a dix ans = ten years ago."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "How long, still true",
+      "fr": "Depuis combien de temps, encore vrai"
+     },
+     "example": "It's been raining for two hours."
+    },
+    {
+     "label": {
+      "en": "Starting point",
+      "fr": "Point de départ"
+     },
+     "example": "I haven't seen him since Monday."
+    },
+    {
+     "label": {
+      "en": "Inside a period",
+      "fr": "Au cours d'une période"
+     },
+     "example": "My phone rang during the meeting."
+    },
+    {
+     "label": {
+      "en": "How far back",
+      "fr": "Il y a combien de temps"
+     },
+     "example": "We moved here three years ago."
+    }
+   ],
+   "signalWords": [
+    "for",
+    "since",
+    "during",
+    "while",
+    "ago"
+   ],
+   "frenchTip": {
+    "en": "J'attends depuis deux heures = I've been waiting for two hours (present perfect, not 'I'm waiting since'). J'ai vécu à Londres pendant trois ans = I lived in London for three years (not 'during three years').",
+    "fr": "J'attends depuis deux heures = I've been waiting for two hours (present perfect, et non « I'm waiting since »). J'ai vécu à Londres pendant trois ans = I lived in London for three years (et non « during three years »)."
+   },
+   "commonMistakes": [
+    "for_since",
+    "during_while",
+    "ago_form",
+    "french_depuis",
+    "french_pendant"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'attends depuis deux heures.'",
+       "fr": "« J'attends depuis deux heures. »"
+      },
+      "back": "I've been waiting for two hours."
+     },
+     {
+      "front": {
+       "en": "'pendant trois ans / pendant le film'",
+       "fr": "« pendant trois ans / pendant le film »"
+      },
+      "back": "for three years / during the film"
+     },
+     {
+      "front": {
+       "en": "'il y a dix ans'",
+       "fr": "« il y a dix ans »"
+      },
+      "back": "ten years ago"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your job and home: how long (for), since when (since), and when you started (ago).",
+      "fr": "Écrivez sur votre travail et votre logement : depuis combien de temps (for), depuis quand (since), et quand vous avez commencé (ago)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fs01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I've lived here ___ ten years.",
+     "options": [
+      {
+       "text": "for",
+       "correct": true
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      },
+      {
+       "text": "during",
+       "correct": false,
+       "mistake": "french_pendant"
+      },
+      {
+       "text": "from",
+       "correct": false,
+       "mistake": "french_depuis"
+      }
+     ],
+     "explanation": {
+      "en": "A length of time: for.",
+      "fr": "Une durée : for."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She has worked here ___ 2019.",
+     "answers": [
+      "since"
+     ],
+     "commonWrong": [
+      {
+       "text": "for",
+       "mistake": "for_since"
+      },
+      {
+       "text": "from",
+       "mistake": "french_depuis"
+      },
+      {
+       "text": "in",
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "A starting point: since.",
+      "fr": "Un point de départ : since."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm waiting since two hours.",
+     "answers": [
+      "I've been waiting for two hours.",
+      "I have been waiting for two hours."
+     ],
+     "mistake": "french_depuis",
+     "explanation": {
+      "en": "Depuis + duration: have been + -ing + for.",
+      "fr": "Depuis + durée : have been + -ing + for."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I met my wife ten years ___.",
+     "options": [
+      {
+       "text": "ago",
+       "correct": true
+      },
+      {
+       "text": "before",
+       "correct": false,
+       "mistake": "ago_form"
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "ago_form"
+      },
+      {
+       "text": "for",
+       "correct": false,
+       "mistake": "ago_form"
+      }
+     ],
+     "explanation": {
+      "en": "Il y a dix ans = ten years ago.",
+      "fr": "Il y a dix ans = ten years ago."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I fell asleep ___ the film.",
+     "options": [
+      {
+       "text": "during",
+       "correct": true
+      },
+      {
+       "text": "while",
+       "correct": false,
+       "mistake": "during_while"
+      },
+      {
+       "text": "for",
+       "correct": false,
+       "mistake": "french_pendant"
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "A noun (the film): during.",
+      "fr": "Un nom (the film) : during."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs06",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Someone called ___ (while / during) you were out.",
+     "answers": [
+      "while",
+      "when"
+     ],
+     "commonWrong": [
+      {
+       "text": "during",
+       "mistake": "during_while"
+      },
+      {
+       "text": "for",
+       "mistake": "french_pendant"
+      }
+     ],
+     "explanation": {
+      "en": "Subject + verb (you were out): while.",
+      "fr": "Sujet + verbe (you were out) : while."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'J'ai vécu à Londres pendant trois ans.' In English: I lived in London ___ three years.",
+     "options": [
+      {
+       "text": "for",
+       "correct": true
+      },
+      {
+       "text": "during",
+       "correct": false,
+       "mistake": "french_pendant"
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      },
+      {
+       "text": "while",
+       "correct": false,
+       "mistake": "during_while"
+      }
+     ],
+     "explanation": {
+      "en": "Pendant + a length of time = for.",
+      "fr": "Pendant + une durée = for."
+     },
+     "unit": "for_since_during"
+    },
+    {
+     "id": "fs08",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'for'.",
+      "fr": "Réécrivez avec « for »."
+     },
+     "prompt": "It started raining two hours ago and it's still raining.",
+     "answers": [
+      "It has been raining for two hours.",
+      "It's been raining for two hours."
+     ],
+     "commonWrong": [
+      {
+       "text": "It is raining for two hours.",
+       "mistake": "french_depuis"
+      },
+      {
+       "text": "It has been raining since two hours.",
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "Still happening: present perfect continuous + for.",
+      "fr": "Toujours en cours : present perfect continu + for."
+     },
+     "unit": "for_since_during"
+    }
+   ]
+  },
+  {
+   "id": "by_until",
+   "name": {
+    "en": "By, until, on time, in time",
+    "fr": "By, until, on time, in time"
+   },
+   "group": "time",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "By = not later than (a deadline). Until = up to that moment (something continues). From ... to for a period. In two weeks = two weeks from now. On time = punctual; in time = early enough.",
+    "fr": "By = au plus tard (une date limite). Until = jusqu'à ce moment (une action continue). From ... to pour une période. In two weeks = d'ici deux semaines. On time = à l'heure ; in time = à temps."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "by",
+      "fr": "by"
+     },
+     "pattern": {
+      "en": "by + deadline (not later than)",
+      "fr": "by + date limite (au plus tard)"
+     },
+     "examples": [
+      "Please send me the report by Friday.",
+      "The work must be finished by Friday."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "until, from ... to",
+      "fr": "until, from ... to"
+     },
+     "pattern": {
+      "en": "until / till + end point · from + start + to + end",
+      "fr": "until / till + fin · from + début + to + fin"
+     },
+     "examples": [
+      "The shop is open until 8 pm.",
+      "The office is closed from 24 December to 2 January."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "in, on time, in time",
+      "fr": "in, on time, in time"
+     },
+     "pattern": {
+      "en": "in + period (from now) · on time · in time",
+      "fr": "in + durée (à partir de maintenant) · on time · in time"
+     },
+     "examples": [
+      "I'll be back in two weeks.",
+      "The train left on time."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "French jusqu'à covers both: Envoie-le jusqu'à vendredi is wrong in English if you mean a deadline: send it by Friday. I'll wait until six (I keep waiting). Dans deux semaines = in two weeks.",
+    "fr": "« Jusqu'à » recouvre les deux en français : pour une date limite, on dit send it by Friday (pas until). I'll wait until six (j'attends jusqu'à 6 h). Dans deux semaines = in two weeks."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Deadlines",
+      "fr": "Dates limites"
+     },
+     "example": "Reply by Monday at the latest."
+    },
+    {
+     "label": {
+      "en": "Opening hours",
+      "fr": "Horaires"
+     },
+     "example": "We're open until 8 pm."
+    },
+    {
+     "label": {
+      "en": "Future appointments",
+      "fr": "Rendez-vous à venir"
+     },
+     "example": "The results will be ready in ten days."
+    },
+    {
+     "label": {
+      "en": "Punctuality",
+      "fr": "Ponctualité"
+     },
+     "example": "Please be on time for the meeting."
+    }
+   ],
+   "signalWords": [
+    "by Friday",
+    "until 8",
+    "from ... to",
+    "in two weeks",
+    "on time",
+    "in time"
+   ],
+   "frenchTip": {
+    "en": "Jusqu'à = until when something continues, by for a deadline. Dans + time = in (dans deux semaines = in two weeks). À l'heure = on time; à temps = in time.",
+    "fr": "Jusqu'à = until quand une action continue, by pour une date limite. Dans + durée = in (dans deux semaines = in two weeks). À l'heure = on time ; à temps = in time."
+   },
+   "commonMistakes": [
+    "by_until",
+    "on_time_in_time",
+    "french_dans",
+    "for_since"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Envoie-le avant vendredi (au plus tard).'",
+       "fr": "« Envoie-le avant vendredi (au plus tard). »"
+      },
+      "back": "Send it by Friday."
+     },
+     {
+      "front": {
+       "en": "'Le magasin est ouvert jusqu'à 20 h.'",
+       "fr": "« Le magasin est ouvert jusqu'à 20 h. »"
+      },
+      "back": "The shop is open until 8 pm."
+     },
+     {
+      "front": {
+       "en": "'à l'heure / à temps'",
+       "fr": "« à l'heure / à temps »"
+      },
+      "back": "on time / in time"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three deadlines you have this month with by, and two things that continue until a time.",
+      "fr": "Écrivez trois échéances de ce mois avec by, et deux actions qui durent jusqu'à un moment avec until."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "bu01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Please send me the report ___ Friday at the latest.",
+     "options": [
+      {
+       "text": "by",
+       "correct": true
+      },
+      {
+       "text": "until",
+       "correct": false,
+       "mistake": "by_until"
+      },
+      {
+       "text": "till",
+       "correct": false,
+       "mistake": "by_until"
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "A deadline: by.",
+      "fr": "Une date limite : by."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The shop is open ___ (by / until) 8 pm.",
+     "answers": [
+      "until",
+      "till"
+     ],
+     "commonWrong": [
+      {
+       "text": "by",
+       "mistake": "by_until"
+      },
+      {
+       "text": "since",
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "It stays open up to 8: until.",
+      "fr": "Il reste ouvert jusqu'à 20 h : until."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'll wait for you by six o'clock.",
+     "answers": [
+      "I'll wait for you until six o'clock.",
+      "I'll wait for you till six o'clock.",
+      "I will wait for you until six o'clock.",
+      "I will wait for you till six o'clock."
+     ],
+     "mistake": "by_until",
+     "explanation": {
+      "en": "Waiting continues up to six: until.",
+      "fr": "On attend jusqu'à six heures : until."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The office is closed ___ 24 December to 2 January.",
+     "options": [
+      {
+       "text": "from",
+       "correct": true
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      },
+      {
+       "text": "between",
+       "correct": false,
+       "mistake": "wrong_preposition"
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "wrong_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "from ... to.",
+      "fr": "from ... to."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Je reviens dans deux semaines.' In English: I'll be back ___ two weeks.",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "after",
+       "correct": false,
+       "mistake": "french_dans"
+      },
+      {
+       "text": "inside",
+       "correct": false,
+       "mistake": "french_dans"
+      },
+      {
+       "text": "since",
+       "correct": false,
+       "mistake": "for_since"
+      }
+     ],
+     "explanation": {
+      "en": "Dans + time from now = in.",
+      "fr": "Dans + durée à partir de maintenant = in."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The train left ___ time, at exactly 9:15.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "on_time_in_time"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "on_time_in_time"
+      },
+      {
+       "text": "by",
+       "correct": false,
+       "mistake": "on_time_in_time"
+      }
+     ],
+     "explanation": {
+      "en": "At the planned time: on time.",
+      "fr": "À l'heure prévue : on time."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu07",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "We got to the station just ___ time to catch the train.",
+     "answers": [
+      "in"
+     ],
+     "commonWrong": [
+      {
+       "text": "on",
+       "mistake": "on_time_in_time"
+      },
+      {
+       "text": "at",
+       "mistake": "on_time_in_time"
+      }
+     ],
+     "explanation": {
+      "en": "Early enough: in time.",
+      "fr": "Assez tôt : in time."
+     },
+     "unit": "by_until"
+    },
+    {
+     "id": "bu08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'by'.",
+      "fr": "Réécrivez avec « by »."
+     },
+     "prompt": "The work must be finished before Friday at the latest.",
+     "answers": [
+      "The work must be finished by Friday.",
+      "The work must be finished by Friday at the latest."
+     ],
+     "commonWrong": [
+      {
+       "text": "The work must be finished until Friday.",
+       "mistake": "by_until"
+      },
+      {
+       "text": "The work must be finished by the Friday.",
+       "mistake": "wrong_preposition"
+      }
+     ],
+     "explanation": {
+      "en": "A deadline: by Friday.",
+      "fr": "Une date limite : by Friday."
+     },
+     "unit": "by_until"
+    }
+   ]
+  },
+  {
+   "id": "in_on_at_place",
+   "name": {
+    "en": "In, on and at for places",
+    "fr": "In, on et at pour les lieux"
+   },
+   "group": "place",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "At for a point or a place where something happens (at home, at work, at the station), in for an enclosed space or an area (in the room, in Lyon), on for a surface (on the table, on the wall, on the third floor) and on public transport.",
+    "fr": "At pour un point ou un lieu où se passe quelque chose (at home, at work, at the station), in pour un espace fermé ou une zone (in the room, in Lyon), on pour une surface (on the table, on the wall, on the third floor) et dans les transports en commun."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "at: a point",
+      "fr": "at : un point"
+     },
+     "pattern": {
+      "en": "at + home / work / the station / the door / a meeting",
+      "fr": "at + home / work / the station / the door / a meeting"
+     },
+     "examples": [
+      "I'm at home tonight.",
+      "I'll be at work until six."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "in: inside an area",
+      "fr": "in : à l'intérieur d'une zone"
+     },
+     "pattern": {
+      "en": "in + room / building / city / country",
+      "fr": "in + pièce / bâtiment / ville / pays"
+     },
+     "examples": [
+      "She lives in Lyon.",
+      "The files are in the cupboard."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "on: a surface",
+      "fr": "on : une surface"
+     },
+     "pattern": {
+      "en": "on + table / wall / floor / the third floor / the bus",
+      "fr": "on + table / wall / floor / the third floor / the bus"
+     },
+     "examples": [
+      "There's a picture on the wall.",
+      "Our office is on the third floor."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "À Paris = in Paris, à la gare = at the station, à la maison = at home. Dans le bus = on the bus. Floors take on: on the ground floor, on the third floor.",
+    "fr": "À Paris = in Paris, à la gare = at the station, à la maison = at home. Dans le bus = on the bus. Les étages prennent on : on the ground floor, on the third floor."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Where you are",
+      "fr": "Où vous êtes"
+     },
+     "example": "I'm at the office."
+    },
+    {
+     "label": {
+      "en": "Cities and countries",
+      "fr": "Villes et pays"
+     },
+     "example": "She lives in Lyon."
+    },
+    {
+     "label": {
+      "en": "Things on surfaces",
+      "fr": "Objets sur une surface"
+     },
+     "example": "Your keys are on the table."
+    },
+    {
+     "label": {
+      "en": "Public transport",
+      "fr": "Transports en commun"
+     },
+     "example": "I'm on the train."
+    }
+   ],
+   "signalWords": [
+    "at home",
+    "at work",
+    "in Paris",
+    "on the table",
+    "on the bus"
+   ],
+   "frenchTip": {
+    "en": "À has no single translation: à Paris = in Paris, à la gare = at the station, à la maison = at home. Dans le bus = on the bus, sur le mur = on the wall.",
+    "fr": "« À » n'a pas de traduction unique : à Paris = in Paris, à la gare = at the station, à la maison = at home. Dans le bus = on the bus, sur le mur = on the wall."
+   },
+   "commonMistakes": [
+    "at_point",
+    "in_enclosed",
+    "on_surface",
+    "french_a",
+    "french_dans"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'à la maison / au travail'",
+       "fr": "« à la maison / au travail »"
+      },
+      "back": "at home / at work"
+     },
+     {
+      "front": {
+       "en": "'à Lyon / en France'",
+       "fr": "« à Lyon / en France »"
+      },
+      "back": "in Lyon / in France"
+     },
+     {
+      "front": {
+       "en": "'dans le bus / au troisième étage'",
+       "fr": "« dans le bus / au troisième étage »"
+      },
+      "back": "on the bus / on the third floor"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe where you were at five moments yesterday, using at, in and on.",
+      "fr": "Décrivez où vous étiez à cinq moments d'hier, avec at, in et on."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pl01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I'm ___ home tonight.",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "at_point"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "go_home"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "at_point"
+      }
+     ],
+     "explanation": {
+      "en": "at home.",
+      "fr": "at home."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "She lives ___ Lyon.",
+     "answers": [
+      "in"
+     ],
+     "commonWrong": [
+      {
+       "text": "at",
+       "mistake": "in_enclosed"
+      },
+      {
+       "text": "to",
+       "mistake": "in_enclosed"
+      },
+      {
+       "text": "on",
+       "mistake": "in_enclosed"
+      }
+     ],
+     "explanation": {
+      "en": "A city: in.",
+      "fr": "Une ville : in."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Your keys are ___ the table.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "on_surface"
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "on_surface"
+      },
+      {
+       "text": "onto",
+       "correct": false,
+       "mistake": "into_onto"
+      }
+     ],
+     "explanation": {
+      "en": "A surface, no movement: on.",
+      "fr": "Une surface, sans mouvement : on."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl04",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "There's a picture at the wall.",
+     "answers": [
+      "There's a picture on the wall.",
+      "There is a picture on the wall."
+     ],
+     "mistake": "on_surface",
+     "explanation": {
+      "en": "A surface: on the wall.",
+      "fr": "Une surface : on the wall."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Our office is ___ the third floor.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "on_surface"
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "on_surface"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "on_surface"
+      }
+     ],
+     "explanation": {
+      "en": "Floors: on.",
+      "fr": "Les étages : on."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl06",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I'll be ___ work until six.",
+     "answers": [
+      "at"
+     ],
+     "commonWrong": [
+      {
+       "text": "in",
+       "mistake": "at_point"
+      },
+      {
+       "text": "to",
+       "mistake": "at_point"
+      },
+      {
+       "text": "on",
+       "mistake": "at_point"
+      }
+     ],
+     "explanation": {
+      "en": "at work.",
+      "fr": "at work."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Il est dans le bus.' In English: He's ___ the bus.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "french_dans"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "on_surface"
+      },
+      {
+       "text": "into",
+       "correct": false,
+       "mistake": "into_onto"
+      }
+     ],
+     "explanation": {
+      "en": "Public transport: on the bus.",
+      "fr": "Transports en commun : on the bus."
+     },
+     "unit": "in_on_at_place"
+    },
+    {
+     "id": "pl08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Je suis à Paris.' In English: I'm ___ Paris.",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "french_a"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "french_a"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "in_enclosed"
+      }
+     ],
+     "explanation": {
+      "en": "A city: in.",
+      "fr": "Une ville : in."
+     },
+     "unit": "in_on_at_place"
+    }
+   ]
+  },
+  {
+   "id": "movement",
+   "name": {
+    "en": "Movement and transport",
+    "fr": "Mouvement et transports"
+   },
+   "group": "place",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To for a destination (go to Paris), but go home with no to. Arrive in a city, arrive at a building, never arrive to. Into / onto for movement inside or onto. By car, by train, but on foot; get in a car, get on a bus.",
+    "fr": "To pour une destination (go to Paris), mais go home sans to. Arrive in pour une ville, arrive at pour un bâtiment, jamais arrive to. Into / onto pour un mouvement vers l'intérieur ou sur. By car, by train, mais on foot ; get in a car, get on a bus."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Going and arriving",
+      "fr": "Aller et arriver"
+     },
+     "pattern": {
+      "en": "go to + place · go home · arrive in + city / at + building",
+      "fr": "go to + lieu · go home · arrive in + ville / at + bâtiment"
+     },
+     "examples": [
+      "What time did you arrive in Paris?",
+      "I'm going home now."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "into, onto, out of",
+      "fr": "into, onto, out of"
+     },
+     "pattern": {
+      "en": "verb of movement + into / onto / out of",
+      "fr": "verbe de mouvement + into / onto / out of"
+     },
+     "examples": [
+      "She walked into the room.",
+      "He jumped onto the stage."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Transport",
+      "fr": "Transports"
+     },
+     "pattern": {
+      "en": "by car / train / bike · on foot · get in(to) / out of a car · get on / off a bus",
+      "fr": "by car / train / bike · on foot · get in(to) / out of a car · get on / off a bus"
+     },
+     "examples": [
+      "I go to work by bike.",
+      "Get off the bus at the next stop."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "By + transport has no article (by car, not 'by the car'). With an article or possessive, use in / on: in my car, on the 8:15 train. Small vehicles: get in / out of; big ones: get on / off.",
+    "fr": "By + moyen de transport se construit sans article (by car, et non « by the car »). Avec un article ou un possessif, on emploie in / on : in my car, on the 8:15 train. Petits véhicules : get in / out of ; grands : get on / off."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Travel",
+      "fr": "Voyages"
+     },
+     "example": "We arrived at the hotel at midnight."
+    },
+    {
+     "label": {
+      "en": "Going home",
+      "fr": "Rentrer"
+     },
+     "example": "I'm going home."
+    },
+    {
+     "label": {
+      "en": "Entering places",
+      "fr": "Entrer"
+     },
+     "example": "She walked into the room."
+    },
+    {
+     "label": {
+      "en": "Commuting",
+      "fr": "Trajets"
+     },
+     "example": "I go to the office on foot."
+    }
+   ],
+   "signalWords": [
+    "go to",
+    "go home",
+    "arrive in / at",
+    "into",
+    "by car",
+    "on foot"
+   ],
+   "frenchTip": {
+    "en": "Arriver à has no 'to' in English: arrive in Paris, arrive at the hotel. Rentrer à la maison = go home (no to). À pied = on foot, en voiture = by car, monter dans le bus = get on the bus.",
+    "fr": "« Arriver à » ne se dit pas avec to : arrive in Paris, arrive at the hotel. Rentrer à la maison = go home (sans to). À pied = on foot, en voiture = by car, monter dans le bus = get on the bus."
+   },
+   "commonMistakes": [
+    "arrive_in_at",
+    "go_home",
+    "into_onto",
+    "transport_by",
+    "get_in_on"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'arriver à Paris / à l'hôtel'",
+       "fr": "« arriver à Paris / à l'hôtel »"
+      },
+      "back": "arrive in Paris / at the hotel"
+     },
+     {
+      "front": {
+       "en": "'rentrer à la maison'",
+       "fr": "« rentrer à la maison »"
+      },
+      "back": "go home"
+     },
+     {
+      "front": {
+       "en": "'à pied / en voiture / monter dans le bus'",
+       "fr": "« à pied / en voiture / monter dans le bus »"
+      },
+      "back": "on foot / by car / get on the bus"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your journey to work or school: how you travel, where you get on and off, and when you arrive.",
+      "fr": "Décrivez votre trajet pour aller au travail ou à l'école : comment vous voyagez, où vous montez et descendez, et quand vous arrivez."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "mv01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "What time did you arrive ___ Paris?",
+     "options": [
+      {
+       "text": "in",
+       "correct": true
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "arrive_in_at"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "arrive_in_at"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "arrive_in_at"
+      }
+     ],
+     "explanation": {
+      "en": "A city: arrive in.",
+      "fr": "Une ville : arrive in."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv02",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I'm going to home now.",
+     "answers": [
+      "I'm going home now.",
+      "I am going home now."
+     ],
+     "mistake": "go_home",
+     "explanation": {
+      "en": "go home, no to.",
+      "fr": "go home, sans to."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv03",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "We arrived ___ the hotel at midnight.",
+     "answers": [
+      "at"
+     ],
+     "commonWrong": [
+      {
+       "text": "to",
+       "mistake": "arrive_in_at"
+      },
+      {
+       "text": "in",
+       "mistake": "arrive_in_at"
+      }
+     ],
+     "explanation": {
+      "en": "A building: arrive at.",
+      "fr": "Un bâtiment : arrive at."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She walked ___ the room and sat down.",
+     "options": [
+      {
+       "text": "into",
+       "correct": true
+      },
+      {
+       "text": "in to",
+       "correct": false,
+       "mistake": "into_onto"
+      },
+      {
+       "text": "inside of",
+       "correct": false,
+       "mistake": "into_onto"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "into_onto"
+      }
+     ],
+     "explanation": {
+      "en": "Movement inside: into.",
+      "fr": "Mouvement vers l'intérieur : into."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Get ___ the bus at the next stop.",
+     "options": [
+      {
+       "text": "off",
+       "correct": true
+      },
+      {
+       "text": "out",
+       "correct": false,
+       "mistake": "get_in_on"
+      },
+      {
+       "text": "down",
+       "correct": false,
+       "mistake": "get_in_on"
+      },
+      {
+       "text": "out of",
+       "correct": false,
+       "mistake": "get_in_on"
+      }
+     ],
+     "explanation": {
+      "en": "A bus: get on / get off.",
+      "fr": "Un bus : get on / get off."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She got ___ the taxi and gave the driver the address.",
+     "answers": [
+      "into",
+      "in"
+     ],
+     "commonWrong": [
+      {
+       "text": "on",
+       "mistake": "get_in_on"
+      },
+      {
+       "text": "onto",
+       "mistake": "get_in_on"
+      },
+      {
+       "text": "at",
+       "mistake": "get_in_on"
+      }
+     ],
+     "explanation": {
+      "en": "A taxi: get in / into.",
+      "fr": "Un taxi : get in / into."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv07",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I usually go to work ___ bike.",
+     "options": [
+      {
+       "text": "by",
+       "correct": true
+      },
+      {
+       "text": "with",
+       "correct": false,
+       "mistake": "transport_by"
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "transport_by"
+      },
+      {
+       "text": "with the",
+       "correct": false,
+       "mistake": "transport_by"
+      }
+     ],
+     "explanation": {
+      "en": "Transport, no article: by bike.",
+      "fr": "Moyen de transport, sans article : by bike."
+     },
+     "unit": "movement"
+    },
+    {
+     "id": "mv08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'on foot'.",
+      "fr": "Réécrivez avec « on foot »."
+     },
+     "prompt": "I walk to the office.",
+     "answers": [
+      "I go to the office on foot.",
+      "I get to the office on foot.",
+      "I come to the office on foot."
+     ],
+     "commonWrong": [
+      {
+       "text": "I go to the office by foot.",
+       "mistake": "transport_by"
+      },
+      {
+       "text": "I go to the office with foot.",
+       "mistake": "transport_by"
+      }
+     ],
+     "explanation": {
+      "en": "go + on foot.",
+      "fr": "go + on foot."
+     },
+     "unit": "movement"
+    }
+   ]
+  },
+  {
+   "id": "position",
+   "name": {
+    "en": "Next to, between, opposite...",
+    "fr": "Next to, between, opposite..."
+   },
+   "group": "place",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Words for position: next to, between (two), among (several), opposite (across from), in front of, behind, above, under.",
+    "fr": "Les mots de position : next to (à côté de), between (entre deux), among (parmi plusieurs), opposite (en face de), in front of (devant), behind (derrière), above (au-dessus de), under (sous)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Side by side",
+      "fr": "Côte à côte"
+     },
+     "pattern": {
+      "en": "next to · between A and B · among + group",
+      "fr": "next to · between A and B · among + groupe"
+     },
+     "examples": [
+      "The bakery is next to the bank.",
+      "The bank is between the bakery and the café."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Front and back",
+      "fr": "Devant, derrière, en face"
+     },
+     "pattern": {
+      "en": "in front of · behind · opposite",
+      "fr": "in front of · behind · opposite"
+     },
+     "examples": [
+      "Wait in front of the door.",
+      "The pharmacy is opposite the station."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Up and down",
+      "fr": "Dessus, dessous"
+     },
+     "pattern": {
+      "en": "above / over · under / below",
+      "fr": "above / over · under / below"
+     },
+     "examples": [
+      "There's a lamp above the table.",
+      "The cat is under the bed."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Next to needs to (next to the bank). Opposite has no of. En face de = opposite (on the other side); devant = in front of. Between + and: between the bakery and the café.",
+    "fr": "Next to prend to (next to the bank). Opposite se construit sans of. En face de = opposite (de l'autre côté) ; devant = in front of. Between + and : between the bakery and the café."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Giving directions",
+      "fr": "Indiquer le chemin"
+     },
+     "example": "The pharmacy is opposite the station."
+    },
+    {
+     "label": {
+      "en": "Describing a room",
+      "fr": "Décrire une pièce"
+     },
+     "example": "There's a lamp above the table."
+    },
+    {
+     "label": {
+      "en": "Finding things",
+      "fr": "Retrouver des objets"
+     },
+     "example": "I found my keys among the papers."
+    },
+    {
+     "label": {
+      "en": "Meeting points",
+      "fr": "Points de rendez-vous"
+     },
+     "example": "Wait in front of the entrance."
+    }
+   ],
+   "signalWords": [
+    "next to",
+    "between",
+    "among",
+    "opposite",
+    "in front of",
+    "behind"
+   ],
+   "frenchTip": {
+    "en": "En face de is opposite, not in front of: La pharmacie est en face de la gare = The pharmacy is opposite the station. Devant la porte = in front of the door. Entre (deux) = between, parmi = among.",
+    "fr": "En face de se dit opposite, pas in front of : La pharmacie est en face de la gare = The pharmacy is opposite the station. Devant la porte = in front of the door. Entre (deux) = between, parmi = among."
+   },
+   "commonMistakes": [
+    "position_words",
+    "into_onto"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'en face de la gare'",
+       "fr": "« en face de la gare »"
+      },
+      "back": "opposite the station"
+     },
+     {
+      "front": {
+       "en": "'devant la porte'",
+       "fr": "« devant la porte »"
+      },
+      "back": "in front of the door"
+     },
+     {
+      "front": {
+       "en": "'à côté de la banque'",
+       "fr": "« à côté de la banque »"
+      },
+      "back": "next to the bank"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your street or your office: write five sentences with next to, opposite, between, in front of and behind.",
+      "fr": "Décrivez votre rue ou votre bureau : écrivez cinq phrases avec next to, opposite, between, in front of et behind."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ps01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The bank is ___ the post office and the pharmacy.",
+     "options": [
+      {
+       "text": "between",
+       "correct": true
+      },
+      {
+       "text": "among",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "next",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "in the middle",
+       "correct": false,
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "Two things: between ... and.",
+      "fr": "Deux éléments : between ... and."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The car park is ___ the building, so you can't see it from the street.",
+     "answers": [
+      "behind"
+     ],
+     "commonWrong": [
+      {
+       "text": "in front of",
+       "mistake": "position_words"
+      },
+      {
+       "text": "before",
+       "mistake": "position_words"
+      },
+      {
+       "text": "after",
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "Hidden from the street: behind.",
+      "fr": "Caché depuis la rue : behind."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The bakery is next the bank.",
+     "answers": [
+      "The bakery is next to the bank."
+     ],
+     "mistake": "position_words",
+     "explanation": {
+      "en": "next to.",
+      "fr": "next to."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'La pharmacie est en face de la gare.' In English: The pharmacy is ___ the station.",
+     "options": [
+      {
+       "text": "opposite",
+       "correct": true
+      },
+      {
+       "text": "in front of",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "in face of",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "front of",
+       "correct": false,
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "En face de = opposite.",
+      "fr": "En face de = opposite."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I found my keys ___ all the papers on my desk.",
+     "options": [
+      {
+       "text": "among",
+       "correct": true
+      },
+      {
+       "text": "between",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "into",
+       "correct": false,
+       "mistake": "into_onto"
+      },
+      {
+       "text": "inside of",
+       "correct": false,
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "Many things: among.",
+      "fr": "Plusieurs éléments : among."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps06",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Wait ___ (in front of / opposite) the door, I'll open it.",
+     "answers": [
+      "in front of"
+     ],
+     "commonWrong": [
+      {
+       "text": "before",
+       "mistake": "position_words"
+      },
+      {
+       "text": "opposite",
+       "mistake": "position_words"
+      },
+      {
+       "text": "in face of",
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "Devant = in front of.",
+      "fr": "Devant = in front of."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "There's a lamp ___ the table, hanging from the ceiling.",
+     "options": [
+      {
+       "text": "above",
+       "correct": true
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "position_words"
+      },
+      {
+       "text": "under",
+       "correct": false,
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "Higher, not touching: above.",
+      "fr": "Plus haut, sans contact : above."
+     },
+     "unit": "position"
+    },
+    {
+     "id": "ps08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Describe the bank's position with 'between'.",
+      "fr": "Décrivez la position de la banque avec « between »."
+     },
+     "prompt": "The bakery is on the left of the bank and the café is on the right of the bank.",
+     "answers": [
+      "The bank is between the bakery and the café.",
+      "The bank is between the café and the bakery."
+     ],
+     "commonWrong": [
+      {
+       "text": "The bank is between the bakery or the café.",
+       "mistake": "position_words"
+      },
+      {
+       "text": "The bank is among the bakery and the café.",
+       "mistake": "position_words"
+      }
+     ],
+     "explanation": {
+      "en": "between A and B.",
+      "fr": "between A and B."
+     },
+     "unit": "position"
+    }
+   ]
+  },
+  {
+   "id": "fixed_phrases",
+   "name": {
+    "en": "Fixed phrases",
+    "fr": "Expressions figées"
+   },
+   "group": "place",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Some phrases just have to be learnt: at the top / bottom / end, in the end (= finally), in the photo, on the phone, on the internet, at university.",
+    "fr": "Certaines expressions s'apprennent telles quelles : at the top / bottom / end, in the end (= finalement), in the photo, on the phone, on the internet, at university."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "at",
+      "fr": "at"
+     },
+     "pattern": {
+      "en": "at the top / bottom / end / beginning (of) · at university / school",
+      "fr": "at the top / bottom / end / beginning (of) · at university / school"
+     },
+     "examples": [
+      "Sign your name at the bottom of the page.",
+      "My daughter is at university in Lyon."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "in",
+      "fr": "in"
+     },
+     "pattern": {
+      "en": "in the end (= finally) · in the photo / picture · in the middle (of)",
+      "fr": "in the end (= finalement) · in the photo / picture · in the middle (of)"
+     },
+     "examples": [
+      "We argued for hours, but in the end we agreed.",
+      "Who's the woman in the photo?"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "on",
+      "fr": "on"
+     },
+     "pattern": {
+      "en": "on the phone · on the internet · on TV · on the sofa",
+      "fr": "on the phone · on the internet · on TV · on the sofa"
+     },
+     "examples": [
+      "I can't talk now, I'm on the phone.",
+      "I found it on the internet."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "At the end (of) = at the last point of something: at the end of the film. In the end = finally, after a long time: In the end, we agreed. Sur la photo = in the photo, not 'on'.",
+    "fr": "At the end (of) = au moment final de quelque chose : at the end of the film. In the end = finalement, après un long moment : In the end, we agreed. Sur la photo = in the photo, et non « on »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Documents and pages",
+      "fr": "Documents et pages"
+     },
+     "example": "Your name goes at the top."
+    },
+    {
+     "label": {
+      "en": "Telling a story",
+      "fr": "Raconter une histoire"
+     },
+     "example": "In the end, we missed the train."
+    },
+    {
+     "label": {
+      "en": "Media and phones",
+      "fr": "Médias et téléphones"
+     },
+     "example": "I saw it on TV."
+    },
+    {
+     "label": {
+      "en": "Studies",
+      "fr": "Études"
+     },
+     "example": "She's at university."
+    }
+   ],
+   "signalWords": [
+    "at the end",
+    "in the end",
+    "in the photo",
+    "on the phone",
+    "on the internet"
+   ],
+   "frenchTip": {
+    "en": "Sur la photo = in the photo; au téléphone = on the phone; sur Internet = on the internet; à la fin du film = at the end of the film; finalement = in the end; à la fac = at university.",
+    "fr": "Sur la photo = in the photo ; au téléphone = on the phone ; sur Internet = on the internet ; à la fin du film = at the end of the film ; finalement = in the end ; à la fac = at university."
+   },
+   "commonMistakes": [
+    "fixed_phrases",
+    "on_surface",
+    "french_a"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'sur la photo'",
+       "fr": "« sur la photo »"
+      },
+      "back": "in the photo"
+     },
+     {
+      "front": {
+       "en": "'finalement / à la fin du film'",
+       "fr": "« finalement / à la fin du film »"
+      },
+      "back": "in the end / at the end of the film"
+     },
+     {
+      "front": {
+       "en": "'au téléphone / sur Internet'",
+       "fr": "« au téléphone / sur Internet »"
+      },
+      "back": "on the phone / on the internet"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe a photo of you: who's in the photo, what's at the top and bottom, and what happened in the end that day.",
+      "fr": "Décrivez une photo de vous : qui est sur la photo, ce qu'il y a en haut et en bas, et ce qui s'est passé finalement ce jour-là."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "fx01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Sign your name ___ the bottom of the page.",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "at the bottom (of).",
+      "fr": "at the bottom (of)."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We argued for hours, but ___ we agreed.",
+     "options": [
+      {
+       "text": "in the end",
+       "correct": true
+      },
+      {
+       "text": "at the end",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "at end",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "in end",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "Finally: in the end.",
+      "fr": "Finalement : in the end."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Who's the woman on the photo?",
+     "answers": [
+      "Who's the woman in the photo?",
+      "Who is the woman in the photo?"
+     ],
+     "mistake": "fixed_phrases",
+     "explanation": {
+      "en": "in the photo.",
+      "fr": "in the photo."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx04",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I can't talk now, I'm ___ the phone.",
+     "answers": [
+      "on"
+     ],
+     "commonWrong": [
+      {
+       "text": "at",
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "in",
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "to",
+       "mistake": "fixed_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "on the phone.",
+      "fr": "on the phone."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "My daughter is ___ university in Lyon.",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "on the",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "at university.",
+      "fr": "at university."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I found the information ___ the internet.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "at",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "by",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      }
+     ],
+     "explanation": {
+      "en": "on the internet.",
+      "fr": "on the internet."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'à la fin du film' In English: ___ the end of the film",
+     "options": [
+      {
+       "text": "at",
+       "correct": true
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "fixed_phrases"
+      },
+      {
+       "text": "to",
+       "correct": false,
+       "mistake": "french_a"
+      }
+     ],
+     "explanation": {
+      "en": "The last part of something: at the end of.",
+      "fr": "La dernière partie de quelque chose : at the end of."
+     },
+     "unit": "fixed_phrases"
+    },
+    {
+     "id": "fx08",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "Make yourself at home and sit at the sofa.",
+     "answers": [
+      "Make yourself at home and sit on the sofa."
+     ],
+     "mistake": "on_surface",
+     "explanation": {
+      "en": "A surface: on the sofa.",
+      "fr": "Une surface : on the sofa."
+     },
+     "unit": "fixed_phrases"
+    }
+   ]
+  }
+ ]
+}

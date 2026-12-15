@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English grammar trainer</title>
+<meta name="claude:search" content="A practice tool for English grammar. The home screen is an orbit map: a central Grammar trainer sun with five grammar families (verbs, nouns and describing, building sentences, real and unreal, reporting and style) and their grammar points around them, or a grouped list; each point opens a card with Learn, Practise and Flashcards; the points are articles and quantifiers, sentence basics (word order, imperatives, let's, exclamations), pronouns and possessives, adjectives and adverbs, phrasal verbs, inversion and emphasis, the unreal past and subjunctive, participle clauses and ellipsis, the fourteen tenses, the modal verbs, the conditionals, the passive voice, reported speech, gerunds and infinitives, relative clauses, questions and question tags, comparatives and superlatives, prepositions of time and place, and linking words, for learners from A1 to C1. Learners pick a topic and read a short explainer for each tense or modal with a timeline or certainty scale, form table, uses and a tip for French speakers, then answer randomised gap-fill, multiple-choice, correct-the-mistake and rewrite questions with hints and explanations, and finish by building their own flashcards. Explanations switch between English and French. Clean light worksheet look with square white boxes, thin lines, soft shadows and one blue accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+  --bg:#f4f5f7;--page:#ffffff;--ink:#1d232b;--mut:#5b6573;--line:#dde1e7;--line2:#c3c9d2;--faint:#9aa3af;
+  --soft:#f0f3f7;--acc:#1f5fbf;--acc2:#5f8fd6;--acch:#1a52a6;--accf:#d9e6f8;--onacc:#ffffff;--accs:#e8effa;--ok:#1d7a4f;--oks:#e7f4ed;--bad:#b23a2a;--bads:#fbeeec;
+  --veil:rgba(20,30,45,.35);
+  --sh:0 1px 2px rgba(20,30,45,.06),0 4px 14px rgba(20,30,45,.07);
+  --sh2:0 2px 4px rgba(20,30,45,.06),0 10px 28px rgba(20,30,45,.10);
+  --accrgb:38,106,207;--h1:.16;--h2:.07;--bub:#266ACF;--spl:#266ACF;--splon:#FFFFFF}
+:root[data-theme=dark]{color-scheme:dark;
+  --bg:#111419;--page:#1a1e25;--ink:#e6e9ee;--mut:#a1aab7;--line:#2b313b;--line2:#3e4651;--faint:#6d7682;
+  --soft:#222731;--acc:#3d7fdc;--acc2:#2d5fa8;--acch:#5590e6;--accf:#1f3352;--onacc:#ffffff;--accs:#1b2638;--ok:#4cbf88;--oks:#16291f;--bad:#f0806f;--bads:#2f1b19;
+  --veil:rgba(0,0,0,.55);
+  --sh:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.3);
+  --sh2:0 2px 4px rgba(0,0,0,.35),0 10px 28px rgba(0,0,0,.4);
+  --accrgb:77,133,216;--h1:.26;--h2:.11;--bub:#4D85D8;--spl:#0D182B;--splon:#FFFFFF}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+  --bg:#111419;--page:#1a1e25;--ink:#e6e9ee;--mut:#a1aab7;--line:#2b313b;--line2:#3e4651;--faint:#6d7682;
+  --soft:#222731;--acc:#3d7fdc;--acc2:#2d5fa8;--acch:#5590e6;--accf:#1f3352;--onacc:#ffffff;--accs:#1b2638;--ok:#4cbf88;--oks:#16291f;--bad:#f0806f;--bads:#2f1b19;
+  --veil:rgba(0,0,0,.55);
+  --sh:0 1px 2px rgba(0,0,0,.35),0 4px 14px rgba(0,0,0,.3);
+  --sh2:0 2px 4px rgba(0,0,0,.35),0 10px 28px rgba(0,0,0,.4);
+  --accrgb:77,133,216;--h1:.26;--h2:.11;--bub:#4D85D8;--spl:#0D182B;--splon:#FFFFFF}}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-padding-top:120px;scrollbar-color:var(--line2) transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+code,.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.num{font-variant-numeric:tabular-nums}
+button,input,textarea,select{font:inherit;color:inherit}
+::selection{background:var(--accs);color:var(--ink)}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 55%,transparent);outline-offset:2px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;padding:10px max(3vw,16px);max-width:1240px;margin:0 auto}
+.wm{font-size:18px;font-weight:700;white-space:nowrap}
+.bar .t{flex:1;font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seg{display:flex;border:1px solid var(--line2);background:var(--page);flex:none}
+.seg button{border:0;background:transparent;font-weight:600;font-size:14px;padding:0 14px;min-height:40px;min-width:44px;cursor:pointer;color:var(--mut)}
+.seg button+button{border-left:1px solid var(--line2)}
+.seg button:hover{background:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+.tabs{display:flex;max-width:1240px;margin:0 auto;padding:0 max(3vw,16px);gap:4px}
+.tabs a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;border-bottom:2px solid transparent}
+.tabs a:hover{color:var(--ink);background:var(--soft)}
+.tabs a[aria-current=page]{color:var(--acc);border-bottom-color:var(--acc)}
+.tabs svg{width:18px;height:18px}
+.sq{width:44px;height:44px;border:1px solid var(--line2);background:var(--page);display:grid;place-items:center;cursor:pointer;flex:none}
+.sq:hover{background:var(--soft)}
+.sq svg{width:20px;height:20px}
+
+/* layout */
+main{max-width:1240px;margin:0 auto;padding:24px max(3vw,16px) 64px}
+.cols{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;align-items:start}
+.side{position:sticky;top:124px;background:var(--page);border:1px solid var(--line);box-shadow:var(--sh);max-height:calc(100vh - 140px);overflow:auto}
+.side h4,.lab{margin:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.side h4{padding:14px 14px 6px}
+.side details+details{border-top:1px solid var(--line)}
+.side summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 14px;cursor:pointer;list-style:none;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.side summary::-webkit-details-marker{display:none}
+.side summary:hover{background:var(--soft);color:var(--ink)}
+.side summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 4px 0 0;flex:none}
+.side details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.side a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:42px;padding:6px 14px;color:var(--ink);text-decoration:none;font-size:15px;border-top:1px solid var(--line)}
+.side a:hover{background:var(--soft)}
+.side a small{color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums;flex:none}
+.side a[aria-current=true]{background:var(--acc);color:var(--onacc);font-weight:600}
+.side a[aria-current=true] small{color:var(--onacc)}
+
+.card{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh2)}
+.card>.head{padding:22px 26px 16px;border-bottom:1px solid var(--line)}
+.card>.body{padding:20px 26px 24px}
+.card+.card,.card+.box,.box+.card{margin-top:20px}
+.box{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh);padding:18px 22px}
+.head h1{font-size:clamp(26px,3.4vw,34px);line-height:1.1}
+.head p{color:var(--mut);margin-top:6px;font-size:17px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.lvl{background:var(--acc);color:var(--onacc);font-size:13px;font-weight:700;padding:2px 8px;font-variant-numeric:tabular-nums}
+.tag{border:1px solid var(--line2);font-size:14px;padding:1px 8px;color:var(--ink);background:var(--page)}
+.ctx{font-size:14px;color:var(--mut)}
+.id{margin-left:auto;font-size:13px;color:var(--mut)}
+section+section{margin-top:26px}
+.lab{display:block;margin-bottom:10px}
+
+/* timeline */
+.tl{position:relative;height:86px;margin:8px 6px 26px}
+.tl .ax{position:absolute;left:0;right:0;top:40px;height:2px;background:var(--line2)}
+.tl .ax::after{content:"";position:absolute;right:-2px;top:-5px;border:6px solid transparent;border-left:9px solid var(--line2);border-right:0}
+.tl .now{position:absolute;left:50%;top:20px;width:1px;height:42px;background:var(--ink)}
+.tl .tk{position:absolute;top:64px;font-size:13px;color:var(--mut);transform:translateX(-50%);white-space:nowrap}
+.tl .tk.n{color:var(--ink);font-weight:600}
+.tl .b{position:absolute;top:34px;height:14px;background:var(--acc)}
+.tl .b.c{background:repeating-linear-gradient(135deg,var(--acc) 0 6px,var(--acc2) 6px 10px)}
+.tl .b.d{background:transparent;border-top:2px dashed var(--acc);top:40px;height:0}
+.tl .x{position:absolute;top:29px;width:24px;height:24px;transform:translateX(-50%);color:var(--acc)}
+.tl .dl{position:absolute;top:18px;width:2px;height:46px;background:var(--acc);transform:translateX(-50%)}
+.tl .xl{position:absolute;top:0;font-size:13px;color:var(--acc);font-weight:600;transform:translateX(-50%);white-space:nowrap}
+
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+th{background:var(--soft);color:var(--mut);font-size:13px;font-weight:600;text-align:left;padding:8px 12px;border-bottom:1px solid var(--line)}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td code{font-size:14px}
+td.k{font-weight:600;white-space:nowrap}
+.ex{color:var(--mut)}
+.note{background:var(--soft);padding:12px 16px;margin-top:12px;font-size:15.5px}
+.tip{background:var(--accs);padding:14px 18px;font-size:15.5px}
+.uses{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.uses li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.uses li span{color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line2);font-size:14px;padding:3px 9px;background:var(--page)}
+.mist{border-top:1px solid var(--line)}
+.mist details{border-bottom:1px solid var(--line)}
+.mist summary{cursor:pointer;padding:10px 0;font-weight:500;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+.mist summary::-webkit-details-marker{display:none}
+.mist summary::before{content:"+";font-weight:700;color:var(--acc);width:14px;flex:none}
+.mist details[open] summary::before{content:"–"}
+.mist details p{padding:0 0 12px 22px;color:var(--mut)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid var(--line2);background:var(--page);cursor:pointer;font-weight:600;font-size:15px;text-decoration:none;color:var(--ink)}
+.btn:hover{background:var(--soft)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.p:hover{background:var(--acch)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn svg{width:18px;height:18px}
+.lnk{background:none;border:0;color:var(--acc);font-weight:600;cursor:pointer;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+
+/* setup */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pick{display:block;align-self:start;border:1px solid var(--line)}
+.pick label{display:flex;align-items:center;gap:10px;min-height:42px;padding:6px 12px;border-top:1px solid var(--line);cursor:pointer;font-size:15px}
+.pick label:first-of-type{border-top:0}
+.pick label:hover{background:var(--soft)}
+.pick label small{margin-left:auto;color:var(--mut);font-variant-numeric:tabular-nums}
+.pick .gh{display:flex;align-items:center;gap:10px;background:var(--soft);padding:6px 12px;min-height:44px;cursor:pointer;list-style:none}
+.pick[open] .gh{border-bottom:1px solid var(--line)}
+.pick .gh::-webkit-details-marker{display:none}
+.pick .gh .lab{flex:1}
+.pick .gh small{color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums}
+.pick .gh::after{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);margin:-4px 2px 0 0;flex:none}
+.pick[open] .gh::after{transform:rotate(-135deg);margin-top:4px}
+.pick .gh button{border:0;background:none;color:var(--acc);font-size:13px;font-weight:600;cursor:pointer;min-height:32px}
+input[type=checkbox]{width:18px;height:18px;accent-color:var(--acc);margin:0;flex:none;border-radius:0}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:20px}
+.row .seg button[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+.sum{color:var(--mut);font-size:15px}
+
+/* question */
+.prog{height:4px;background:var(--line);margin:-1px -1px 0}
+.prog i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--mut);margin-bottom:14px}
+.qins{font-size:15px;color:var(--mut);margin-bottom:8px}
+.qp{font-size:clamp(19px,2.4vw,23px);font-weight:600;line-height:1.55}
+.gapin{font:inherit;font-weight:600;border:0;border-bottom:2px solid var(--acc);background:var(--accs);padding:0 6px;margin:0 3px;min-width:5ch;max-width:100%;color:var(--acc);height:1.5em}
+.gapin:focus{outline:none;background:var(--accf)}
+.gapin.okk{color:var(--ok);background:var(--oks);border-color:var(--ok)}
+.gapin.bd{color:var(--bad);background:var(--bads);border-color:var(--bad)}
+.src{font-size:clamp(18px,2.2vw,21px);font-weight:600;padding:12px 16px;background:var(--soft);margin-bottom:12px}
+textarea.ans{width:100%;font-size:17px;padding:12px 14px;border:1px solid var(--line2);background:var(--page);resize:vertical;min-height:84px;line-height:1.5}
+textarea.ans:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--accs)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.opt{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;border:1px solid var(--line2);background:var(--page);cursor:pointer;text-align:left;font-size:17px;font-weight:500;box-shadow:var(--sh)}
+.opt:hover:not(:disabled){border-color:var(--acc);background:var(--accs)}
+.opt kbd{font:600 13px 'JetBrains Mono',monospace;color:var(--mut);border:1px solid var(--line2);padding:0 6px;flex:none}
+.opt.no{background:var(--bads);border-color:var(--bad);color:var(--bad);text-decoration:line-through;box-shadow:none}
+.opt.yes{background:var(--oks);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opt:disabled{cursor:default}
+.fb{margin-top:20px;border:1px solid var(--line);animation:fade .25s ease-out}
+.fb .fh{display:flex;align-items:center;gap:10px;padding:12px 16px;font-weight:700;border-bottom:1px solid var(--line)}
+.fb .fh svg{width:20px;height:20px;flex:none}
+.fb.good .fh{background:var(--oks);color:var(--ok)}
+.fb.hint .fh{background:var(--soft);color:var(--ink)}
+.fb.badf .fh{background:var(--bads);color:var(--bad)}
+.fb .fbody{padding:14px 16px;display:grid;gap:10px;font-size:15.5px}
+.ansl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.okt{background:var(--oks);color:var(--ok);font-weight:600;padding:2px 9px}
+.badt{background:var(--bads);color:var(--bad);text-decoration:line-through;padding:2px 9px}
+.why{border-top:1px solid var(--line);padding-top:10px}
+.why b{color:var(--ink)}
+.qact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;align-items:center}
+.qact .sp{flex:1}
+.kh{font-size:13px;color:var(--mut)}
+
+/* results */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--page);border:1px solid var(--line);box-shadow:var(--sh)}
+.stat{padding:14px 18px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--mut)}
+.meter{display:inline-block;width:80px;height:8px;background:var(--line);vertical-align:middle;margin-right:8px}
+.meter i{display:block;height:100%;background:var(--acc)}
+tr.tot td{border-top:2px solid var(--ink);font-weight:700}
+.miss{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.miss li{padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.miss .q{font-weight:600}
+.miss .a{font-size:15px;color:var(--mut)}
+
+/* flashcards: one card at a time, reveal, then Again / I know it (same method as the other flashcard tools) */
+.btn.ag{border-color:var(--bad);color:var(--bad)}
+.btn.ag:hover{background:var(--bads)}
+/* Study desk: the "desk stack" flashcard method (3D desk, swipe to sort).
+   3D cards with three.js (inlined, MIT); a flat CSS card when WebGL is missing. */
+#deskSlot{margin-top:14px}
+.deskwrap{position:relative;border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 30%,var(--page),var(--soft) 70%);display:flex;flex-direction:column;box-shadow:var(--sh)}
+.deskwrap.full{position:fixed;inset:0;z-index:40;border:0}
+body.deskfull{overflow:hidden}
+.dtop{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--page)}
+.dtop .sp{flex:1}
+#dProg{font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.tool{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line2);background:var(--page);min-height:44px;min-width:44px;padding:0 12px;font-weight:600;font-size:14px;cursor:pointer;color:var(--ink)}
+.tool:hover{background:var(--soft)}
+.tool svg{width:18px;height:18px;flex:none}
+.dstage{position:relative;height:56vh;min-height:320px;max-height:540px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.deskwrap.full .dstage{flex:1;height:auto;max-height:none}
+.dstage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.deskwrap.flat .dstage{height:auto;min-height:0;max-height:none;padding:28px 12px}
+.deskwrap.flat.full .dstage{display:flex;align-items:center;justify-content:center}
+#dFb{width:100%}
+.scene{position:relative;width:92%;max-width:640px;margin:0 auto;perspective:1400px}
+.scene::before{content:"";display:block;padding-top:62.5%}
+.dcard{position:absolute;inset:0;transition:transform .5s;transform-style:preserve-3d}
+.dcard.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:34px 26px 28px;text-align:center;overflow:hidden;background:var(--page);border:1px solid var(--line);box-shadow:var(--sh2)}
+.face.back{transform:rotateY(180deg)}
+.face .lb{position:absolute;top:14px;left:18px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.face .brand{position:absolute;bottom:12px;right:18px;font-size:12px;font-weight:600;color:var(--line2);max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.face .main{font-weight:700;font-size:clamp(20px,4vw,32px);line-height:1.25}
+.face.back .main{color:var(--acc);font-size:clamp(17px,3.2vw,25px)}
+.dend{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--bg) 86%,transparent);padding:16px;z-index:3;cursor:default}
+.dend>div{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh2);padding:26px;text-align:center;width:100%;max-width:440px}
+.dend h2{font-size:24px;margin-bottom:6px}
+.dend p{color:var(--mut)}
+.brow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.deskwrap.flat .dend{position:static;background:none;padding:0}
+.dhint{text-align:center;font-size:14px;color:var(--mut);margin:0;padding:8px 12px 0}
+.dbar{display:flex;justify-content:center;align-items:center;gap:10px;padding:10px 12px 14px}
+.dbar .btn{min-width:120px}
+.deskwrap.done .dbar,.deskwrap.done .dhint{visibility:hidden}
+.deskwrap.flat.done .dhint,.deskwrap.flat.done .dbar{display:none}
+@media(max-width:600px){.dtop{gap:6px;padding:8px}.tool .tl2{display:none}.dbar{gap:6px}.dbar .btn{min-width:0;flex:1;padding:0 8px}.dstage{height:50vh}}
+@media(prefers-reduced-motion:reduce){.dcard{transition:none}}
+.ctrl{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:flex-end}
+.ctrl .seg button{min-height:44px}
+.dl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.dl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:center}
+.dl li b{font-weight:600}
+.dl li span{color:var(--mut);font-size:15px;white-space:pre-line}
+.dl li small{color:var(--mut);font-size:13px}
+.dl .del{grid-row:1/4;grid-column:2;border:1px solid var(--line2);background:var(--page);width:44px;height:44px;display:grid;place-items:center;cursor:pointer;color:var(--mut)}
+.dl .del:hover{color:var(--bad);background:var(--bads)}
+.dl .del svg{width:18px;height:18px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.ph{border:1px dashed var(--line2);background:var(--soft);padding:16px 18px;min-height:150px;font-size:15px;color:var(--mut);display:flex;flex-direction:column;gap:10px;text-align:left;cursor:pointer}
+.ph:hover{border-color:var(--acc);color:var(--ink)}
+.ph b{color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.fld label{display:block;font-size:13px;font-weight:600;color:var(--mut);margin-bottom:6px}
+.fld input,.fld textarea,.fld select{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line2);background:var(--page)}
+.fld textarea{min-height:92px;resize:vertical}
+.fld input:focus,.fld textarea:focus,.fld select:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--accs)}
+.fld select{min-height:44px}
+.prm{font-size:15px;padding:10px 14px;background:var(--accs);margin-bottom:14px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--page);padding:10px 16px;font-size:15px;z-index:30;box-shadow:var(--sh2);animation:fade .2s}
+.empty{color:var(--mut);padding:10px 0}
+
+/* sheet */
+.veil{position:fixed;inset:0;background:var(--veil);z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.sheet{position:fixed;left:0;right:0;bottom:0;margin:0 auto;max-width:560px;max-height:78vh;overflow:auto;z-index:21;background:var(--page);box-shadow:0 -8px 30px rgba(20,30,45,.18);transform:translateY(105%);visibility:hidden;transition:transform .25s ease-out,visibility 0s .25s}
+.sheet .sh{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--page);z-index:1}
+.sheet .side{position:static;border:0;box-shadow:none;max-height:none}
+body.open .veil{opacity:1;pointer-events:auto}
+body.open .sheet{transform:none;visibility:visible;transition:transform .25s ease-out}
+
+.in{animation:fade .3s ease-out}
+.st>*{animation:fade .35s ease-out backwards}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:860px){
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .cols>.side{display:none}
+  .grid3{grid-template-columns:minmax(0,1fr)}
+}
+@media(min-width:861px){#menu{display:none!important}}
+.sc{margin:4px 0 22px;border-top:1px solid var(--line)}
+.sc .sh2{display:block;margin:12px 0 6px}
+.sc div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.2em;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.sc code{font-weight:600}
+.sc i{display:block;height:12px;background:var(--soft);border:1px solid var(--line)}
+.sc i b{display:block;height:100%;background:var(--acc)}
+.sc small{color:var(--mut);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.sc div{grid-template-columns:minmax(0,1fr) 3em}.sc i{grid-column:1/-1;order:3}}
+@media(max-width:600px){
+  .bar .t{display:none}
+  .bar .seg button{padding:0 10px}
+  .wm{font-size:16px}
+  .tabs{padding:0 8px}
+  .tabs a{padding:0 10px;font-size:14px;flex:1;justify-content:center}
+  .tabs svg{display:none}
+  .card>.head{padding:16px 16px 12px}
+  .card>.body{padding:16px 16px 20px}
+  .box{padding:14px 16px}
+  .opts{grid-template-columns:minmax(0,1fr)}
+  .uses li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .mk{grid-template-columns:minmax(0,1fr)}
+  .stat{padding:12px}
+  .stat b{font-size:24px}
+  td,th{padding:8px}
+  .kh{display:none}
+  .form td.k{white-space:normal}
+}
+/* ---------- home: orbit map of grammar points, or a grouped list ---------- */
+.hbk{display:none;align-items:center;gap:8px;height:44px;padding:0 14px 0 10px;border:1px solid var(--line2);background:var(--page);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;flex:none;white-space:nowrap}
+.hbk:hover{background:var(--soft)}
+.hbk svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+body:not(.home) .hbk{display:inline-flex}
+.thm svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;grid-area:1/1}
+.thm .moon{display:none}:root[data-theme=dark] .thm .sun{display:none}:root[data-theme=dark] .thm .moon{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .thm .sun{display:none}:root:not([data-theme]) .thm .moon{display:block}}
+.vw button{display:inline-flex;align-items:center;gap:8px;padding:0 12px}
+.vw svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body:not(.home) .vw{display:none}
+body.home{overflow:hidden}
+body.home .tabs,body.home #app,body.home #menu{display:none!important}
+#home{position:fixed;left:0;right:0;bottom:0;top:var(--top,63px);z-index:6;background:var(--bg)}
+#home{--sun1:#3b7ddb;--sun2:#266ACF;--sun3:#1a4f9e;--ring:#ffffff;--glow:rgba(38,106,207,.16);--orb:rgba(38,106,207,.28)}
+#home .hm-f0{--c:#266ACF}#home .hm-f1{--c:#17407E}#home .hm-f2{--c:#3F7FCB}#home .hm-f3{--c:#2A5597}#home .hm-f4{--c:#5A84C0}
+:root[data-theme=dark] #home{--sun1:#2a5594;--sun2:#1b3f73;--sun3:#0D182B;--ring:#4D85D8;--glow:rgba(77,133,216,.14);--orb:rgba(77,133,216,.32)}
+:root[data-theme=dark] #home .hm-f0{--c:#4D85D8}:root[data-theme=dark] #home .hm-f1{--c:#7FA6E3}:root[data-theme=dark] #home .hm-f2{--c:#5E95DE}:root[data-theme=dark] #home .hm-f3{--c:#6C99D8}:root[data-theme=dark] #home .hm-f4{--c:#8DB0E4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #home{--sun1:#2a5594;--sun2:#1b3f73;--sun3:#0D182B;--ring:#4D85D8;--glow:rgba(77,133,216,.14);--orb:rgba(77,133,216,.32)}
+ :root:not([data-theme=light]) #home .hm-f0{--c:#4D85D8}:root:not([data-theme=light]) #home .hm-f1{--c:#7FA6E3}:root:not([data-theme=light]) #home .hm-f2{--c:#5E95DE}:root:not([data-theme=light]) #home .hm-f3{--c:#6C99D8}:root:not([data-theme=light]) #home .hm-f4{--c:#8DB0E4}}
+.hm-map{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}
+.hm-map.drag{cursor:grabbing}
+.hm-world{position:absolute;left:0;top:0;transform-origin:0 0}
+.hm-world.anim{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
+.hm-wires{position:absolute;overflow:visible;left:0;top:0;width:1px;height:1px;pointer-events:none}
+.hm-orbit{fill:none;stroke:var(--orb);stroke-width:1.2;stroke-dasharray:2 6}
+.hm-trunk{fill:none;stroke:var(--c);stroke-width:3.5;stroke-linecap:round;transition:opacity .3s}
+.hm-twig{fill:none;stroke:var(--c);stroke-width:1.5;opacity:.7;transition:opacity .3s}
+.hm-nd{position:absolute;transform:translate(-50%,-50%)}
+.hm-glow{position:absolute;width:460px;height:460px;border-radius:50%;transform:translate(-50%,-50%) scale(var(--k,1));background:radial-gradient(circle,var(--glow) 0,transparent 62%);pointer-events:none}
+.hm-sun{width:150px;height:150px;border:0;padding:0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#fff;text-align:center;cursor:pointer;transform:translate(-50%,-50%) scale(var(--k,1));
+  background:radial-gradient(circle at 50% 42%,var(--sun1) 0,var(--sun2) 60%,var(--sun3) 100%);box-shadow:inset 0 0 0 5px var(--ring),inset 0 0 0 7px var(--sun2),0 14px 34px -16px rgba(20,40,80,.55)}
+.hm-sun b{font-size:17px;line-height:1.2;padding:0 18px}
+.hm-sun span{font-size:12px;opacity:.85}
+.hm-fam{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;padding:0;cursor:pointer;transform:translate(-50%,-29px) scale(var(--k,1));transform-origin:50% 29px;transition:opacity .3s}
+.hm-disc{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:19px;font-variant-numeric:tabular-nums;background:radial-gradient(circle at 50% 38%,rgba(255,255,255,.18) 0,rgba(255,255,255,0) 62%),var(--c);box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--c)}
+.hm-flab{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh);padding:4px 10px;font-weight:700;font-size:13px;white-space:nowrap;color:var(--ink)}
+.hm-fam:hover .hm-flab,.hm-fam:focus-visible .hm-flab{border-color:var(--c)}
+.hm-fam:focus-visible,.hm-pt:focus-visible,.hm-sun:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hm-pt{display:flex;align-items:center;gap:8px;padding:7px 12px 7px 10px;background:var(--page);border:1px solid var(--line);box-shadow:var(--sh);white-space:nowrap;font-weight:600;font-size:14px;text-align:left;cursor:pointer;color:var(--ink);transition:border-color .2s,box-shadow .2s,opacity .3s}
+.hm-pt i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.hm-pt .hm-g{font:600 12px 'JetBrains Mono',monospace;color:var(--acc)}
+.hm-pt:hover{border-color:var(--c)}
+.hm-pt.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),var(--sh2)}
+.hm-world.dim .hm-pt:not(.on),.hm-world.dim .hm-fam:not(.on){opacity:.35}
+.hm-world.dim .hm-twig:not(.on),.hm-world.dim .hm-trunk:not(.on){opacity:.18}
+.hm-world.cmp .hm-pt:not(.on),.hm-world.cmp .hm-twig:not(.on){opacity:0;pointer-events:none}
+.hm-ctl{position:absolute;right:16px;bottom:16px;z-index:3;display:grid;gap:8px}
+.hm-ctl button{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line2);background:var(--page);box-shadow:var(--sh);cursor:pointer;color:var(--ink)}
+.hm-ctl button:hover{background:var(--soft)}
+.hm-ctl svg,.hm-card svg,.hm-gh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hm-hint{position:absolute;left:16px;bottom:16px;z-index:3;font-size:13px;color:var(--mut);background:var(--page);border:1px solid var(--line);padding:5px 10px;max-width:calc(100% - 100px)}
+.hm-card{position:absolute;z-index:4;top:16px;right:16px;width:360px;max-height:calc(100% - 32px);overflow:auto;background:var(--page);border:1px solid var(--line);box-shadow:var(--sh2);transform:translateX(calc(100% + 24px));transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility 0s .4s;visibility:hidden}
+.hm-card.open{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.hm-ct{display:flex;align-items:center;gap:8px;padding:12px 12px 12px 16px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;color:var(--mut)}
+.hm-ct i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.hm-ct button{margin-left:auto;width:36px;height:36px;border:0;background:none;display:flex;align-items:center;justify-content:center;color:var(--mut);cursor:pointer}
+.hm-cb{padding:18px 18px 20px;display:grid;gap:14px}
+.hm-cb .hm-cg{font:600 15px 'JetBrains Mono',monospace;color:var(--acc)}
+.hm-cb h2{margin:0;font-size:22px;line-height:1.25}
+.hm-cb p{margin:0;color:var(--mut);line-height:1.55}
+.hm-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.hm-stats div{padding:10px 12px;display:grid;gap:2px}
+.hm-stats div+div{border-left:1px solid var(--line)}
+.hm-stats b{font-size:18px;font-variant-numeric:tabular-nums}
+.hm-stats span{font-size:12px;color:var(--mut)}
+.hm-acts{display:grid;gap:8px}
+.hm-acts button{min-height:46px;display:flex;align-items:center;gap:10px;padding:0 14px;border:1px solid var(--line2);background:var(--page);font-weight:600;font-size:15px;cursor:pointer;color:var(--ink)}
+.hm-acts button:first-child{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.hm-acts button:hover{border-color:var(--acc)}
+.hm-lv{position:absolute;inset:0;overflow:auto;padding:24px 20px 40px;transition:padding .3s}
+#home.cardon .hm-lv{padding-right:400px}
+@media(max-width:1099px){#home.cardon .hm-lv{padding-right:20px}}
+.hm-lw{max-width:760px;margin:0 auto;display:grid;gap:12px}
+.hm-grp{background:var(--page);border:1px solid var(--line);box-shadow:var(--sh)}
+.hm-gh{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;border:0;background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.hm-gh .hm-disc{width:34px;height:34px;font-size:14px;box-shadow:none}
+.hm-gh b{font-size:16px}
+.hm-gh .hm-ch{margin-left:auto;transition:transform .2s;color:var(--mut)}
+.hm-grp.open .hm-ch{transform:rotate(180deg)}
+.hm-rows{display:none;border-top:1px solid var(--line)}
+.hm-grp.open .hm-rows{display:block}
+.hm-row{width:100%;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 62px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.hm-row:last-child{border-bottom:0}
+.hm-row:hover{background:var(--soft)}
+.hm-row[aria-current=true]{background:var(--accs)}
+.hm-row .hm-nm{font-weight:600}
+.hm-row .hm-mt{margin-left:auto;font-size:13px;color:var(--mut);white-space:nowrap}
+.hm-row .hm-g{font:600 12px 'JetBrains Mono',monospace;color:var(--acc);width:58px;flex:none}
+@media(max-width:760px){.hm-card{top:auto;bottom:0;left:0;right:0;width:auto;max-height:72%;transform:translateY(100%)}.hm-card.open{transform:none}.hm-row{padding-left:16px}.hm-hint{display:none}}
+@media(prefers-reduced-motion:reduce){.hm-world.anim,.hm-card{transition:none}}
+@media(max-width:600px){.vw .lbl,.hbk .lbl{display:none}.vw button{padding:0 10px}.hbk{padding:0;width:44px;justify-content:center}.bar{gap:8px}body:not(.home) .thm{display:none}}
+@media(max-width:600px){.bar .wm{flex:1;overflow:hidden;white-space:normal;line-height:1.2;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}}
+@media(max-width:420px){.bar{padding-left:12px;padding-right:12px;gap:6px}.bar .wm{font-size:15px}.bar .seg button{min-width:38px;padding:0 8px}.bar .sq,.hbk{width:40px;height:40px}.bar .seg button{min-height:40px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="hbk" href="#home" id="hbk"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="5"/><circle cx="17" cy="15" r="4"/><circle cx="16.5" cy="5" r="2"/></svg><span class="lbl" data-i18n="homeL">Grammar points</span></a>
+    <span class="wm" id="wm">Grammar trainer</span>
+    <span class="t" data-i18n="sub">English tenses, A1 to C1</span>
+    <button class="sq" id="menu" aria-label="Tenses" aria-expanded="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <div class="seg vw" role="group" aria-label="View"><button data-view="map" aria-pressed="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8.5" stroke-dasharray="2 3"/><circle cx="19.5" cy="7" r="1.6"/></svg><span class="lbl" data-i18n="vB">Map</span></button><button data-view="list" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg><span class="lbl" data-i18n="vL">List</span></button></div>
+    <button class="sq thm" id="thm" aria-label="Switch to dark mode"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+    <div class="seg lang" role="group" aria-label="Language of explanations"><button data-l="en" aria-pressed="true">EN</button><button data-l="fr" aria-pressed="false">FR</button></div>
+  </div>
+  <nav class="tabs">
+    <a href="#learn" data-v="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-5a3 3 0 0 0-3 3"/><path d="M20 5v13h-6"/></svg><span data-i18n="learn">Learn</span></a>
+    <a href="#practise" data-v="practise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><span data-i18n="practise">Practise</span></a>
+    <a href="#cards" data-v="cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="14" height="12"/><path d="M7 7V4h14v12h-4"/></svg><span data-i18n="cards">Flashcards</span></a>
+  </nav>
+</header>
+<main id="app"><p class="empty">Loading…</p></main>
+<section id="home" hidden>
+  <div class="hm-map" id="hmMap" aria-label="Grammar points"><div class="hm-world" id="hmWorld"><svg class="hm-wires" id="hmWires"></svg></div></div>
+  <div class="hm-ctl" id="hmCtl">
+    <button id="hmZin"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button id="hmZout"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button id="hmZfit"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+  <p class="hm-hint" id="hmHint" data-h="hint"></p>
+  <div class="hm-lv" id="hmLv" hidden><div class="hm-lw" id="hmLw"></div></div>
+  <aside class="hm-card" id="hmCard" aria-live="polite"></aside>
+</section>
+<div class="veil" id="veil"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Tenses">
+  <div class="sh"><b data-i18n="tenses">Tenses</b><button class="sq" id="close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="sheetList"></div>
+</div>
+<script>
+/* ---------- home: an orbit map of the grammar points, grouped by family (or a grouped list) ---------- */
+{
+const TOPICS=[
+ {id:"articles",g:"a/the",u:7,q:57,lv:"A1–C1",
+  n:["Articles","Articles"],full:["Articles and quantifiers","Articles et quantificateurs"],
+  d:["A, an, the or nothing, countable and uncountable nouns, and the words that say how much: some, any, much, many, few, little, all, most, none.","A, an, the ou rien, les noms dénombrables et indénombrables, et les mots qui disent combien : some, any, much, many, few, little, all, most, none."]},
+ {id:"pronouns",g:"my",u:7,q:56,lv:"A1–C1",
+  n:["Pronouns","Pronoms"],full:["Pronouns and possessives","Pronoms et possessifs"],
+  d:["I and me, my and mine, possessive 's, myself and each other, this and that, there is and there are, one and another, and someone, everyone and singular they.","I et me, my et mine, le 's possessif, myself et each other, this et that, there is et there are, one et another, et someone, everyone et le they singulier."]},
+ {id:"basics",g:"let's",u:7,q:56,lv:"A1–B2",
+  n:["Sentence basics","Bases de la phrase"],full:["Sentence basics","Les bases de la phrase"],
+  d:["Word order, two objects (send me the file), it as a subject, I'm 25 and I'm hungry, imperatives, let's and shall we, and exclamations with what and how.","L'ordre des mots, les deux compléments (send me the file), it comme sujet, I'm 25 et I'm hungry, l'impératif, let's et shall we, et les exclamations avec what et how."]},
+ {id:"tenses",g:"-ed",u:14,q:136,lv:"A1–C1",
+  n:["Tenses","Temps"],full:["The fourteen tenses","Les quatorze temps"],
+  d:["Present, past and future in their simple, continuous and perfect forms, with a timeline for each one and the traps for French speakers.","Le présent, le passé et le futur sous leurs formes simples, continues et parfaites, avec une frise pour chacun et les pièges des francophones."]},
+ {id:"modals",g:"can",u:9,q:96,lv:"A1–C1",
+  n:["Modals","Modaux"],full:["Modal verbs","Les verbes modaux"],
+  d:["Ability, permission, obligation, advice, possibility and deduction, from can and must to should have and might have.","Capacité, permission, obligation, conseil, possibilité et déduction, de can et must à should have et might have."]},
+ {id:"conditionals",g:"if",u:7,q:62,lv:"A2–C1",
+  n:["Conditionals","Conditionnels"],full:["Conditionals and wishes","Conditionnels et souhaits"],
+  d:["Zero, first, second, third and mixed conditionals, unless and in case, and wish / if only.","Les conditionnels zéro, un, deux, trois et mixtes, unless et in case, et wish / if only."]},
+ {id:"unreal",g:"were",u:7,q:56,lv:"B1–C1",
+  n:["Unreal past","Passé irréel"],full:["Unreal past and subjunctive","Le passé irréel et le subjonctif"],
+  d:["It's time we left, I'd rather you didn't, as if he owned the place, what if and wish, and the subjunctive: we suggest that he be, it's essential that, be that as it may.","It's time we left, I'd rather you didn't, as if he owned the place, what if et wish, et le subjonctif : we suggest that he be, it's essential that, be that as it may."]},
+ {id:"passive",g:"by",u:7,q:57,lv:"A2–C1",
+  n:["Passive","Passif"],full:["The passive voice","Le passif"],
+  d:["The passive in every tense and with modals, when to use it, it is said that, and have something done.","Le passif à tous les temps et avec les modaux, quand l'employer, it is said that, et have something done."]},
+ {id:"reported",g:"said",u:6,q:47,lv:"A2–C1",
+  n:["Reported speech","Discours rapporté"],full:["Reported speech","Le discours rapporté"],
+  d:["Reporting statements, questions and orders: tense changes, time words, say or tell, and reporting verbs.","Rapporter des affirmations, des questions et des ordres : concordance des temps, marqueurs de temps, say ou tell, et verbes introducteurs."]},
+ {id:"gerunds",g:"-ing",u:7,q:56,lv:"A2–C1",
+  n:["Gerunds","Gérondif"],full:["Gerunds and infinitives","Gérondif et infinitif"],
+  d:["Enjoy doing or decide to do, want someone to do, stop / remember / try, -ing after prepositions, and used to.","Enjoy doing ou decide to do, want someone to do, stop / remember / try, -ing après une préposition, et used to."]},
+ {id:"phrasal",g:"up",u:7,q:56,lv:"A1–C1",
+  n:["Phrasal verbs","Verbes à particule"],full:["Phrasal verbs","Les verbes à particule"],
+  d:["Turn it off, look after, look forward to, what up, out and off add, everyday verbs, verbs for work and for people, and their formal equivalents.","Turn it off, look after, look forward to, le sens de up, out et off, les verbes du quotidien, du travail et des relations, et leurs équivalents soutenus."]},
+ {id:"relative",g:"who",u:7,q:56,lv:"A2–C1",
+  n:["Relative clauses","Relatives"],full:["Relative clauses","Les propositions relatives"],
+  d:["Who, which and that, whose, where and when, leaving out the pronoun, commas for extra information, prepositions and whom, what, and short forms with -ing and -ed.","Who, which et that, whose, where et when, omettre le pronom, les virgules pour une information en plus, prépositions et whom, what, et les formes courtes en -ing et -ed."]},
+ {id:"participles",g:"having",u:7,q:56,lv:"A2–C1",
+  n:["Participles","Participiales"],full:["Participle clauses and ellipsis","Les participiales et l'ellipse"],
+  d:["Walking home, I saw; having finished; built in 1900; and leaving words out: I think so, yes I have, I'd love to, so do I, do so.","Walking home, I saw ; having finished ; built in 1900 ; et l'économie de mots : I think so, yes I have, I'd love to, so do I, do so."]},
+ {id:"questions",g:"do?",u:7,q:56,lv:"A1–C1",
+  n:["Questions","Questions"],full:["Questions and question tags","Questions et question tags"],
+  d:["Word order and do, subject and object questions, negative and indirect questions, question tags, and so do I / neither do I.","L'ordre des mots et do, questions sur le sujet ou le complément, questions négatives et indirectes, question tags, et so do I / neither do I."]},
+ {id:"adjectives",g:"-ly",u:7,q:56,lv:"A1–C1",
+  n:["Adjectives and adverbs","Adjectifs et adverbes"],full:["Adjectives and adverbs","Adjectifs et adverbes"],
+  d:["Where adjectives go, adjective order, bored or boring, good at and keen on, quickly and well, where adverbs go, and too, enough, quite and absolutely.","La place de l'adjectif, l'ordre des adjectifs, bored ou boring, good at et keen on, quickly et well, la place de l'adverbe, et too, enough, quite et absolutely."]},
+ {id:"comparatives",g:"-er",u:7,q:56,lv:"A1–C1",
+  n:["Comparatives","Comparatifs"],full:["Comparatives and superlatives","Comparatifs et superlatifs"],
+  d:["Bigger than and more expensive than, the best and the most, as ... as, much / slightly + comparative, the more ... the better, and comparing adverbs and quantities.","Bigger than et more expensive than, the best et the most, as ... as, much / slightly + comparatif, the more ... the better, et la comparaison des adverbes et des quantités."]},
+ {id:"prepositions",g:"at",u:7,q:56,lv:"A1–C1",
+  n:["Prepositions","Prépositions"],full:["Prepositions of time and place","Prépositions de temps et de lieu"],
+  d:["In, on and at for time and place, for, since and ago, by and until, arrive in and get on, next to and opposite, and fixed phrases like in the end.","In, on et at pour le temps et le lieu, for, since et ago, by et until, arrive in et get on, next to et opposite, et des expressions figées comme in the end."]},
+ {id:"emphasis",g:"never",u:7,q:56,lv:"B1–C1",
+  n:["Inversion and emphasis","Inversion et insistance"],full:["Inversion and emphasis","L'inversion et l'insistance"],
+  d:["Never have I..., only then, not until, had I known, here comes the bus, what I need is..., it was Sara who..., and I did tell you!","Never have I..., only then, not until, had I known, here comes the bus, what I need is..., it was Sara who..., et I did tell you!"]},
+ {id:"linking",g:"but",u:7,q:56,lv:"A2–C1",
+  n:["Linking words","Mots de liaison"],full:["Linking words","Mots de liaison"],
+  d:["Although, despite and however, whereas, because of and so, so that and therefore, also and as well as, unless and in case, and first, finally and actually.","Although, despite et however, whereas, because of et so, so that et therefore, also et as well as, unless et in case, et first, finally et actually."]}];
+const FAM=[
+ {id:"verbs",n:["Verbs","Les verbes"],pts:["tenses","modals","passive","gerunds","phrasal"]},
+ {id:"nouns",n:["Nouns and describing","Noms et descriptions"],pts:["articles","pronouns","adjectives","comparatives","prepositions"]},
+ {id:"sent",n:["Building sentences","Construire la phrase"],pts:["basics","questions","relative","linking"]},
+ {id:"hyp",n:["Real and unreal","Réel et irréel"],pts:["conditionals","unreal"]},
+ {id:"style",n:["Reporting and style","Discours et style"],pts:["reported","participles","emphasis"]}];
+FAM.forEach((f,i)=>f.ci=i);
+const S={hint:["Tap a family to zoom in, tap a grammar point to open it · drag to move · scroll or pinch to zoom","Touchez une famille pour zoomer, touchez un point de grammaire pour l'ouvrir · glissez pour déplacer · molette ou pincement pour zoomer"],
+ units:["units","unités"],questions:["questions","questions"],levels:["levels","niveaux"],
+ learn:["Learn","Apprendre"],practise:["Practise","S'entraîner"],cards:["Flashcards","Fiches"],
+ nu:["{u} units","{u} unités"],np:["{n} grammar points","{n} points de grammaire"],
+ points:["Grammar points","Points de grammaire"],close:["Close","Fermer"],zin:["Zoom in","Zoom avant"],zout:["Zoom out","Zoom arrière"],zfit:["Show the whole map","Afficher toute la carte"]};
+let lang="en";
+const T=(k,v)=>{let x=S[k][lang==="fr"?1:0];if(v)for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+const P=a=>a[lang==="fr"?1:0];
+const $=id=>document.getElementById(id), home=$("home"), M=$("hmMap"), W=$("hmWorld"), card=$("hmCard");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const byId=Object.fromEntries(TOPICS.map(t=>[t.id,t]));
+const famOf=id=>FAM.find(f=>f.pts.includes(id));
+let on=false, ready=false, view="map", sel=null, foc=null, fitted=false;
+let OPEN=[];
+try{if(localStorage.getItem("tt-view")==="list")view="list";const s=localStorage.getItem("tt-sel");if(byId[s])sel=s;OPEN=JSON.parse(localStorage.getItem("tt-fam-open")||"[]")}catch(e){}
+
+/* layout: families on an inner orbit, points stacked along an outer arc on each side */
+const R1=250,RX=330,RW=210,ROW=56;
+const SIDES=[["verbs",null,"hyp",null,"style"],["nouns",null,"sent"]];
+const N=[];
+function layout(){N.length=0;
+  SIDES.forEach((list,si)=>{const sg=si===0?1:-1,rows=[];
+    list.forEach(fid=>{if(!fid){rows.push(null);return}FAM.find(f=>f.id===fid).pts.forEach(p=>rows.push([fid,p]))});
+    const H=(rows.length-1)*ROW,ry=H/2+90;
+    rows.forEach((r,i)=>{if(!r)return;const y=-H/2+i*ROW,f=FAM.find(x=>x.id===r[0]);
+      N.push({k:"pt",id:r[1],x:sg*(RX+RW*Math.sqrt(Math.max(0,1-(y/ry)**2))),y,f,side:sg})});
+    list.filter(Boolean).forEach(fid=>{const f=FAM.find(x=>x.id===fid),ys=N.filter(n=>n.f===f).map(n=>n.y),my=ys.reduce((a,b)=>a+b,0)/ys.length;
+      const a=Math.atan2(my,sg*R1);N.push({k:"fam",id:fid,x:Math.cos(a)*R1,y:Math.sin(a)*R1,f,a,side:sg})})});
+  N.filter(n=>n.k==="pt").forEach(n=>{const fm=N.find(m=>m.k==="fam"&&m.f===n.f);n.fx=fm.x;n.fy=fm.y});
+}
+const NS="http://www.w3.org/2000/svg";
+function draw(){
+  W.querySelectorAll(".hm-nd,.hm-glow").forEach(e=>e.remove());
+  const sv=$("hmWires");sv.innerHTML="";
+  const mk=(t,at)=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);sv.appendChild(e);return e};
+  mk("circle",{class:"hm-orbit",cx:0,cy:0,r:R1});mk("circle",{class:"hm-orbit",cx:0,cy:0,r:RX+RW*.82});
+  N.filter(n=>n.k==="fam").forEach(n=>{const mx=Math.cos(n.a+.2*n.side)*R1*.5,my=Math.sin(n.a+.2*n.side)*R1*.5;
+    mk("path",{class:"hm-trunk hm-f"+n.f.ci,"data-f":n.f.id,d:`M0 0 Q${mx} ${my} ${n.x} ${n.y}`})});
+  N.filter(n=>n.k==="pt").forEach(n=>mk("path",{class:"hm-twig hm-f"+n.f.ci,"data-f":n.f.id,d:`M${n.fx} ${n.fy} C${n.fx+(n.x-n.fx)*.55} ${n.fy} ${n.fx+(n.x-n.fx)*.45} ${n.y} ${n.x} ${n.y}`}));
+  const g=document.createElement("div");g.className="hm-glow";g.style.left=g.style.top="0px";W.appendChild(g);
+  const sun=document.createElement("button");sun.className="hm-nd hm-sun";sun.style.left=sun.style.top="0px";
+  sun.innerHTML=`<b>${esc(TT.homeTitle?TT.homeTitle(lang):"Grammar trainer")}</b><span>${esc(T("np",{n:TOPICS.length}))}</span>`;
+  sun.onclick=()=>{closeCard();focusFam(null);fit(true)};W.appendChild(sun);
+  N.forEach(n=>{const b=document.createElement("button");b.dataset.f=n.f.id;b.style.left=n.x+"px";b.style.top=n.y+"px";
+    if(n.k==="fam"){b.className="hm-nd hm-fam hm-f"+n.f.ci;b.innerHTML=`<span class="hm-disc">${n.f.pts.length}</span><span class="hm-flab">${esc(P(n.f.n))}</span>`;
+      b.onclick=e=>{e.stopPropagation();focusFam(n.f.id,true)}}
+    else{const t=byId[n.id];b.className="hm-nd hm-pt hm-f"+n.f.ci+(sel===n.id&&card.classList.contains("open")?" sel":"");b.dataset.id=n.id;
+      b.style.transform=`translate(${n.side>0?"0%":"-100%"},-50%)`;
+      b.innerHTML=`<i></i><span>${esc(P(t.n))}</span><span class="hm-g">${esc(t.g)}</span>`;
+      b.onclick=e=>{e.stopPropagation();openCard(n.id)}}
+    W.appendChild(b)});
+  applyFocus();
+}
+
+/* pan and zoom */
+let V={x:0,y:0,s:1};
+const compact=()=>M.clientWidth<600;
+function apply(anim){W.classList.toggle("anim",!!anim);W.style.transform=`translate(${V.x}px,${V.y}px) scale(${V.s})`;W.style.setProperty("--k",Math.max(1,Math.min(1.8,.68/V.s)).toFixed(3))}
+function bbox(list){let a=1e9,b=1e9,c=-1e9,d=-1e9;
+  list.forEach(n=>{const hw=n.k==="pt"?110:n.k==="sun"?80:90,hh=n.k==="pt"?24:n.k==="sun"?80:50;let x0=n.x-hw,x1=n.x+hw;
+    if(n.k==="pt"){if(n.side>0){x0=n.x;x1=n.x+2*hw}else{x0=n.x-2*hw;x1=n.x}}
+    a=Math.min(a,x0);c=Math.max(c,x1);b=Math.min(b,n.y-hh);d=Math.max(d,n.y+hh)});return[a,b,c,d]}
+function fitTo(list,anim,max){const r=M.getBoundingClientRect();if(!r.width)return;const cw=(card.classList.contains("open")&&innerWidth>760)?380:0;
+  const [a,b,c,d]=bbox(list);const pw=r.width-cw-32,ph=r.height-32;const s=Math.min(max,pw/(c-a),ph/(d-b));
+  V.s=s;V.x=16+(pw-(c-a)*s)/2-a*s;V.y=16+(ph-(d-b)*s)/2-b*s;apply(anim)}
+function fit(anim){W.classList.toggle("cmp",compact()&&!foc);fitTo([{k:"sun",x:0,y:0},...N.filter(n=>!compact()||n.k==="fam")],anim,1.1);fitted=true}
+function zoomAt(f,cx,cy,anim){const s=Math.max(.25,Math.min(2.5,V.s*f)),k=s/V.s;V.x=cx-(cx-V.x)*k;V.y=cy-(cy-V.y)*k;V.s=s;apply(anim)}
+const PT=new Map();let moved=0;
+M.addEventListener("pointerdown",e=>{PT.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;M.classList.add("drag")});
+addEventListener("pointermove",e=>{if(!PT.has(e.pointerId))return;const p=PT.get(e.pointerId);
+  if(PT.size===1){const dx=e.clientX-p.x,dy=e.clientY-p.y;moved+=Math.abs(dx)+Math.abs(dy);V.x+=dx;V.y+=dy;apply()}
+  else if(PT.size===2){const q=[...PT.entries()].find(([k])=>k!==e.pointerId)[1];const d0=Math.hypot(p.x-q.x,p.y-q.y),d1=Math.hypot(e.clientX-q.x,e.clientY-q.y),r=M.getBoundingClientRect();
+    if(d0>0)zoomAt(d1/d0,(e.clientX+q.x)/2-r.left,(e.clientY+q.y)/2-r.top);moved+=10}
+  PT.set(e.pointerId,{x:e.clientX,y:e.clientY})});
+const up=e=>{PT.delete(e.pointerId);if(!PT.size)M.classList.remove("drag")};
+addEventListener("pointerup",up);addEventListener("pointercancel",up);
+M.addEventListener("click",e=>{if(moved>6)e.stopPropagation()},true);
+M.addEventListener("click",e=>{if(e.target===M||e.target===W){closeCard();focusFam(null)}});
+M.addEventListener("wheel",e=>{e.preventDefault();const r=M.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+
+/* focus a family */
+function applyFocus(){W.classList.toggle("dim",!!foc);
+  W.querySelectorAll(".hm-pt,.hm-fam").forEach(e=>e.classList.toggle("on",e.dataset.f===foc));
+  W.querySelectorAll(".hm-twig,.hm-trunk").forEach(e=>e.classList.toggle("on",e.getAttribute("data-f")===foc))}
+function focusFam(id,zoom){foc=id;applyFocus();W.classList.toggle("cmp",compact()&&!id);if(id&&zoom){const f=FAM.find(x=>x.id===id);fitTo(N.filter(n=>n.f===f),true,1)}}
+
+/* card */
+function fillCard(id){const t=byId[id],f=famOf(id);
+  card.className="hm-card open hm-f"+f.ci;
+  card.innerHTML=`<div class="hm-ct"><i></i>${esc(P(f.n))}<button id="hmCx" aria-label="${esc(T("close"))}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="hm-cb"><div class="hm-cg">${esc(t.g)}</div><h2>${esc(P(t.full))}</h2><p>${esc(P(t.d))}</p>
+  <div class="hm-stats"><div><b>${t.u}</b><span>${T("units")}</span></div><div><b>${t.q}</b><span>${T("questions")}</span></div><div><b>${esc(t.lv)}</b><span>${T("levels")}</span></div></div>
+  <div class="hm-acts">
+   <button data-go="learn"><svg viewBox="0 0 24 24"><path d="M3 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h7z"/></svg>${T("learn")}</button>
+   <button data-go="practise"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>${T("practise")}</button>
+   <button data-go="cards"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="12"/><path d="M7 4h14v12"/></svg>${T("cards")}</button></div></div>`;
+  $("hmCx").onclick=closeCard;card.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{TT.go(id,b.dataset.go)});
+  home.classList.add("cardon");
+  W.querySelectorAll(".hm-pt").forEach(e=>e.classList.toggle("sel",e.dataset.id===id));
+  $("hmLw").querySelectorAll(".hm-row").forEach(e=>e.setAttribute("aria-current",e.dataset.id===id));
+}
+function openCard(id){sel=id;try{localStorage.setItem("tt-sel",id)}catch(e){}foc=famOf(id).id;applyFocus();W.classList.remove("cmp");fillCard(id);
+  if(view==="map"){const n=N.find(m=>m.id===id),r=M.getBoundingClientRect(),sx=V.x+n.x*V.s,sy=V.y+n.y*V.s,
+    right=innerWidth>760?r.width-400:r.width,bottom=innerWidth>760?r.height:r.height*.28;
+    if(sx<40||sx>right-40||sy<40||sy>bottom-20){V.x+=right/2-sx;V.y+=Math.min(bottom,r.height)/2-sy;apply(true)}}
+  setTimeout(()=>{const x=$("hmCx");x&&x.focus({preventScroll:true})},50)}
+function closeCard(){card.classList.remove("open");home.classList.remove("cardon");W.querySelectorAll(".hm-pt.sel").forEach(e=>e.classList.remove("sel"))}
+
+/* list view */
+function drawList(){$("hmLw").innerHTML=FAM.map(f=>`<div class="hm-grp hm-f${f.ci}${OPEN.includes(f.id)?" open":""}" data-f="${f.id}">
+  <button class="hm-gh" aria-expanded="${OPEN.includes(f.id)}"><span class="hm-disc">${f.pts.length}</span><b>${esc(P(f.n))}</b><svg class="hm-ch" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+  <div class="hm-rows">${f.pts.map(p=>{const t=byId[p];return`<button class="hm-row" data-id="${p}" aria-current="${p===sel&&card.classList.contains("open")}"><span class="hm-g">${esc(t.g)}</span><span class="hm-nm">${esc(P(t.full))}</span><span class="hm-mt">${T("nu",{u:t.u})} · ${esc(t.lv)}</span></button>`}).join("")}</div></div>`).join("");
+  $("hmLw").querySelectorAll(".hm-gh").forEach(b=>b.onclick=()=>{const g=b.parentElement,id=g.dataset.f;g.classList.toggle("open");const o=g.classList.contains("open");
+    OPEN=o?[...new Set([...OPEN,id])]:OPEN.filter(x=>x!==id);b.setAttribute("aria-expanded",o);try{localStorage.setItem("tt-fam-open",JSON.stringify(OPEN))}catch(e){}});
+  $("hmLw").querySelectorAll(".hm-row").forEach(b=>b.onclick=()=>openCard(b.dataset.id));
+}
+function setView(v){view=v==="list"?"list":"map";try{localStorage.setItem("tt-view",view)}catch(e){}
+  closeCard();foc=null;applyFocus();
+  M.hidden=$("hmCtl").hidden=$("hmHint").hidden=view!=="map";$("hmLv").hidden=view!=="list";
+  document.querySelectorAll(".vw button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.view==="list")===(view==="list")));
+  if(view==="map")requestAnimationFrame(()=>fit())}
+
+function init(){ready=true;
+  const BK=window.TT&&TT.banks||{},ORD=["A1","A2","B1","B2","C1","C2"];
+  TOPICS.forEach(t=>{const b=BK[t.id];if(!b)return;const us=b.units||b.tenses||[];t.u=us.length;const its=us.flatMap(u=>u.items||[]);t.q=its.length;
+    const lv=[...new Set(its.map(i=>i.level))].sort((a,c)=>ORD.indexOf(a)-ORD.indexOf(c));if(lv.length)t.lv=lv[0]+"–"+lv[lv.length-1]});
+  layout();
+  document.querySelectorAll(".vw button").forEach(b=>b.onclick=()=>{if((b.dataset.view==="list")!==(view==="list"))setView(b.dataset.view)});
+  $("hmZin").onclick=()=>{const r=M.getBoundingClientRect();zoomAt(1.3,r.width/2,r.height/2,true)};
+  $("hmZout").onclick=()=>{const r=M.getBoundingClientRect();zoomAt(1/1.3,r.width/2,r.height/2,true)};
+  $("hmZfit").onclick=()=>{focusFam(null);fit(true)};
+  addEventListener("keydown",e=>{if(on&&e.key==="Escape"){closeCard();focusFam(null)}});
+  let rz;addEventListener("resize",()=>{if(!on)return;setTop();clearTimeout(rz);rz=setTimeout(()=>{if(view==="map"&&!foc)fit()},120)});
+}
+function setTop(){const h=document.querySelector("header");home.style.setProperty("--top",h.offsetHeight+"px")}
+function texts(l){lang=l;if(!ready)return;
+  home.querySelectorAll("[data-h]").forEach(e=>e.textContent=T(e.dataset.h));
+  M.setAttribute("aria-label",T("points"));$("hmZin").setAttribute("aria-label",T("zin"));$("hmZout").setAttribute("aria-label",T("zout"));$("hmZfit").setAttribute("aria-label",T("zfit"));
+  const wasOpen=card.classList.contains("open");draw();drawList();if(wasOpen&&sel)fillCard(sel)}
+
+window.TTH={
+  show(l){const first=!ready;if(first)init();on=true;home.hidden=false;setTop();texts(l);setView(view)},
+  hide(){on=false;home.hidden=true;closeCard()},
+  texts,
+  name(id,l){const t=TOPICS.find(x=>x.id===id);return t?t.n[l==="fr"?1:0]:""},
+  full(id,l){const t=TOPICS.find(x=>x.id===id);return t?t.full[l==="fr"?1:0]:""}
+};
+}
+</script>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*THREE*/</script>
+<script>
+{
+const BANKS=JSON.parse(document.getElementById("data").textContent);
+try{const th=localStorage.getItem("tt-theme");if(th==="dark"||th==="light")document.documentElement.dataset.theme=th}catch(e){}
+const darkMQ=matchMedia("(prefers-color-scheme: dark)");
+const curTheme=()=>document.documentElement.dataset.theme||(darkMQ.matches?"dark":"light");
+for(const k in BANKS){const B=BANKS[k];if(!B.tenses&&B.units){B.tenses=B.units;B.tenses.forEach(u=>u.items.forEach(i=>i.tense=i.unit))}}
+let topic="articles";try{const v=localStorage.getItem("tt-topic");if(v&&BANKS[v])topic=v}catch(e){}
+const KEYS={tenses:{setup:"tt-setup",card:"tt-cardtense"},modals:{setup:"tt-setup-modals",card:"tt-cardtense-modals"},conditionals:{setup:"tt-setup-cond",card:"tt-cardtense-cond"},passive:{setup:"tt-setup-passive",card:"tt-cardtense-passive"},reported:{setup:"tt-setup-reported",card:"tt-cardtense-reported"},articles:{setup:"tt-setup-articles",card:"tt-cardtense-articles"},gerunds:{setup:"tt-setup-gerunds",card:"tt-cardtense-gerunds"},relative:{setup:"tt-setup-relative",card:"tt-cardtense-relative"},questions:{setup:"tt-setup-questions",card:"tt-cardtense-questions"},comparatives:{setup:"tt-setup-comparatives",card:"tt-cardtense-comparatives"},prepositions:{setup:"tt-setup-prepositions",card:"tt-cardtense-prepositions"},linking:{setup:"tt-setup-linking",card:"tt-cardtense-linking"},pronouns:{setup:"tt-setup-pronouns",card:"tt-cardtense-pronouns"},adjectives:{setup:"tt-setup-adjectives",card:"tt-cardtense-adjectives"},phrasal:{setup:"tt-setup-phrasal",card:"tt-cardtense-phrasal"},emphasis:{setup:"tt-setup-emphasis",card:"tt-cardtense-emphasis"},unreal:{setup:"tt-setup-unreal",card:"tt-cardtense-unreal"},participles:{setup:"tt-setup-participles",card:"tt-cardtense-participles"},basics:{setup:"tt-setup-basics",card:"tt-cardtense-basics"}};
+let D=BANKS[topic];
+const $=id=>document.getElementById(id);
+const app=$("app");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let lang="en";try{lang=localStorage.getItem("tt-lang")==="fr"?"fr":"en"}catch(e){}
+
+const S={
+ sub:["English tenses, A1 to C1","Les temps en anglais, A1 à C1"],sub_m:["English modal verbs, A1 to C1","Les verbes modaux en anglais, A1 à C1"],
+ tpT:["Tenses","Temps"],tpM:["Modals","Modaux"],tpC:["Conditionals","Conditionnels"],tpP:["Passive","Passif"],tpR:["Reported speech","Discours rapporté"],tpA:["Articles","Articles"],tpG:["Gerunds","Gérondif"],tpRl:["Relative clauses","Relatives"],tpQ:["Questions","Questions"],tpCp:["Comparatives","Comparatifs"],tpPp:["Prepositions","Prépositions"],homeL:["Grammar points","Points de grammaire"],homeT:["Grammar trainer","Grammar trainer"],homeSub:["English grammar, A1 to C1","La grammaire anglaise, de A1 à C1"],vB:["Map","Carte"],vL:["List","Liste"],toLight:["Switch to light mode","Passer en mode clair"],toDark:["Switch to dark mode","Passer en mode sombre"],tpLk:["Linking words","Mots de liaison"],
+ sub_g:["English gerunds and infinitives, A2 to C1","Le gérondif et l'infinitif en anglais, A2 à C1"],tenses_g:["Gerunds and infinitives","Gérondif et infinitif"],
+ genhint_g:["Look at the word before the gap: a verb that takes -ing, a verb that takes to, a person + to, or a preposition (always -ing)? Then try again.","Regardez le mot qui précède : un verbe suivi de -ing, un verbe suivi de to, une personne + to, ou une préposition (toujours -ing) ? Puis réessayez."],ty_gap:["gap","trous"],ty_mcq:["mcq","QCM"],ty_fix:["fix","correction"],ty_transform:["rewrite","réécriture"],
+ sub_pp:["English prepositions of time and place, A1 to C1","Les prépositions de temps et de lieu en anglais, A1 à C1"],tenses_pp:["Prepositions of time and place","Prépositions de temps et de lieu"],
+ sub_lk:["English linking words, A2 to C1","Les mots de liaison en anglais, A2 à C1"],tenses_lk:["Linking words","Mots de liaison"],
+ genhint_lk:["Does the idea add, contrast, give a cause, a result or a purpose? Is the next part a noun or a full clause? Then try again.","L'idée ajoute-t-elle, oppose-t-elle, donne-t-elle une cause, une conséquence ou un but ? La suite est-elle un nom ou une proposition complète ? Puis réessayez."],
+ sub_pr:["English pronouns and possessives, A1 to C1","Les pronoms et possessifs en anglais, A1 à C1"],tenses_pr:["Pronouns and possessives","Pronoms et possessifs"],
+ sub_ad:["English adjectives and adverbs, A1 to C1","Les adjectifs et adverbes en anglais, A1 à C1"],tenses_ad:["Adjectives and adverbs","Adjectifs et adverbes"],
+ genhint_ad:["Does the word describe a noun (adjective) or a verb (adverb)? Check its place: before the noun, after be, before the main verb or at the end. Then try again.","Le mot décrit-il un nom (adjectif) ou un verbe (adverbe) ? Vérifiez sa place : devant le nom, après be, avant le verbe principal ou à la fin. Puis réessayez."],
+ sub_pv:["English phrasal verbs, A1 to C1","Les verbes à particule en anglais, A1 à C1"],tenses_pv:["Phrasal verbs","Verbes à particule"],
+ genhint_pv:["Check both parts: the verb and the particle. Is the object a pronoun (it goes in the middle)? Is the verb inseparable? Then try again.","Vérifiez les deux parties : le verbe et la particule. Le complément est-il un pronom (il se place au milieu) ? Le verbe est-il inséparable ? Puis réessayez."],
+ sub_em:["English inversion and emphasis, B1 to C1","L'inversion et l'insistance en anglais, B1 à C1"],tenses_em:["Inversion and emphasis","Inversion et insistance"],
+ genhint_em:["Does the sentence start with a negative or limiting word (then use question order)? Is it a cleft with What ... is or It was ... that? Then try again.","La phrase commence-t-elle par un mot négatif ou restrictif (ordre de la question) ? Est-ce une phrase clivée en What ... is ou It was ... that ? Puis réessayez."],
+ sub_un:["English unreal past and subjunctive, B1 to C1","Le passé irréel et le subjonctif en anglais, B1 à C1"],tenses_un:["Unreal past and subjunctive","Passé irréel et subjonctif"],
+ genhint_un:["Is the situation real or imaginary? Imaginary now: past. Imaginary past: past perfect. After suggest, insist or essential that: base verb. Then try again.","La situation est-elle réelle ou imaginaire ? Irréel présent : prétérit. Irréel passé : past perfect. Après suggest, insist ou essential that : base verbale. Puis réessayez."],
+ sub_pc:["English participle clauses and ellipsis, A2 to C1","Les participiales et l'ellipse en anglais, A2 à C1"],tenses_pc:["Participle clauses and ellipsis","Participiales et ellipse"],
+ genhint_pc:["Who does the action, and when? Same subject and same time: -ing. Earlier action: having done. Passive meaning: done. For a short answer, keep the auxiliary or to. Then try again.","Qui fait l'action, et quand ? Même sujet et même moment : -ing. Action antérieure : having done. Sens passif : done. Pour une réponse courte, gardez l'auxiliaire ou to. Puis réessayez."],
+ sub_sb:["English sentence basics, A1 to B2","Les bases de la phrase en anglais, A1 à B2"],tenses_sb:["Sentence basics","Bases de la phrase"],
+ genhint_sb:["Check the order: subject + verb + object, then place, then time. Every sentence needs a subject. Commands: base verb, no subject. Suggestions: Let's + base verb. Then try again.","Vérifiez l'ordre : sujet + verbe + complément, puis lieu, puis temps. Toute phrase a un sujet. Consignes : base verbale, sans sujet. Suggestions : Let's + base verbale. Puis réessayez."],
+ genhint_pr:["Is the word the subject, the object, the owner or the same person as the subject? Is the noun singular or plural, near or far? Then try again.","Le mot est-il sujet, complément, possesseur, ou la même personne que le sujet ? Le nom est-il singulier ou pluriel, proche ou lointain ? Puis réessayez."],
+ genhint_pp:["Is it a clock time, a day or a longer period? A point, a surface or an enclosed space? A length of time or a starting point? Then try again.","Est-ce une heure, un jour ou une période plus longue ? Un point, une surface ou un espace fermé ? Une durée ou un point de départ ? Puis réessayez."],
+ sub_cp:["English comparatives and superlatives, A1 to C1","Les comparatifs et les superlatifs en anglais, A1 à C1"],tenses_cp:["Comparatives and superlatives","Comparatifs et superlatifs"],
+ genhint_cp:["How many syllables does the adjective have? Are you comparing two things, all of them, or equal things (as ... as)? Then try again.","Combien de syllabes a l'adjectif ? Comparez-vous deux éléments, un élément à tous les autres, ou deux éléments égaux (as ... as) ? Puis réessayez."],
+ sub_qs:["English questions and question tags, A1 to C1","Les questions et les question tags en anglais, A1 à C1"],tenses_qs:["Questions and question tags","Questions et question tags"],
+ genhint_qs:["Check the order: (question word) + auxiliary + subject + verb. Is the question word the subject? Is it an indirect question or a tag? Then try again.","Vérifiez l'ordre : (mot interrogatif) + auxiliaire + sujet + verbe. Le mot interrogatif est-il sujet ? Est-ce une question indirecte ou un tag ? Puis réessayez."],
+ sub_rl:["English relative clauses, A2 to C1","Les propositions relatives en anglais, A2 à C1"],tenses_rl:["Relative clauses","Propositions relatives"],
+ genhint_rl:["What does the clause describe: a person, a thing, a place, a time, a possession, or a whole sentence? Are there commas? Then try again.","Que décrit la relative : une personne, une chose, un lieu, un moment, une possession, ou toute une phrase ? Y a-t-il des virgules ? Puis réessayez."],
+ sub_a:["English articles and quantifiers, A1 to C1","Les articles et quantificateurs en anglais, A1 à C1"],tenses_a:["Articles and quantifiers","Articles et quantificateurs"],
+ genhint_a:["Is the noun countable or uncountable, singular or plural, general or specific? Then try again.","Le nom est-il dénombrable ou indénombrable, singulier ou pluriel, général ou précis ? Puis réessayez."],
+ sub_r:["English reported speech, A2 to C1","Le discours rapporté en anglais, A2 à C1"],tenses_r:["Reported speech","Discours rapporté"],
+ genhint_r:["Check the tense (one step back?), the pronouns and time words, and the word order, then try again.","Vérifiez le temps (un cran en arrière ?), les pronoms et les marqueurs de temps, et l'ordre des mots, puis réessayez."],
+ sub_p:["English passive voice, A2 to C1","Le passif en anglais, A2 à C1"],tenses_p:["Passive voice","Le passif"],
+ genhint_p:["Who does the action? Check BE (its tense and agreement) and the past participle, then try again.","Qui fait l'action ? Vérifiez BE (temps et accord) et le participe passé, puis réessayez."],
+ sub_c:["English conditionals, A2 to C1","Les conditionnels en anglais, A2 à C1"],tenses_c:["Conditionals","Conditionnels"],
+ genhint_c:["Ask how real it is (always true, possible, imaginary, past) and check the tense in each half, then try again.","Demandez-vous à quel point c'est réel (toujours vrai, possible, imaginaire, passé) et vérifiez le temps de chaque partie, puis réessayez."],tenses_m:["Modal verbs","Verbes modaux"],
+ pThis_m:["Practise this unit","S'entraîner sur cette unité"],
+ setP_m:["Pick units and levels. Questions come in a random order, with a hint if you get one wrong.","Choisissez les unités et les niveaux. Les questions arrivent dans un ordre aléatoire, avec un indice en cas d'erreur."],
+ genhint_m:["Check the meaning (ability, obligation, advice, possibility, deduction?) and the form after the modal, then try again.","Vérifiez le sens (capacité, obligation, conseil, possibilité, déduction ?) et la forme après le modal, puis réessayez."],
+ byT_m:["By unit","Par unité"],tense_m:["Unit","Unité"],sel_m:["Unit","Unité"],allT_m:["All units","Toutes les unités"],
+ learn:["Learn","Apprendre"],practise:["Practise","S'entraîner"],cards:["Flashcards","Fiches"],tenses:["Tenses","Temps"],
+ past:["past","passé"],now:["now","maintenant"],future:["future","futur"],
+ form:["Form","Forme"],aff:["Affirmative","Affirmative"],neg:["Negative","Négative"],qst:["Question","Question"],
+ uses:["When to use it","Quand l'utiliser"],signal:["Signal words","Mots-repères"],ftip:["Tip for French speakers","Astuce pour francophones"],
+ mistakes:["Common mistakes","Erreurs fréquentes"],pThis:["Practise this tense","S'entraîner sur ce temps"],mThis:["Make flashcards","Créer des fiches"],
+ qs:["questions","questions"],
+ setT:["Set up your practice","Préparez votre entraînement"],setP:["Pick tenses and levels. Questions come in a random order, with a hint if you get one wrong.","Choisissez les temps et les niveaux. Les questions arrivent dans un ordre aléatoire, avec un indice en cas d'erreur."],
+ all:["All","Tout"],none:["None","Aucun"],levels:["Levels","Niveaux"],howMany:["Questions","Questions"],start:["Start","Commencer"],
+ avail:["questions available","questions disponibles"],
+ check:["Check","Vérifier"],next:["Next","Suivant"],retry:["Try again","Réessayer"],show:["Show answer","Voir la réponse"],skip:["I don't know","Je ne sais pas"],
+ correct:["Correct","Correct"],wrongH:["Not this time","Pas cette fois"],notq:["Not quite. Here's a hint:","Pas tout à fait. Un indice :"],answer:["The answer","La réponse"],
+ genhint:["Check the form and the time words, then try again.","Vérifiez la forme et les marqueurs de temps, puis réessayez."],
+ yours:["Your answer","Votre réponse"],why:["Why","Pourquoi"],watch:["Watch out","Attention"],
+ q:["Question","Question"],of:["of","sur"],enter:["Enter to check","Entrée pour vérifier"],
+ doneT:["Session complete","Séance terminée"],score:["First-try score","Réussi du premier coup"],right:["Right first time","Justes du premier coup"],toRev:["To review","À revoir"],
+ byT:["By tense","Par temps"],tense:["Tense","Temps"],res:["Result","Résultat"],total:["Total","Total"],
+ missT:["Questions to review","Questions à revoir"],again:["Practise these again","Refaire ces questions"],newS:["New session","Nouvelle séance"],
+ toCard:["Make a card","Créer une fiche"],perfect:["No mistakes this time.","Aucune erreur cette fois."],
+ cardsT:["Your flashcards","Vos fiches"],cardsP:["Start with the ready-made cards, then write your own. Your own cards stick much better.","Commencez par les fiches toutes prêtes, puis écrivez les vôtres. On retient bien mieux ses propres fiches."],
+ starter:["Ready-made cards","Fiches toutes prêtes"],flip:["Tap to see the answer","Touchez pour voir la réponse"],
+ makeT:["Make your own","Créez les vôtres"],front:["Front: a question or cue","Recto : une question ou un indice"],back:["Back: the answer, with your own example","Verso : la réponse, avec votre propre exemple"],
+ add:["Add card","Ajouter la fiche"],deck:["My deck","Mon paquet"],copy:["Copy deck","Copier le paquet"],
+ copied:["Copied. Paste it into Anki, Quizlet or a document.","Copié. Collez-le dans Anki, Quizlet ou un document."],copyFail:["Copy was blocked by the browser.","La copie a été bloquée par le navigateur."],
+ added:["Card added to your deck.","Fiche ajoutée à votre paquet."],emptyDeck:["No cards yet. Write your first one above.","Aucune fiche pour l'instant. Écrivez la première ci-dessus."],
+ idea:["Idea","Idée"],useIdea:["Tap an idea to use it as a prompt.","Touchez une idée pour l'utiliser."],
+ review:["Review my deck","Réviser mon paquet"],
+ study:["Study","Réviser"],qF:["Question","Question"],aF:["Answer","Réponse"],
+ prog:["Card {k} of {n} · known: {x}","Carte {k} sur {n} · connues : {x}"],progS:["{k}/{n} · ✓ {x}","{k}/{n} · ✓ {x}"],progEnd:["{n} cards","{n} fiches"],
+ shuffle:["Shuffle","Mélanger"],fullOn:["Full screen","Plein écran"],fullOff:["Leave full screen","Quitter le plein écran"],
+ dHint:["Tap the card to flip it. Swipe right if you know it, left to see it again.","Touchez la fiche pour la retourner. Glissez à droite si vous la savez, à gauche pour la revoir."],
+ dAgain:["← Again","← Revoir"],dFlip:["Flip","Retourner"],dKnow:["Know →","Je sais →"],
+ dDone:["Deck finished","Paquet terminé"],dScore:["You knew {x} of {n} cards the first time.","Vous connaissiez {x} fiches sur {n} du premier coup."],
+ dMissed:["Practise the {n} missed","Revoir les {n} manquées"],dMissed1:["Practise the missed card","Revoir la fiche manquée"],noMine:["No cards of your own yet. Write one below.","Pas encore de fiches à vous. Écrivez-en une ci-dessous."],srcAll:["All cards","Toutes"],srcStart:["Ready-made","Toutes prêtes"],srcMine:["Mine","Les miennes"],
+ poolNew:["Not known yet","Pas encore sues"],poolAll:["All","Toutes"],which:["Cards","Fiches"],poolL:["Show","Afficher"],
+ showA:["Show answer","Voir la réponse"],againB:["Again","À revoir"],knowB:["I know it","Je sais"],tapR:["Tap to reveal","Touchez pour révéler"],
+ left:["left","restantes"],againNote:["“Again” puts the card back later in the stack","« À revoir » remet la fiche plus loin dans la pile"],
+ well:["Well done!","Bravo !"],went:["You went through","Vous avez révisé"],noCards:["No cards here. You know them all, or switch to “All”.","Aucune fiche ici. Vous les savez toutes, ou choisissez « Toutes »."],
+ restart:["Start again","Recommencer"],yourCard:["Your card","Votre fiche"],known2:["known","sues"],del:["Delete card","Supprimer la fiche"],
+ sel:["Tense","Temps"],allT:["All tenses","Tous les temps"],
+ endLearn:["Now test yourself, then turn what you learned into flashcards.","Testez-vous maintenant, puis transformez ce que vous avez appris en fiches."],
+ cnt:["cards","fiches"],cnt1:["card","fiche"],saved:["Saved on this device","Enregistré sur cet appareil"],
+ known:["Got it","Je sais"],unknown:["Not yet","Pas encore"],revDone:["Deck reviewed","Paquet révisé"],
+ mistakeCard:["From your mistakes","À partir de vos erreurs"],
+ progress:["Your progress","Votre progression"]
+};
+const T=(k,v)=>{let x=((topic==="conditionals"&&S[k+"_c"])||(topic==="passive"&&S[k+"_p"])||(topic==="reported"&&S[k+"_r"])||(topic==="articles"&&S[k+"_a"])||(topic==="gerunds"&&S[k+"_g"])||(topic==="relative"&&S[k+"_rl"])||(topic==="questions"&&S[k+"_qs"])||(topic==="comparatives"&&S[k+"_cp"])||(topic==="prepositions"&&S[k+"_pp"])||(topic==="linking"&&S[k+"_lk"])||(topic==="pronouns"&&S[k+"_pr"])||(topic==="adjectives"&&S[k+"_ad"])||(topic==="phrasal"&&S[k+"_pv"])||(topic==="emphasis"&&S[k+"_em"])||(topic==="unreal"&&S[k+"_un"])||(topic==="participles"&&S[k+"_pc"])||(topic==="basics"&&S[k+"_sb"])||(topic!=="tenses"&&S[k+"_m"])||S[k]||[k,k])[lang==="fr"?1:0];if(v)for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+const L=o=>o?(o[lang]??o.en):"";
+const OXF={"(no article)":"(pas d'article)","(expected)":"(attendu)","(past)":"(passé)","zero: always true":"zéro : toujours vrai","first: real possibility":"premier : possibilité réelle","second: unlikely / imaginary":"deuxième : peu probable / imaginaire","third: past, didn't happen":"troisième : passé, ne s'est pas produit"};
+const OX=t=>{if(lang!=="fr")return t;let x=String(t??"");for(const k in OXF)x=x.split(k).join(OXF[k]);return x};
+
+let tenses=D.tenses, byId=Object.fromEntries(tenses.map(t=>[t.id,t]));
+let items=tenses.flatMap(t=>t.items);
+const topicOf=id=>Object.keys(BANKS).find(k=>BANKS[k].tenses.some(t=>t.id===id));
+const inTopic=c=>c.tense?!!byId[c.tense]:(c.topic||"tenses")===topic;
+const slug=id=>id.replace(/_/g,"-");
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ICO={
+ ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>',
+ bad:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ hint:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>',
+ x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+ del:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>',
+ arrow:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+};
+
+/* ---------- answer matching (meta.answerMatching) ---------- */
+function norm(s){return String(s).toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s*\/\s*/g," ").replace(/[,;]/g," ").replace(/[.!?:]+\s*$/,"").replace(/\s+/g," ").trim()}
+function variants(s){
+  let b=norm(s).replace(/\bwon't\b/g,"will not").replace(/\bcan't\b/g,"cannot").replace(/\bshan't\b/g,"shall not").replace(/n't\b/g," not")
+    .replace(/'ll\b/g," will").replace(/'re\b/g," are").replace(/'ve\b/g," have").replace(/'m\b/g," am").replace(/\bcannot\b/g,"can not");
+  let out=[b];
+  if(/'d\b/.test(b))out=out.flatMap(x=>[x.replace(/'d\b/g," would"),x.replace(/'d\b/g," had")]);
+  if(/'s\b/.test(b))out=out.flatMap(x=>[x,x.replace(/'s\b/g," is"),x.replace(/'s\b/g," has")]);
+  return out.map(x=>x.replace(/\s+/g," ").trim());
+}
+function same(a,b){const va=variants(a),vb=new Set(variants(b));return va.some(x=>vb.has(x))}
+const matchAny=(inp,list)=>(list||[]).find(x=>same(inp,typeof x==="string"?x:x.text));
+
+/* ---------- state ---------- */
+let view="learn", cur=tenses[0];
+let stats=store.get("tt-stats",{});           // {tenseId:{a,c}}
+let deck=store.get("tt-deck",[]);             // [{id,tense,front,back,made}]
+let setup=store.get(KEYS[topic].setup,{tenses:tenses.map(t=>t.id),levels:D.meta.levels.slice(),n:10});
+let sess=null;                                // {list,i,res:[],tries,done,typed}
+let cardT=store.get(KEYS[topic].card,tenses[0].id);
+function useTopic(tp){
+  if(!BANKS[tp]||tp===topic)return false;
+  topic=tp;try{localStorage.setItem("tt-topic",tp)}catch(e){}
+  D=BANKS[tp];tenses=D.tenses;byId=Object.fromEntries(tenses.map(t=>[t.id,t]));items=tenses.flatMap(t=>t.items);
+  setup=store.get(KEYS[tp].setup,{tenses:tenses.map(t=>t.id),levels:D.meta.levels.slice(),n:10});
+  cardT=store.get(KEYS[tp].card,tenses[0].id);cur=tenses[0];sess=null;draft={front:"",back:"",prompt:null};
+  return true;
+}
+let draft={front:"",back:"",prompt:null};
+let sopt=store.get("tt-study",{src:"all"});
+
+function toast(m){const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
+
+/* ---------- timeline ---------- */
+const TL={
+ repeated:[["x",14],["x",28],["x",42],["x",58],["x",72],["x",86]],
+ now:[["c",42,58]],
+ past_to_now:[["b",20,50]],
+ past_to_now_ongoing:[["c",20,52]],
+ point_past:[["x",26]],
+ span_past:[["c",16,36],["x",28]],
+ before_past:[["x",14,"1"],["x",32,"2"]],
+ span_before_past:[["c",8,28],["x",33,"2"]],
+ point_future:[["x",74]],
+ plan_future:[["d",50,74],["x",74]],
+ arranged_future:[["d",50,72],["x",72]],
+ span_future:[["c",64,84]],
+ before_future:[["x",66],["l",82]],
+ span_to_future:[["c",34,82],["l",82]]
+};
+function timeline(k){
+  const segs=(TL[k]||[]).map(s=>{
+    if(s[0]==="x")return `<span class="x" style="left:${s[1]}%">${ICO.x}</span>`+(s[2]?`<span class="xl" style="left:${s[1]}%">${s[2]}</span>`:"");
+    if(s[0]==="l")return `<span class="dl" style="left:${s[1]}%"></span>`;
+    const cls={b:"b",c:"b c",d:"b d"}[s[0]];return `<span class="${cls}" style="left:${s[1]}%;width:${s[2]-s[1]}%"></span>`;
+  }).join("");
+  return `<div class="tl" aria-hidden="true"><span class="ax"></span><span class="now"></span>${segs}<span class="tk" style="left:12%">${T("past")}</span><span class="tk n" style="left:50%">${T("now")}</span><span class="tk" style="left:88%">${T("future")}</span></div>`;
+}
+
+/* ---------- side list ---------- */
+let opened=store.get("tt-open",[]);
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset||!d.dataset.grp)return;const k=d.dataset.grp;
+  const was=opened.includes(k);if(d.open===was)return;
+  opened=d.open?[...opened,k]:opened.filter(x=>x!==k);store.set("tt-open",opened);
+  document.querySelectorAll(`details[data-grp="${k}"]`).forEach(x=>{if(x!==d)x.open=d.open})},true);
+function sideList(){
+  return Object.entries(D.meta.groups).map(([g,name])=>`<details data-grp="${topic}:${g}" ${opened.includes(topic+":"+g)?"open":""}><summary>${esc(L(name))}</summary>`+
+    tenses.filter(t=>t.group===g).map(t=>{const s=stats[t.id];return `<a href="#learn-${slug(t.id)}" ${t===cur&&view==="learn"?'aria-current="true"':""}><span>${esc(L(t.name))}</span><small>${s?`${s.c}/${s.a}`:t.items.length}</small></a>`}).join("")+`</details>`).join("");
+}
+
+/* ---------- LEARN ---------- */
+function learnView(){
+  const t=cur, f=t.form;
+  const rows=[["aff",f.affirmative],["neg",f.negative],["qst",f.question]].map(([k,v])=>`<tr><td class="k">${v.label?esc(L(v.label)):T(k)}</td><td><code>${esc(typeof v.pattern==="string"?v.pattern:L(v.pattern))}</code><div class="ex">${v.examples.map(esc).join("<br>")}</div></td></tr>`).join("");
+  const s=stats[t.id];
+  return `<div class="cols"><nav class="side" aria-label="${T("tenses")}">${sideList()}</nav><div class="in">
+  <article class="card">
+    <div class="head"><div class="meta"><span class="lvl">${esc(t.levels.join("–"))}</span><span class="tag">${esc(L(D.meta.groups[t.group]))}</span>${s?`<span class="ctx num">${T("progress")}: ${s.c}/${s.a}</span>`:""}</div>
+      <h1>${esc(L(t.name))}</h1><p>${esc(L(t.summary))}</p></div>
+    <div class="body">
+      ${t.scale?scaleView(t.scale):t.timeline?timeline(t.timeline):""}
+      <section><span class="lab">${T("form")}</span><div class="scroll"><table class="form"><tbody>${rows}</tbody></table></div>
+        ${t.formNote?`<p class="note">${esc(L(t.formNote))}</p>`:""}</section>
+      <section><span class="lab">${T("uses")}</span><ul class="uses">${t.uses.map(u=>`<li><b>${esc(L(u.label))}</b><span>${esc(u.example)}</span></li>`).join("")}</ul></section>
+      <section><span class="lab">${T("signal")}</span><div class="chips">${t.signalWords.map(w=>`<span class="chip">${esc(w)}</span>`).join("")}</div></section>
+      <section><span class="lab">${T("ftip")}</span><p class="tip">${esc(L(t.frenchTip))}</p></section>
+      <section><span class="lab">${T("mistakes")}</span><div class="mist">${t.commonMistakes.map(m=>D.mistakes[m]?`<details><summary>${esc(firstSentence(L(D.mistakes[m])))}</summary><p>${esc(L(D.mistakes[m]))}</p></details>`:"").join("")}</div></section>
+      <section><p class="sum">${T("endLearn")}</p>
+        <div class="acts"><button class="btn p" data-a="practise-tense">${T("pThis")} <span class="num">(${t.items.length})</span></button><button class="btn" data-a="cards-tense">${T("mThis")}</button></div></section>
+    </div>
+  </article></div></div>`;
+}
+function scaleView(sc){
+  const kind=D.meta.scaleKinds?.[sc.kind];
+  return `<section class="sc" aria-label="${esc(L(kind))}"><span class="lab sh2">${esc(L(kind))}</span>${sc.points.map(p=>`<div><code>${esc(OX(p.word))}</code><i><b style="width:${+p.value}%"></b></i><small>${+p.value}%</small></div>`).join("")}</section>`;
+}
+function firstSentence(s){const m=s.match(/^.*?[.:!?](\s|$)/);return (m?m[0]:s).trim()}
+
+/* ---------- PRACTISE ---------- */
+function poolFor(st){return items.filter(i=>st.tenses.includes(i.tense)&&st.levels.includes(i.level))}
+function setupView(){
+  const groups=Object.entries(D.meta.groups).map(([g,name])=>{
+    const ts=tenses.filter(t=>t.group===g);
+    const k="pick:"+topic+":"+g, on=ts.filter(t=>setup.tenses.includes(t.id)).length;
+    return `<details class="pick" data-grp="${k}" ${opened.includes(k)?"open":""}><summary class="gh"><span class="lab" style="margin:0">${esc(L(name))}</span><small>${on}/${ts.length}</small><button data-g="${g}">${on===ts.length?T("none"):T("all")}</button></summary>
+      ${ts.map(t=>`<label><input type="checkbox" data-t="${t.id}" ${setup.tenses.includes(t.id)?"checked":""}><span>${esc(L(t.name))}</span><small>${t.items.length}</small></label>`).join("")}</details>`}).join("");
+  const n=poolFor(setup).length;
+  return `<article class="card in"><div class="head"><h1>${T("setT")}</h1><p>${T("setP")}</p></div><div class="body">
+    <div class="grid3">${groups}</div>
+    <div class="row"><span class="lab" style="margin:0">${T("levels")}</span><div class="seg" id="lv">${D.meta.levels.map(l=>`<button data-l="${l}" aria-pressed="${setup.levels.includes(l)}">${l}</button>`).join("")}</div>
+      <span class="lab" style="margin:0">${T("howMany")}</span><div class="seg" id="nq">${[10,20,0].map(k=>`<button data-n="${k}" aria-pressed="${setup.n===k}">${k||T("all")}</button>`).join("")}</div></div>
+    <div class="row"><button class="btn p" id="go" ${n?"":"disabled"}>${T("start")} ${ICO.arrow}</button><span class="sum num">${n} ${T("avail")}</span></div>
+  </div></article>`;
+}
+function startSession(list){
+  sess={list,i:0,res:[],tries:0,done:false,no:[]};view="practise";
+  if(location.hash!=="#practise")history.replaceState(null,"","#practise");
+  render();
+}
+function curItem(){return sess.list[sess.i]}
+function qView(){
+  const it=curItem(), t=byId[it.tense], n=sess.list.length;
+  let inst=it.type==="transform"?L(it.instruction):L(D.meta.itemTypes[it.type]);
+  let body="";
+  if(it.type==="gap"){
+    const parts=it.prompt.split("___"), w=Math.max(...(it.answers||["xxxxx"]).map(a=>a.split("/")[0].trim().length))+2;
+    body=`<p class="qp">${parts.map((p,k)=>esc(p)+(k<parts.length-1?`<input class="gapin" data-gap="${k}" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:${Math.max(6,w)}ch" aria-label="gap ${k+1}">`:"")).join("")}</p>`;
+  }else if(it.type==="mcq"){
+    const parts=it.prompt.split("___");
+    body=`<p class="qp">${parts.map(esc).join('<span class="gapin" style="display:inline-block;width:6ch;vertical-align:-2px"></span>')}</p>
+    <div class="opts">${(sess.order||[]).map((o,k)=>`<button class="opt" data-o="${k}"><kbd>${k+1}</kbd><span>${esc(OX(o.text))}</span></button>`).join("")}</div>`;
+  }else{
+    body=`<p class="src">${esc(it.prompt)}</p><textarea class="ans" id="ta" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${esc(inst)}">${it.type==="fix"?esc(it.prompt):""}</textarea>`;
+  }
+  return `<article class="card in" id="qcard"><div class="prog"><i style="width:${sess.i/n*100}%"></i></div>
+   <div class="body">
+    <div class="qtop"><span class="num">${T("q")} ${sess.i+1} ${T("of")} ${n}</span><a class="ctx" href="#learn-${slug(t.id)}">${esc(L(t.name))}</a></div>
+    <div class="meta"><span class="lvl">${esc(it.level)}</span><span class="tag">${esc(T("ty_"+it.type))}</span><span class="ctx">${esc(L(D.meta.contexts[it.context]))}</span><span class="id mono">${esc(it.id)}</span></div>
+    <p class="qins">${esc(inst)}</p>${body}
+    <div id="fb"></div>
+    <div class="qact" id="qact"></div>
+   </div></article>`;
+}
+function setActions(state){
+  const a=$("qact");if(!a)return;
+  if(state==="ask")a.innerHTML=curItem().type==="mcq"?`<button class="btn" data-a="skip">${T("skip")}</button>`:`<button class="btn p" data-a="check">${T("check")}</button><button class="btn" data-a="skip">${T("skip")}</button><span class="sp"></span><span class="kh">${T("enter")}</span>`;
+  if(state==="hint")a.innerHTML=curItem().type==="mcq"?`<button class="btn" data-a="skip">${T("show")}</button>`:`<button class="btn p" data-a="check">${T("retry")}</button><button class="btn" data-a="skip">${T("show")}</button>`;
+  if(state==="done"){a.innerHTML=`<button class="btn p" data-a="next" id="nextb">${T("next")} ${ICO.arrow}</button>`;$("nextb").focus()}
+}
+function userAnswer(){
+  const it=curItem();
+  if(it.type==="gap")return [...app.querySelectorAll(".gapin")].map(i=>i.value.trim()).join(" / ");
+  return ($("ta")?.value||"").trim();
+}
+function lockInputs(cls){app.querySelectorAll("input.gapin,#ta").forEach(i=>{i.readOnly=true;if(cls)i.classList.add(cls)})}
+function check(given){
+  const it=curItem();
+  let ans=given??userAnswer();
+  if(it.type!=="mcq"&&!ans.replace(/\//g,"").trim()){app.querySelector(".gapin,#ta")?.focus();return}
+  if(it.type==="fix"&&same(ans,it.prompt)){showHint(ans,it.mistake);return}
+  const good=it.type==="mcq"?ans.correct:!!matchAny(ans,it.answers);
+  if(good)return finish(true,ans);
+  let mk=it.type==="mcq"?ans.mistake:(matchAny(ans,it.commonWrong)?.mistake);
+  if(!mk&&it.type==="fix")mk=it.mistake;
+  if(sess.tries===0){sess.tries=1;sess.first=ans;showHint(ans,mk);return}
+  finish(false,ans,mk);
+}
+function showHint(ans,mk){
+  sess.tries=1;sess.mk=mk;sess.hint=true;drawHint();
+  const f=app.querySelector(".gapin,#ta");if(f){f.focus();if(f.select&&curItem().type!=="fix")f.select()}
+}
+function drawHint(){
+  const mk=sess.mk, note=mk&&D.mistakes[mk]?L(D.mistakes[mk]):T("genhint");
+  $("fb").innerHTML=`<div class="fb hint"><div class="fh">${ICO.hint}${T("notq")}</div><div class="fbody"><p>${esc(note)}</p></div></div>`;
+  setActions("hint");
+}
+function finish(ok,ans,mk){
+  const it=curItem(), first=ok&&sess.tries===0;
+  const given=ans&&typeof ans==="object"?ans.text:(ans||"");
+  sess.res[sess.i]={id:it.id,ok:first,given};
+  const st=stats[it.tense]||(stats[it.tense]={a:0,c:0});st.a++;if(first)st.c++;store.set("tt-stats",stats);
+  sess.fb={ok,given,mk:mk||sess.mk};sess.done=true;drawDone();
+}
+function drawDone(){
+  const it=curItem(),{ok,given,mk}=sess.fb;
+  const answers=it.type==="mcq"?it.options.filter(o=>o.correct).map(o=>o.text):it.answers;
+  let extra;
+  if(!ok){
+    const note=mk&&D.mistakes[mk]?L(D.mistakes[mk]):L(D.mistakes.wrong_tense||D.mistakes.wrong_modal||D.mistakes.wrong_conditional||D.mistakes.wrong_voice||D.mistakes.wrong_report||D.mistakes.wrong_determiner||D.mistakes.wrong_verb_form||D.mistakes.wrong_relative||D.mistakes.wrong_question||D.mistakes.wrong_comparison||D.mistakes.wrong_preposition||D.mistakes.wrong_linker||D.mistakes.wrong_pronoun||D.mistakes.wrong_modifier||D.mistakes.wrong_phrasal||D.mistakes.wrong_emphasis||D.mistakes.wrong_unreal||D.mistakes.wrong_participle||D.mistakes.wrong_sentence);
+    extra=`${given?`<div class="ansl"><span class="lab" style="margin:0 6px 0 0">${T("yours")}</span><span class="badt">${esc(OX(given))}</span></div>`:""}
+      <div class="ansl"><span class="lab" style="margin:0 6px 0 0">${T("answer")}</span>${answers.map(a=>`<span class="okt">${esc(OX(a))}</span>`).join("")}</div>
+      <p class="why"><b>${T("why")}:</b> ${esc(L(it.explanation))}</p><p><b>${T("watch")}:</b> ${esc(note)}</p>`;
+  }else extra=`${it.type!=="mcq"&&answers.length>1?`<div class="ansl">${answers.map(a=>`<span class="okt">${esc(OX(a))}</span>`).join("")}</div>`:""}<p class="why"><b>${T("why")}:</b> ${esc(L(it.explanation))}</p>`;
+  $("fb").innerHTML=`<div class="fb ${ok?"good":"badf"}"><div class="fh">${ok?ICO.ok:ICO.bad}${ok?T("correct"):T("wrongH")}</div><div class="fbody">${extra}</div></div>`;
+  lockInputs(ok?"okk":"bd");
+  if(it.type==="mcq")app.querySelectorAll(".opt").forEach((b,k)=>{b.disabled=true;if(sess.order[k].correct)b.classList.add("yes")});
+  setActions("done");
+}
+function nextQ(){
+  sess.i++;sess.tries=0;sess.done=false;sess.mk=null;sess.hint=false;sess.fb=null;sess.no=[];sess.first=null;
+  if(sess.i>=sess.list.length){sess.finished=true}
+  render();
+}
+function resultsView(){
+  const r=sess.res, n=r.length, c=r.filter(x=>x.ok).length;
+  const byT={};sess.list.forEach((it,k)=>{const b=byT[it.tense]||(byT[it.tense]={a:0,c:0});b.a++;if(r[k]?.ok)b.c++});
+  const rows=Object.entries(byT).map(([id,b])=>`<tr><td>${esc(L(byId[id].name))}</td><td class="num"><span class="meter"><i style="width:${b.c/b.a*100}%"></i></span>${b.c}/${b.a}</td></tr>`).join("");
+  const miss=sess.list.filter((it,k)=>!r[k]?.ok);
+  const ansOf=it=>it.type==="mcq"?it.options.find(o=>o.correct).text:it.answers[0];
+  return `<div class="in"><article class="card"><div class="head"><h1>${T("doneT")}</h1></div><div class="body">
+    <div class="stats"><div class="stat"><b>${Math.round(c/n*100)}%</b><span>${T("score")}</span></div><div class="stat"><b>${c}/${n}</b><span>${T("right")}</span></div><div class="stat"><b>${n-c}</b><span>${T("toRev")}</span></div></div>
+    <section style="margin-top:22px"><span class="lab">${T("byT")}</span><div class="scroll"><table><thead><tr><th>${T("tense")}</th><th>${T("res")}</th></tr></thead><tbody>${rows}<tr class="tot"><td>${T("total")}</td><td class="num">${c}/${n}</td></tr></tbody></table></div></section>
+    <section><span class="lab">${T("missT")}</span>${miss.length?`<ul class="miss">${miss.map(it=>`<li><div><div class="q">${esc(it.prompt)}</div><div class="a">${esc(OX(ansOf(it)))} · ${esc(L(it.explanation))}</div></div><button class="btn" data-mc="${esc(it.id)}">${T("toCard")}</button></li>`).join("")}</ul>`:`<p class="empty">${T("perfect")}</p>`}</section>
+    <div class="acts">${miss.length?`<button class="btn p" data-a="again">${T("again")}</button>`:""}<button class="btn" data-a="new">${T("newS")}</button><a class="btn" href="#cards">${T("cards")}</a></div>
+  </div></article></div>`;
+}
+function practiseView(){
+  if(!sess)return setupView();
+  if(sess.finished)return resultsView();
+  const it=curItem();
+  if(it.type==="mcq"&&(!sess.order||sess.orderFor!==it.id)){sess.order=shuffle(it.options);sess.orderFor=it.id}
+  return qView();
+}
+
+/* ---------- FLASHCARDS ---------- */
+function cardsView(){
+  const t=byId[cardT]||null;
+  const opts=`<option value="all" ${t?"":"selected"}>${T("allT")}</option>`+tenses.map(x=>`<option value="${x.id}" ${x===t?"selected":""}>${esc(L(x.name))}</option>`).join("");
+  const pool=cardPool();
+  const ideas=(t?t.flashcards.makeYourOwn:[]);
+  const mine=deck.filter(c=>t?c.tense===t.id:inTopic(c));
+  return `<div class="in"><article class="card"><div class="head"><h1>${T("cardsT")}</h1><p>${T("cardsP")}</p></div><div class="body">
+    <div class="fld" style="max-width:360px"><label for="ct">${T("sel")}</label><select id="ct">${opts}</select></div>
+    <section style="margin-top:22px"><span class="lab">${T("study")} <span class="num">· ${pool.length} ${T("cnt")}</span></span>
+      <div class="ctrl"><div><span class="lab" style="margin-bottom:6px">${T("which")}</span><div class="seg" id="ssrc">${["all","start","mine"].map(k=>`<button data-src="${k}" aria-pressed="${sopt.src===k}">${T({all:"srcAll",start:"srcStart",mine:"srcMine"}[k])}</button>`).join("")}</div></div></div>
+      <div id="deskSlot">${pool.length?"":`<p class="empty">${T(sopt.src==="mine"?"noMine":"noCards")}</p>`}</div>
+    </section>
+    <section id="make"><span class="lab">${T("makeT")}</span>
+      ${ideas.length?`<p class="sum" style="margin-bottom:10px">${T("useIdea")}</p><div class="fgrid" style="margin-bottom:16px">${ideas.map((p,k)=>`<button class="ph" data-idea="${k}"><b>${T("idea")} ${k+1}</b><span>${esc(L(p))}</span></button>`).join("")}</div>`:""}
+      ${draft.prompt?`<p class="prm">${esc(draft.prompt)}</p>`:""}
+      <form id="mkf"><div class="mk"><div class="fld"><label for="ff">${T("front")}</label><textarea id="ff" required>${esc(draft.front)}</textarea></div><div class="fld"><label for="fbk">${T("back")}</label><textarea id="fbk" required>${esc(draft.back)}</textarea></div></div>
+      <div class="acts" style="margin-top:12px"><button class="btn p" type="submit">${T("add")}</button></div></form>
+    </section>
+    <section><span class="lab">${T("deck")} <span class="num">· ${mine.length} ${T("cnt")}</span> · <span style="text-transform:none;letter-spacing:0;font-weight:500">${T("saved")}</span></span>
+      ${mine.length?`<ul class="dl">${mine.map(c=>`<li><b>${esc(c.front)}</b><span>${esc(c.back)}</span>${t?"":`<small>${esc(byId[c.tense]?L(byId[c.tense].name):"")}</small>`}<button class="del" data-del="${esc(c.id)}" aria-label="${T("del")}">${ICO.del}</button></li>`).join("")}</ul>
+      <div class="acts"><button class="btn" data-a="copy">${T("copy")}</button></div>`:`<p class="empty">${T("emptyDeck")}</p>`}
+    </section>
+  </div></article></div>`;
+}
+function cardPool(){
+  const t=byId[cardT]||null, out=[];
+  if(sopt.src!=="mine")(t?[t]:tenses).forEach(x=>x.flashcards.starter.forEach((c,k)=>out.push({key:`s:${x.id}:${k}`,front:L(c.front),back:c.back,tense:x.id})));
+  if(sopt.src!=="start")deck.filter(c=>t?c.tense===t.id:inTopic(c)).forEach(c=>out.push({key:"m:"+c.id,front:c.front,back:c.back,tense:c.tense,mine:true}));
+  return out;
+}
+function addCard(front,back){
+  deck.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),tense:byId[cardT]?cardT:"",topic,front,back,made:new Date().toISOString()});
+  store.set("tt-deck",deck);
+  draft={front:"",back:"",prompt:null};toast(T("added"));render(true);
+}
+
+/* ---------- Study desk: the "desk stack" flashcard method ----------
+   Cards lie in a stack on a desk; the top card comes up to the hand and flips in 3D.
+   Swipe right (Know) puts it on the "known" pile, swipe left (Again) slides it under the stack.
+   three.js r159 (MIT) is inlined; browsers without WebGL get a flat card with the same buttons (?flat=1 forces it). */
+const DESK=document.createElement("div");
+DESK.className="deskwrap";DESK.id="deskWrap";
+DESK.innerHTML=`<div class="dtop"><span id="dProg" aria-live="polite"></span><span class="sp"></span>
+  <button class="tool" id="dShuf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg><span class="tl2"></span></button>
+  <button class="tool" id="dFull"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5"/><path d="M21 8V3h-5"/><path d="M3 16v5h5"/><path d="M16 21h5v-5"/></svg></button></div>
+ <div class="dstage" id="dStage"><canvas id="dCv" hidden></canvas>
+  <div id="dFb" hidden><div class="scene" id="scene"><div class="dcard" id="dcard">
+   <div class="face front"><span class="lb" id="lblFront"></span><div id="frontBody"></div><span class="brand" id="brandF"></span></div>
+   <div class="face back"><span class="lb" id="lblBack"></span><div id="backBody"></div><span class="brand" id="brandB"></span></div></div></div></div>
+  <div class="dend" id="dEnd" hidden><div><h2 id="dEndT"></h2><p id="dEndP"></p><div class="brow"><button class="btn p" id="dMissed"></button><button class="btn" id="dRestart"></button></div></div></div></div>
+ <p class="dhint" id="dHint"></p>
+ <div class="dbar"><button class="btn ag" id="dAgain"></button><button class="btn" id="dFlip"></button><button class="btn p" id="dKnow"></button></div>`;
+const dq=id=>DESK.querySelector("#"+id);
+const DK={all:[],cards:[],queue:[],known:[],missed:{},nMissed:0,active:-1,flipped:false,three:null,raf:0,drag:null,use3d:false,timer:0,sig:null,lang:null,ready:false};
+const RM=()=>!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+function can3D(){
+  if(/[?&]flat=1/.test(location.search)||!window.THREE)return false;
+  try{const c=document.createElement("canvas");return !!(window.WebGLRenderingContext&&(c.getContext("webgl")||c.getContext("experimental-webgl")))}catch(e){return false}
+}
+function deskVisible(){return view==="cards"&&DESK.isConnected}
+function deskAttach(){
+  const slot=$("deskSlot"), pool=cardPool();
+  if(!slot||!pool.length){deskLeave();DK.sig=null;return}
+  slot.appendChild(DESK);
+  const sig=pool.map(c=>c.mine?c.key+"\u0001"+c.front+"\u0001"+c.back:c.key).join("\u0002")+"|"+cardT;
+  deskLabels();
+  if(sig!==DK.sig){DK.sig=sig;DK.lang=lang;DK.all=pool;DK.cards=pool.slice();
+    const go=()=>{if(!DK.ready){DK.ready=true;setDeskMode(can3D()&&initThree())}deskStart()};
+    (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(go,go);
+  }else if(DK.lang!==lang){DK.lang=lang;DK.all=pool;const by=Object.fromEntries(pool.map(c=>[c.key,c]));DK.cards=DK.cards.map(c=>by[c.key]||c);deskRedraw()}
+  else{deskResize();deskLoop()}
+}
+function deskLeave(){clearTimeout(DK.timer);if(DESK.classList.contains("full"))deskFull()}
+function setDeskMode(three){
+  DK.use3d=!!three;DESK.classList.toggle("flat",!DK.use3d);
+  dq("dCv").hidden=!DK.use3d;dq("dFb").hidden=DK.use3d;
+}
+function deskStart(){
+  clearTimeout(DK.timer);DESK.classList.remove("done");dq("dEnd").hidden=true;
+  DK.queue=DK.cards.map((c,i)=>i);DK.known=[];DK.missed={};DK.nMissed=0;DK.active=-1;DK.flipped=false;
+  if(!DK.use3d){dq("dFb").hidden=false;deskNext();return}
+  const X=DK.three, THREE=X.THREE;
+  deskClear3D();deskResize();
+  const n=DK.cards.length;
+  DK.cards.forEach((c,i)=>{
+    const m=new THREE.Mesh(X.geo,deskMats(i));m.castShadow=true;X.sc.add(m);X.meshes.push(m);
+    const ray=new THREE.Raycaster();ray.setFromCamera(new THREE.Vector2(((i%5)-2)*.08,-0.9),X.cam);
+    m.position.copy(ray.ray.origin).addScaledVector(ray.ray.direction,1.1);m.quaternion.copy(X.cam.quaternion);m.scale.setScalar(.06);
+    deskAnim(i,slotPos(i,n),tableQ(i+1),1,900,.9,Math.min(i,30)*70);
+  });
+  deskLoop();
+  DK.timer=setTimeout(deskNext,RM()?0:900+Math.min(n,30)*70);
+}
+function deskNext(){
+  DK.flipped=false;
+  if(!DK.queue.length){deskFinish();return}
+  DK.active=DK.queue[0];
+  if(DK.use3d)toHand(DK.active);else deskFlat(true);
+  deskProg();
+}
+function deskFlip(){
+  if(DK.active<0)return;
+  DK.flipped=!DK.flipped;
+  if(DK.use3d)deskAnim(DK.active,DK.three.hand,handQ(),1,520,.12);
+  else dq("dcard").classList.toggle("flipped",DK.flipped);
+}
+function deskKnow(){
+  if(DK.active<0)return;
+  const i=DK.active;DK.active=-1;DK.queue.shift();DK.known.push(i);
+  if(DK.use3d){const THREE=DK.three.THREE,k=DK.known.length-1;
+    deskAnim(i,new THREE.Vector3(2.5+((k%3)-1)*.05,.008+k*.016,.5),tableQ(i+7),1,700,.8);layStack(300)}
+  else deskFlatOut(1);
+  deskProg();DK.timer=setTimeout(deskNext,RM()?0:420);
+}
+function deskAgain(){
+  if(DK.active<0)return;
+  const i=DK.active;DK.active=-1;if(!DK.missed[i]){DK.missed[i]=1;DK.nMissed++}
+  DK.queue.push(DK.queue.shift());
+  if(DK.use3d){const X=DK.three,THREE=X.THREE,n=DK.queue.length,m=X.meshes[i],p=slotPos(n-1,n);
+    layStack(350,true);deskAnim(i,new THREE.Vector3(-2.4,.4,.2),tableQ(i+3),1,380,.3);
+    m.userData.after=()=>{m.position.y=-.02;deskAnim(i,p,tableQ(i+1),1,420,0)}}
+  else deskFlatOut(-1);
+  deskProg();DK.timer=setTimeout(deskNext,RM()?0:(DK.use3d?820:420));
+}
+function deskProg(){
+  const tot=DK.cards.length;
+  dq("dProg").textContent=T(innerWidth<600?"progS":"prog",{k:Math.min(DK.known.length+1,tot),n:tot,x:DK.known.length});
+}
+function deskFinish(){
+  DK.active=-1;const tot=DK.cards.length;
+  dq("dEndT").textContent=T("dDone");
+  dq("dEndP").textContent=T("dScore",{x:tot-DK.nMissed,n:tot});
+  dq("dMissed").hidden=!DK.nMissed;dq("dMissed").textContent=T(DK.nMissed===1?"dMissed1":"dMissed",{n:DK.nMissed});
+  dq("dEnd").hidden=false;DESK.classList.add("done");
+  if(!DK.use3d)dq("dFb").hidden=true;
+  dq("dProg").textContent=T("progEnd",{n:tot});
+  try{(DK.nMissed?dq("dMissed"):dq("dRestart")).focus({preventScroll:true})}catch(e){}
+}
+function deskRestart(){deskStart()}
+function deskMissed(){DK.cards=DK.cards.filter((c,i)=>DK.missed[i]);deskRestart()}
+function deskShuffle(){DK.cards=shuffle(DK.cards);deskRestart()}
+function deskRedraw(){
+  if(DK.use3d&&DK.three){DK.three.meshes.forEach((m,i)=>{disposeM(m);m.material=deskMats(i)});DK.three.r.render(DK.three.sc,DK.three.cam)}
+  else if(DK.active>=0){DK.flipped=false;deskFlat(false)}
+  deskLabels();
+}
+function deskLabels(){
+  dq("dShuf").title=T("shuffle");dq("dShuf").querySelector(".tl2").textContent=T("shuffle");
+  const full=DESK.classList.contains("full");dq("dFull").title=T(full?"fullOff":"fullOn");dq("dFull").setAttribute("aria-label",dq("dFull").title);
+  dq("dHint").textContent=T("dHint");dq("dAgain").textContent=T("dAgain");dq("dFlip").textContent=T("dFlip");dq("dKnow").textContent=T("dKnow");
+  dq("dRestart").textContent=T("restart");
+  if(DK.active<0&&!dq("dEnd").hidden)deskFinish();else if(DK.cards.length)deskProg();
+}
+function deskFull(){
+  const on=!DESK.classList.contains("full");
+  DESK.classList.toggle("full",on);document.body.classList.toggle("deskfull",on);
+  deskLabels();setTimeout(deskResize,30);
+}
+const brandOf=c=>byId[c.tense]?L(byId[c.tense].name):"";
+/* card faces */
+function deskFlat(reset){
+  const c=DK.cards[DK.active];dq("dFb").hidden=false;
+  dq("dcard").classList.remove("flipped");const sc=dq("scene");sc.style.transform="";sc.style.opacity="";sc.style.transition="";
+  setTimeout(()=>{
+    dq("frontBody").innerHTML=`<div class="main">${esc(c.front||"—")}</div>`;
+    dq("backBody").innerHTML=`<div class="main">${esc(c.back||"—")}</div>`;
+    dq("lblFront").textContent=c.mine?T("yourCard"):T("qF");dq("lblBack").textContent=T("aF");
+    dq("brandF").textContent=dq("brandB").textContent=brandOf(c);
+  },reset&&!RM()?120:0);
+}
+function deskFlatOut(dir){
+  const sc=dq("scene");if(RM())return;
+  sc.style.transition="transform .35s ease, opacity .35s ease";
+  sc.style.transform=`translateX(${dir*60}%) rotate(${dir*8}deg)`;sc.style.opacity="0";
+}
+function cssVars(){const cs=getComputedStyle(document.documentElement),o={};["page","line","line2","acc","mut","faint","ink"].forEach(k=>o[k]=cs.getPropertyValue("--"+k).trim());return o}
+function themeChanged(){if(DK.use3d&&DK.three)deskRedraw()}
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",themeChanged);
+new MutationObserver(themeChanged).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const CW=1024,CH=640,FF="Inter, system-ui, sans-serif";
+function lines(g,text,font,maxW,maxL){
+  g.font=font;const words=String(text||"").split(/\s+/);let out=[""];
+  for(const w of words){if(!w)continue;const tryL=out[out.length-1]?out[out.length-1]+" "+w:w;
+    if(g.measureText(tryL).width>maxW&&out[out.length-1])out.push(w);else out[out.length-1]=tryL}
+  if(out.length>maxL){out=out.slice(0,maxL);out[maxL-1]+=" …"}
+  return out;
+}
+function fit(g,text,weight,max,min,maxW,maxL){for(let s=max;s>min;s-=4){if(lines(g,text,weight+" "+s+"px "+FF,maxW,99).length<=maxL)return s}return min}
+function deskFace(c,side){
+  const cv=document.createElement("canvas");cv.width=CW;cv.height=CH;const g=cv.getContext("2d");
+  const isBack=side==="back",W=CW-150,main=(isBack?c.back:c.front)||"—";
+  const V=cssVars();g.fillStyle=V.page;g.fillRect(0,0,CW,CH);g.lineWidth=4;g.strokeStyle=V.line;g.strokeRect(2,2,CW-4,CH-4);
+  g.textBaseline="alphabetic";g.textAlign="left";g.font="700 26px "+FF;g.fillStyle=c.mine&&!isBack?V.acc:V.mut;
+  g.fillText((isBack?T("aF"):(c.mine?T("yourCard"):T("qF"))).toUpperCase(),44,70);
+  g.textAlign="right";g.font="600 24px "+FF;g.fillStyle=V.faint;
+  let brand=brandOf(c);while(brand.length>4&&g.measureText(brand).width>CW-200)brand=brand.slice(0,-2);g.fillText(brand,CW-44,CH-38);
+  g.textAlign="center";
+  const maxL=isBack?5:4,size=fit(g,main,"700",isBack?72:88,30,W,maxL),font="700 "+size+"px "+FF,L=lines(g,main,font,W,maxL),lh=size*1.22;
+  const y=CH/2+size*.35-(L.length-1)*lh/2;g.fillStyle=isBack?V.acc:V.ink;g.font=font;
+  L.forEach((t,i)=>g.fillText(t,CW/2,y+i*lh));
+  return cv;
+}
+/* 3D desk (three.js) */
+function initThree(){
+  if(DK.three)return true;
+  const THREE=window.THREE;let r;
+  try{r=new THREE.WebGLRenderer({canvas:dq("dCv"),antialias:true,alpha:true})}catch(e){return false}
+  r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.outputColorSpace=THREE.SRGBColorSpace;r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.05,60);cam.position.set(0,4.1,4.3);cam.lookAt(0,.35,0);
+  sc.add(new THREE.AmbientLight(0xffffff,2.3));
+  const dl=new THREE.DirectionalLight(0xffffff,1.0);dl.position.set(-2.5,6,3);dl.castShadow=true;dl.shadow.mapSize.set(1024,1024);
+  Object.assign(dl.shadow.camera,{left:-5,right:5,top:5,bottom:-5,near:1,far:20});dl.shadow.radius=6;sc.add(dl);
+  const tbl=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.ShadowMaterial({opacity:.14}));tbl.rotation.x=-Math.PI/2;tbl.receiveShadow=true;sc.add(tbl);
+  DK.three={THREE,r,sc,cam,geo:new THREE.BoxGeometry(1.6,1,.014),meshes:[],hand:new THREE.Vector3(),handQ:new THREE.Quaternion(),aniso:Math.min(8,r.capabilities.getMaxAnisotropy())};
+  const deskRO=new ResizeObserver(deskResize);deskRO.observe(dq("dStage"));
+  return true;
+}
+function deskResize(){
+  const X=DK.three;if(!X||!DK.use3d)return;
+  const st=dq("dStage"),w=st.clientWidth,h=st.clientHeight;if(!w||!h)return;
+  X.r.setSize(w,h,false);X.cam.aspect=w/h;X.cam.updateProjectionMatrix();
+  const tf=2*Math.tan(X.cam.fov*Math.PI/360),dist=Math.max(1.6/(.84*tf*X.cam.aspect),1/(.62*tf)),fw=new X.THREE.Vector3();
+  X.cam.getWorldDirection(fw);X.hand.copy(X.cam.position).addScaledVector(fw,dist);X.handQ.copy(X.cam.quaternion);X.pxw=(tf*dist*X.cam.aspect)/w;
+  if(DK.active>=0&&X.meshes[DK.active]&&!X.meshes[DK.active].userData.anim)toHand(DK.active,0);
+  if(!DK.raf)X.r.render(X.sc,X.cam);
+}
+function deskMats(i){
+  const X=DK.three,THREE=X.THREE,c=DK.cards[i];
+  const mk=cv=>{const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=X.aniso;return new THREE.MeshLambertMaterial({map:t})};
+  const edge=new THREE.MeshLambertMaterial({color:new THREE.Color(cssVars().line2)});
+  return [edge,edge,edge,edge,mk(deskFace(c,"front")),mk(deskFace(c,"back"))];
+}
+function disposeM(m){(Array.isArray(m.material)?m.material:[m.material]).forEach(x=>{if(x.map)x.map.dispose();x.dispose()})}
+function deskClear3D(){const X=DK.three;if(!X)return;X.meshes.forEach(m=>{X.sc.remove(m);disposeM(m)});X.meshes=[]}
+function slotPos(k,n){return new DK.three.THREE.Vector3(0,.008+(n-1-k)*.016,.15)}
+function tableQ(seed){const THREE=DK.three.THREE;
+  const q=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),((seed*9301+49297)%233280/233280-.5)*.22);
+  return q.multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1,0,0),-Math.PI/2))}
+function handQ(){const X=DK.three,q=X.handQ.clone();if(DK.flipped)q.multiply(new X.THREE.Quaternion().setFromAxisAngle(new X.THREE.Vector3(0,1,0),Math.PI));return q}
+function deskAnim(i,p,q,s,dur,arc,delay){const m=DK.three.meshes[i];if(RM())dur=0;
+  m.userData.anim={p0:m.position.clone(),q0:m.quaternion.clone(),s0:m.scale.x,p1:p.clone(),q1:q.clone(),s1:s,t0:performance.now()+(delay||0),dur,arc:arc||0};deskLoop()}
+function toHand(i,dur){deskAnim(i,DK.three.hand,handQ(),1,dur==null?650:dur,dur===0?0:.35)}
+function layStack(dur,skipActive){const n=DK.queue.length;DK.queue.forEach((ci,k)=>{if(skipActive&&ci===DK.active)return;deskAnim(ci,slotPos(k,n),tableQ(ci+1),1,dur,0)})}
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+function deskLoop(){if(!DK.raf&&DK.use3d)DK.raf=requestAnimationFrame(deskTick)}
+function deskTick(now){
+  DK.raf=0;const X=DK.three;if(!X||!DK.use3d||!deskVisible())return;
+  DK.raf=requestAnimationFrame(deskTick);
+  X.meshes.forEach((m,i)=>{
+    const a=m.userData.anim;
+    if(!a){if(i===DK.active&&!DK.drag)m.position.y=X.hand.y+Math.sin(now/700)*.008;return}
+    let t=a.dur?(now-a.t0)/a.dur:1;if(t<0)return;if(t>=1){t=1;m.userData.anim=null}
+    const e=ease(t);m.position.lerpVectors(a.p0,a.p1,e);m.position.y+=Math.sin(Math.PI*e)*a.arc;m.quaternion.slerpQuaternions(a.q0,a.q1,e);m.scale.setScalar(a.s0+(a.s1-a.s0)*e);
+    if(!m.userData.anim&&m.userData.after){const f=m.userData.after;m.userData.after=null;f()}
+  });
+  if(DK.drag&&DK.active>=0){const m=X.meshes[DK.active],dx=DK.drag.dx*X.pxw;
+    m.position.copy(X.hand);m.position.addScaledVector(new X.THREE.Vector3(1,0,0).applyQuaternion(X.handQ),dx);
+    const q=handQ();q.multiply(new X.THREE.Quaternion().setFromAxisAngle(new X.THREE.Vector3(0,0,1),-dx*.25));m.quaternion.copy(q)}
+  X.r.render(X.sc,X.cam);
+}
+/* input: tap to flip, swipe right = Know, left = Again */
+{
+  const STG=dq("dStage");
+  const inEnd=e=>!!e.target.closest("#dEnd");
+  STG.addEventListener("pointerdown",e=>{if(DK.active<0||inEnd(e))return;DK.drag={x:e.clientX,y:e.clientY,dx:0};try{STG.setPointerCapture(e.pointerId)}catch(x){}});
+  STG.addEventListener("pointermove",e=>{if(!DK.drag)return;DK.drag.dx=e.clientX-DK.drag.x;
+    if(!DK.use3d&&Math.abs(DK.drag.dx)>6){const s=dq("scene");s.style.transition="none";s.style.transform=`translateX(${DK.drag.dx}px) rotate(${DK.drag.dx/30}deg)`}});
+  STG.addEventListener("pointerup",e=>{const d=DK.drag;DK.drag=null;if(!d)return;
+    const w=STG.clientWidth,s=dq("scene");
+    if(Math.abs(d.dx)<8&&Math.abs(e.clientY-d.y)<8){if(!DK.use3d)s.style.transform="";deskFlip();return}
+    if(d.dx>w*.18)deskKnow();else if(d.dx<-w*.18)deskAgain();
+    else if(DK.use3d){if(DK.active>=0)toHand(DK.active,250)}
+    else{s.style.transition="";s.style.transform=""}});
+  STG.addEventListener("pointercancel",()=>{DK.drag=null;if(DK.use3d&&DK.active>=0)toHand(DK.active,250);else dq("scene").style.transform=""});
+  dq("dAgain").onclick=deskAgain;dq("dFlip").onclick=deskFlip;dq("dKnow").onclick=deskKnow;
+  dq("dMissed").onclick=deskMissed;dq("dRestart").onclick=deskRestart;dq("dShuf").onclick=deskShuffle;dq("dFull").onclick=deskFull;
+  document.addEventListener("keydown",e=>{
+    if(!deskVisible()||e.target.matches("input,textarea,select"))return;
+    if(e.key==="Escape"&&DESK.classList.contains("full")){deskFull();return}
+    const tg=e.target.tagName;
+    if(e.key===" "||(e.key==="Enter"&&tg!=="BUTTON"&&tg!=="A")){if(tg==="BUTTON"&&e.key===" ")return;e.preventDefault();deskFlip()}
+    else if(e.key==="ArrowRight"){e.preventDefault();deskKnow()}else if(e.key==="ArrowLeft"){e.preventDefault();deskAgain()}
+  });
+}
+
+/* ---------- render / routing ---------- */
+function applyStatic(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=T(e.dataset.i18n));
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===lang));
+  document.body.classList.toggle("home",view==="home");
+  $("wm").textContent=view==="home"?T("homeT"):(window.TTH&&TTH.name(topic,lang))||T("tenses");
+  if(view==="home")document.querySelector(".bar .t").textContent=T("homeSub");
+  $("hbk").setAttribute("aria-label",T("homeL"));
+  {const d=curTheme()==="dark";$("thm").setAttribute("aria-label",T(d?"toLight":"toDark"));$("thm").title=T(d?"toLight":"toDark")}
+  $("menu").setAttribute("aria-label",T("tenses"));$("sheet").setAttribute("aria-label",T("tenses"));
+  document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===view)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  $("menu").hidden=view!=="learn";
+  $("sheetList").innerHTML=`<nav class="side">${sideList()}</nav>`;
+}
+function render(keepScroll){
+  applyStatic();
+  if(view==="home"){app.innerHTML="";deskLeave();TTH.show(lang);return}
+  TTH.hide();
+  const vals=[...app.querySelectorAll(".gapin,#ta")].map(i=>i.value);
+  app.innerHTML=view==="learn"?learnView():view==="cards"?cardsView():practiseView();
+  if(view==="practise"&&sess&&!sess.finished){
+    const ins=[...app.querySelectorAll("input.gapin,#ta")];
+    if(keepScroll&&vals.length===ins.length)ins.forEach((i,k)=>i.value=vals[k]);
+    (sess.no||[]).forEach(k=>{const o=app.querySelectorAll(".opt")[k];if(o){o.classList.add("no");o.disabled=true}});
+    if(sess.done)drawDone();
+    else if(sess.hint)drawHint();
+    else{setActions("ask");const f=app.querySelector("input.gapin,#ta");if(f&&!keepScroll){f.focus({preventScroll:true});if(f.id==="ta")f.setSelectionRange(f.value.length,f.value.length)}}
+  }
+  if(view==="cards")deskAttach();else deskLeave();
+  if(!keepScroll)window.scrollTo(0,0);
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h.startsWith("learn")){view="learn";const id=h.slice(6).replace(/-/g,"_");if(!byId[id]&&topicOf(id))useTopic(topicOf(id));if(byId[id])cur=byId[id]}
+  else if(h==="practise")view="practise";
+  else if(h==="cards")view="cards";
+  else if(h===""||h==="home")view="home";
+  else view="learn";
+  render();
+}
+
+/* ---------- events ---------- */
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;try{localStorage.setItem("tt-lang",lang)}catch(x){}render(true)});
+$("thm").addEventListener("click",()=>{const n=curTheme()==="dark"?"light":"dark";document.documentElement.dataset.theme=n;try{localStorage.setItem("tt-theme",n)}catch(x){}applyStatic()});
+darkMQ.addEventListener?.("change",()=>applyStatic());
+window.TT={banks:BANKS,go(tp,v){useTopic(tp);const h="#"+v;if(location.hash===h)route();else location.hash=v}};
+function sheet(o){document.body.classList.toggle("open",o);$("menu").setAttribute("aria-expanded",o);if(o)$("close").focus()}
+$("menu").addEventListener("click",()=>sheet(true));
+$("close").addEventListener("click",()=>sheet(false));
+$("veil").addEventListener("click",()=>sheet(false));
+$("sheet").addEventListener("click",e=>{if(e.target.closest("a"))sheet(false)});
+addEventListener("hashchange",()=>{if(location.hash==="#practise"&&view==="practise")return;route()});
+
+app.addEventListener("click",e=>{
+  const a=e.target.closest("[data-a]");
+  if(a){const k=a.dataset.a;
+    if(k==="practise-tense"){setup={...setup,tenses:[cur.id],levels:D.meta.levels.slice()};store.set(KEYS[topic].setup,setup);sess=null;location.hash="practise";return}
+    if(k==="cards-tense"){cardT=cur.id;store.set(KEYS[topic].card,cardT);location.hash="cards";return}
+    if(k==="check")return check();
+    if(k==="skip"){const it=curItem();return finish(false,it.type==="mcq"?(sess.first||null):(sess.tries?userAnswer():""),sess.mk)}
+    if(k==="next")return nextQ();
+    if(k==="again"){const miss=sess.list.filter((it,i)=>!sess.res[i]?.ok);return startSession(shuffle(miss))}
+    if(k==="new"){sess=null;return render()}
+    if(k==="copy"){const mine=deck.filter(c=>byId[cardT]?c.tense===cardT:inTopic(c));const txt=mine.map(c=>`${c.front.replace(/\s+/g," ")}\t${c.back.replace(/\s+/g," ")}`).join("\n");
+      try{navigator.clipboard.writeText(txt).then(()=>toast(T("copied")),()=>toast(T("copyFail")))}catch(x){toast(T("copyFail"))}return}
+  }
+  const o=e.target.closest(".opt");
+  if(o&&!o.disabled&&sess&&!sess.done){const opt=sess.order[+o.dataset.o];
+    if(!opt.correct){o.classList.add("no");o.disabled=true;(sess.no=sess.no||[]).push(+o.dataset.o)}else o.classList.add("yes");
+    return check(opt)}
+  const g=e.target.closest("[data-g]");
+  if(g){e.preventDefault();const ids=tenses.filter(t=>t.group===g.dataset.g).map(t=>t.id);const on=ids.every(i=>setup.tenses.includes(i));
+    setup.tenses=on?setup.tenses.filter(i=>!ids.includes(i)):[...new Set([...setup.tenses,...ids])];store.set(KEYS[topic].setup,setup);return render(true)}
+  const lv=e.target.closest("#lv button");
+  if(lv){const l=lv.dataset.l;setup.levels=setup.levels.includes(l)?setup.levels.filter(x=>x!==l):[...setup.levels,l];store.set(KEYS[topic].setup,setup);return render(true)}
+  const nq=e.target.closest("#nq button");
+  if(nq){setup.n=+nq.dataset.n;store.set(KEYS[topic].setup,setup);return render(true)}
+  if(e.target.closest("#go")){const p=shuffle(poolFor(setup));return startSession(setup.n?p.slice(0,setup.n):p)}
+  const mc=e.target.closest("[data-mc]");
+  if(mc){const it=items.find(i=>i.id===mc.dataset.mc);const ans=it.type==="mcq"?it.options.find(o=>o.correct).text:it.answers[0];
+    cardT=it.tense;store.set(KEYS[topic].card,cardT);
+    draft={front:it.prompt,back:`${ans}. ${L(it.explanation)}`,prompt:T("mistakeCard")};location.hash="cards";
+    setTimeout(()=>$("make")?.scrollIntoView({behavior:"smooth"}),60);return}
+  const so=e.target.closest("[data-src]");
+  if(so){sopt.src=so.dataset.src;store.set("tt-study",sopt);return render(true)}
+  const del=e.target.closest("[data-del]");
+  if(del){e.stopPropagation();deck=deck.filter(c=>c.id!==del.dataset.del);store.set("tt-deck",deck);return render(true)}
+  const id=e.target.closest("[data-idea]");
+  if(id){const t=byId[cardT];draft.prompt=L(t.flashcards.makeYourOwn[+id.dataset.idea]);draft.front=$("ff").value;draft.back=$("fbk").value;render(true);$("ff").focus();return}
+});
+app.addEventListener("change",e=>{
+  const c=e.target.closest("[data-t]");
+  if(c){const id=c.dataset.t;setup.tenses=c.checked?[...setup.tenses,id]:setup.tenses.filter(x=>x!==id);store.set(KEYS[topic].setup,setup);return render(true)}
+  if(e.target.id==="ct"){cardT=e.target.value;store.set(KEYS[topic].card,cardT);draft.prompt=null;render(true)}
+});
+app.addEventListener("input",e=>{if(e.target.id==="ff")draft.front=e.target.value;if(e.target.id==="fbk")draft.back=e.target.value});
+app.addEventListener("submit",e=>{e.preventDefault();const f=$("ff").value.trim(),b=$("fbk").value.trim();if(f&&b)addCard(f,b)});
+app.addEventListener("keydown",e=>{
+
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"&&document.body.classList.contains("open"))return sheet(false);
+  if(view!=="practise"||!sess||sess.finished)return;
+  if(e.key==="Enter"&&!e.shiftKey){
+    if(sess.done){e.preventDefault();return nextQ()}
+    if(e.target.matches(".gapin,#ta")){e.preventDefault();return check()}
+  }
+  if(!sess.done&&curItem().type==="mcq"&&/^[1-4]$/.test(e.key)&&!e.target.matches("input,textarea")){app.querySelectorAll(".opt")[+e.key-1]?.click()}
+});
+
+route();
+}
+</script>
+</body>
+</html>

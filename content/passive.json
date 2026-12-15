@@ -1,0 +1,2715 @@
+{
+ "meta": {
+  "topic": "passive",
+  "title": {
+   "en": "English passive voice: content bank",
+   "fr": "Le passif en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "form": {
+    "en": "Forms of the passive",
+    "fr": "Les formes du passif"
+   },
+   "use": {
+    "en": "Using the passive",
+    "fr": "Employer le passif"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_voice' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 57,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 0,
+    "A2": 6,
+    "B1": 27,
+    "B2": 17,
+    "C1": 7
+   },
+   "byType": {
+    "gap": 14,
+    "mcq": 21,
+    "fix": 11,
+    "transform": 11
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_voice": {
+   "en": "Check who does the action. If the subject does it, use the active. If the subject receives it (or the doer is unknown or unimportant), use the passive: be + past participle.",
+   "fr": "Vérifiez qui fait l'action. Si le sujet la fait, on emploie l'actif. S'il la subit (ou si l'auteur est inconnu ou sans importance), on emploie le passif : be + participe passé."
+  },
+  "missing_be_passive": {
+   "en": "The passive always needs BE before the past participle: The report was written, not 'The report written'.",
+   "fr": "Le passif a toujours besoin de BE devant le participe passé : The report was written, et non « The report written »."
+  },
+  "be_tense_passive": {
+   "en": "The tense of the passive is carried by BE: is done (present), was done (past), has been done (present perfect), will be done (future). Choose the form of BE that matches the time words.",
+   "fr": "Dans le passif, c'est BE qui porte le temps : is done (présent), was done (passé), has been done (present perfect), will be done (futur). Choisissez la forme de BE qui correspond aux marqueurs de temps."
+  },
+  "passive_participle": {
+   "en": "After BE in the passive, use the past participle (3rd column), not the past simple: was written (not 'was wrote'), were taken, has been sent.",
+   "fr": "Après BE au passif, on utilise le participe passé (3e colonne) et non le prétérit : was written (et non « was wrote »), were taken, has been sent."
+  },
+  "be_agreement_passive": {
+   "en": "Match BE to the new subject: The email was sent, the emails were sent; the office is cleaned, the offices are cleaned.",
+   "fr": "Accordez BE avec le nouveau sujet : The email was sent, the emails were sent ; the office is cleaned, the offices are cleaned."
+  },
+  "being_missing": {
+   "en": "The continuous passive is BE + being + past participle: The room is being cleaned. The road was being repaired. Without 'being', the sentence becomes active.",
+   "fr": "Le passif continu se forme avec BE + being + participe passé : The room is being cleaned. The road was being repaired. Sans « being », la phrase redevient active."
+  },
+  "been_missing": {
+   "en": "The perfect passive is have/has/had + been + past participle: The contract has been signed. Don't forget 'been'.",
+   "fr": "Le passif au present perfect se forme avec have/has/had + been + participe passé : The contract has been signed. N'oubliez pas « been »."
+  },
+  "active_for_passive": {
+   "en": "The subject doesn't do this action, it receives it, so you need the passive: The meeting was cancelled (someone cancelled it), not 'The meeting cancelled'.",
+   "fr": "Le sujet ne fait pas l'action, il la subit : il faut donc le passif. The meeting was cancelled (quelqu'un l'a annulée), et non « The meeting cancelled »."
+  },
+  "intransitive_passive": {
+   "en": "Verbs with no object (happen, occur, arrive, die, appear, disappear, exist, rise, fall) can't be passive: The accident happened, not 'was happened'.",
+   "fr": "Les verbes sans complément d'objet (happen, occur, arrive, die, appear, disappear, exist, rise, fall) n'ont pas de passif : The accident happened, et non « was happened »."
+  },
+  "by_with": {
+   "en": "Use by for the person or thing that does the action (written by a journalist) and with for the tool or material used (opened with a key, filled with water).",
+   "fr": "On utilise by pour la personne ou la chose qui fait l'action (written by a journalist) et with pour l'instrument ou la matière (opened with a key, filled with water)."
+  },
+  "by_unneeded": {
+   "en": "Leave out 'by + agent' when it's obvious, unknown or unimportant: My car was stolen (not 'by someone'). English uses by only when the doer adds information.",
+   "fr": "On omet « by + agent » quand il est évident, inconnu ou sans importance : My car was stolen (et non « by someone »). On n'emploie by que si l'auteur apporte une information."
+  },
+  "modal_passive_form": {
+   "en": "Modal passive: modal + be + past participle: It must be done. It can be changed. It should be sent today. Not 'must be do', 'should sent'.",
+   "fr": "Passif avec un modal : modal + be + participe passé : It must be done. It can be changed. It should be sent today. Et non « must be do », « should sent »."
+  },
+  "perfect_modal_passive": {
+   "en": "For the past: modal + have been + past participle: It should have been checked. The email might have been deleted.",
+   "fr": "Pour le passé : modal + have been + participe passé : It should have been checked. The email might have been deleted."
+  },
+  "passive_unneeded": {
+   "en": "Here the doer is the natural topic of the sentence, so the active is clearer and more natural: Our team won the award, rather than 'The award was won by our team' (unless you want to focus on the award).",
+   "fr": "Ici, c'est l'auteur de l'action qui est le vrai sujet de la phrase : l'actif est plus clair et plus naturel. Our team won the award, plutôt que « The award was won by our team » (sauf si l'on veut mettre l'accent sur le prix)."
+  },
+  "reporting_form": {
+   "en": "Two patterns: It is said / believed / thought that + clause (It is said that he is rich), or subject + is said / believed + to-infinitive (He is said to be rich). Don't mix them: not 'He is said that he is rich'.",
+   "fr": "Deux structures : It is said / believed / thought that + proposition (It is said that he is rich), ou sujet + is said / believed + infinitif (He is said to be rich). Ne les mélangez pas : pas de « He is said that he is rich »."
+  },
+  "reporting_to_have": {
+   "en": "When the reported action is earlier than the reporting, use to have + past participle: He is believed to have left the country (= people believe that he left).",
+   "fr": "Quand l'action rapportée est antérieure, on emploie to have + participe passé : He is believed to have left the country (= on pense qu'il a quitté le pays)."
+  },
+  "causative_order": {
+   "en": "To say someone else does a service for you: have / get + object + past participle. Word order matters: I had my hair cut (the hairdresser cut it). 'I had cut my hair' means I did it myself, earlier.",
+   "fr": "Pour dire que quelqu'un fait quelque chose pour vous : have / get + objet + participe passé. L'ordre des mots compte : I had my hair cut (le coiffeur l'a coupé). « I had cut my hair » signifie que vous l'aviez fait vous-même, auparavant."
+  },
+  "causative_participle": {
+   "en": "After have / get + object, use the past participle: get my car repaired, have the documents translated (not 'repair', 'translating').",
+   "fr": "Après have / get + objet, on emploie le participe passé : get my car repaired, have the documents translated (et non « repair », « translating »)."
+  },
+  "on_transfer": {
+   "en": "French often uses 'on' where English prefers the passive: On m'a dit = I was told. On a annulé la réunion = The meeting was cancelled. On parle anglais ici = English is spoken here.",
+   "fr": "Le français emploie souvent « on » là où l'anglais préfère le passif : On m'a dit = I was told. On a annulé la réunion = The meeting was cancelled. On parle anglais ici = English is spoken here."
+  },
+  "passive_question_order": {
+   "en": "In passive questions, only the first auxiliary goes before the subject: Is your order being prepared? Has it been sent? Was it signed?",
+   "fr": "Dans une question au passif, seul le premier auxiliaire se place avant le sujet : Is your order being prepared? Has it been sent? Was it signed?"
+  },
+  "said_told": {
+   "en": "With people as the subject, use 'I was told / I was asked / I was given', not 'I was said'. Say has no person object: It was said that..., or I was told that...",
+   "fr": "Avec une personne comme sujet, on dit « I was told / I was asked / I was given », et non « I was said ». Say n'a pas de complément de personne : It was said that..., ou I was told that..."
+  },
+  "se_faire_transfer": {
+   "en": "French 'se faire + infinitif' or 'faire + infinitif' for services becomes have / get + object + past participle: Je me suis fait couper les cheveux = I had / got my hair cut. Je fais réparer ma voiture = I'm having my car repaired.",
+   "fr": "« Se faire + infinitif » ou « faire + infinitif » pour un service se traduit par have / get + objet + participe passé : Je me suis fait couper les cheveux = I had / got my hair cut. Je fais réparer ma voiture = I'm having my car repaired."
+  }
+ },
+ "units": [
+  {
+   "id": "passive_present",
+   "name": {
+    "en": "Present passive: is done, is being done",
+    "fr": "Passif au présent : is done, is being done"
+   },
+   "group": "form",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "am/is/are + past participle for facts, processes and routines; am/is/are + being + past participle for something happening now.",
+    "fr": "am/is/are + participe passé pour les faits, les processus et les routines ; am/is/are + being + participe passé pour ce qui se passe en ce moment."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "am/is/are (+ being) + past participle",
+      "fr": "am/is/are (+ being) + participe passé"
+     },
+     "examples": [
+      "Coffee is grown in Brazil.",
+      "The offices are being painted this week."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "isn't/aren't (+ being) + past participle",
+      "fr": "isn't/aren't (+ being) + participe passé"
+     },
+     "examples": [
+      "Cash isn't accepted here.",
+      "The issue isn't being dealt with."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Is/Are + subject (+ being) + past participle?",
+      "fr": "Is/Are + sujet (+ being) + participe passé?"
+     },
+     "examples": [
+      "Is breakfast included?",
+      "Are the orders being processed?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The object of the active sentence becomes the subject: They clean the office every day → The office is cleaned every day. BE agrees with the new subject.",
+    "fr": "Le complément d'objet de la phrase active devient le sujet : They clean the office every day → The office is cleaned every day. BE s'accorde avec le nouveau sujet."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Facts and general truths",
+      "fr": "Faits et vérités générales"
+     },
+     "example": "English is spoken in over 50 countries."
+    },
+    {
+     "label": {
+      "en": "Processes and procedures",
+      "fr": "Processus et procédures"
+     },
+     "example": "The data is collected and then analysed."
+    },
+    {
+     "label": {
+      "en": "Routines (doer unimportant)",
+      "fr": "Routines (auteur sans importance)"
+     },
+     "example": "The bins are emptied on Mondays."
+    },
+    {
+     "label": {
+      "en": "Happening now (being)",
+      "fr": "En cours (being)"
+     },
+     "example": "Sorry, your table is being prepared."
+    }
+   ],
+   "signalWords": [
+    "every day",
+    "usually",
+    "now",
+    "at the moment",
+    "currently",
+    "is made",
+    "is included"
+   ],
+   "frenchTip": {
+    "en": "French often uses 'on' or a reflexive verb here: On parle anglais = English is spoken. Le vin se boit frais = The wine is drunk chilled. Ça se fait en deux étapes = It's done in two steps.",
+    "fr": "Le français emploie souvent « on » ou un verbe pronominal : On parle anglais = English is spoken. Le vin se boit frais = The wine is drunk chilled. Ça se fait en deux étapes = It's done in two steps."
+   },
+   "commonMistakes": [
+    "missing_be_passive",
+    "passive_participle",
+    "be_agreement_passive",
+    "being_missing",
+    "on_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Present passive form?",
+       "fr": "Forme du passif au présent ?"
+      },
+      "back": "am/is/are + past participle: It is made in Italy."
+     },
+     {
+      "front": {
+       "en": "Passive of 'They are repairing the road'?",
+       "fr": "Passif de « They are repairing the road » ?"
+      },
+      "back": "The road is being repaired."
+     },
+     {
+      "front": {
+       "en": "'Ici, on parle anglais' in English?",
+       "fr": "« Ici, on parle anglais » en anglais ?"
+      },
+      "back": "English is spoken here."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe a process at your work or in your daily life with three present passives.",
+      "fr": "Décrivez un processus de votre travail ou de votre quotidien avec trois verbes au passif présent."
+     },
+     {
+      "en": "Write what is being done in your office, home or town right now.",
+      "fr": "Écrivez ce qui est en train d'être fait dans votre bureau, votre maison ou votre ville."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pp01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "These cars ___ (make) in Germany.",
+     "answers": [
+      "are made"
+     ],
+     "commonWrong": [
+      {
+       "text": "made",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "is made",
+       "mistake": "be_agreement_passive"
+      },
+      {
+       "text": "make",
+       "mistake": "active_for_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Plural subject, passive: are + past participle (made).",
+      "fr": "Sujet pluriel, passif : are + participe passé (made)."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp02",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "The office ___ (clean) every evening.",
+     "answers": [
+      "is cleaned"
+     ],
+     "commonWrong": [
+      {
+       "text": "cleans",
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "is clean",
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "are cleaned",
+       "mistake": "be_agreement_passive"
+      }
+     ],
+     "explanation": {
+      "en": "The office doesn't clean itself: is cleaned.",
+      "fr": "Le bureau ne se nettoie pas tout seul : is cleaned."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Is breakfast ___ in the price?",
+     "options": [
+      {
+       "text": "included",
+       "correct": true
+      },
+      {
+       "text": "include",
+       "correct": false,
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "including",
+       "correct": false,
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "includes",
+       "correct": false,
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Is + past participle: included.",
+      "fr": "Is + participe passé : included."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp04",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Spanish speak in most of South America.",
+     "answers": [
+      "Spanish is spoken in most of South America."
+     ],
+     "mistake": "missing_be_passive",
+     "explanation": {
+      "en": "Spanish doesn't speak: is spoken.",
+      "fr": "L'espagnol ne parle pas : is spoken."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Sorry, the meeting room can't be used. It ___ (paint) at the moment.",
+     "answers": [
+      "is being painted",
+      "'s being painted"
+     ],
+     "commonWrong": [
+      {
+       "text": "is painted",
+       "mistake": "being_missing"
+      },
+      {
+       "text": "is painting",
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "is been painted",
+       "mistake": "being_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Happening now, passive: is being + past participle.",
+      "fr": "En cours, au passif : is being + participe passé."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp06",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "They pay the staff on the last day of the month.",
+     "answers": [
+      "The staff are paid on the last day of the month.",
+      "The staff is paid on the last day of the month."
+     ],
+     "commonWrong": [
+      {
+       "text": "The staff are paid by them on the last day of the month.",
+       "mistake": "by_unneeded"
+      },
+      {
+       "text": "The staff paid on the last day of the month.",
+       "mistake": "missing_be_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Object → subject: The staff are paid... (no need for 'by them').",
+      "fr": "Le complément devient sujet : The staff are paid... (inutile d'ajouter « by them »)."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'On vérifie tous les colis.' In English: All parcels ___.",
+     "options": [
+      {
+       "text": "are checked",
+       "correct": true
+      },
+      {
+       "text": "check",
+       "correct": false,
+       "mistake": "on_transfer"
+      },
+      {
+       "text": "are check",
+       "correct": false,
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "is checked",
+       "correct": false,
+       "mistake": "be_agreement_passive"
+      }
+     ],
+     "explanation": {
+      "en": "'On' + verb often becomes a passive: are checked.",
+      "fr": "« On » + verbe devient souvent un passif : are checked."
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "Your order is being prepared.",
+     "answers": [
+      "Is your order being prepared?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Is being your order prepared?",
+       "mistake": "passive_question_order"
+      },
+      {
+       "text": "Does your order being prepared?",
+       "mistake": "missing_be_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Is + subject + being + past participle?",
+      "fr": "Is + sujet + being + participe passé ?"
+     },
+     "unit": "passive_present"
+    },
+    {
+     "id": "pp09",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The invoices is sent by email.",
+     "answers": [
+      "The invoices are sent by email."
+     ],
+     "mistake": "be_agreement_passive",
+     "explanation": {
+      "en": "Plural subject: are sent.",
+      "fr": "Sujet pluriel : are sent."
+     },
+     "unit": "passive_present"
+    }
+   ]
+  },
+  {
+   "id": "passive_past",
+   "name": {
+    "en": "Past passive: was done, was being done",
+    "fr": "Passif au passé : was done, was being done"
+   },
+   "group": "form",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "was/were + past participle for finished past actions, often in history, news and reports; was/were + being + past participle for an action in progress in the past.",
+    "fr": "was/were + participe passé pour les actions passées terminées, souvent dans l'histoire, les infos et les rapports ; was/were + being + participe passé pour une action en cours dans le passé."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "was/were (+ being) + past participle",
+      "fr": "was/were (+ being) + participe passé"
+     },
+     "examples": [
+      "The bridge was built in 1890.",
+      "The car was being repaired when I called."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "wasn't/weren't (+ being) + past participle",
+      "fr": "wasn't/weren't (+ being) + participe passé"
+     },
+     "examples": [
+      "The email wasn't sent.",
+      "We weren't told about the change."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Was/Were + subject + past participle?",
+      "fr": "Was/Were + sujet + participe passé?"
+     },
+     "examples": [
+      "When was the company founded?",
+      "Were you invited?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Was with a singular subject, were with a plural one. Remember the irregular participles: built, written, taken, sold, given, stolen, told.",
+    "fr": "Was avec un sujet singulier, were avec un sujet pluriel. Attention aux participes irréguliers : built, written, taken, sold, given, stolen, told."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "History and facts",
+      "fr": "Histoire et faits"
+     },
+     "example": "The Eiffel Tower was completed in 1889."
+    },
+    {
+     "label": {
+      "en": "News",
+      "fr": "Actualités"
+     },
+     "example": "Two people were injured in the accident."
+    },
+    {
+     "label": {
+      "en": "Reports (who did it doesn't matter)",
+      "fr": "Rapports (peu importe qui l'a fait)"
+     },
+     "example": "The samples were tested in May."
+    },
+    {
+     "label": {
+      "en": "In progress in the past (being)",
+      "fr": "En cours dans le passé (being)"
+     },
+     "example": "The server was being updated, so the site was down."
+    }
+   ],
+   "signalWords": [
+    "yesterday",
+    "last year",
+    "in 1990",
+    "ago",
+    "when",
+    "while"
+   ],
+   "frenchTip": {
+    "en": "French passé composé passive (a été construit) and 'on' + passé composé (on m'a volé mon sac) both become the past simple passive: was built, my bag was stolen. Use the present perfect passive only for unfinished time (has been).",
+    "fr": "Le passif au passé composé (a été construit) et « on » + passé composé (on m'a volé mon sac) se traduisent tous deux par le passif au prétérit : was built, my bag was stolen. Le present perfect passif est réservé à une période non terminée (has been)."
+   },
+   "commonMistakes": [
+    "passive_participle",
+    "be_agreement_passive",
+    "be_tense_passive",
+    "on_transfer",
+    "said_told"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Past passive form?",
+       "fr": "Forme du passif au passé ?"
+      },
+      "back": "was/were + past participle: It was built in 1890."
+     },
+     {
+      "front": {
+       "en": "'On m'a volé mon téléphone' in English?",
+       "fr": "« On m'a volé mon téléphone » en anglais ?"
+      },
+      "back": "My phone was stolen."
+     },
+     {
+      "front": {
+       "en": "'On m'a dit que...' in English?",
+       "fr": "« On m'a dit que... » en anglais ?"
+      },
+      "back": "I was told that..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two facts about the history of your town or company with the past passive.",
+      "fr": "Écrivez deux faits sur l'histoire de votre ville ou entreprise au passif passé."
+     },
+     {
+      "en": "Write about something that was given to you or that you were told recently.",
+      "fr": "Écrivez sur quelque chose qu'on vous a donné ou dit récemment."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pa01",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "This church ___ (build) in the 12th century.",
+     "answers": [
+      "was built"
+     ],
+     "commonWrong": [
+      {
+       "text": "built",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "was build",
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "is built",
+       "mistake": "be_tense_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Finished past: was + past participle (built).",
+      "fr": "Passé terminé : was + participe passé (built)."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "My bike ___ (steal) last night.",
+     "answers": [
+      "was stolen"
+     ],
+     "commonWrong": [
+      {
+       "text": "stole",
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "was stole",
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "were stolen",
+       "mistake": "be_agreement_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Was + stolen (steal, stole, stolen).",
+      "fr": "Was + stolen (steal, stole, stolen)."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Two hundred phones ___ last month.",
+     "options": [
+      {
+       "text": "were sold",
+       "correct": true
+      },
+      {
+       "text": "was sold",
+       "correct": false,
+       "mistake": "be_agreement_passive"
+      },
+      {
+       "text": "sold",
+       "correct": false,
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "were sell",
+       "correct": false,
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Plural subject, past: were + sold.",
+      "fr": "Sujet pluriel, passé : were + sold."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The report was wrote by the finance team.",
+     "answers": [
+      "The report was written by the finance team."
+     ],
+     "mistake": "passive_participle",
+     "explanation": {
+      "en": "Past participle of write: written.",
+      "fr": "Participe passé de write : written."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'On m'a dit de venir à 9 h.' In English: I ___ to come at 9.",
+     "options": [
+      {
+       "text": "was told",
+       "correct": true
+      },
+      {
+       "text": "was said",
+       "correct": false,
+       "mistake": "said_told"
+      },
+      {
+       "text": "told",
+       "correct": false,
+       "mistake": "on_transfer"
+      },
+      {
+       "text": "was telling",
+       "correct": false,
+       "mistake": "active_for_passive"
+      }
+     ],
+     "explanation": {
+      "en": "With a person as subject: I was told (not 'I was said').",
+      "fr": "Avec une personne comme sujet : I was told (et non « I was said »)."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa06",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "Someone broke the window last night.",
+     "answers": [
+      "The window was broken last night."
+     ],
+     "commonWrong": [
+      {
+       "text": "The window was broken by someone last night.",
+       "mistake": "by_unneeded"
+      },
+      {
+       "text": "The window was broke last night.",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Someone is unknown: leave it out. Was + broken.",
+      "fr": "« Someone » est inconnu : on l'omet. Was + broken."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa07",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The website was down because the server ___ (update).",
+     "answers": [
+      "was being updated"
+     ],
+     "commonWrong": [
+      {
+       "text": "was updated",
+       "mistake": "being_missing"
+      },
+      {
+       "text": "was updating",
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "is being updated",
+       "mistake": "be_tense_passive"
+      }
+     ],
+     "explanation": {
+      "en": "In progress in the past, passive: was being + past participle.",
+      "fr": "En cours dans le passé, au passif : was being + participe passé."
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "The contract was signed in May.",
+     "answers": [
+      "Was the contract signed in May?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Did the contract signed in May?",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "Did the contract was signed in May?",
+       "mistake": "missing_be_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Was + subject + past participle?",
+      "fr": "Was + sujet + participe passé ?"
+     },
+     "unit": "passive_past"
+    },
+    {
+     "id": "pa09",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "When ___ the company founded?",
+     "options": [
+      {
+       "text": "was",
+       "correct": true
+      },
+      {
+       "text": "did",
+       "correct": false,
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "is",
+       "correct": false,
+       "mistake": "be_tense_passive"
+      },
+      {
+       "text": "were",
+       "correct": false,
+       "mistake": "be_agreement_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Past passive question: When was + subject + past participle?",
+      "fr": "Question au passif passé : When was + sujet + participe passé ?"
+     },
+     "unit": "passive_past"
+    }
+   ]
+  },
+  {
+   "id": "passive_perfect_future",
+   "name": {
+    "en": "Perfect and future passive: has been done, will be done",
+    "fr": "Passif au parfait et au futur : has been done, will be done"
+   },
+   "group": "form",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "has/have been + past participle for recent results and unfinished time; had been + past participle for an earlier past; will be / is going to be + past participle for the future.",
+    "fr": "has/have been + participe passé pour les résultats récents et les périodes non terminées ; had been + participe passé pour un passé antérieur ; will be / is going to be + participe passé pour le futur."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "has/have/had been + past participle · will be / am/is/are going to be + past participle",
+      "fr": "has/have/had been + participe passé · will be / am/is/are going to be + participe passé"
+     },
+     "examples": [
+      "Your order has been shipped.",
+      "The results will be published on Friday."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "hasn't/haven't been · won't be + past participle",
+      "fr": "hasn't/haven't been · won't be + participe passé"
+     },
+     "examples": [
+      "The problem hasn't been solved yet.",
+      "You won't be charged."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Has/Have + subject + been + past participle? · Will + subject + be + past participle?",
+      "fr": "Has/Have + sujet + been + participe passé? · Will + sujet + be + participe passé?"
+     },
+     "examples": [
+      "Has the invoice been paid?",
+      "Will we be told in advance?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The tense is in the auxiliary, then always the past participle: has been sent, had been sent, will be sent, is going to be sent.",
+    "fr": "Le temps est porté par l'auxiliaire, suivi toujours du participe passé : has been sent, had been sent, will be sent, is going to be sent."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Recent result (present perfect)",
+      "fr": "Résultat récent (present perfect)"
+     },
+     "example": "Your password has been changed."
+    },
+    {
+     "label": {
+      "en": "Unfinished time",
+      "fr": "Période non terminée"
+     },
+     "example": "Three new stores have been opened this year."
+    },
+    {
+     "label": {
+      "en": "Earlier past (past perfect)",
+      "fr": "Passé antérieur (past perfect)"
+     },
+     "example": "When we arrived, the tickets had been sold."
+    },
+    {
+     "label": {
+      "en": "Future (will / going to)",
+      "fr": "Futur (will / going to)"
+     },
+     "example": "The new office will be opened in June."
+    }
+   ],
+   "signalWords": [
+    "already",
+    "yet",
+    "just",
+    "so far",
+    "this year",
+    "by the time",
+    "tomorrow",
+    "next month"
+   ],
+   "frenchTip": {
+    "en": "Les résultats seront publiés = The results will be published. La commande a été expédiée (just now, result) = The order has been shipped. Watch the 'been': has been, will be, had been.",
+    "fr": "Les résultats seront publiés = The results will be published. La commande a été expédiée (résultat récent) = The order has been shipped. Attention au « been » : has been, will be, had been."
+   },
+   "commonMistakes": [
+    "been_missing",
+    "be_tense_passive",
+    "passive_participle",
+    "be_agreement_passive"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Present perfect passive?",
+       "fr": "Present perfect au passif ?"
+      },
+      "back": "has/have been + past participle: It has been sent."
+     },
+     {
+      "front": {
+       "en": "Future passive?",
+       "fr": "Futur au passif ?"
+      },
+      "back": "will be + past participle: It will be delivered tomorrow."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two things that have been done at your work or school this month.",
+      "fr": "Écrivez deux choses qui ont été faites à votre travail ou à l'école ce mois-ci."
+     },
+     {
+      "en": "Write one thing that will be changed next year.",
+      "fr": "Écrivez une chose qui sera changée l'année prochaine."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pf01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Good news: your order ___ (ship). It will arrive tomorrow.",
+     "answers": [
+      "has been shipped",
+      "'s been shipped"
+     ],
+     "commonWrong": [
+      {
+       "text": "has shipped",
+       "mistake": "been_missing"
+      },
+      {
+       "text": "was shipping",
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "has been ship",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Recent result: has been + past participle.",
+      "fr": "Résultat récent : has been + participe passé."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The results ___ (publish) next Friday.",
+     "answers": [
+      "will be published",
+      "are going to be published"
+     ],
+     "commonWrong": [
+      {
+       "text": "will published",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "will be publish",
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "are published",
+       "mistake": "be_tense_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Future passive: will be + past participle.",
+      "fr": "Passif au futur : will be + participe passé."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The problem hasn't solved yet.",
+     "answers": [
+      "The problem hasn't been solved yet.",
+      "The problem has not been solved yet."
+     ],
+     "mistake": "been_missing",
+     "explanation": {
+      "en": "Perfect passive: hasn't been solved.",
+      "fr": "Passif au present perfect : hasn't been solved."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Don't worry, you ___ charged for the cancellation.",
+     "options": [
+      {
+       "text": "won't be",
+       "correct": true
+      },
+      {
+       "text": "won't",
+       "correct": false,
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "aren't been",
+       "correct": false,
+       "mistake": "be_tense_passive"
+      },
+      {
+       "text": "won't been",
+       "correct": false,
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Future passive negative: won't be + past participle.",
+      "fr": "Passif futur négatif : won't be + participe passé."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf05",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "We have opened three new stores this year.",
+     "answers": [
+      "Three new stores have been opened this year."
+     ],
+     "commonWrong": [
+      {
+       "text": "Three new stores has been opened this year.",
+       "mistake": "be_agreement_passive"
+      },
+      {
+       "text": "Three new stores have opened this year.",
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Plural subject, present perfect: have been opened.",
+      "fr": "Sujet pluriel, present perfect : have been opened."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf06",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "When we got to the box office, all the tickets ___ (sell).",
+     "answers": [
+      "had been sold"
+     ],
+     "commonWrong": [
+      {
+       "text": "were sold",
+       "mistake": "be_tense_passive"
+      },
+      {
+       "text": "had sold",
+       "mistake": "been_missing"
+      },
+      {
+       "text": "have been sold",
+       "mistake": "be_tense_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Earlier than another past moment: had been + past participle.",
+      "fr": "Antérieur à un autre moment passé : had been + participe passé."
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ the invoice ___ yet?",
+     "options": [
+      {
+       "text": "Has / been paid",
+       "correct": true
+      },
+      {
+       "text": "Has / paid",
+       "correct": false,
+       "mistake": "been_missing"
+      },
+      {
+       "text": "Did / been paid",
+       "correct": false,
+       "mistake": "be_tense_passive"
+      },
+      {
+       "text": "Is / been paid",
+       "correct": false,
+       "mistake": "be_tense_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Present perfect passive question: Has + subject + been + past participle?",
+      "fr": "Question au present perfect passif : Has + sujet + been + participe passé ?"
+     },
+     "unit": "passive_perfect_future"
+    },
+    {
+     "id": "pf08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "They are going to build a new hospital here.",
+     "answers": [
+      "A new hospital is going to be built here."
+     ],
+     "commonWrong": [
+      {
+       "text": "A new hospital is going to built here.",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "A new hospital is going to be build here.",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Going to passive: is going to be + past participle.",
+      "fr": "Passif avec going to : is going to be + participe passé."
+     },
+     "unit": "passive_perfect_future"
+    }
+   ]
+  },
+  {
+   "id": "passive_modals",
+   "name": {
+    "en": "Passive with modals: must be done, should have been done",
+    "fr": "Passif avec les modaux : must be done, should have been done"
+   },
+   "group": "form",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "modal + be + past participle for rules, possibilities and advice now or in the future; modal + have been + past participle for the past.",
+    "fr": "modal + be + participe passé pour les règles, possibilités et conseils au présent ou au futur ; modal + have been + participe passé pour le passé."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "modal + be + past participle · modal + have been + past participle",
+      "fr": "modal + be + participe passé · modal + have been + participe passé"
+     },
+     "examples": [
+      "The form must be signed.",
+      "It should have been checked."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "modal + not + be / have been + past participle",
+      "fr": "modal + not + be / have been + participe passé"
+     },
+     "examples": [
+      "Phones can't be used in the exam.",
+      "It might not have been sent."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Modal + subject + be + past participle?",
+      "fr": "Modal + sujet + be + participe passé?"
+     },
+     "examples": [
+      "Can this be fixed?",
+      "Should it be signed by both parties?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "After the modal, always the base form be (never is/are/been), then the past participle. For the past: have been + past participle.",
+    "fr": "Après le modal, toujours la base be (jamais is/are/been), puis le participe passé. Pour le passé : have been + participe passé."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Rules and instructions",
+      "fr": "Règles et consignes"
+     },
+     "example": "Bags must not be left unattended."
+    },
+    {
+     "label": {
+      "en": "Possibility",
+      "fr": "Possibilité"
+     },
+     "example": "The meeting could be postponed."
+    },
+    {
+     "label": {
+      "en": "Advice and recommendations",
+      "fr": "Conseils et recommandations"
+     },
+     "example": "The data should be backed up every day."
+    },
+    {
+     "label": {
+      "en": "Criticism or guesses about the past",
+      "fr": "Reproches ou suppositions sur le passé"
+     },
+     "example": "This should have been done last week. The file may have been deleted."
+    }
+   ],
+   "signalWords": [
+    "must",
+    "can",
+    "should",
+    "may",
+    "might",
+    "could",
+    "have to",
+    "need to"
+   ],
+   "frenchTip": {
+    "en": "French often uses an active with 'on' or a reflexive: Ça doit être signé / On doit le signer = It must be signed. Ça peut se réparer = It can be repaired. Ça aurait dû être fait = It should have been done.",
+    "fr": "Le français emploie souvent l'actif avec « on » ou un pronominal : Ça doit être signé / On doit le signer = It must be signed. Ça peut se réparer = It can be repaired. Ça aurait dû être fait = It should have been done."
+   },
+   "commonMistakes": [
+    "modal_passive_form",
+    "perfect_modal_passive",
+    "passive_participle",
+    "on_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Modal passive form?",
+       "fr": "Forme du passif avec un modal ?"
+      },
+      "back": "modal + be + past participle: It must be done."
+     },
+     {
+      "front": {
+       "en": "'Ça aurait dû être vérifié' in English?",
+       "fr": "« Ça aurait dû être vérifié » en anglais ?"
+      },
+      "back": "It should have been checked."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three rules for your workplace or classroom with must be / mustn't be / can't be.",
+      "fr": "Écrivez trois règles pour votre lieu de travail ou votre classe avec must be / mustn't be / can't be."
+     },
+     {
+      "en": "Write about something that should have been done differently.",
+      "fr": "Écrivez sur quelque chose qui aurait dû être fait autrement."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pm01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "This form ___ (must / sign) by your manager.",
+     "answers": [
+      "must be signed"
+     ],
+     "commonWrong": [
+      {
+       "text": "must signed",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "must be sign",
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "must is signed",
+       "mistake": "modal_passive_form"
+      }
+     ],
+     "explanation": {
+      "en": "Modal + be + past participle: must be signed.",
+      "fr": "Modal + be + participe passé : must be signed."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Phones ___ used during the exam.",
+     "options": [
+      {
+       "text": "can't be",
+       "correct": true
+      },
+      {
+       "text": "can't",
+       "correct": false,
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "aren't can be",
+       "correct": false,
+       "mistake": "modal_passive_form"
+      },
+      {
+       "text": "can't been",
+       "correct": false,
+       "mistake": "modal_passive_form"
+      }
+     ],
+     "explanation": {
+      "en": "Modal + be + past participle: can't be used.",
+      "fr": "Modal + be + participe passé : can't be used."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The data should backed up every evening.",
+     "answers": [
+      "The data should be backed up every evening."
+     ],
+     "mistake": "missing_be_passive",
+     "explanation": {
+      "en": "Modal passive needs be: should be backed up.",
+      "fr": "Le passif avec un modal a besoin de be : should be backed up."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm04",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "You can download the app for free.",
+     "answers": [
+      "The app can be downloaded for free."
+     ],
+     "commonWrong": [
+      {
+       "text": "The app can download for free.",
+       "mistake": "missing_be_passive"
+      },
+      {
+       "text": "The app can be download for free.",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Modal + be + past participle.",
+      "fr": "Modal + be + participe passé."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "This mistake ___ (should / notice) before the report was sent.",
+     "answers": [
+      "should have been noticed"
+     ],
+     "commonWrong": [
+      {
+       "text": "should be noticed",
+       "mistake": "perfect_modal_passive"
+      },
+      {
+       "text": "should have noticed",
+       "mistake": "been_missing"
+      },
+      {
+       "text": "should have been notice",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Criticism about the past: should have been + past participle.",
+      "fr": "Reproche sur le passé : should have been + participe passé."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I can't find the file. It ___ deleted by mistake.",
+     "options": [
+      {
+       "text": "might have been",
+       "correct": true
+      },
+      {
+       "text": "might be",
+       "correct": false,
+       "mistake": "perfect_modal_passive"
+      },
+      {
+       "text": "might have",
+       "correct": false,
+       "mistake": "been_missing"
+      },
+      {
+       "text": "might been",
+       "correct": false,
+       "mistake": "modal_passive_form"
+      }
+     ],
+     "explanation": {
+      "en": "A guess about the past: might have been + past participle.",
+      "fr": "Supposition sur le passé : might have been + participe passé."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The project could have be finished on time with more staff.",
+     "answers": [
+      "The project could have been finished on time with more staff."
+     ],
+     "mistake": "perfect_modal_passive",
+     "explanation": {
+      "en": "Past modal passive: could have been finished.",
+      "fr": "Passif modal au passé : could have been finished."
+     },
+     "unit": "passive_modals"
+    },
+    {
+     "id": "pm08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Ça aurait dû être fait la semaine dernière.' In English: It ___ last week.",
+     "options": [
+      {
+       "text": "should have been done",
+       "correct": true
+      },
+      {
+       "text": "should be done",
+       "correct": false,
+       "mistake": "perfect_modal_passive"
+      },
+      {
+       "text": "had to be done",
+       "correct": false,
+       "mistake": "wrong_voice"
+      },
+      {
+       "text": "should have done",
+       "correct": false,
+       "mistake": "been_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Aurait dû être fait = should have been done.",
+      "fr": "Aurait dû être fait = should have been done."
+     },
+     "unit": "passive_modals"
+    }
+   ]
+  },
+  {
+   "id": "active_or_passive",
+   "name": {
+    "en": "Active or passive? By, with and when to use it",
+    "fr": "Actif ou passif ? By, with et quand l'employer"
+   },
+   "group": "use",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Use the passive when the action or the receiver matters more than the doer, or the doer is unknown or obvious. Add 'by + agent' only when it's useful information. Some verbs can never be passive.",
+    "fr": "On emploie le passif quand l'action ou ce qui la subit compte plus que l'auteur, ou quand l'auteur est inconnu ou évident. On ajoute « by + agent » seulement si c'est une information utile. Certains verbes n'ont jamais de passif."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + be + past participle (+ by + agent / + with + tool)",
+      "fr": "sujet + be + participe passé (+ by + agent / + with + outil)"
+     },
+     "examples": [
+      "Guernica was painted by Picasso.",
+      "The door was opened with a credit card."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + be + not + past participle",
+      "fr": "sujet + be + not + participe passé"
+     },
+     "examples": [
+      "The accident wasn't reported."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Who was it + past participle + by?",
+      "fr": "Who was it + participe passé + by?"
+     },
+     "examples": [
+      "Who was the book written by?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Only verbs with an object have a passive. Happen, occur, arrive, die, appear, disappear, exist, rise and fall have no object, so no passive. Verbs with two objects can make two passives: I was given a laptop / A laptop was given to me.",
+    "fr": "Seuls les verbes qui ont un complément d'objet ont un passif. Happen, occur, arrive, die, appear, disappear, exist, rise et fall n'en ont pas, donc pas de passif. Les verbes à deux compléments ont deux passifs possibles : I was given a laptop / A laptop was given to me."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Doer unknown",
+      "fr": "Auteur inconnu"
+     },
+     "example": "My wallet was stolen."
+    },
+    {
+     "label": {
+      "en": "Doer obvious or unimportant",
+      "fr": "Auteur évident ou sans importance"
+     },
+     "example": "He was arrested yesterday."
+    },
+    {
+     "label": {
+      "en": "Focus on the result (reports, science)",
+      "fr": "Accent sur le résultat (rapports, sciences)"
+     },
+     "example": "The samples were heated to 80°C."
+    },
+    {
+     "label": {
+      "en": "New information at the end (by + agent)",
+      "fr": "Information nouvelle en fin de phrase (by + agent)"
+     },
+     "example": "This bridge was designed by Gustave Eiffel."
+    },
+    {
+     "label": {
+      "en": "People as subject",
+      "fr": "Une personne comme sujet"
+     },
+     "example": "I was offered the job. We were told to wait."
+    }
+   ],
+   "signalWords": [
+    "by",
+    "with",
+    "someone",
+    "people",
+    "they"
+   ],
+   "frenchTip": {
+    "en": "French uses 'on' far more than the passive; English uses the passive far more than 'one' or 'people': On m'a proposé le poste = I was offered the job. But don't make a passive from verbs like arriver or se produire: It happened, not 'it was happened'.",
+    "fr": "Le français utilise « on » bien plus que le passif ; l'anglais emploie le passif bien plus que « one » ou « people » : On m'a proposé le poste = I was offered the job. Mais pas de passif avec des verbes comme arriver ou se produire : It happened, et non « it was happened »."
+   },
+   "commonMistakes": [
+    "intransitive_passive",
+    "active_for_passive",
+    "by_with",
+    "by_unneeded",
+    "passive_unneeded",
+    "said_told",
+    "on_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "by or with?",
+       "fr": "by ou with ?"
+      },
+      "back": "by = who did it · with = the tool or material"
+     },
+     {
+      "front": {
+       "en": "Can 'happen' be passive?",
+       "fr": "« Happen » peut-il être au passif ?"
+      },
+      "back": "No: It happened. (Also occur, arrive, die, exist...)"
+     },
+     {
+      "front": {
+       "en": "'On m'a proposé le poste' in English?",
+       "fr": "« On m'a proposé le poste » en anglais ?"
+      },
+      "back": "I was offered the job."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about something you were given, offered or told this year.",
+      "fr": "Écrivez sur quelque chose qu'on vous a donné, proposé ou dit cette année."
+     },
+     {
+      "en": "Write a fact about a famous building, book or film with 'by'.",
+      "fr": "Écrivez un fait sur un bâtiment, un livre ou un film célèbre avec « by »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pu01",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The accident was happened at 6 o'clock.",
+     "answers": [
+      "The accident happened at 6 o'clock."
+     ],
+     "mistake": "intransitive_passive",
+     "explanation": {
+      "en": "Happen has no object, so no passive: happened.",
+      "fr": "Happen n'a pas de complément d'objet, donc pas de passif : happened."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Because of the strike, the meeting ___.",
+     "options": [
+      {
+       "text": "was cancelled",
+       "correct": true
+      },
+      {
+       "text": "cancelled",
+       "correct": false,
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "was cancel",
+       "correct": false,
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "has cancelled",
+       "correct": false,
+       "mistake": "active_for_passive"
+      }
+     ],
+     "explanation": {
+      "en": "The meeting doesn't cancel itself: was cancelled.",
+      "fr": "La réunion ne s'annule pas toute seule : was cancelled."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The safe was opened ___ a special key.",
+     "options": [
+      {
+       "text": "with",
+       "correct": true
+      },
+      {
+       "text": "by",
+       "correct": false,
+       "mistake": "by_with"
+      },
+      {
+       "text": "from",
+       "correct": false,
+       "mistake": "by_with"
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "by_with"
+      }
+     ],
+     "explanation": {
+      "en": "A tool: with.",
+      "fr": "Un instrument : with."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Romeo and Juliet' was written ___ Shakespeare.",
+     "options": [
+      {
+       "text": "by",
+       "correct": true
+      },
+      {
+       "text": "with",
+       "correct": false,
+       "mistake": "by_with"
+      },
+      {
+       "text": "from",
+       "correct": false,
+       "mistake": "by_with"
+      },
+      {
+       "text": "of",
+       "correct": false,
+       "mistake": "by_with"
+      }
+     ],
+     "explanation": {
+      "en": "The person who did it: by.",
+      "fr": "La personne qui l'a fait : by."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu05",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite in the passive.",
+      "fr": "Réécrivez au passif."
+     },
+     "prompt": "They offered me a promotion.",
+     "answers": [
+      "I was offered a promotion.",
+      "A promotion was offered to me."
+     ],
+     "commonWrong": [
+      {
+       "text": "I was offered a promotion by them.",
+       "mistake": "by_unneeded"
+      },
+      {
+       "text": "Me was offered a promotion.",
+       "mistake": "active_for_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Two objects: the person usually becomes the subject: I was offered...",
+      "fr": "Deux compléments : la personne devient en général le sujet : I was offered..."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "I was said that the meeting had been moved.",
+     "answers": [
+      "I was told that the meeting had been moved.",
+      "I was told the meeting had been moved."
+     ],
+     "mistake": "said_told",
+     "explanation": {
+      "en": "With a person as subject: I was told.",
+      "fr": "Avec une personne comme sujet : I was told."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The thief ___ this morning. (The police arrested him.)",
+     "options": [
+      {
+       "text": "was arrested",
+       "correct": true
+      },
+      {
+       "text": "was arrested by someone",
+       "correct": false,
+       "mistake": "by_unneeded"
+      },
+      {
+       "text": "arrested",
+       "correct": false,
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "was arrest",
+       "correct": false,
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "The doer (the police) is obvious, so no 'by...': was arrested.",
+      "fr": "L'auteur (la police) est évident, donc pas de « by... » : was arrested."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu08",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "My grandmother was died in 2010.",
+     "answers": [
+      "My grandmother died in 2010."
+     ],
+     "mistake": "intransitive_passive",
+     "explanation": {
+      "en": "Die has no passive: died.",
+      "fr": "Die n'a pas de passif : died."
+     },
+     "unit": "active_or_passive"
+    },
+    {
+     "id": "pu09",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Your report: 'Fifty customers ___ about the new service.'",
+     "options": [
+      {
+       "text": "were interviewed",
+       "correct": true
+      },
+      {
+       "text": "interviewed",
+       "correct": false,
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "were interview",
+       "correct": false,
+       "mistake": "passive_participle"
+      },
+      {
+       "text": "was interviewed",
+       "correct": false,
+       "mistake": "be_agreement_passive"
+      }
+     ],
+     "explanation": {
+      "en": "In a report the focus is on who was interviewed: were interviewed.",
+      "fr": "Dans un rapport, l'accent est mis sur les personnes interrogées : were interviewed."
+     },
+     "unit": "active_or_passive"
+    }
+   ]
+  },
+  {
+   "id": "reporting_passive",
+   "name": {
+    "en": "It is said that... / He is said to...",
+    "fr": "It is said that... / He is said to..."
+   },
+   "group": "use",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Formal ways to report what people say, believe or expect, common in news and reports: It is said that + clause, or subject + is said + to-infinitive.",
+    "fr": "Tournures soutenues pour rapporter ce que les gens disent, pensent ou attendent, fréquentes dans la presse et les rapports : It is said that + proposition, ou sujet + is said + infinitif."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "It is said / believed / thought / expected that + clause · Subject + is said / believed + to + base verb / to have + past participle",
+      "fr": "It is said / believed / thought / expected that + proposition · Sujet + is said / believed + to + base verbale / to have + participe passé"
+     },
+     "examples": [
+      "It is believed that the CEO will resign.",
+      "The CEO is believed to be leaving.",
+      "He is thought to have left the country."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "It is not thought that... · Subject + is not thought to...",
+      "fr": "It is not thought that... · Sujet + is not thought to..."
+     },
+     "examples": [
+      "The damage is not thought to be serious."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Is it known / thought that...? · Is + subject + thought to...?",
+      "fr": "Is it known / thought that...? · Is + sujet + thought to...?"
+     },
+     "examples": [
+      "Is it known who sent the email?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Reporting verbs: say, believe, think, expect, know, report, consider, estimate. Use to + base verb for the same time, to be + -ing for now, to have + past participle for an earlier action.",
+    "fr": "Verbes introducteurs : say, believe, think, expect, know, report, consider, estimate. On emploie to + base verbale pour la même époque, to be + -ing pour une action en cours, to have + participe passé pour une action antérieure."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "News and rumours",
+      "fr": "Actualités et rumeurs"
+     },
+     "example": "The company is said to be planning job cuts."
+    },
+    {
+     "label": {
+      "en": "Estimates and expectations",
+      "fr": "Estimations et prévisions"
+     },
+     "example": "Sales are expected to rise by 5%."
+    },
+    {
+     "label": {
+      "en": "Past events (to have done)",
+      "fr": "Événements passés (to have done)"
+     },
+     "example": "The painting is believed to have been stolen in 1990."
+    }
+   ],
+   "signalWords": [
+    "it is said",
+    "is believed",
+    "is thought",
+    "is expected",
+    "is reported",
+    "is known",
+    "is estimated"
+   ],
+   "frenchTip": {
+    "en": "French uses 'on dit que', the conditional or 'serait': On dit qu'il est riche / Il serait riche = He is said to be rich. Le PDG aurait démissionné = The CEO is reported to have resigned.",
+    "fr": "Le français emploie « on dit que », le conditionnel ou « serait » : On dit qu'il est riche / Il serait riche = He is said to be rich. Le PDG aurait démissionné = The CEO is reported to have resigned."
+   },
+   "commonMistakes": [
+    "reporting_form",
+    "reporting_to_have",
+    "on_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "Two ways to say 'On dit qu'il est riche'?",
+       "fr": "Deux façons de dire « On dit qu'il est riche » ?"
+      },
+      "back": "It is said that he is rich. / He is said to be rich."
+     },
+     {
+      "front": {
+       "en": "'Il aurait quitté le pays' (reported) in English?",
+       "fr": "« Il aurait quitté le pays » (rapporté) en anglais ?"
+      },
+      "back": "He is believed / reported to have left the country."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a news headline about your sector with 'is expected to' or 'is said to'.",
+      "fr": "Écrivez un titre de presse sur votre secteur avec « is expected to » ou « is said to »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pr01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Sales ___ rise by 5% next year.",
+     "options": [
+      {
+       "text": "are expected to",
+       "correct": true
+      },
+      {
+       "text": "are expected that",
+       "correct": false,
+       "mistake": "reporting_form"
+      },
+      {
+       "text": "expect to",
+       "correct": false,
+       "mistake": "active_for_passive"
+      },
+      {
+       "text": "are expected",
+       "correct": false,
+       "mistake": "reporting_form"
+      }
+     ],
+     "explanation": {
+      "en": "Subject + is/are expected + to + base verb.",
+      "fr": "Sujet + is/are expected + to + base verbale."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "He is said that he is the best lawyer in town.",
+     "answers": [
+      "It is said that he is the best lawyer in town.",
+      "He is said to be the best lawyer in town."
+     ],
+     "mistake": "reporting_form",
+     "explanation": {
+      "en": "Either It is said that he is..., or He is said to be... Not a mix.",
+      "fr": "Soit It is said that he is..., soit He is said to be... Pas un mélange."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr03",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite starting with 'The CEO'.",
+      "fr": "Réécrivez en commençant par « The CEO »."
+     },
+     "prompt": "It is believed that the CEO is planning to resign.",
+     "answers": [
+      "The CEO is believed to be planning to resign."
+     ],
+     "commonWrong": [
+      {
+       "text": "The CEO is believed that he is planning to resign.",
+       "mistake": "reporting_form"
+      },
+      {
+       "text": "The CEO is believed to plan to resign.",
+       "mistake": "reporting_form"
+      }
+     ],
+     "explanation": {
+      "en": "Action in progress now: is believed to be + -ing.",
+      "fr": "Action en cours : is believed to be + -ing."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr04",
+     "type": "gap",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The thieves are thought ___ (escape) through the roof.",
+     "answers": [
+      "to have escaped"
+     ],
+     "commonWrong": [
+      {
+       "text": "to escape",
+       "mistake": "reporting_to_have"
+      },
+      {
+       "text": "that they escaped",
+       "mistake": "reporting_form"
+      },
+      {
+       "text": "to have escape",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "An earlier action: to have + past participle.",
+      "fr": "Action antérieure : to have + participe passé."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr05",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite starting with 'It'.",
+      "fr": "Réécrivez en commençant par « It »."
+     },
+     "prompt": "The damage is estimated to be over €1 million.",
+     "answers": [
+      "It is estimated that the damage is over €1 million.",
+      "It is estimated that the damage is more than €1 million."
+     ],
+     "commonWrong": [
+      {
+       "text": "It is estimated the damage to be over €1 million.",
+       "mistake": "reporting_form"
+      }
+     ],
+     "explanation": {
+      "en": "It is estimated that + clause.",
+      "fr": "It is estimated that + proposition."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Le PDG aurait démissionné hier.' In English: The CEO ___ yesterday.",
+     "options": [
+      {
+       "text": "is reported to have resigned",
+       "correct": true
+      },
+      {
+       "text": "would have resigned",
+       "correct": false,
+       "mistake": "on_transfer"
+      },
+      {
+       "text": "is reported to resign",
+       "correct": false,
+       "mistake": "reporting_to_have"
+      },
+      {
+       "text": "is reported that he resigned",
+       "correct": false,
+       "mistake": "reporting_form"
+      }
+     ],
+     "explanation": {
+      "en": "The French conditional for unconfirmed news = is reported / said to have + past participle.",
+      "fr": "Le conditionnel journalistique français = is reported / said to have + participe passé."
+     },
+     "unit": "reporting_passive"
+    },
+    {
+     "id": "pr07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "The painting ___ stolen in the 1990s.",
+     "options": [
+      {
+       "text": "is believed to have been",
+       "correct": true
+      },
+      {
+       "text": "is believed to be",
+       "correct": false,
+       "mistake": "reporting_to_have"
+      },
+      {
+       "text": "is believed that it was",
+       "correct": false,
+       "mistake": "reporting_form"
+      },
+      {
+       "text": "believes to have been",
+       "correct": false,
+       "mistake": "active_for_passive"
+      }
+     ],
+     "explanation": {
+      "en": "Past passive action reported now: is believed to have been + past participle.",
+      "fr": "Action passive passée rapportée aujourd'hui : is believed to have been + participe passé."
+     },
+     "unit": "reporting_passive"
+    }
+   ]
+  },
+  {
+   "id": "causative",
+   "name": {
+    "en": "Have / get something done",
+    "fr": "Have / get something done (faire faire)"
+   },
+   "group": "use",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "have / get + object + past participle when someone else does a service for you (I had my car repaired), or when something bad happens to you (She had her bag stolen).",
+    "fr": "have / get + objet + participe passé quand quelqu'un d'autre fait quelque chose pour vous (I had my car repaired), ou quand il vous arrive quelque chose de désagréable (She had her bag stolen)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + have / get (any tense) + object + past participle",
+      "fr": "sujet + have / get (à tous les temps) + objet + participe passé"
+     },
+     "examples": [
+      "I'm having my flat painted.",
+      "We got the documents translated."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + don't/didn't + have / get + object + past participle",
+      "fr": "sujet + don't/didn't + have / get + objet + participe passé"
+     },
+     "examples": [
+      "I didn't get my hair cut in the end."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Do/Did + subject + have / get + object + past participle? · Where do you get...?",
+      "fr": "Do/Did + sujet + have / get + objet + participe passé? · Where do you get...?"
+     },
+     "examples": [
+      "Where do you have your suits cleaned?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Have changes tense like a normal verb (have, had, am having, will have, have had) and uses do/does/did in questions. Get is a little more informal. Word order: have + THING + past participle.",
+    "fr": "Have se conjugue comme un verbe ordinaire (have, had, am having, will have, have had) et prend do/does/did aux questions. Get est un peu plus familier. Ordre des mots : have + CHOSE + participe passé."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Services you pay for",
+      "fr": "Services rémunérés"
+     },
+     "example": "I have my car serviced every year."
+    },
+    {
+     "label": {
+      "en": "Arranging work at the office",
+      "fr": "Faire faire au bureau"
+     },
+     "example": "Can you get these slides printed?"
+    },
+    {
+     "label": {
+      "en": "Bad experiences",
+      "fr": "Mauvaises expériences"
+     },
+     "example": "He had his phone stolen on the train."
+    }
+   ],
+   "signalWords": [
+    "at the hairdresser's",
+    "the garage",
+    "the dentist",
+    "printed",
+    "repaired",
+    "cleaned",
+    "delivered"
+   ],
+   "frenchTip": {
+    "en": "Faire + infinitif = have + object + past participle: Je fais réparer ma voiture = I'm having my car repaired. Je me suis fait couper les cheveux = I had my hair cut (not 'I cut my hair', which means you did it yourself!).",
+    "fr": "Faire + infinitif = have + objet + participe passé : Je fais réparer ma voiture = I'm having my car repaired. Je me suis fait couper les cheveux = I had my hair cut (et non « I cut my hair », qui veut dire que vous l'avez fait vous-même !)."
+   },
+   "commonMistakes": [
+    "causative_order",
+    "causative_participle",
+    "se_faire_transfer",
+    "active_for_passive"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je me suis fait couper les cheveux' in English?",
+       "fr": "« Je me suis fait couper les cheveux » en anglais ?"
+      },
+      "back": "I had / got my hair cut."
+     },
+     {
+      "front": {
+       "en": "Causative form?",
+       "fr": "Forme du « faire faire » ?"
+      },
+      "back": "have / get + object + past participle"
+     },
+     {
+      "front": {
+       "en": "'On m'a volé mon sac' (causative)?",
+       "fr": "« On m'a volé mon sac » (forme have) ?"
+      },
+      "back": "I had my bag stolen."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three things you have done by professionals rather than doing them yourself.",
+      "fr": "Écrivez trois choses que vous faites faire par des professionnels au lieu de les faire vous-même."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pc01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I'm going to the hairdresser's to ___.",
+     "options": [
+      {
+       "text": "have my hair cut",
+       "correct": true
+      },
+      {
+       "text": "cut my hair",
+       "correct": false,
+       "mistake": "causative_order"
+      },
+      {
+       "text": "have cut my hair",
+       "correct": false,
+       "mistake": "causative_order"
+      },
+      {
+       "text": "have my hair cutting",
+       "correct": false,
+       "mistake": "causative_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Someone else does it: have + my hair + cut.",
+      "fr": "Quelqu'un d'autre le fait : have + my hair + cut."
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We ___ (have / our kitchen / paint) last month.",
+     "answers": [
+      "had our kitchen painted",
+      "got our kitchen painted"
+     ],
+     "commonWrong": [
+      {
+       "text": "painted our kitchen",
+       "mistake": "causative_order"
+      },
+      {
+       "text": "had painted our kitchen",
+       "mistake": "causative_order"
+      },
+      {
+       "text": "had our kitchen paint",
+       "mistake": "causative_participle"
+      }
+     ],
+     "explanation": {
+      "en": "have + object + past participle: had our kitchen painted.",
+      "fr": "have + objet + participe passé : had our kitchen painted."
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I need to get these documents translate before Monday.",
+     "answers": [
+      "I need to get these documents translated before Monday.",
+      "I need to have these documents translated before Monday."
+     ],
+     "mistake": "causative_participle",
+     "explanation": {
+      "en": "get + object + past participle: translated.",
+      "fr": "get + objet + participe passé : translated."
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Je fais réparer ma voiture.' In English: I'm ___.",
+     "options": [
+      {
+       "text": "having my car repaired",
+       "correct": true
+      },
+      {
+       "text": "making repair my car",
+       "correct": false,
+       "mistake": "se_faire_transfer"
+      },
+      {
+       "text": "repairing my car",
+       "correct": false,
+       "mistake": "se_faire_transfer"
+      },
+      {
+       "text": "having repaired my car",
+       "correct": false,
+       "mistake": "causative_order"
+      }
+     ],
+     "explanation": {
+      "en": "Faire + infinitif = have + object + past participle.",
+      "fr": "Faire + infinitif = have + objet + participe passé."
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "She ___ (have / her bag / steal) on the metro.",
+     "answers": [
+      "had her bag stolen",
+      "got her bag stolen"
+     ],
+     "commonWrong": [
+      {
+       "text": "was stolen her bag",
+       "mistake": "causative_order"
+      },
+      {
+       "text": "had stolen her bag",
+       "mistake": "causative_order"
+      },
+      {
+       "text": "had her bag stole",
+       "mistake": "passive_participle"
+      }
+     ],
+     "explanation": {
+      "en": "A bad experience: had + her bag + stolen.",
+      "fr": "Une mauvaise expérience : had + her bag + stolen."
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Make this sentence a question.",
+      "fr": "Transformez cette phrase en question."
+     },
+     "prompt": "You have your suits cleaned here.",
+     "answers": [
+      "Do you have your suits cleaned here?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Have you your suits cleaned here?",
+       "mistake": "causative_order"
+      },
+      {
+       "text": "Do you have cleaned your suits here?",
+       "mistake": "causative_order"
+      }
+     ],
+     "explanation": {
+      "en": "Have is an ordinary verb here: Do you have...?",
+      "fr": "Have est ici un verbe ordinaire : Do you have...?"
+     },
+     "unit": "causative"
+    },
+    {
+     "id": "pc07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The slides look terrible. We should ___ by a designer.",
+     "options": [
+      {
+       "text": "have them redone",
+       "correct": true
+      },
+      {
+       "text": "redo them",
+       "correct": false,
+       "mistake": "causative_order"
+      },
+      {
+       "text": "have redone them",
+       "correct": false,
+       "mistake": "causative_order"
+      },
+      {
+       "text": "have them redo",
+       "correct": false,
+       "mistake": "causative_participle"
+      }
+     ],
+     "explanation": {
+      "en": "Have + them + past participle (redone).",
+      "fr": "Have + them + participe passé (redone)."
+     },
+     "unit": "causative"
+    }
+   ]
+  }
+ ]
+}

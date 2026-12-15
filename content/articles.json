@@ -1,0 +1,2652 @@
+{
+ "meta": {
+  "topic": "articles",
+  "title": {
+   "en": "English articles and quantifiers: content bank",
+   "fr": "Les articles et quantificateurs en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "articles": {
+    "en": "Articles",
+    "fr": "Les articles"
+   },
+   "quantifiers": {
+    "en": "Quantifiers",
+    "fr": "Les quantificateurs"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_determiner' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 57,
+   "mistakes": 22,
+   "byLevel": {
+    "A1": 5,
+    "A2": 15,
+    "B1": 19,
+    "B2": 14,
+    "C1": 4
+   },
+   "byType": {
+    "mcq": 35,
+    "fix": 16,
+    "gap": 5,
+    "transform": 1
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_determiner": {
+   "en": "This word doesn't fit here. Ask: is the noun countable or uncountable, singular or plural? Is it general or a specific one we both know? Is the sentence positive, negative or a question?",
+   "fr": "Ce mot ne convient pas ici. Demandez-vous : le nom est-il dénombrable ou indénombrable, singulier ou pluriel ? Est-il général ou précis (connu des deux interlocuteurs) ? La phrase est-elle affirmative, négative ou interrogative ?"
+  },
+  "missing_article": {
+   "en": "A singular countable noun can't stand alone: it needs a, an, the, my, this... I bought a car (not 'I bought car'). She's a lawyer.",
+   "fr": "Un nom dénombrable singulier ne s'emploie jamais seul : il lui faut a, an, the, my, this... I bought a car (et non « I bought car »). She's a lawyer."
+  },
+  "a_an_sound": {
+   "en": "Choose a or an by the first SOUND, not the first letter: an hour, an MBA, an email, but a university, a European country, a one-way ticket.",
+   "fr": "On choisit a ou an selon le premier SON, pas la première lettre : an hour, an MBA, an email, mais a university, a European country, a one-way ticket."
+  },
+  "job_article": {
+   "en": "In English, a job or role needs a/an: She's an engineer. I'm a teacher. (French says 'Elle est ingénieure' with no article.)",
+   "fr": "En anglais, un métier ou une fonction prend a/an : She's an engineer. I'm a teacher. (Le français dit « Elle est ingénieure », sans article.)"
+  },
+  "a_with_uncountable": {
+   "en": "Don't use a/an with uncountable nouns (advice, information, news, furniture, equipment, work, luggage, research, feedback): some advice, a piece of advice.",
+   "fr": "Pas de a/an devant un nom indénombrable (advice, information, news, furniture, equipment, work, luggage, research, feedback) : some advice, a piece of advice."
+  },
+  "the_general": {
+   "en": "For things in general, English uses no article with plurals and uncountable nouns: Dogs are loyal. I love music. Life is short. (French uses le/la/les here: J'aime la musique.)",
+   "fr": "Pour parler de façon générale, l'anglais n'emploie pas d'article avec un pluriel ou un indénombrable : Dogs are loyal. I love music. Life is short. (Le français met le/la/les : J'aime la musique.)"
+  },
+  "the_specific": {
+   "en": "Use the when the listener knows which one: it's been mentioned, it's unique, or it's made specific (the report I sent you, the sun, the manager of this shop).",
+   "fr": "On emploie the quand l'interlocuteur sait de quoi il s'agit : déjà mentionné, unique, ou précisé (the report I sent you, the sun, the manager of this shop)."
+  },
+  "first_mention": {
+   "en": "First mention: a/an. Second mention: the. I saw a flat yesterday. The flat had a balcony.",
+   "fr": "Première mention : a/an. Deuxième mention : the. I saw a flat yesterday. The flat had a balcony."
+  },
+  "the_places": {
+   "en": "No article with most countries, cities, streets, lakes and single mountains (France, Paris, Oxford Street, Lake Geneva, Mont Blanc), but the with plural or 'union' names, seas, rivers, oceans and mountain ranges (the USA, the UK, the Netherlands, the Seine, the Alps).",
+   "fr": "Pas d'article avec la plupart des pays, villes, rues, lacs et sommets isolés (France, Paris, Oxford Street, Lake Geneva, Mont Blanc), mais the avec les noms pluriels ou d'« union », les mers, fleuves, océans et chaînes de montagnes (the USA, the UK, the Netherlands, the Seine, the Alps)."
+  },
+  "the_institutions": {
+   "en": "No article when we go somewhere for its main purpose: go to school, be in hospital, go to bed, go to work, be at home, go to church, be in prison. Use the for the building itself: I went to the school to see the head.",
+   "fr": "Pas d'article quand on va quelque part pour sa fonction principale : go to school, be in hospital, go to bed, go to work, be at home, go to church, be in prison. On met the pour parler du bâtiment : I went to the school to see the head."
+  },
+  "the_fixed": {
+   "en": "Fixed expressions with no article: by car / by train, at night, at work, on foot, have breakfast / lunch / dinner, next week, last year, in March, on Monday.",
+   "fr": "Expressions figées sans article : by car / by train, at night, at work, on foot, have breakfast / lunch / dinner, next week, last year, in March, on Monday."
+  },
+  "uncountable_plural": {
+   "en": "Uncountable nouns have no plural and take a singular verb: The information is useful (not 'informations are'). The news is good. Your advice was helpful.",
+   "fr": "Les indénombrables n'ont pas de pluriel et s'accordent au singulier : The information is useful (et non « informations are »). The news is good. Your advice was helpful."
+  },
+  "some_any": {
+   "en": "Some in positive sentences, any in negatives and most questions: I've got some time. I haven't got any time. Have you got any questions? Use some in offers and requests: Would you like some coffee? Could I have some water?",
+   "fr": "Some dans les phrases affirmatives, any dans les négatives et la plupart des questions : I've got some time. I haven't got any time. Have you got any questions? On met some dans les offres et demandes : Would you like some coffee? Could I have some water?"
+  },
+  "much_many": {
+   "en": "Many with plural countable nouns (many people, many emails), much with uncountable nouns (much time, much money). In positive sentences, a lot of / lots of is more natural for both.",
+   "fr": "Many avec les dénombrables pluriels (many people, many emails), much avec les indénombrables (much time, much money). Dans les phrases affirmatives, a lot of / lots of est plus naturel pour les deux."
+  },
+  "lot_of_form": {
+   "en": "Say a lot of + noun (a lot of work) or lots of + noun. Not 'a lot work' or 'a lots of'. At the end of a sentence, just a lot: I travel a lot.",
+   "fr": "On dit a lot of + nom (a lot of work) ou lots of + nom. Et non « a lot work » ou « a lots of ». En fin de phrase, simplement a lot : I travel a lot."
+  },
+  "few_little": {
+   "en": "Few / a few with plural countable nouns (a few days), little / a little with uncountable nouns (a little time). With 'a', the meaning is positive (some, enough); without 'a', it's negative (not enough): I have a few friends here (good) / I have few friends here (sad).",
+   "fr": "Few / a few avec les dénombrables pluriels (a few days), little / a little avec les indénombrables (a little time). Avec « a », le sens est positif (quelques-uns, assez) ; sans « a », il est négatif (pas assez) : I have a few friends here (positif) / I have few friends here (triste)."
+  },
+  "less_fewer": {
+   "en": "Fewer with countable nouns (fewer people, fewer mistakes), less with uncountable nouns (less time, less money). In informal speech 'less people' is common, but in careful English use fewer.",
+   "fr": "Fewer avec les dénombrables (fewer people, fewer mistakes), less avec les indénombrables (less time, less money). À l'oral, « less people » est fréquent, mais en anglais soigné on emploie fewer."
+  },
+  "most_of": {
+   "en": "For things in general, use most + noun without the or of: Most people agree (not 'the most people' or 'most of people'). Use most of + the/my/these... for a specific group: most of the staff.",
+   "fr": "Pour parler en général, on dit most + nom sans the ni of : Most people agree (et non « the most people » ou « most of people »). On emploie most of + the/my/these... pour un groupe précis : most of the staff."
+  },
+  "no_none": {
+   "en": "No + noun (No students came), none of + the/my... + noun (None of the students came), or none alone (None came). Don't add another negative: There's no time / There isn't any time (not 'There isn't no time').",
+   "fr": "No + nom (No students came), none of + the/my... + nom (None of the students came), ou none seul (None came). N'ajoutez pas une deuxième négation : There's no time / There isn't any time (et non « There isn't no time »)."
+  },
+  "each_every_all": {
+   "en": "Every and each + singular noun and singular verb (Every employee has a badge). All + plural noun (All employees have a badge). Each for individuals in a small group, every for 'all of them, without exception'.",
+   "fr": "Every et each + nom singulier et verbe au singulier (Every employee has a badge). All + nom pluriel (All employees have a badge). Each insiste sur chaque individu d'un petit groupe, every sur « tous sans exception »."
+  },
+  "french_du_de_la": {
+   "en": "French du / de la / des often becomes some (or nothing) in English, never 'of the': Je voudrais du café = I'd like some coffee. Il y a des problèmes = There are some problems / There are problems.",
+   "fr": "Du / de la / des se traduit souvent par some (ou rien), jamais par « of the » : Je voudrais du café = I'd like some coffee. Il y a des problèmes = There are some problems / There are problems."
+  },
+  "french_uncountable": {
+   "en": "Some nouns are countable in French but uncountable in English: un conseil = a piece of advice / some advice, des informations = information, des meubles = furniture, des bagages = luggage, des nouvelles = news, des recherches = research.",
+   "fr": "Certains noms dénombrables en français sont indénombrables en anglais : un conseil = a piece of advice / some advice, des informations = information, des meubles = furniture, des bagages = luggage, des nouvelles = news, des recherches = research."
+  }
+ },
+ "units": [
+  {
+   "id": "a_an",
+   "name": {
+    "en": "A or an, and when you need one",
+    "fr": "A ou an, et quand il en faut un"
+   },
+   "group": "articles",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "A/an goes before a singular countable noun mentioned for the first time, or one of many. A before a consonant sound, an before a vowel sound. Jobs always take a/an.",
+    "fr": "A/an se place devant un nom dénombrable singulier mentionné pour la première fois, ou « un parmi d'autres ». A devant un son consonne, an devant un son voyelle. Les métiers prennent toujours a/an."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "a + consonant sound · an + vowel sound",
+      "fr": "a + son consonne · an + son voyelle"
+     },
+     "examples": [
+      "a meeting, a university, a European client",
+      "an email, an hour, an MBA"
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "not a / not an · no + noun",
+      "fr": "not a / not an · no + nom"
+     },
+     "examples": [
+      "It isn't an easy job.",
+      "I don't have a car."
+     ]
+    },
+    "question": {
+     "pattern": "Is it a / an...? · Do you have a / an...?",
+     "examples": [
+      "Do you have an appointment?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Listen to the sound: u in university sounds like 'you' (a university), h is silent in hour and honest (an hour). Never a/an with plurals or uncountable nouns.",
+    "fr": "Écoutez le son : le u de university se prononce « you » (a university), le h est muet dans hour et honest (an hour). Jamais de a/an devant un pluriel ou un indénombrable."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "First mention",
+      "fr": "Première mention"
+     },
+     "example": "I've got an idea."
+    },
+    {
+     "label": {
+      "en": "Jobs and roles",
+      "fr": "Métiers et fonctions"
+     },
+     "example": "My sister is an architect."
+    },
+    {
+     "label": {
+      "en": "One of many",
+      "fr": "Un parmi d'autres"
+     },
+     "example": "Can I borrow a pen?"
+    },
+    {
+     "label": {
+      "en": "Rates and frequency",
+      "fr": "Fréquence et tarifs"
+     },
+     "example": "twice a week, €50 an hour"
+    }
+   ],
+   "signalWords": [
+    "one",
+    "any one",
+    "first mention",
+    "a week",
+    "an hour"
+   ],
+   "frenchTip": {
+    "en": "French drops the article with jobs (Je suis professeur), but English needs it: I'm a teacher. And 'par' in rates becomes a/an: deux fois par semaine = twice a week.",
+    "fr": "Le français omet l'article devant un métier (Je suis professeur), mais l'anglais l'exige : I'm a teacher. Et « par » dans les fréquences devient a/an : deux fois par semaine = twice a week."
+   },
+   "commonMistakes": [
+    "a_an_sound",
+    "job_article",
+    "missing_article",
+    "a_with_uncountable"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "a or an: ___ hour / ___ university?",
+       "fr": "a ou an : ___ hour / ___ university ?"
+      },
+      "back": "an hour / a university (sound, not letter)"
+     },
+     {
+      "front": {
+       "en": "'Je suis ingénieur' in English?",
+       "fr": "« Je suis ingénieur » en anglais ?"
+      },
+      "back": "I'm an engineer."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write your job and the jobs of two people you know, with a/an.",
+      "fr": "Écrivez votre métier et celui de deux proches, avec a/an."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "aa01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "work",
+     "prompt": "She's ___ engineer.",
+     "options": [
+      {
+       "text": "an",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_an_sound"
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "job_article"
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Engineer starts with a vowel sound: an. Jobs need an article.",
+      "fr": "Engineer commence par un son voyelle : an. Un métier prend un article."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa02",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I'll be back in ___ hour.",
+     "options": [
+      {
+       "text": "an",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_an_sound"
+      },
+      {
+       "text": "some",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "missing_article"
+      }
+     ],
+     "explanation": {
+      "en": "Silent h: an hour.",
+      "fr": "h muet : an hour."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "He studied at ___ university in Canada.",
+     "options": [
+      {
+       "text": "a",
+       "correct": true
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "a_an_sound"
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_specific"
+      }
+     ],
+     "explanation": {
+      "en": "University starts with the sound 'you': a university.",
+      "fr": "University commence par le son « you » : a university."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa04",
+     "type": "fix",
+     "level": "A1",
+     "context": "work",
+     "prompt": "My brother is doctor.",
+     "answers": [
+      "My brother is a doctor."
+     ],
+     "mistake": "job_article",
+     "explanation": {
+      "en": "Jobs need a/an: a doctor.",
+      "fr": "Un métier prend a/an : a doctor."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa05",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I bought new phone yesterday.",
+     "answers": [
+      "I bought a new phone yesterday."
+     ],
+     "mistake": "missing_article",
+     "explanation": {
+      "en": "Singular countable noun: needs a.",
+      "fr": "Nom dénombrable singulier : il faut a."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa06",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I go to the gym three times ___ week (= every week).",
+     "answers": [
+      "a",
+      "per"
+     ],
+     "commonWrong": [
+      {
+       "text": "per the",
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "by",
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "the",
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Frequency: three times a week.",
+      "fr": "Fréquence : three times a week."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa07",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "She has ___ MBA from a business school in Lyon.",
+     "options": [
+      {
+       "text": "an",
+       "correct": true
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_an_sound"
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_specific"
+      }
+     ],
+     "explanation": {
+      "en": "MBA starts with the sound 'em': an MBA.",
+      "fr": "MBA commence par le son « em » : an MBA."
+     },
+     "unit": "a_an"
+    },
+    {
+     "id": "aa08",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Can you give me an advice?",
+     "answers": [
+      "Can you give me some advice?",
+      "Can you give me a piece of advice?",
+      "Can you give me advice?"
+     ],
+     "mistake": "a_with_uncountable",
+     "explanation": {
+      "en": "Advice is uncountable: some advice / a piece of advice.",
+      "fr": "Advice est indénombrable : some advice / a piece of advice."
+     },
+     "unit": "a_an"
+    }
+   ]
+  },
+  {
+   "id": "the_or_nothing",
+   "name": {
+    "en": "The or no article?",
+    "fr": "The ou pas d'article ?"
+   },
+   "group": "articles",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "The for something specific that the listener can identify; no article for plurals and uncountable nouns used in general. This is where French and English differ most.",
+    "fr": "The pour quelque chose de précis que l'interlocuteur peut identifier ; pas d'article pour les pluriels et les indénombrables pris dans un sens général. C'est là que le français et l'anglais diffèrent le plus."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "the + specific noun · Ø + plural / uncountable in general",
+      "fr": "the + nom précis · Ø + pluriel / indénombrable au sens général"
+     },
+     "examples": [
+      "The meeting I mentioned is at 3.",
+      "Meetings waste a lot of time."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "(same rules)",
+      "fr": "(mêmes règles)"
+     },
+     "examples": [
+      "I don't like coffee.",
+      "I didn't like the coffee they served."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "(same rules)",
+      "fr": "(mêmes règles)"
+     },
+     "examples": [
+      "Do you like jazz?",
+      "Did you like the concert?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Test: can you add 'in general' or 'all'? Then no article: (All) Managers need to listen. Can you answer 'which one?'? Then the: The manager in our team is great.",
+    "fr": "Test : peut-on ajouter « en général » ou « tous » ? Alors pas d'article : (All) Managers need to listen. Peut-on répondre à « lequel ? » ? Alors the : The manager in our team is great."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "General: no article",
+      "fr": "Général : pas d'article"
+     },
+     "example": "Money doesn't make you happy."
+    },
+    {
+     "label": {
+      "en": "Specific / known: the",
+      "fr": "Précis / connu : the"
+     },
+     "example": "Where's the money I gave you?"
+    },
+    {
+     "label": {
+      "en": "Second mention: the",
+      "fr": "Deuxième mention : the"
+     },
+     "example": "We hired a consultant. The consultant starts on Monday."
+    },
+    {
+     "label": {
+      "en": "Unique things: the",
+      "fr": "Choses uniques : the"
+     },
+     "example": "the sun, the internet, the CEO"
+    }
+   ],
+   "signalWords": [
+    "in general",
+    "usually",
+    "which one?",
+    "that I...",
+    "of the..."
+   ],
+   "frenchTip": {
+    "en": "French puts le/la/les before general nouns (J'aime le chocolat, Les enfants adorent jouer); English doesn't: I love chocolate, Children love playing. Use the only when it means 'that specific one'.",
+    "fr": "Le français met le/la/les devant les noms pris au sens général (J'aime le chocolat, Les enfants adorent jouer) ; l'anglais non : I love chocolate, Children love playing. On n'emploie the que pour « celui-là précisément »."
+   },
+   "commonMistakes": [
+    "the_general",
+    "the_specific",
+    "first_mention",
+    "missing_article"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'aime la musique' in English?",
+       "fr": "« J'aime la musique » en anglais ?"
+      },
+      "back": "I love music. (no the)"
+     },
+     {
+      "front": {
+       "en": "General or specific? ___ coffee in this café is great.",
+       "fr": "Général ou précis ? ___ coffee in this café is great."
+      },
+      "back": "The coffee (specific: in this café)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write two general opinions (no article) and two sentences about specific things (the).",
+      "fr": "Écrivez deux opinions générales (sans article) et deux phrases sur des choses précises (the)."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "tz01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I love ___ chocolate.",
+     "options": [
+      {
+       "text": "– (no article)",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_general"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      },
+      {
+       "text": "some the",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "In general: no article.",
+      "fr": "Sens général : pas d'article."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Can you pass me ___ salt, please?",
+     "options": [
+      {
+       "text": "the",
+       "correct": true
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "the_specific"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      }
+     ],
+     "explanation": {
+      "en": "The salt on the table: specific, we both know which.",
+      "fr": "Le sel sur la table : précis, on sait lequel."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The meetings are often a waste of time.",
+     "answers": [
+      "Meetings are often a waste of time."
+     ],
+     "mistake": "the_general",
+     "explanation": {
+      "en": "Meetings in general: no article.",
+      "fr": "Les réunions en général : pas d'article."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We interviewed a candidate yesterday. ___ candidate had ten years' experience.",
+     "options": [
+      {
+       "text": "The",
+       "correct": true
+      },
+      {
+       "text": "A",
+       "correct": false,
+       "mistake": "first_mention"
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "An",
+       "correct": false,
+       "mistake": "a_an_sound"
+      }
+     ],
+     "explanation": {
+      "en": "Second mention: the.",
+      "fr": "Deuxième mention : the."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ information you sent me was very useful.",
+     "options": [
+      {
+       "text": "The",
+       "correct": true
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "the_specific"
+      },
+      {
+       "text": "An",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      },
+      {
+       "text": "Some of",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Specific (the information you sent): the.",
+      "fr": "Précis (l'information que vous m'avez envoyée) : the."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz06",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The life is too short to drink bad coffee.",
+     "answers": [
+      "Life is too short to drink bad coffee."
+     ],
+     "mistake": "the_general",
+     "explanation": {
+      "en": "Life in general: no article.",
+      "fr": "La vie en général : pas d'article."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Les clients veulent des réponses rapides.' In English: ___ want quick answers.",
+     "options": [
+      {
+       "text": "Customers",
+       "correct": true
+      },
+      {
+       "text": "The customers",
+       "correct": false,
+       "mistake": "the_general"
+      },
+      {
+       "text": "A customers",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "The customer",
+       "correct": false,
+       "mistake": "the_general"
+      }
+     ],
+     "explanation": {
+      "en": "Customers in general: no article.",
+      "fr": "Les clients en général : pas d'article."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "___ CEO of our company is giving a talk.",
+     "options": [
+      {
+       "text": "The",
+       "correct": true
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "A",
+       "correct": false,
+       "mistake": "the_specific"
+      },
+      {
+       "text": "An",
+       "correct": false,
+       "mistake": "a_an_sound"
+      }
+     ],
+     "explanation": {
+      "en": "There's only one CEO of our company: the.",
+      "fr": "Il n'y a qu'un PDG dans notre entreprise : the."
+     },
+     "unit": "the_or_nothing"
+    },
+    {
+     "id": "tz09",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The dogs are more loyal than cats.",
+     "answers": [
+      "Dogs are more loyal than cats."
+     ],
+     "mistake": "the_general",
+     "explanation": {
+      "en": "Dogs in general, like cats in general: no article for either.",
+      "fr": "Les chiens en général, comme les chats en général : pas d'article ni pour l'un ni pour l'autre."
+     },
+     "unit": "the_or_nothing"
+    }
+   ]
+  },
+  {
+   "id": "article_special",
+   "name": {
+    "en": "Places, institutions and fixed expressions",
+    "fr": "Lieux, institutions et expressions figées"
+   },
+   "group": "articles",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Rules for names (France but the UK, Lake Geneva but the Alps), institutions (go to school, in hospital) and fixed expressions (by car, at night, have lunch).",
+    "fr": "Les règles pour les noms propres (France mais the UK, Lake Geneva mais the Alps), les institutions (go to school, in hospital) et les expressions figées (by car, at night, have lunch)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "Ø + country / city / street / lake · the + plural or 'union' names, rivers, seas, ranges",
+      "fr": "Ø + pays / ville / rue / lac · the + noms au pluriel ou en « union », fleuves, mers, chaînes de montagnes"
+     },
+     "examples": [
+      "She lives in Spain.",
+      "He works in the Netherlands.",
+      "a cruise on the Danube"
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "(same rules)",
+      "fr": "(mêmes règles)"
+     },
+     "examples": [
+      "I've never been to the USA."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "(same rules)",
+      "fr": "(mêmes règles)"
+     },
+     "examples": [
+      "Did you go by train?",
+      "Is she still in hospital?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Institutions: no article when you go for the usual purpose (go to school as a pupil, go to bed to sleep, be in prison as a prisoner), the when you mean the building.",
+    "fr": "Institutions : pas d'article quand on y va pour la fonction habituelle (go to school comme élève, go to bed pour dormir, be in prison comme détenu), the quand on parle du bâtiment."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Countries and cities",
+      "fr": "Pays et villes"
+     },
+     "example": "France, Lyon, but the UK, the Philippines"
+    },
+    {
+     "label": {
+      "en": "Geography",
+      "fr": "Géographie"
+     },
+     "example": "Lake Annecy, Mont Blanc, but the Rhône, the Atlantic, the Pyrenees"
+    },
+    {
+     "label": {
+      "en": "Institutions",
+      "fr": "Institutions"
+     },
+     "example": "go to work, be at home, go to university"
+    },
+    {
+     "label": {
+      "en": "Fixed expressions",
+      "fr": "Expressions figées"
+     },
+     "example": "by bus, on foot, at night, have dinner, next Monday"
+    }
+   ],
+   "signalWords": [
+    "go to",
+    "be in",
+    "by",
+    "at",
+    "next",
+    "last"
+   ],
+   "frenchTip": {
+    "en": "French puts le/la before countries (la France, l'Italie) and meals (le déjeuner), English doesn't: France, Italy, have lunch. Also: à l'école = at school, à l'hôpital = in hospital (UK), en voiture = by car.",
+    "fr": "Le français met le/la devant les pays (la France, l'Italie) et les repas (le déjeuner), pas l'anglais : France, Italy, have lunch. Aussi : à l'école = at school, à l'hôpital = in hospital (UK), en voiture = by car."
+   },
+   "commonMistakes": [
+    "the_places",
+    "the_institutions",
+    "the_fixed"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je vais en France' / 'aux États-Unis'?",
+       "fr": "« Je vais en France » / « aux États-Unis » ?"
+      },
+      "back": "I'm going to France / to the USA."
+     },
+     {
+      "front": {
+       "en": "'Il est à l'hôpital' (patient)?",
+       "fr": "« Il est à l'hôpital » (patient) ?"
+      },
+      "back": "He's in hospital. (UK)"
+     },
+     {
+      "front": {
+       "en": "'en voiture' / 'à pied'?",
+       "fr": "« en voiture » / « à pied » ?"
+      },
+      "back": "by car / on foot"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your last trip: countries, rivers or mountains, and how you travelled.",
+      "fr": "Écrivez sur votre dernier voyage : pays, fleuves ou montagnes, et votre moyen de transport."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ts01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We spent two weeks in ___ Italy.",
+     "options": [
+      {
+       "text": "– (no article)",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_places"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Most countries: no article.",
+      "fr": "La plupart des pays : pas d'article."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Our head office is in ___ Netherlands.",
+     "options": [
+      {
+       "text": "the",
+       "correct": true
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "the_places"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "these",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Plural country name: the Netherlands.",
+      "fr": "Nom de pays au pluriel : the Netherlands."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts03",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I usually go to the work by the bus.",
+     "answers": [
+      "I usually go to work by bus."
+     ],
+     "mistake": "the_fixed",
+     "explanation": {
+      "en": "Fixed: go to work, by bus.",
+      "fr": "Expressions figées : go to work, by bus."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "What time do you usually have ___ lunch?",
+     "options": [
+      {
+       "text": "– (no article)",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_fixed"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "the_fixed"
+      },
+      {
+       "text": "your the",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Meals: no article (have lunch).",
+      "fr": "Les repas : pas d'article (have lunch)."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "The children are at ___ school until four o'clock.",
+     "options": [
+      {
+       "text": "– (no article)",
+       "correct": true
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "mistake": "the_institutions"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "the_institutions"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "a_an_sound"
+      }
+     ],
+     "explanation": {
+      "en": "As pupils, for the usual purpose: at school, no article.",
+      "fr": "En tant qu'élèves, pour la raison habituelle : at school, sans article."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I went to ___ school to talk to my son's teacher.",
+     "options": [
+      {
+       "text": "the",
+       "correct": true
+      },
+      {
+       "text": "– (no article)",
+       "correct": false,
+       "mistake": "the_institutions"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "the_institutions"
+      },
+      {
+       "text": "my",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "You go to the building, not as a pupil: the school.",
+      "fr": "On va dans le bâtiment, pas en tant qu'élève : the school."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "We hiked in ___ Alps and then swam in ___ Lake Geneva.",
+     "options": [
+      {
+       "text": "the / – (no article)",
+       "correct": true
+      },
+      {
+       "text": "– (no article) / the",
+       "correct": false,
+       "mistake": "the_places"
+      },
+      {
+       "text": "the / the",
+       "correct": false,
+       "mistake": "the_places"
+      },
+      {
+       "text": "– (no article) / – (no article)",
+       "correct": false,
+       "mistake": "the_places"
+      }
+     ],
+     "explanation": {
+      "en": "Mountain ranges take the; lakes don't.",
+      "fr": "Les chaînes de montagnes prennent the ; les lacs non."
+     },
+     "unit": "article_special"
+    },
+    {
+     "id": "ts08",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "She studied in the Germany and now works in the United Kingdom.",
+     "answers": [
+      "She studied in Germany and now works in the United Kingdom."
+     ],
+     "mistake": "the_places",
+     "explanation": {
+      "en": "Germany: no article. The United Kingdom: the ('union' name).",
+      "fr": "Germany : pas d'article. The United Kingdom : the (nom d'« union »)."
+     },
+     "unit": "article_special"
+    }
+   ]
+  },
+  {
+   "id": "countable_uncountable",
+   "name": {
+    "en": "Countable and uncountable nouns",
+    "fr": "Noms dénombrables et indénombrables"
+   },
+   "group": "quantifiers",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Countable nouns have a plural and take a/an (a job, two jobs). Uncountable nouns have no plural, no a/an and a singular verb (work, information, advice). Use a piece of, a bit of, an item of to count them.",
+    "fr": "Les dénombrables ont un pluriel et prennent a/an (a job, two jobs). Les indénombrables n'ont ni pluriel ni a/an et s'accordent au singulier (work, information, advice). On utilise a piece of, a bit of, an item of pour les compter."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "a / one / two + countable · some / a piece of + uncountable",
+      "fr": "a / one / two + dénombrable · some / a piece of + indénombrable"
+     },
+     "examples": [
+      "I have two suitcases.",
+      "I have some luggage.",
+      "Let me give you a piece of advice."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "no / not any + countable plural or uncountable",
+      "fr": "no / not any + dénombrable pluriel ou indénombrable"
+     },
+     "examples": [
+      "There's no information about it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "How many + countable? · How much + uncountable?",
+      "fr": "How many + dénombrable ? · How much + indénombrable ?"
+     },
+     "examples": [
+      "How many bags do you have?",
+      "How much luggage do you have?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Common uncountables in English: advice, information, news, furniture, equipment, luggage, baggage, work, homework, research, feedback, knowledge, progress, traffic, accommodation, software, money, weather.",
+    "fr": "Indénombrables courants en anglais : advice, information, news, furniture, equipment, luggage, baggage, work, homework, research, feedback, knowledge, progress, traffic, accommodation, software, money, weather."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Counting uncountables",
+      "fr": "Compter les indénombrables"
+     },
+     "example": "two pieces of furniture, an item of news"
+    },
+    {
+     "label": {
+      "en": "Singular verb",
+      "fr": "Verbe au singulier"
+     },
+     "example": "The news is on at eight."
+    },
+    {
+     "label": {
+      "en": "Countable vs uncountable meaning",
+      "fr": "Sens dénombrable ou indénombrable"
+     },
+     "example": "a coffee (a cup) / coffee (the drink); a paper (newspaper) / paper (material)"
+    }
+   ],
+   "signalWords": [
+    "how much",
+    "how many",
+    "a piece of",
+    "a bit of",
+    "an item of"
+   ],
+   "frenchTip": {
+    "en": "Many nouns that are plural in French are uncountable in English: des informations = information, des conseils = advice, des meubles = furniture, des progrès = progress, des recherches = research, des bagages = luggage.",
+    "fr": "Beaucoup de noms au pluriel en français sont indénombrables en anglais : des informations = information, des conseils = advice, des meubles = furniture, des progrès = progress, des recherches = research, des bagages = luggage."
+   },
+   "commonMistakes": [
+    "uncountable_plural",
+    "a_with_uncountable",
+    "french_uncountable",
+    "much_many"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'des informations' in English?",
+       "fr": "« des informations » en anglais ?"
+      },
+      "back": "information (no s, singular verb)"
+     },
+     {
+      "front": {
+       "en": "Count 'advice'?",
+       "fr": "Compter « advice » ?"
+      },
+      "back": "a piece of advice, two pieces of advice"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a card for an uncountable noun you often make plural by mistake.",
+      "fr": "Créez une carte pour un indénombrable que vous mettez souvent au pluriel par erreur."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "cu01",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Thanks for all the informations.",
+     "answers": [
+      "Thanks for all the information."
+     ],
+     "mistake": "uncountable_plural",
+     "explanation": {
+      "en": "Information is uncountable: no s.",
+      "fr": "Information est indénombrable : pas de s."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "We need to buy some new ___ for the living room.",
+     "options": [
+      {
+       "text": "furniture",
+       "correct": true
+      },
+      {
+       "text": "furnitures",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      },
+      {
+       "text": "a furniture",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      },
+      {
+       "text": "furnishes",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Furniture is uncountable.",
+      "fr": "Furniture est indénombrable."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The news ___ good this morning.",
+     "options": [
+      {
+       "text": "is",
+       "correct": true
+      },
+      {
+       "text": "are",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      },
+      {
+       "text": "were",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      },
+      {
+       "text": "have been",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      }
+     ],
+     "explanation": {
+      "en": "News is uncountable, with a singular verb, despite the s.",
+      "fr": "News est indénombrable, avec un verbe au singulier, malgré le s."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Il m'a donné un bon conseil.' In English: He gave me ___.",
+     "options": [
+      {
+       "text": "a good piece of advice",
+       "correct": true
+      },
+      {
+       "text": "a good advice",
+       "correct": false,
+       "mistake": "french_uncountable"
+      },
+      {
+       "text": "good advices",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      },
+      {
+       "text": "a good advise",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Advice is uncountable: a piece of advice (or some good advice).",
+      "fr": "Advice est indénombrable : a piece of advice (ou some good advice)."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "How ___ (much / many) luggage are you taking?",
+     "answers": [
+      "much"
+     ],
+     "commonWrong": [
+      {
+       "text": "many",
+       "mistake": "much_many"
+      },
+      {
+       "text": "much of",
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Luggage is uncountable: how much.",
+      "fr": "Luggage est indénombrable : how much."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We've made good progresses this quarter.",
+     "answers": [
+      "We've made good progress this quarter.",
+      "We have made good progress this quarter."
+     ],
+     "mistake": "french_uncountable",
+     "explanation": {
+      "en": "Progress is uncountable: no s.",
+      "fr": "Progress est indénombrable : pas de s."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Can I get you ___? (= a cup of coffee)",
+     "options": [
+      {
+       "text": "a coffee",
+       "correct": true
+      },
+      {
+       "text": "an coffee",
+       "correct": false,
+       "mistake": "a_an_sound"
+      },
+      {
+       "text": "a coffees",
+       "correct": false,
+       "mistake": "uncountable_plural"
+      },
+      {
+       "text": "the coffee",
+       "correct": false,
+       "mistake": "the_specific"
+      }
+     ],
+     "explanation": {
+      "en": "Ordering a cup: a coffee is fine (countable meaning).",
+      "fr": "Pour commander une tasse : a coffee convient (sens dénombrable)."
+     },
+     "unit": "countable_uncountable"
+    },
+    {
+     "id": "cu08",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "All the equipments are checked every month.",
+     "answers": [
+      "All the equipment is checked every month."
+     ],
+     "mistake": "uncountable_plural",
+     "explanation": {
+      "en": "Equipment is uncountable: equipment is.",
+      "fr": "Equipment est indénombrable : equipment is."
+     },
+     "unit": "countable_uncountable"
+    }
+   ]
+  },
+  {
+   "id": "some_any",
+   "name": {
+    "en": "Some, any, no",
+    "fr": "Some, any, no"
+   },
+   "group": "quantifiers",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Some in positive sentences, offers and requests; any in negatives and most questions; no (= not any) with a positive verb. Same for someone / anyone / no one, something / anything / nothing.",
+    "fr": "Some dans les phrases affirmatives, les offres et les demandes ; any dans les négations et la plupart des questions ; no (= not any) avec un verbe à l'affirmatif. Pareil pour someone / anyone / no one, something / anything / nothing."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "some + plural / uncountable",
+      "fr": "some + pluriel / indénombrable"
+     },
+     "examples": [
+      "There are some emails for you.",
+      "I need some help."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "not any · no + noun",
+      "fr": "not any · no + nom"
+     },
+     "examples": [
+      "I don't have any cash.",
+      "I have no cash."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "any? (some? in offers and requests)",
+      "fr": "any ? (some ? pour les offres et les demandes)"
+     },
+     "examples": [
+      "Are there any questions?",
+      "Would you like some tea?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Only one negative per clause: I don't have any / I have no (not 'I don't have no'). Any in positive sentences means 'it doesn't matter which': Call me any time.",
+    "fr": "Une seule négation par proposition : I don't have any / I have no (et non « I don't have no »). Any dans une phrase affirmative signifie « n'importe lequel » : Call me any time."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Positive",
+      "fr": "Affirmatif"
+     },
+     "example": "I've got some good news."
+    },
+    {
+     "label": {
+      "en": "Negative / question",
+      "fr": "Négatif / question"
+     },
+     "example": "Do you have any idea?"
+    },
+    {
+     "label": {
+      "en": "Offers and requests",
+      "fr": "Offres et demandes"
+     },
+     "example": "Could I have some water?"
+    },
+    {
+     "label": {
+      "en": "Any = no matter which",
+      "fr": "Any = n'importe lequel"
+     },
+     "example": "Take any seat you like."
+    }
+   ],
+   "signalWords": [
+    "there is / are",
+    "not",
+    "?",
+    "Would you like",
+    "Could I have",
+    "anyone",
+    "nothing"
+   ],
+   "frenchTip": {
+    "en": "Du / de la / des = some (positive), any (negative/question): Tu as du temps ? = Do you have any time? Je n'ai pas d'argent = I don't have any money / I have no money. Never 'of the'.",
+    "fr": "Du / de la / des = some (affirmatif), any (négatif/question) : Tu as du temps ? = Do you have any time? Je n'ai pas d'argent = I don't have any money / I have no money. Jamais « of the »."
+   },
+   "commonMistakes": [
+    "some_any",
+    "no_none",
+    "french_du_de_la"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "some or any: Are there ___ questions?",
+       "fr": "some ou any : Are there ___ questions?"
+      },
+      "back": "any (question)"
+     },
+     {
+      "front": {
+       "en": "'Tu veux du café ?' (offer)",
+       "fr": "« Tu veux du café ? » (offre)"
+      },
+      "back": "Would you like some coffee?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write what there is and isn't in your fridge, with some, any and no.",
+      "fr": "Écrivez ce qu'il y a et ce qu'il n'y a pas dans votre frigo, avec some, any et no."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sa01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "There are ___ apples in the bowl.",
+     "options": [
+      {
+       "text": "some",
+       "correct": true
+      },
+      {
+       "text": "any",
+       "correct": false,
+       "mistake": "some_any"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "a_an_sound"
+      }
+     ],
+     "explanation": {
+      "en": "Positive sentence: some.",
+      "fr": "Phrase affirmative : some."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa02",
+     "type": "mcq",
+     "level": "A1",
+     "context": "work",
+     "prompt": "Do you have ___ questions?",
+     "options": [
+      {
+       "text": "any",
+       "correct": true
+      },
+      {
+       "text": "some of",
+       "correct": false,
+       "mistake": "some_any"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "missing_article"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Question: any.",
+      "fr": "Question : any."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I bought ___ biscuits for the meeting. Help yourselves!",
+     "options": [
+      {
+       "text": "some",
+       "correct": true
+      },
+      {
+       "text": "any",
+       "correct": false,
+       "mistake": "some_any"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      },
+      {
+       "text": "an",
+       "correct": false,
+       "mistake": "a_an_sound"
+      }
+     ],
+     "explanation": {
+      "en": "Positive sentence, plural noun: some.",
+      "fr": "Phrase affirmative, nom pluriel : some."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa04",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "I don't have no time today.",
+     "answers": [
+      "I don't have any time today.",
+      "I have no time today."
+     ],
+     "mistake": "no_none",
+     "explanation": {
+      "en": "One negative only: don't have any / have no.",
+      "fr": "Une seule négation : don't have any / have no."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa05",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "'Je voudrais de l'eau.' In English: I'd like ___ water.",
+     "options": [
+      {
+       "text": "some",
+       "correct": true
+      },
+      {
+       "text": "of the",
+       "correct": false,
+       "mistake": "french_du_de_la"
+      },
+      {
+       "text": "any",
+       "correct": false,
+       "mistake": "some_any"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "a_with_uncountable"
+      }
+     ],
+     "explanation": {
+      "en": "De l'eau (request) = some water.",
+      "fr": "De l'eau (demande) = some water."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa06",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I called, but there was ___ (no-one / anyone) in the office.",
+     "answers": [
+      "no one",
+      "nobody",
+      "no-one"
+     ],
+     "commonWrong": [
+      {
+       "text": "anyone",
+       "mistake": "no_none"
+      },
+      {
+       "text": "someone",
+       "mistake": "some_any"
+      },
+      {
+       "text": "not anyone",
+       "mistake": "no_none"
+      }
+     ],
+     "explanation": {
+      "en": "Positive verb (was) + no one.",
+      "fr": "Verbe affirmatif (was) + no one."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Call me ___ time, I'm always happy to help.",
+     "options": [
+      {
+       "text": "any",
+       "correct": true
+      },
+      {
+       "text": "some",
+       "correct": false,
+       "mistake": "some_any"
+      },
+      {
+       "text": "no",
+       "correct": false,
+       "mistake": "no_none"
+      },
+      {
+       "text": "a",
+       "correct": false,
+       "mistake": "wrong_determiner"
+      }
+     ],
+     "explanation": {
+      "en": "Any = it doesn't matter when.",
+      "fr": "Any = peu importe quand."
+     },
+     "unit": "some_any"
+    },
+    {
+     "id": "sa08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'no'.",
+      "fr": "Réécrivez avec « no »."
+     },
+     "prompt": "There aren't any problems with the new system.",
+     "answers": [
+      "There are no problems with the new system."
+     ],
+     "commonWrong": [
+      {
+       "text": "There aren't no problems with the new system.",
+       "mistake": "no_none"
+      },
+      {
+       "text": "There are not problems with the new system.",
+       "mistake": "no_none"
+      }
+     ],
+     "explanation": {
+      "en": "not any = no (with a positive verb).",
+      "fr": "not any = no (avec un verbe affirmatif)."
+     },
+     "unit": "some_any"
+    }
+   ]
+  },
+  {
+   "id": "much_many_few_little",
+   "name": {
+    "en": "Much, many, a lot of, few, little, less, fewer",
+    "fr": "Much, many, a lot of, few, little, less, fewer"
+   },
+   "group": "quantifiers",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Many / few / fewer with countable nouns, much / little / less with uncountable nouns, a lot of with both. A few and a little are positive; few and little are negative.",
+    "fr": "Many / few / fewer avec les dénombrables, much / little / less avec les indénombrables, a lot of avec les deux. A few et a little sont positifs ; few et little sont négatifs."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "a lot of / lots of · a few + plural · a little + uncountable",
+      "fr": "a lot of / lots of · a few + pluriel · a little + indénombrable"
+     },
+     "examples": [
+      "We get a lot of emails.",
+      "I have a few ideas.",
+      "There's a little time left."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "not much + uncountable · not many + plural",
+      "fr": "not much + indénombrable · not many + pluriel"
+     },
+     "examples": [
+      "There isn't much time.",
+      "Not many people came."
+     ]
+    },
+    "question": {
+     "pattern": "How much...? / How many...?",
+     "examples": [
+      "How many people work here?",
+      "How much does it cost?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "In positive sentences, much and many sound formal: prefer a lot of (We have a lot of work, not 'We have much work'). Too much / too many and so much / so many are fine everywhere.",
+    "fr": "Dans une phrase affirmative, much et many sonnent soutenus : préférez a lot of (We have a lot of work, plutôt que « We have much work »). Too much / too many et so much / so many conviennent partout."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Large quantity",
+      "fr": "Grande quantité"
+     },
+     "example": "a lot of meetings, a lot of stress"
+    },
+    {
+     "label": {
+      "en": "Small but enough (positive)",
+      "fr": "Peu mais assez (positif)"
+     },
+     "example": "I speak a little Spanish."
+    },
+    {
+     "label": {
+      "en": "Not enough (negative)",
+      "fr": "Pas assez (négatif)"
+     },
+     "example": "Few people understood the plan."
+    },
+    {
+     "label": {
+      "en": "Comparing",
+      "fr": "Comparer"
+     },
+     "example": "fewer mistakes, less paperwork"
+    }
+   ],
+   "signalWords": [
+    "how much",
+    "how many",
+    "too",
+    "so",
+    "only",
+    "very"
+   ],
+   "frenchTip": {
+    "en": "Beaucoup de = a lot of (or many/much in negatives and questions). Peu de = few / little (negative). Quelques = a few. Un peu de = a little. Moins de = fewer (countable) / less (uncountable).",
+    "fr": "Beaucoup de = a lot of (ou many/much dans les négations et questions). Peu de = few / little (négatif). Quelques = a few. Un peu de = a little. Moins de = fewer (dénombrable) / less (indénombrable)."
+   },
+   "commonMistakes": [
+    "much_many",
+    "lot_of_form",
+    "few_little",
+    "less_fewer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "much or many: How ___ people?",
+       "fr": "much ou many : How ___ people?"
+      },
+      "back": "many (countable)"
+     },
+     {
+      "front": {
+       "en": "a few vs few?",
+       "fr": "a few ou few ?"
+      },
+      "back": "a few = some (positive) · few = not many (negative)"
+     },
+     {
+      "front": {
+       "en": "less or fewer: ___ mistakes?",
+       "fr": "less ou fewer : ___ mistakes?"
+      },
+      "back": "fewer (countable)"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about your week with a lot of, a few and a little.",
+      "fr": "Écrivez sur votre semaine avec a lot of, a few et a little."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "mm01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "How ___ brothers and sisters do you have?",
+     "options": [
+      {
+       "text": "many",
+       "correct": true
+      },
+      {
+       "text": "much",
+       "correct": false,
+       "mistake": "much_many"
+      },
+      {
+       "text": "lot",
+       "correct": false,
+       "mistake": "lot_of_form"
+      },
+      {
+       "text": "few",
+       "correct": false,
+       "mistake": "few_little"
+      }
+     ],
+     "explanation": {
+      "en": "Countable plural: many.",
+      "fr": "Dénombrable pluriel : many."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We don't have ___ time before the deadline.",
+     "options": [
+      {
+       "text": "much",
+       "correct": true
+      },
+      {
+       "text": "many",
+       "correct": false,
+       "mistake": "much_many"
+      },
+      {
+       "text": "a lot",
+       "correct": false,
+       "mistake": "lot_of_form"
+      },
+      {
+       "text": "few",
+       "correct": false,
+       "mistake": "few_little"
+      }
+     ],
+     "explanation": {
+      "en": "Uncountable, negative: much.",
+      "fr": "Indénombrable, négation : much."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm03",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "We have a lot work this week.",
+     "answers": [
+      "We have a lot of work this week.",
+      "We have lots of work this week."
+     ],
+     "mistake": "lot_of_form",
+     "explanation": {
+      "en": "a lot OF + noun.",
+      "fr": "a lot OF + nom."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I speak ___ Italian, enough to order in a restaurant.",
+     "options": [
+      {
+       "text": "a little",
+       "correct": true
+      },
+      {
+       "text": "little",
+       "correct": false,
+       "mistake": "few_little"
+      },
+      {
+       "text": "a few",
+       "correct": false,
+       "mistake": "few_little"
+      },
+      {
+       "text": "few",
+       "correct": false,
+       "mistake": "few_little"
+      }
+     ],
+     "explanation": {
+      "en": "Uncountable, positive (enough): a little.",
+      "fr": "Indénombrable, positif (assez) : a little."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The talk was very technical, so ___ people understood it.",
+     "options": [
+      {
+       "text": "few",
+       "correct": true
+      },
+      {
+       "text": "a few",
+       "correct": false,
+       "mistake": "few_little"
+      },
+      {
+       "text": "little",
+       "correct": false,
+       "mistake": "few_little"
+      },
+      {
+       "text": "much",
+       "correct": false,
+       "mistake": "much_many"
+      }
+     ],
+     "explanation": {
+      "en": "Countable, negative meaning (not many): few.",
+      "fr": "Dénombrable, sens négatif (pas beaucoup) : few."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm06",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "With the new software we make ___ (less / fewer) mistakes.",
+     "answers": [
+      "fewer"
+     ],
+     "commonWrong": [
+      {
+       "text": "less",
+       "mistake": "less_fewer"
+      },
+      {
+       "text": "little",
+       "mistake": "few_little"
+      }
+     ],
+     "explanation": {
+      "en": "Mistakes are countable: fewer.",
+      "fr": "Mistakes est dénombrable : fewer."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Nous avons beaucoup de clients en Asie.' In natural English: We have ___ customers in Asia.",
+     "options": [
+      {
+       "text": "a lot of",
+       "correct": true
+      },
+      {
+       "text": "much",
+       "correct": false,
+       "mistake": "much_many"
+      },
+      {
+       "text": "a lot",
+       "correct": false,
+       "mistake": "lot_of_form"
+      },
+      {
+       "text": "lots",
+       "correct": false,
+       "mistake": "lot_of_form"
+      }
+     ],
+     "explanation": {
+      "en": "Positive sentence: a lot of (many is correct but formal).",
+      "fr": "Phrase affirmative : a lot of (many est correct mais soutenu)."
+     },
+     "unit": "much_many_few_little"
+    },
+    {
+     "id": "mm08",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "There's too many traffic in the city centre.",
+     "answers": [
+      "There's too much traffic in the city centre.",
+      "There is too much traffic in the city centre."
+     ],
+     "mistake": "much_many",
+     "explanation": {
+      "en": "Traffic is uncountable: too much.",
+      "fr": "Traffic est indénombrable : too much."
+     },
+     "unit": "much_many_few_little"
+    }
+   ]
+  },
+  {
+   "id": "all_most_none_each",
+   "name": {
+    "en": "All, most, none, each, every, both",
+    "fr": "All, most, none, each, every, both"
+   },
+   "group": "quantifiers",
+   "levels": [
+    "B1",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Most / all + noun for things in general; most of / all of / none of + the / my / these for a specific group. Each and every + singular noun and verb. Both for two.",
+    "fr": "Most / all + nom pour un sens général ; most of / all of / none of + the / my / these pour un groupe précis. Each et every + nom et verbe au singulier. Both pour deux."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "most / all + noun · most of / all of / some of + the... · every / each + singular",
+      "fr": "most / all + nom · most of / all of / some of + the... · every / each + singulier"
+     },
+     "examples": [
+      "Most people work from home on Fridays.",
+      "Most of our staff work from home.",
+      "Every room has a view."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "none of + the... · neither of + the two...",
+      "fr": "none of + the... · neither of + the two... (les deux)"
+     },
+     "examples": [
+      "None of the candidates was suitable.",
+      "Neither of us knew."
+     ]
+    },
+    "question": {
+     "pattern": "Do all / most / both...?",
+     "examples": [
+      "Have all of you signed?",
+      "Do both options cost the same?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No 'the' with most in general (Most people, not 'the most people', which means 'the largest number'). Every and each take a singular verb. Both and neither are for exactly two.",
+    "fr": "Pas de « the » avec most au sens général (Most people, et non « the most people », qui signifie « le plus grand nombre »). Every et each prennent un verbe au singulier. Both et neither concernent exactement deux éléments."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "General group",
+      "fr": "Groupe général"
+     },
+     "example": "Most children like animals."
+    },
+    {
+     "label": {
+      "en": "Specific group (of the)",
+      "fr": "Groupe précis (of the)"
+     },
+     "example": "Most of the children in my class are bilingual."
+    },
+    {
+     "label": {
+      "en": "Every / each + singular",
+      "fr": "Every / each + singulier"
+     },
+     "example": "Each participant receives a certificate."
+    },
+    {
+     "label": {
+      "en": "Two things: both / neither",
+      "fr": "Deux éléments : both / neither"
+     },
+     "example": "Both offers are good, but neither is perfect."
+    }
+   ],
+   "signalWords": [
+    "of the",
+    "of my",
+    "of these",
+    "everyone",
+    "both",
+    "neither",
+    "none"
+   ],
+   "frenchTip": {
+    "en": "La plupart des gens = most people (no 'the', no 'of'). La plupart de nos clients = most of our customers. Chaque = each / every + singular. Tous les deux = both.",
+    "fr": "La plupart des gens = most people (sans « the » ni « of »). La plupart de nos clients = most of our customers. Chaque = each / every + singulier. Tous les deux = both."
+   },
+   "commonMistakes": [
+    "most_of",
+    "each_every_all",
+    "no_none",
+    "the_general"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'La plupart des gens' in English?",
+       "fr": "« La plupart des gens » en anglais ?"
+      },
+      "back": "Most people (not 'the most people' / 'most of people')"
+     },
+     {
+      "front": {
+       "en": "Every + ?",
+       "fr": "Every + ?"
+      },
+      "back": "singular noun + singular verb: Every employee has..."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write three sentences about your colleagues or classmates with most of, all of and none of.",
+      "fr": "Écrivez trois phrases sur vos collègues ou camarades avec most of, all of et none of."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "am01",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The most people prefer summer to winter.",
+     "answers": [
+      "Most people prefer summer to winter."
+     ],
+     "mistake": "most_of",
+     "explanation": {
+      "en": "People in general: most people.",
+      "fr": "Les gens en général : most people."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ our clients are based in Europe.",
+     "options": [
+      {
+       "text": "Most of",
+       "correct": true
+      },
+      {
+       "text": "Most",
+       "correct": false,
+       "mistake": "most_of"
+      },
+      {
+       "text": "The most of",
+       "correct": false,
+       "mistake": "most_of"
+      },
+      {
+       "text": "Most the",
+       "correct": false,
+       "mistake": "most_of"
+      }
+     ],
+     "explanation": {
+      "en": "Specific group (our clients): most of.",
+      "fr": "Groupe précis (our clients) : most of."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Every employee ___ a badge.",
+     "options": [
+      {
+       "text": "has",
+       "correct": true
+      },
+      {
+       "text": "have",
+       "correct": false,
+       "mistake": "each_every_all"
+      },
+      {
+       "text": "are having",
+       "correct": false,
+       "mistake": "each_every_all"
+      },
+      {
+       "text": "having",
+       "correct": false,
+       "mistake": "each_every_all"
+      }
+     ],
+     "explanation": {
+      "en": "Every + singular verb: has.",
+      "fr": "Every + verbe au singulier : has."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am04",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Each candidates must bring two forms of ID.",
+     "answers": [
+      "Each candidate must bring two forms of ID.",
+      "All candidates must bring two forms of ID.",
+      "All the candidates must bring two forms of ID."
+     ],
+     "mistake": "each_every_all",
+     "explanation": {
+      "en": "Each + singular noun: each candidate.",
+      "fr": "Each + nom singulier : each candidate."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We interviewed five people, but ___ them was right for the job.",
+     "options": [
+      {
+       "text": "none of",
+       "correct": true
+      },
+      {
+       "text": "no",
+       "correct": false,
+       "mistake": "no_none"
+      },
+      {
+       "text": "not any",
+       "correct": false,
+       "mistake": "no_none"
+      },
+      {
+       "text": "none",
+       "correct": false,
+       "mistake": "no_none"
+      }
+     ],
+     "explanation": {
+      "en": "None of + them.",
+      "fr": "None of + them."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I have two sisters. ___ live in Paris.",
+     "options": [
+      {
+       "text": "Both",
+       "correct": true
+      },
+      {
+       "text": "All",
+       "correct": false,
+       "mistake": "each_every_all"
+      },
+      {
+       "text": "Each",
+       "correct": false,
+       "mistake": "each_every_all"
+      },
+      {
+       "text": "Every",
+       "correct": false,
+       "mistake": "each_every_all"
+      }
+     ],
+     "explanation": {
+      "en": "Two people: both.",
+      "fr": "Deux personnes : both."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'La plupart de nos employés travaillent à distance.' In English: ___ work remotely.",
+     "options": [
+      {
+       "text": "Most of our employees",
+       "correct": true
+      },
+      {
+       "text": "The most of our employees",
+       "correct": false,
+       "mistake": "most_of"
+      },
+      {
+       "text": "Most our employees",
+       "correct": false,
+       "mistake": "most_of"
+      },
+      {
+       "text": "The most employees",
+       "correct": false,
+       "mistake": "most_of"
+      }
+     ],
+     "explanation": {
+      "en": "Specific group: most of + our employees.",
+      "fr": "Groupe précis : most of + our employees."
+     },
+     "unit": "all_most_none_each"
+    },
+    {
+     "id": "am08",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "We looked at two suppliers, but ___ (neither / none) of them could deliver in time.",
+     "answers": [
+      "neither"
+     ],
+     "commonWrong": [
+      {
+       "text": "none",
+       "mistake": "no_none"
+      },
+      {
+       "text": "both",
+       "mistake": "each_every_all"
+      },
+      {
+       "text": "either",
+       "mistake": "no_none"
+      }
+     ],
+     "explanation": {
+      "en": "Two things, negative: neither of them.",
+      "fr": "Deux éléments, sens négatif : neither of them."
+     },
+     "unit": "all_most_none_each"
+    }
+   ]
+  }
+ ]
+}

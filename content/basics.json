@@ -1,0 +1,2636 @@
+{
+ "meta": {
+  "topic": "basics",
+  "title": {
+   "en": "English sentence basics: content bank",
+   "fr": "Les bases de la phrase en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "groups": {
+   "order": {
+    "en": "Word order and the sentence",
+    "fr": "L'ordre des mots et la phrase"
+   },
+   "orders": {
+    "en": "Instructions, suggestions and exclamations",
+    "fr": "Consignes, suggestions et exclamations"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_sentence' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 17,
+   "byLevel": {
+    "A1": 13,
+    "A2": 23,
+    "B1": 18,
+    "B2": 2,
+    "C1": 0
+   },
+   "byType": {
+    "mcq": 21,
+    "fix": 15,
+    "gap": 13,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_sentence": {
+   "en": "Check the basic pattern: subject + verb + object, then place, then time. Every sentence needs a subject (It's raining). Commands use the base verb with no subject; suggestions use Let's + base verb.",
+   "fr": "Vérifiez le schéma de base : sujet + verbe + complément, puis lieu, puis temps. Toute phrase a un sujet (It's raining). Les consignes emploient la base verbale sans sujet ; les suggestions, Let's + base verbale."
+  },
+  "svo_order": {
+   "en": "English order is fixed: subject + verb + object. It shows who does what: The dog bit the man ≠ The man bit the dog. No inversion after a time phrase: Every morning my father drinks coffee.",
+   "fr": "L'ordre anglais est fixe : sujet + verbe + complément. C'est lui qui indique qui fait quoi : The dog bit the man ≠ The man bit the dog. Pas d'inversion après un complément de temps : Every morning my father drinks coffee."
+  },
+  "verb_object_split": {
+   "en": "Don't put a word between the verb and its object: I like football very much (not I like very much football). She speaks English well (not She speaks well English).",
+   "fr": "On ne sépare pas le verbe de son complément : I like football very much (et non « I like very much football »). She speaks English well (et non « She speaks well English »)."
+  },
+  "place_time": {
+   "en": "Place usually comes before time: I go to work every day (not I go every day to work). We met at the station at six.",
+   "fr": "Le lieu vient généralement avant le temps : I go to work every day (et non « I go every day to work »). We met at the station at six."
+  },
+  "two_objects_order": {
+   "en": "Two objects: verb + person + thing (Send me the file), or verb + thing + to / for + person (Send the file to me). With it or them, use to / for: Give it to me (not Give me it, not Give to me it).",
+   "fr": "Deux compléments : verbe + personne + chose (Send me the file), ou verbe + chose + to / for + personne (Send the file to me). Avec it ou them, on emploie to / for : Give it to me (ni « Give me it », ni « Give to me it »)."
+  },
+  "to_for": {
+   "en": "give, send, show, lend, sell, tell + to; buy, make, get, cook, book + for: I sent a card to Ana. I bought a card for Ana.",
+   "fr": "give, send, show, lend, sell, tell + to ; buy, make, get, cook, book + for : I sent a card to Ana. I bought a card for Ana."
+  },
+  "explain_to": {
+   "en": "explain, describe, suggest, say, introduce never take the person directly: Explain the problem to me (not Explain me the problem). Introduce you to my colleague (not Introduce you my colleague).",
+   "fr": "explain, describe, suggest, say, introduce ne prennent jamais la personne directement : Explain the problem to me (et non « Explain me the problem »). Introduce you to my colleague (et non « Introduce you my colleague »)."
+  },
+  "subject_missing": {
+   "en": "Every English sentence needs a subject. When nothing does the action, use it: It's raining. It's important to rest. It takes an hour. Never just 'Is raining'.",
+   "fr": "Toute phrase anglaise a besoin d'un sujet. Quand personne ne fait l'action, on emploie it : It's raining. It's important to rest. It takes an hour. Jamais « Is raining » tout seul."
+  },
+  "there_vs_it": {
+   "en": "Il y a + noun = there is / there are: There's a problem. It is for weather, time, distance and ideas: It's cold. It's far. Not 'It has a problem'.",
+   "fr": "Il y a + nom = there is / there are : There's a problem. It sert pour la météo, l'heure, la distance et les idées : It's cold. It's far. Pas « It has a problem »."
+  },
+  "be_age": {
+   "en": "Age uses be: I'm 25 / I'm 25 years old (not I have 25 years, not I'm 25 years). Ask How old are you?",
+   "fr": "L'âge se dit avec be : I'm 25 / I'm 25 years old (ni « I have 25 years », ni « I'm 25 years »). On demande How old are you?"
+  },
+  "be_feelings": {
+   "en": "be + hungry, thirsty, cold, hot, afraid, right, wrong, lucky: I'm hungry. You're right. Not 'I have hunger' or 'You have right'. Careful: I have a cold = j'ai un rhume.",
+   "fr": "be + hungry, thirsty, cold, hot, afraid, right, wrong, lucky : I'm hungry. You're right. Pas « I have hunger » ni « You have right ». Attention : I have a cold = j'ai un rhume."
+  },
+  "imperative_form": {
+   "en": "The imperative is the base verb with no subject and no to: Close the door. Be careful. Negative: Don't + base verb: Don't touch, Don't be late (not No touch, Not open, Don't to forget). Always / never go first: Never leave it.",
+   "fr": "L'impératif est la base verbale, sans sujet ni to : Close the door. Be careful. Négatif : Don't + base verbale : Don't touch, Don't be late (et non « No touch », « Not open », « Don't to forget »). Always / never se placent en tête : Never leave it."
+  },
+  "imperative_polite": {
+   "en": "A bare imperative can sound rude to a colleague or a stranger. Soften it: Could you close the window? / Would you mind closing...? / Please close the window.",
+   "fr": "Un impératif seul peut paraître brusque avec un collègue ou un inconnu. On l'adoucit : Could you close the window? / Would you mind closing...? / Please close the window."
+  },
+  "lets_form": {
+   "en": "Let's + base verb, with no to and no -ing: Let's go. Negative: Let's not + base verb (not Let's don't). Let me = allow me / I'll do it: Let me help you.",
+   "fr": "Let's + base verbale, sans to ni -ing : Let's go. Négatif : Let's not + base verbale (et non « Let's don't »). Let me = laisse-moi / je m'en occupe : Let me help you."
+  },
+  "suggestion_forms": {
+   "en": "Shall we / Why don't we + base verb: Why don't we ask? How about / What about + -ing: How about going out? Not 'How about go' or 'Why don't we to ask'.",
+   "fr": "Shall we / Why don't we + base verbale : Why don't we ask? How about / What about + -ing : How about going out? Pas « How about go » ni « Why don't we to ask »."
+  },
+  "what_a_how": {
+   "en": "What a + singular noun: What a day! What + plural or uncountable noun, no a: What nice people! What awful weather! How + adjective or adverb: How kind! Not 'How a', not 'What a weather'.",
+   "fr": "What a + nom singulier : What a day! What + nom pluriel ou indénombrable, sans a : What nice people! What awful weather! How + adjectif ou adverbe : How kind! Ni « How a », ni « What a weather »."
+  },
+  "so_such": {
+   "en": "so + adjective or adverb: so hot, so fast. such (a) + (adjective) + noun: such a long day, such bad weather, such nice people. Not 'so a' or 'such hot'.",
+   "fr": "so + adjectif ou adverbe : so hot, so fast. such (a) + (adjectif) + nom : such a long day, such bad weather, such nice people. Ni « so a », ni « such hot »."
+  }
+ },
+ "units": [
+  {
+   "id": "basic_word_order",
+   "name": {
+    "en": "I like football very much: basic word order",
+    "fr": "I like football very much : l'ordre des mots"
+   },
+   "group": "order",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "English sentences follow subject + verb + object, and the verb and its object stay together. Place comes before time: I go to work every day.",
+    "fr": "La phrase anglaise suit l'ordre sujet + verbe + complément, et le verbe reste collé à son complément. Le lieu vient avant le temps : I go to work every day."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Basic order",
+      "fr": "Ordre de base"
+     },
+     "pattern": {
+      "en": "subject + verb + object",
+      "fr": "sujet + verbe + complément"
+     },
+     "examples": [
+      "My sister plays the piano."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Verb and object together",
+      "fr": "Verbe et complément ensemble"
+     },
+     "pattern": {
+      "en": "subject + verb + object + very much / well",
+      "fr": "sujet + verbe + complément + very much / well"
+     },
+     "examples": [
+      "I like football very much.",
+      "She speaks English well."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Place, then time",
+      "fr": "Le lieu, puis le temps"
+     },
+     "pattern": {
+      "en": "... + place + time",
+      "fr": "... + lieu + temps"
+     },
+     "examples": [
+      "We go to the gym on Mondays."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The order is what shows who does what: The dog bit the man is not The man bit the dog. Don't invert after a time phrase: Every morning my father drinks coffee.",
+    "fr": "C'est l'ordre qui montre qui fait quoi : The dog bit the man n'est pas The man bit the dog. Pas d'inversion après un complément de temps : Every morning my father drinks coffee."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Routines",
+      "fr": "Habitudes"
+     },
+     "example": "She walks to work every day."
+    },
+    {
+     "label": {
+      "en": "Likes",
+      "fr": "Goûts"
+     },
+     "example": "We enjoyed the film a lot."
+    },
+    {
+     "label": {
+      "en": "Plans",
+      "fr": "Projets"
+     },
+     "example": "I'm meeting Tom at the station at six."
+    },
+    {
+     "label": {
+      "en": "Skills",
+      "fr": "Compétences"
+     },
+     "example": "He speaks Spanish well."
+    }
+   ],
+   "signalWords": [
+    "very much",
+    "well",
+    "a lot",
+    "every day",
+    "at home"
+   ],
+   "frenchTip": {
+    "en": "J'aime beaucoup le foot = I like football very much (beaucoup goes at the end, never between the verb and its object). Je vais tous les jours au travail = I go to work every day.",
+    "fr": "J'aime beaucoup le foot = I like football very much (beaucoup se met à la fin, jamais entre le verbe et son complément). Je vais tous les jours au travail = I go to work every day."
+   },
+   "commonMistakes": [
+    "verb_object_split",
+    "place_time",
+    "svo_order"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'aime beaucoup le foot'",
+       "fr": "« J'aime beaucoup le foot »"
+      },
+      "back": "I like football very much."
+     },
+     {
+      "front": {
+       "en": "'Il parle bien anglais'",
+       "fr": "« Il parle bien anglais »"
+      },
+      "back": "He speaks English well."
+     },
+     {
+      "front": {
+       "en": "'Je vais au travail tous les jours'",
+       "fr": "« Je vais au travail tous les jours »"
+      },
+      "back": "I go to work every day."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five sentences about your week: who does what, where and when. Check that very much and well come after the object.",
+      "fr": "Écrivez cinq phrases sur votre semaine : qui fait quoi, où et quand. Vérifiez que very much et well viennent après le complément."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wo01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I ___.",
+     "options": [
+      {
+       "text": "like football very much",
+       "correct": true
+      },
+      {
+       "text": "like very much football",
+       "correct": false,
+       "mistake": "verb_object_split"
+      },
+      {
+       "text": "very much like football",
+       "correct": false,
+       "mistake": "verb_object_split"
+      },
+      {
+       "text": "football like very much",
+       "correct": false,
+       "mistake": "svo_order"
+      }
+     ],
+     "explanation": {
+      "en": "Verb + object, then very much.",
+      "fr": "Verbe + complément, puis very much."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo02",
+     "type": "fix",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "She speaks very well English.",
+     "answers": [
+      "She speaks English very well."
+     ],
+     "mistake": "verb_object_split",
+     "explanation": {
+      "en": "speaks + English, then very well.",
+      "fr": "speaks + English, puis very well."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo03",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I go ___.",
+     "options": [
+      {
+       "text": "to work every day",
+       "correct": true
+      },
+      {
+       "text": "every day to work",
+       "correct": false,
+       "mistake": "place_time"
+      },
+      {
+       "text": "to every day work",
+       "correct": false,
+       "mistake": "place_time"
+      },
+      {
+       "text": "work to every day",
+       "correct": false,
+       "mistake": "svo_order"
+      }
+     ],
+     "explanation": {
+      "en": "Place (to work), then time (every day).",
+      "fr": "Lieu (to work), puis temps (every day)."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo04",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Yesterday we ___ (the match / watched) at a friend's house.",
+     "answers": [
+      "watched the match"
+     ],
+     "commonWrong": [
+      {
+       "text": "the match watched",
+       "mistake": "svo_order"
+      }
+     ],
+     "explanation": {
+      "en": "Verb first, then its object.",
+      "fr": "Le verbe d'abord, puis son complément."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo05",
+     "type": "transform",
+     "level": "A2",
+     "context": "work",
+     "instruction": {
+      "en": "Put the words in order.",
+      "fr": "Remettez les mots dans l'ordre."
+     },
+     "prompt": "the client / I / at the station / met / this morning",
+     "answers": [
+      "I met the client at the station this morning.",
+      "This morning I met the client at the station."
+     ],
+     "commonWrong": [
+      {
+       "text": "I met at the station the client this morning.",
+       "mistake": "verb_object_split"
+      },
+      {
+       "text": "This morning met I the client at the station.",
+       "mistake": "svo_order"
+      }
+     ],
+     "explanation": {
+      "en": "Subject + verb + object + place + time.",
+      "fr": "Sujet + verbe + complément + lieu + temps."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo06",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I visited last summer my grandparents.",
+     "answers": [
+      "I visited my grandparents last summer.",
+      "Last summer I visited my grandparents."
+     ],
+     "mistake": "verb_object_split",
+     "explanation": {
+      "en": "visited + my grandparents, then the time.",
+      "fr": "visited + my grandparents, puis le temps."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The manager ___.",
+     "options": [
+      {
+       "text": "explained the plan clearly",
+       "correct": true
+      },
+      {
+       "text": "explained clearly the plan",
+       "correct": false,
+       "mistake": "verb_object_split"
+      },
+      {
+       "text": "the plan explained clearly",
+       "correct": false,
+       "mistake": "svo_order"
+      },
+      {
+       "text": "explained the clearly plan",
+       "correct": false,
+       "mistake": "verb_object_split"
+      }
+     ],
+     "explanation": {
+      "en": "Keep explained + the plan together.",
+      "fr": "explained + the plan restent ensemble."
+     },
+     "unit": "basic_word_order"
+    },
+    {
+     "id": "wo08",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Every morning drinks my father a coffee.",
+     "answers": [
+      "Every morning my father drinks a coffee.",
+      "My father drinks a coffee every morning."
+     ],
+     "mistake": "svo_order",
+     "explanation": {
+      "en": "No inversion: subject + verb after the time phrase.",
+      "fr": "Pas d'inversion : sujet + verbe après le complément de temps."
+     },
+     "unit": "basic_word_order"
+    }
+   ]
+  },
+  {
+   "id": "two_objects",
+   "name": {
+    "en": "Send me the file: two objects",
+    "fr": "Send me the file : deux compléments"
+   },
+   "group": "order",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Verbs like give, send, show, buy and bring can take two objects: give someone something, or give something to someone. With it or them, use to / for: Give it to me.",
+    "fr": "Des verbes comme give, send, show, buy et bring peuvent avoir deux compléments : give someone something, ou give something to someone. Avec it ou them, on emploie to / for : Give it to me."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Person first",
+      "fr": "La personne d'abord"
+     },
+     "pattern": {
+      "en": "verb + person + thing",
+      "fr": "verbe + personne + chose"
+     },
+     "examples": [
+      "Can you send me the file?"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Thing first: to or for",
+      "fr": "La chose d'abord : to ou for"
+     },
+     "pattern": {
+      "en": "verb + thing + to / for + person",
+      "fr": "verbe + chose + to / for + personne"
+     },
+     "examples": [
+      "She sent the file to her boss.",
+      "I bought a present for my mum."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "With it / them",
+      "fr": "Avec it / them"
+     },
+     "pattern": {
+      "en": "verb + it / them + to / for + person",
+      "fr": "verbe + it / them + to / for + personne"
+     },
+     "examples": [
+      "Give it to me.",
+      "I bought them for you."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "explain, describe, suggest, say and introduce never take the person directly: Explain the problem to me, not Explain me the problem.",
+    "fr": "explain, describe, suggest, say et introduce ne prennent jamais la personne directement : Explain the problem to me, et non « Explain me the problem »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Requests at work",
+      "fr": "Demandes au travail"
+     },
+     "example": "Could you send me the details?"
+    },
+    {
+     "label": {
+      "en": "Gifts",
+      "fr": "Cadeaux"
+     },
+     "example": "He gave his wife flowers."
+    },
+    {
+     "label": {
+      "en": "Showing how",
+      "fr": "Montrer comment faire"
+     },
+     "example": "Can you show us the steps?"
+    },
+    {
+     "label": {
+      "en": "Explaining",
+      "fr": "Expliquer"
+     },
+     "example": "Please explain the problem to me."
+    }
+   ],
+   "signalWords": [
+    "give",
+    "send",
+    "show",
+    "buy",
+    "to",
+    "for"
+   ],
+   "frenchTip": {
+    "en": "Il me l'a donné = He gave it to me (not He gave me it). Explique-moi = Explain to me (not Explain me). Envoie-moi = Send me.",
+    "fr": "Il me l'a donné = He gave it to me (et non « He gave me it »). Explique-moi = Explain to me (et non « Explain me »). Envoie-moi = Send me."
+   },
+   "commonMistakes": [
+    "two_objects_order",
+    "to_for",
+    "explain_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Envoie-moi le fichier'",
+       "fr": "« Envoie-moi le fichier »"
+      },
+      "back": "Send me the file."
+     },
+     {
+      "front": {
+       "en": "'Donne-le-moi'",
+       "fr": "« Donne-le-moi »"
+      },
+      "back": "Give it to me."
+     },
+     {
+      "front": {
+       "en": "'Explique-moi le problème'",
+       "fr": "« Explique-moi le problème »"
+      },
+      "back": "Explain the problem to me."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write four requests you make at work or at home with send, show, give and explain.",
+      "fr": "Écrivez quatre demandes que vous faites au travail ou à la maison avec send, show, give et explain."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "to01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Could you send ___ the report?",
+     "options": [
+      {
+       "text": "me",
+       "correct": true
+      },
+      {
+       "text": "to me",
+       "correct": false,
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "for me",
+       "correct": false,
+       "mistake": "to_for"
+      },
+      {
+       "text": "I",
+       "correct": false,
+       "mistake": "two_objects_order"
+      }
+     ],
+     "explanation": {
+      "en": "Person first, no preposition: send me the report.",
+      "fr": "La personne d'abord, sans préposition : send me the report."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "That's my pen. Give ___, please.",
+     "options": [
+      {
+       "text": "it to me",
+       "correct": true
+      },
+      {
+       "text": "me it",
+       "correct": false,
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "it me",
+       "correct": false,
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "to me it",
+       "correct": false,
+       "mistake": "two_objects_order"
+      }
+     ],
+     "explanation": {
+      "en": "With it: give it to me.",
+      "fr": "Avec it : give it to me."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to03",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "I bought a scarf ___ my sister.",
+     "answers": [
+      "for"
+     ],
+     "commonWrong": [
+      {
+       "text": "to",
+       "mistake": "to_for"
+      },
+      {
+       "text": "at",
+       "mistake": "to_for"
+      }
+     ],
+     "explanation": {
+      "en": "buy + for.",
+      "fr": "buy + for."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Can you explain me the new procedure?",
+     "answers": [
+      "Can you explain the new procedure to me?"
+     ],
+     "mistake": "explain_to",
+     "explanation": {
+      "en": "explain + thing + to + person.",
+      "fr": "explain + chose + to + personne."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to05",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with to.",
+      "fr": "Réécrivez avec to."
+     },
+     "prompt": "She showed the visitors the factory.",
+     "answers": [
+      "She showed the factory to the visitors."
+     ],
+     "commonWrong": [
+      {
+       "text": "She showed to the visitors the factory.",
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "She showed the factory the visitors.",
+       "mistake": "two_objects_order"
+      }
+     ],
+     "explanation": {
+      "en": "Thing first, then to + person.",
+      "fr": "La chose d'abord, puis to + personne."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to06",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "He sent ___ (a message / me) last night.",
+     "answers": [
+      "me a message",
+      "a message to me"
+     ],
+     "commonWrong": [
+      {
+       "text": "a message me",
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "to me a message",
+       "mistake": "two_objects_order"
+      }
+     ],
+     "explanation": {
+      "en": "me a message, or a message to me.",
+      "fr": "me a message, ou a message to me."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Let me ___.",
+     "options": [
+      {
+       "text": "introduce you to my colleague",
+       "correct": true
+      },
+      {
+       "text": "introduce you my colleague",
+       "correct": false,
+       "mistake": "explain_to"
+      },
+      {
+       "text": "introduce to you my colleague",
+       "correct": false,
+       "mistake": "two_objects_order"
+      },
+      {
+       "text": "introduce my colleague you",
+       "correct": false,
+       "mistake": "two_objects_order"
+      }
+     ],
+     "explanation": {
+      "en": "introduce + person + to + person.",
+      "fr": "introduce + personne + to + personne."
+     },
+     "unit": "two_objects"
+    },
+    {
+     "id": "to08",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I made for you a cake.",
+     "answers": [
+      "I made you a cake.",
+      "I made a cake for you."
+     ],
+     "mistake": "two_objects_order",
+     "explanation": {
+      "en": "made you a cake, or made a cake for you.",
+      "fr": "made you a cake, ou made a cake for you."
+     },
+     "unit": "two_objects"
+    }
+   ]
+  },
+  {
+   "id": "empty_it",
+   "name": {
+    "en": "It's raining: it as an empty subject",
+    "fr": "It's raining : it, sujet vide"
+   },
+   "group": "order",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Every English sentence needs a subject, even when nothing does the action. Use it for weather, time and distance, and to introduce an idea: It's raining. It takes ten minutes. It's important to check.",
+    "fr": "Toute phrase anglaise a besoin d'un sujet, même quand personne ne fait l'action. On emploie it pour la météo, l'heure, la distance, et pour introduire une idée : It's raining. It takes ten minutes. It's important to check."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Weather, time, distance",
+      "fr": "Météo, heure, distance"
+     },
+     "pattern": {
+      "en": "It + is / takes ...",
+      "fr": "It + is / takes ..."
+     },
+     "examples": [
+      "It's raining.",
+      "It's six o'clock.",
+      "It's 5 km to the station."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "It + adjective + to / that",
+      "fr": "It + adjectif + to / that"
+     },
+     "pattern": {
+      "en": "It is + adjective + to + verb / that + clause",
+      "fr": "It is + adjectif + to + verbe / that + proposition"
+     },
+     "examples": [
+      "It's important to sleep well.",
+      "It's strange that he hasn't called."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Questions",
+      "fr": "Questions"
+     },
+     "pattern": {
+      "en": "Is it ...? / How long does it take?",
+      "fr": "Is it ...? / How long does it take?"
+     },
+     "examples": [
+      "Is it far?",
+      "How long does it take to get there?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "For il y a + noun, use there is / there are, not it has: There's a problem.",
+    "fr": "Pour il y a + nom, on emploie there is / there are, pas it has : There's a problem."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Weather",
+      "fr": "Météo"
+     },
+     "example": "It's cold today."
+    },
+    {
+     "label": {
+      "en": "Time and dates",
+      "fr": "Heure et dates"
+     },
+     "example": "It's Monday."
+    },
+    {
+     "label": {
+      "en": "Journeys",
+      "fr": "Trajets"
+     },
+     "example": "It takes an hour by train."
+    },
+    {
+     "label": {
+      "en": "Opinions",
+      "fr": "Opinions"
+     },
+     "example": "It's hard to say."
+    }
+   ],
+   "signalWords": [
+    "it's",
+    "it takes",
+    "it's important to",
+    "it seems"
+   ],
+   "frenchTip": {
+    "en": "Il pleut = It's raining (never 'Is raining'). C'est important de... = It's important to... Il faut une heure = It takes an hour. Il y a un problème = There's a problem.",
+    "fr": "Il pleut = It's raining (jamais « Is raining »). C'est important de... = It's important to... Il faut une heure = It takes an hour. Il y a un problème = There's a problem."
+   },
+   "commonMistakes": [
+    "subject_missing",
+    "there_vs_it"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il pleut'",
+       "fr": "« Il pleut »"
+      },
+      "back": "It's raining."
+     },
+     {
+      "front": {
+       "en": "'Il faut une heure pour y aller'",
+       "fr": "« Il faut une heure pour y aller »"
+      },
+      "back": "It takes an hour to get there."
+     },
+     {
+      "front": {
+       "en": "'C'est difficile à dire'",
+       "fr": "« C'est difficile à dire »"
+      },
+      "back": "It's hard to say."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five sentences about today: the weather, the time, how long your journey takes, and one opinion with It's ... to.",
+      "fr": "Écrivez cinq phrases sur aujourd'hui : la météo, l'heure, la durée de votre trajet, et une opinion avec It's ... to."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ei01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ cold today.",
+     "options": [
+      {
+       "text": "It's",
+       "correct": true
+      },
+      {
+       "text": "Is",
+       "correct": false,
+       "mistake": "subject_missing"
+      },
+      {
+       "text": "There is",
+       "correct": false,
+       "mistake": "there_vs_it"
+      },
+      {
+       "text": "Has",
+       "correct": false,
+       "mistake": "subject_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Weather: It's.",
+      "fr": "Météo : It's."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei02",
+     "type": "fix",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Is raining again.",
+     "answers": [
+      "It's raining again.",
+      "It is raining again."
+     ],
+     "mistake": "subject_missing",
+     "explanation": {
+      "en": "Add the subject it.",
+      "fr": "Ajoutez le sujet it."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei03",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "___ takes about twenty minutes to get to the office.",
+     "answers": [
+      "It"
+     ],
+     "commonWrong": [
+      {
+       "text": "There",
+       "mistake": "there_vs_it"
+      }
+     ],
+     "explanation": {
+      "en": "Duration: It takes.",
+      "fr": "Durée : It takes."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ a problem with my phone.",
+     "options": [
+      {
+       "text": "There's",
+       "correct": true
+      },
+      {
+       "text": "It has",
+       "correct": false,
+       "mistake": "there_vs_it"
+      },
+      {
+       "text": "It's",
+       "correct": false,
+       "mistake": "there_vs_it"
+      },
+      {
+       "text": "Has",
+       "correct": false,
+       "mistake": "subject_missing"
+      }
+     ],
+     "explanation": {
+      "en": "Il y a + noun: There's.",
+      "fr": "Il y a + nom : There's."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei05",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Is important to back up your files.",
+     "answers": [
+      "It's important to back up your files.",
+      "It is important to back up your files."
+     ],
+     "mistake": "subject_missing",
+     "explanation": {
+      "en": "It's important to...",
+      "fr": "It's important to..."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei06",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Start with It.",
+      "fr": "Commencez par It."
+     },
+     "prompt": "Learning a language takes time.",
+     "answers": [
+      "It takes time to learn a language."
+     ],
+     "commonWrong": [
+      {
+       "text": "Takes time to learn a language.",
+       "mistake": "subject_missing"
+      },
+      {
+       "text": "There takes time to learn a language.",
+       "mistake": "there_vs_it"
+      }
+     ],
+     "explanation": {
+      "en": "It takes time + to + verb.",
+      "fr": "It takes time + to + verbe."
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei07",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "How far is ___ to the station?",
+     "answers": [
+      "it"
+     ],
+     "commonWrong": [
+      {
+       "text": "there",
+       "mistake": "there_vs_it"
+      }
+     ],
+     "explanation": {
+      "en": "Distance: How far is it?",
+      "fr": "Distance : How far is it?"
+     },
+     "unit": "empty_it"
+    },
+    {
+     "id": "ei08",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ that the meeting was cancelled.",
+     "options": [
+      {
+       "text": "It seems",
+       "correct": true
+      },
+      {
+       "text": "Seems",
+       "correct": false,
+       "mistake": "subject_missing"
+      },
+      {
+       "text": "There seems",
+       "correct": false,
+       "mistake": "there_vs_it"
+      },
+      {
+       "text": "It has",
+       "correct": false,
+       "mistake": "there_vs_it"
+      }
+     ],
+     "explanation": {
+      "en": "It seems that...",
+      "fr": "It seems that..."
+     },
+     "unit": "empty_it"
+    }
+   ]
+  },
+  {
+   "id": "be_not_have",
+   "name": {
+    "en": "I'm 25, I'm hungry: be, not have",
+    "fr": "I'm 25, I'm hungry : be et non have"
+   },
+   "group": "order",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "English uses be, not have, for age, hunger, thirst, temperature, being right or wrong and being afraid: I'm 25. I'm hungry. You're right.",
+    "fr": "L'anglais emploie be, et non have, pour l'âge, la faim, la soif, la température, avoir raison ou tort et avoir peur : I'm 25. I'm hungry. You're right."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Age",
+      "fr": "L'âge"
+     },
+     "pattern": {
+      "en": "subject + be + number (+ years old)",
+      "fr": "sujet + be + nombre (+ years old)"
+     },
+     "examples": [
+      "I'm 25.",
+      "She's 30 years old."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Feelings and states",
+      "fr": "Sensations et états"
+     },
+     "pattern": {
+      "en": "subject + be + hungry / thirsty / cold / hot / afraid",
+      "fr": "sujet + be + hungry / thirsty / cold / hot / afraid"
+     },
+     "examples": [
+      "I'm hungry.",
+      "Are you cold?"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Opinions",
+      "fr": "Opinions"
+     },
+     "pattern": {
+      "en": "subject + be + right / wrong / lucky",
+      "fr": "sujet + be + right / wrong / lucky"
+     },
+     "examples": [
+      "You're right.",
+      "We were lucky."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Ask How old are you? Say I'm 25 or I'm 25 years old, never I'm 25 years. Careful: I have a cold means j'ai un rhume.",
+    "fr": "On demande How old are you? On dit I'm 25 ou I'm 25 years old, jamais I'm 25 years. Attention : I have a cold veut dire j'ai un rhume."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Introductions",
+      "fr": "Se présenter"
+     },
+     "example": "I'm 22 and I'm a student."
+    },
+    {
+     "label": {
+      "en": "Needs",
+      "fr": "Besoins"
+     },
+     "example": "I'm thirsty. Is there any water?"
+    },
+    {
+     "label": {
+      "en": "Agreeing",
+      "fr": "Être d'accord"
+     },
+     "example": "You're absolutely right."
+    },
+    {
+     "label": {
+      "en": "Fears",
+      "fr": "Peurs"
+     },
+     "example": "She's afraid of dogs."
+    }
+   ],
+   "signalWords": [
+    "years old",
+    "hungry",
+    "thirsty",
+    "cold",
+    "right",
+    "afraid"
+   ],
+   "frenchTip": {
+    "en": "J'ai 25 ans = I'm 25. J'ai faim / soif / froid = I'm hungry / thirsty / cold. Tu as raison = You're right. J'ai peur = I'm afraid / scared.",
+    "fr": "J'ai 25 ans = I'm 25. J'ai faim / soif / froid = I'm hungry / thirsty / cold. Tu as raison = You're right. J'ai peur = I'm afraid / scared."
+   },
+   "commonMistakes": [
+    "be_age",
+    "be_feelings"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'J'ai 25 ans'",
+       "fr": "« J'ai 25 ans »"
+      },
+      "back": "I'm 25."
+     },
+     {
+      "front": {
+       "en": "'J'ai froid'",
+       "fr": "« J'ai froid »"
+      },
+      "back": "I'm cold."
+     },
+     {
+      "front": {
+       "en": "'Tu as raison'",
+       "fr": "« Tu as raison »"
+      },
+      "back": "You're right."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a short introduction of yourself and a friend: your ages, how you feel right now, and something you're afraid of.",
+      "fr": "Écrivez une courte présentation de vous et d'un ami : vos âges, comment vous vous sentez en ce moment, et une chose qui vous fait peur."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "bh01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "My brother ___ 19.",
+     "options": [
+      {
+       "text": "is",
+       "correct": true
+      },
+      {
+       "text": "has",
+       "correct": false,
+       "mistake": "be_age"
+      },
+      {
+       "text": "has got",
+       "correct": false,
+       "mistake": "be_age"
+      },
+      {
+       "text": "have",
+       "correct": false,
+       "mistake": "be_age"
+      }
+     ],
+     "explanation": {
+      "en": "Age: be.",
+      "fr": "L'âge : be."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh02",
+     "type": "fix",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I have 30 years.",
+     "answers": [
+      "I'm 30.",
+      "I am 30.",
+      "I'm 30 years old.",
+      "I am 30 years old."
+     ],
+     "mistake": "be_age",
+     "explanation": {
+      "en": "I'm 30 (years old).",
+      "fr": "I'm 30 (years old)."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh03",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "Can we stop for lunch? I ___ hungry.",
+     "answers": [
+      "am",
+      "'m",
+      "feel"
+     ],
+     "commonWrong": [
+      {
+       "text": "have",
+       "mistake": "be_feelings"
+      },
+      {
+       "text": "has",
+       "mistake": "be_feelings"
+      }
+     ],
+     "explanation": {
+      "en": "Hunger: be hungry.",
+      "fr": "La faim : be hungry."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh04",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ are you? – I'm 40.",
+     "options": [
+      {
+       "text": "How old",
+       "correct": true
+      },
+      {
+       "text": "How many years",
+       "correct": false,
+       "mistake": "be_age"
+      },
+      {
+       "text": "How much years",
+       "correct": false,
+       "mistake": "be_age"
+      },
+      {
+       "text": "What age have",
+       "correct": false,
+       "mistake": "be_age"
+      }
+     ],
+     "explanation": {
+      "en": "Ask How old are you?",
+      "fr": "On demande How old are you?"
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh05",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "You have right, the deadline is Friday.",
+     "answers": [
+      "You're right, the deadline is Friday.",
+      "You are right, the deadline is Friday."
+     ],
+     "mistake": "be_feelings",
+     "explanation": {
+      "en": "Avoir raison = be right.",
+      "fr": "Avoir raison = be right."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Close the window, please. I ___.",
+     "options": [
+      {
+       "text": "am cold",
+       "correct": true
+      },
+      {
+       "text": "have cold",
+       "correct": false,
+       "mistake": "be_feelings"
+      },
+      {
+       "text": "have a cold",
+       "correct": false,
+       "mistake": "be_feelings"
+      },
+      {
+       "text": "have the cold",
+       "correct": false,
+       "mistake": "be_feelings"
+      }
+     ],
+     "explanation": {
+      "en": "Avoir froid = be cold (a cold = un rhume).",
+      "fr": "Avoir froid = be cold (a cold = un rhume)."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh07",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "She ___ afraid of spiders.",
+     "answers": [
+      "is",
+      "'s"
+     ],
+     "commonWrong": [
+      {
+       "text": "has",
+       "mistake": "be_feelings"
+      },
+      {
+       "text": "have",
+       "mistake": "be_feelings"
+      }
+     ],
+     "explanation": {
+      "en": "Avoir peur = be afraid.",
+      "fr": "Avoir peur = be afraid."
+     },
+     "unit": "be_not_have"
+    },
+    {
+     "id": "bh08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Correct the sentence with be.",
+      "fr": "Corrigez la phrase avec be."
+     },
+     "prompt": "Our new manager has 35 years.",
+     "answers": [
+      "Our new manager is 35.",
+      "Our new manager is 35 years old."
+     ],
+     "commonWrong": [
+      {
+       "text": "Our new manager is 35 years.",
+       "mistake": "be_age"
+      },
+      {
+       "text": "Our new manager has 35 years old.",
+       "mistake": "be_age"
+      }
+     ],
+     "explanation": {
+      "en": "be + 35 (years old).",
+      "fr": "be + 35 (years old)."
+     },
+     "unit": "be_not_have"
+    }
+   ]
+  },
+  {
+   "id": "imperatives",
+   "name": {
+    "en": "Open the door, don't touch: imperatives",
+    "fr": "Open the door, don't touch : l'impératif"
+   },
+   "group": "orders",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "The imperative is the base verb with no subject: Open the window. Negative: Don't + base verb. Add please, or use Could you...? to sound polite.",
+    "fr": "L'impératif est la base verbale, sans sujet : Open the window. Négatif : Don't + base verbale. On ajoute please, ou on emploie Could you...? pour être poli."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Affirmative",
+      "fr": "Affirmatif"
+     },
+     "pattern": {
+      "en": "base verb (+ object)",
+      "fr": "base verbale (+ complément)"
+     },
+     "examples": [
+      "Open the window, please.",
+      "Turn left at the bank."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Negative",
+      "fr": "Négatif"
+     },
+     "pattern": {
+      "en": "Don't + base verb",
+      "fr": "Don't + base verbale"
+     },
+     "examples": [
+      "Don't touch that!",
+      "Don't be late."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Emphasis and politeness",
+      "fr": "Insistance et politesse"
+     },
+     "pattern": {
+      "en": "Do + base verb / Please + base verb",
+      "fr": "Do + base verbale / Please + base verbale"
+     },
+     "examples": [
+      "Do sit down.",
+      "Please wait here."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "A bare imperative can sound rude to a colleague: say Could you close the door? or Please close the door. Always and never go first: Always check, Never leave.",
+    "fr": "Un impératif seul peut paraître brusque avec un collègue : dites Could you close the door? ou Please close the door. Always et never se placent en tête : Always check, Never leave."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Instructions",
+      "fr": "Consignes"
+     },
+     "example": "Press the green button."
+    },
+    {
+     "label": {
+      "en": "Directions",
+      "fr": "Itinéraires"
+     },
+     "example": "Go straight on and turn right."
+    },
+    {
+     "label": {
+      "en": "Warnings",
+      "fr": "Mises en garde"
+     },
+     "example": "Be careful!"
+    },
+    {
+     "label": {
+      "en": "Invitations",
+      "fr": "Invitations"
+     },
+     "example": "Come in and have a seat."
+    }
+   ],
+   "signalWords": [
+    "don't",
+    "please",
+    "never",
+    "always",
+    "be careful"
+   ],
+   "frenchTip": {
+    "en": "Ne touche pas = Don't touch (not 'No touch' or 'Not touch'). Sois prudent = Be careful. N'oublie jamais = Never forget. English has one form for tu and vous.",
+    "fr": "Ne touche pas = Don't touch (et non « No touch » ou « Not touch »). Sois prudent = Be careful. N'oublie jamais = Never forget. L'anglais a une seule forme pour tu et vous."
+   },
+   "commonMistakes": [
+    "imperative_form",
+    "imperative_polite"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Ne sois pas en retard'",
+       "fr": "« Ne sois pas en retard »"
+      },
+      "back": "Don't be late."
+     },
+     {
+      "front": {
+       "en": "'Tournez à gauche'",
+       "fr": "« Tournez à gauche »"
+      },
+      "back": "Turn left."
+     },
+     {
+      "front": {
+       "en": "'Entrez, asseyez-vous'",
+       "fr": "« Entrez, asseyez-vous »"
+      },
+      "back": "Come in, sit down."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write the instructions for something you know how to do (a recipe, a machine at work) in six imperatives, two of them with Don't.",
+      "fr": "Écrivez le mode d'emploi de quelque chose que vous savez faire (une recette, une machine au travail) en six impératifs, dont deux avec Don't."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "im01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ the door, please.",
+     "options": [
+      {
+       "text": "Close",
+       "correct": true
+      },
+      {
+       "text": "You close",
+       "correct": false,
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "To close",
+       "correct": false,
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Closing",
+       "correct": false,
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Base verb, no subject.",
+      "fr": "Base verbale, sans sujet."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "___ touch the oven. It's hot!",
+     "answers": [
+      "Don't",
+      "Do not"
+     ],
+     "commonWrong": [
+      {
+       "text": "No",
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Not",
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Negative: Don't + base verb.",
+      "fr": "Négatif : Don't + base verbale."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im03",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Don't to forget your passport.",
+     "answers": [
+      "Don't forget your passport.",
+      "Do not forget your passport."
+     ],
+     "mistake": "imperative_form",
+     "explanation": {
+      "en": "No to after Don't.",
+      "fr": "Pas de to après Don't."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im04",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ careful! The floor is wet.",
+     "options": [
+      {
+       "text": "Be",
+       "correct": true
+      },
+      {
+       "text": "Are",
+       "correct": false,
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Being",
+       "correct": false,
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "You be",
+       "correct": false,
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Imperative of be: Be.",
+      "fr": "Impératif de be : Be."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im05",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "___ (not / be) late for the meeting.",
+     "answers": [
+      "Don't be",
+      "Do not be"
+     ],
+     "commonWrong": [
+      {
+       "text": "Don't",
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Not be",
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Be not",
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Don't be + adjective.",
+      "fr": "Don't be + adjectif."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "To a colleague: '___ the window?'",
+     "options": [
+      {
+       "text": "Could you close",
+       "correct": true
+      },
+      {
+       "text": "Close",
+       "correct": false,
+       "mistake": "imperative_polite"
+      },
+      {
+       "text": "You close",
+       "correct": false,
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Closing",
+       "correct": false,
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Polite request: Could you...?",
+      "fr": "Demande polie : Could you...?"
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im07",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Never you leave your laptop unlocked.",
+     "answers": [
+      "Never leave your laptop unlocked."
+     ],
+     "mistake": "imperative_form",
+     "explanation": {
+      "en": "Never + base verb, no subject.",
+      "fr": "Never + base verbale, sans sujet."
+     },
+     "unit": "imperatives"
+    },
+    {
+     "id": "im08",
+     "type": "transform",
+     "level": "A2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite as an imperative.",
+      "fr": "Réécrivez à l'impératif."
+     },
+     "prompt": "You mustn't park here.",
+     "answers": [
+      "Don't park here.",
+      "Do not park here."
+     ],
+     "commonWrong": [
+      {
+       "text": "No park here.",
+       "mistake": "imperative_form"
+      },
+      {
+       "text": "Not park here.",
+       "mistake": "imperative_form"
+      }
+     ],
+     "explanation": {
+      "en": "Don't + base verb.",
+      "fr": "Don't + base verbale."
+     },
+     "unit": "imperatives"
+    }
+   ]
+  },
+  {
+   "id": "lets_suggestions",
+   "name": {
+    "en": "Let's go, shall we?: suggestions",
+    "fr": "Let's go, shall we? : les suggestions"
+   },
+   "group": "orders",
+   "levels": [
+    "A1",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "To suggest doing something together, use Let's + base verb. Negative: Let's not. Other ways: Shall we...? Why don't we...? How about / What about + -ing?",
+    "fr": "Pour proposer de faire quelque chose ensemble, on emploie Let's + base verbale. Négatif : Let's not. Autres tournures : Shall we...? Why don't we...? How about / What about + -ing ?"
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Let's",
+      "fr": "Let's"
+     },
+     "pattern": {
+      "en": "Let's + base verb",
+      "fr": "Let's + base verbale"
+     },
+     "examples": [
+      "Let's take a break."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Let's not",
+      "fr": "Let's not"
+     },
+     "pattern": {
+      "en": "Let's not + base verb",
+      "fr": "Let's not + base verbale"
+     },
+     "examples": [
+      "Let's not argue about it."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Other suggestions",
+      "fr": "Autres suggestions"
+     },
+     "pattern": {
+      "en": "Shall we / Why don't we + base verb? · How about / What about + -ing?",
+      "fr": "Shall we / Why don't we + base verbale ? · How about / What about + -ing ?"
+     },
+     "examples": [
+      "Shall we start?",
+      "How about ordering pizza?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Let's includes you and the listener. Let me means allow me / I'll do it: Let me help you. Add shall we? for a friendly tag: Let's go, shall we?",
+    "fr": "Let's vous inclut, vous et la personne à qui vous parlez. Let me veut dire laisse-moi / je m'en occupe : Let me help you. On ajoute shall we? pour une touche amicale : Let's go, shall we?"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Plans with friends",
+      "fr": "Projets entre amis"
+     },
+     "example": "Let's meet at eight."
+    },
+    {
+     "label": {
+      "en": "Meetings",
+      "fr": "Réunions"
+     },
+     "example": "Shall we move on to the next point?"
+    },
+    {
+     "label": {
+      "en": "Ideas",
+      "fr": "Idées"
+     },
+     "example": "Why don't we ask the client?"
+    },
+    {
+     "label": {
+      "en": "Offers",
+      "fr": "Propositions d'aide"
+     },
+     "example": "Let me carry that for you."
+    }
+   ],
+   "signalWords": [
+    "let's",
+    "let's not",
+    "shall we",
+    "why don't we",
+    "how about"
+   ],
+   "frenchTip": {
+    "en": "Allons-y = Let's go. Et si on commandait une pizza ? = How about ordering pizza? / Why don't we order pizza? Laisse-moi t'aider = Let me help you.",
+    "fr": "Allons-y = Let's go. Et si on commandait une pizza ? = How about ordering pizza? / Why don't we order pizza? Laisse-moi t'aider = Let me help you."
+   },
+   "commonMistakes": [
+    "lets_form",
+    "suggestion_forms"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Allons-y'",
+       "fr": "« Allons-y »"
+      },
+      "back": "Let's go."
+     },
+     {
+      "front": {
+       "en": "'Ne nous disputons pas'",
+       "fr": "« Ne nous disputons pas »"
+      },
+      "back": "Let's not argue."
+     },
+     {
+      "front": {
+       "en": "'Et si on faisait une pause ?'",
+       "fr": "« Et si on faisait une pause ? »"
+      },
+      "back": "Why don't we take a break?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Plan a team lunch or a weekend with friends in five suggestions, using Let's, Let's not, Shall we, Why don't we and How about.",
+      "fr": "Organisez un déjeuner d'équipe ou un week-end entre amis en cinq suggestions, avec Let's, Let's not, Shall we, Why don't we et How about."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ls01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I'm tired. ___ a break.",
+     "options": [
+      {
+       "text": "Let's take",
+       "correct": true
+      },
+      {
+       "text": "Let's to take",
+       "correct": false,
+       "mistake": "lets_form"
+      },
+      {
+       "text": "Let's taking",
+       "correct": false,
+       "mistake": "lets_form"
+      },
+      {
+       "text": "Let's we take",
+       "correct": false,
+       "mistake": "lets_form"
+      }
+     ],
+     "explanation": {
+      "en": "Let's + base verb.",
+      "fr": "Let's + base verbale."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls02",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "It's late. Let's ___ (not / wait) for the bus. Let's get a taxi.",
+     "answers": [
+      "not wait"
+     ],
+     "commonWrong": [
+      {
+       "text": "don't wait",
+       "mistake": "lets_form"
+      },
+      {
+       "text": "no wait",
+       "mistake": "lets_form"
+      },
+      {
+       "text": "not to wait",
+       "mistake": "lets_form"
+      }
+     ],
+     "explanation": {
+      "en": "Let's not + base verb.",
+      "fr": "Let's not + base verbale."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "How about ___ to the cinema tonight?",
+     "options": [
+      {
+       "text": "going",
+       "correct": true
+      },
+      {
+       "text": "go",
+       "correct": false,
+       "mistake": "suggestion_forms"
+      },
+      {
+       "text": "to go",
+       "correct": false,
+       "mistake": "suggestion_forms"
+      },
+      {
+       "text": "we go",
+       "correct": false,
+       "mistake": "suggestion_forms"
+      }
+     ],
+     "explanation": {
+      "en": "How about + -ing.",
+      "fr": "How about + -ing."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls04",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "Why don't we to ask the client?",
+     "answers": [
+      "Why don't we ask the client?"
+     ],
+     "mistake": "suggestion_forms",
+     "explanation": {
+      "en": "Why don't we + base verb.",
+      "fr": "Why don't we + base verbale."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ move on to the next point?",
+     "options": [
+      {
+       "text": "Shall we",
+       "correct": true
+      },
+      {
+       "text": "Let's we",
+       "correct": false,
+       "mistake": "lets_form"
+      },
+      {
+       "text": "How about",
+       "correct": false,
+       "mistake": "suggestion_forms"
+      },
+      {
+       "text": "Why we don't",
+       "correct": false,
+       "mistake": "suggestion_forms"
+      }
+     ],
+     "explanation": {
+      "en": "Shall we + base verb?",
+      "fr": "Shall we + base verbale ?"
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls06",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "That bag looks heavy. Let ___ help you.",
+     "answers": [
+      "me"
+     ],
+     "commonWrong": [
+      {
+       "text": "I",
+       "mistake": "lets_form"
+      },
+      {
+       "text": "my",
+       "mistake": "lets_form"
+      }
+     ],
+     "explanation": {
+      "en": "Offer: Let me + base verb.",
+      "fr": "Proposition : Let me + base verbale."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls07",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with Let's.",
+      "fr": "Réécrivez avec Let's."
+     },
+     "prompt": "Why don't we eat out tonight?",
+     "answers": [
+      "Let's eat out tonight."
+     ],
+     "commonWrong": [
+      {
+       "text": "Let's eating out tonight.",
+       "mistake": "lets_form"
+      },
+      {
+       "text": "Let's to eat out tonight.",
+       "mistake": "lets_form"
+      }
+     ],
+     "explanation": {
+      "en": "Let's + base verb.",
+      "fr": "Let's + base verbale."
+     },
+     "unit": "lets_suggestions"
+    },
+    {
+     "id": "ls08",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "What about to start with the budget?",
+     "answers": [
+      "What about starting with the budget?",
+      "How about starting with the budget?"
+     ],
+     "mistake": "suggestion_forms",
+     "explanation": {
+      "en": "What about + -ing.",
+      "fr": "What about + -ing."
+     },
+     "unit": "lets_suggestions"
+    }
+   ]
+  },
+  {
+   "id": "exclamations",
+   "name": {
+    "en": "What a day! How kind!: exclamations",
+    "fr": "What a day! How kind! : les exclamations"
+   },
+   "group": "orders",
+   "levels": [
+    "A2",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "What a + (adjective) + singular noun! What + (adjective) + plural or uncountable noun! How + adjective or adverb! So + adjective and such (a) + noun also add emphasis.",
+    "fr": "What a + (adjectif) + nom singulier ! What + (adjectif) + nom pluriel ou indénombrable ! How + adjectif ou adverbe ! So + adjectif et such (a) + nom renforcent aussi."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "What",
+      "fr": "What"
+     },
+     "pattern": {
+      "en": "What a/an + (adjective) + singular noun! · What + (adjective) + plural / uncountable noun!",
+      "fr": "What a/an + (adjectif) + nom singulier ! · What + (adjectif) + nom pluriel / indénombrable !"
+     },
+     "examples": [
+      "What a nice day!",
+      "What beautiful weather!"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "How",
+      "fr": "How"
+     },
+     "pattern": {
+      "en": "How + adjective / adverb (+ subject + verb)!",
+      "fr": "How + adjectif / adverbe (+ sujet + verbe) !"
+     },
+     "examples": [
+      "How kind!",
+      "How fast she runs!"
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "So and such",
+      "fr": "So et such"
+     },
+     "pattern": {
+      "en": "so + adjective · such (a) + (adjective) + noun",
+      "fr": "so + adjectif · such (a) + (adjectif) + nom"
+     },
+     "examples": [
+      "It's so hot!",
+      "It's such a long way!"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "weather, advice, news, information and work are uncountable: What awful weather! (not What an awful weather!). No a with plurals: What nice people!",
+    "fr": "weather, advice, news, information et work sont indénombrables : What awful weather! (et non « What an awful weather! »). Pas de a au pluriel : What nice people!"
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Reacting",
+      "fr": "Réagir"
+     },
+     "example": "What a surprise!"
+    },
+    {
+     "label": {
+      "en": "Compliments",
+      "fr": "Compliments"
+     },
+     "example": "How kind of you!"
+    },
+    {
+     "label": {
+      "en": "Complaints",
+      "fr": "Plaintes"
+     },
+     "example": "What terrible service!"
+    },
+    {
+     "label": {
+      "en": "Stories",
+      "fr": "Récits"
+     },
+     "example": "It was such a funny film!"
+    }
+   ],
+   "signalWords": [
+    "what a",
+    "what",
+    "how",
+    "so",
+    "such a"
+   ],
+   "frenchTip": {
+    "en": "Quelle belle journée ! = What a beautiful day! Quel temps ! = What weather! (no a). Comme c'est gentil ! = How kind! Il fait tellement chaud = It's so hot.",
+    "fr": "Quelle belle journée ! = What a beautiful day! Quel temps ! = What weather! (sans a). Comme c'est gentil ! = How kind! Il fait tellement chaud = It's so hot."
+   },
+   "commonMistakes": [
+    "what_a_how",
+    "so_such"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Quelle surprise !'",
+       "fr": "« Quelle surprise ! »"
+      },
+      "back": "What a surprise!"
+     },
+     {
+      "front": {
+       "en": "'Quel temps affreux !'",
+       "fr": "« Quel temps affreux ! »"
+      },
+      "back": "What awful weather!"
+     },
+     {
+      "front": {
+       "en": "'Comme c'est gentil !'",
+       "fr": "« Comme c'est gentil ! »"
+      },
+      "back": "How kind!"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five reactions you could use this week: a surprise, a compliment, a complaint about the weather, and two with so or such.",
+      "fr": "Écrivez cinq réactions que vous pourriez employer cette semaine : une surprise, un compliment, une plainte sur la météo, et deux avec so ou such."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ex01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "___ beautiful day!",
+     "options": [
+      {
+       "text": "What a",
+       "correct": true
+      },
+      {
+       "text": "How a",
+       "correct": false,
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "What",
+       "correct": false,
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "So a",
+       "correct": false,
+       "mistake": "so_such"
+      }
+     ],
+     "explanation": {
+      "en": "Singular noun: What a.",
+      "fr": "Nom singulier : What a."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex02",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "What a terrible weather!",
+     "answers": [
+      "What terrible weather!"
+     ],
+     "mistake": "what_a_how",
+     "explanation": {
+      "en": "weather is uncountable: no a.",
+      "fr": "weather est indénombrable : pas de a."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex03",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "You brought flowers? ___ kind of you!",
+     "answers": [
+      "How"
+     ],
+     "commonWrong": [
+      {
+       "text": "What",
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "What a",
+       "mistake": "what_a_how"
+      }
+     ],
+     "explanation": {
+      "en": "Adjective alone: How.",
+      "fr": "Adjectif seul : How."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It was ___ that we stayed inside.",
+     "options": [
+      {
+       "text": "such bad weather",
+       "correct": true
+      },
+      {
+       "text": "such a bad weather",
+       "correct": false,
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "so bad weather",
+       "correct": false,
+       "mistake": "so_such"
+      },
+      {
+       "text": "so a bad weather",
+       "correct": false,
+       "mistake": "so_such"
+      }
+     ],
+     "explanation": {
+      "en": "such + uncountable noun, no a.",
+      "fr": "such + nom indénombrable, sans a."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex05",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The film was ___ boring that I fell asleep.",
+     "answers": [
+      "so"
+     ],
+     "commonWrong": [
+      {
+       "text": "such",
+       "mistake": "so_such"
+      },
+      {
+       "text": "such a",
+       "mistake": "so_such"
+      }
+     ],
+     "explanation": {
+      "en": "so + adjective.",
+      "fr": "so + adjectif."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex06",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "___ useful advice!",
+     "options": [
+      {
+       "text": "What",
+       "correct": true
+      },
+      {
+       "text": "What a",
+       "correct": false,
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "How",
+       "correct": false,
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "How a",
+       "correct": false,
+       "mistake": "what_a_how"
+      }
+     ],
+     "explanation": {
+      "en": "advice is uncountable: What.",
+      "fr": "advice est indénombrable : What."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex07",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with What.",
+      "fr": "Réécrivez avec What."
+     },
+     "prompt": "The people here are so friendly!",
+     "answers": [
+      "What friendly people!",
+      "What friendly people they are!"
+     ],
+     "commonWrong": [
+      {
+       "text": "What a friendly people!",
+       "mistake": "what_a_how"
+      },
+      {
+       "text": "How friendly people!",
+       "mistake": "what_a_how"
+      }
+     ],
+     "explanation": {
+      "en": "Plural noun: What, no a.",
+      "fr": "Nom pluriel : What, sans a."
+     },
+     "unit": "exclamations"
+    },
+    {
+     "id": "ex08",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "How a great presentation!",
+     "answers": [
+      "What a great presentation!"
+     ],
+     "mistake": "what_a_how",
+     "explanation": {
+      "en": "Noun: What a, not How a.",
+      "fr": "Nom : What a, et non How a."
+     },
+     "unit": "exclamations"
+    }
+   ]
+  }
+ ]
+}

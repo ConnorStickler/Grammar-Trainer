@@ -1,0 +1,2755 @@
+{
+ "meta": {
+  "topic": "phrasal",
+  "title": {
+   "en": "English phrasal verbs: content bank",
+   "fr": "Les verbes à particule en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A1",
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "form": {
+    "en": "How phrasal verbs work",
+    "fr": "Le fonctionnement des verbes à particule"
+   },
+   "use": {
+    "en": "Phrasal verbs in use",
+    "fr": "Les verbes à particule en situation"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_phrasal' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 7,
+   "items": 56,
+   "mistakes": 17,
+   "byLevel": {
+    "A1": 2,
+    "A2": 7,
+    "B1": 21,
+    "B2": 18,
+    "C1": 8
+   },
+   "byType": {
+    "mcq": 22,
+    "fix": 12,
+    "gap": 15,
+    "transform": 7
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_phrasal": {
+   "en": "Check both parts: the verb and the particle (up, out, off, on...). Changing the particle changes the meaning: look up (in a dictionary), look after (take care of), look for (search).",
+   "fr": "Vérifiez les deux parties : le verbe et la particule (up, out, off, on...). Changer la particule change le sens : look up (chercher dans un dictionnaire), look after (s'occuper de), look for (chercher)."
+  },
+  "pronoun_position": {
+   "en": "With separable verbs, a pronoun (it, them, him, her) MUST go between the verb and the particle: turn it off, pick them up. Not 'turn off it'. A noun can go either side: turn off the light / turn the light off.",
+   "fr": "Avec les verbes séparables, un pronom (it, them, him, her) se place OBLIGATOIREMENT entre le verbe et la particule : turn it off, pick them up. Pas « turn off it ». Un nom peut se placer avant ou après : turn off the light / turn the light off."
+  },
+  "inseparable_split": {
+   "en": "Some phrasal verbs can't be split: the object always comes after the particle. Look after the children, look after them (not 'look them after'). Others: get over, run into, come across, look for, deal with.",
+   "fr": "Certains verbes à particule sont inséparables : le complément vient toujours après la particule. Look after the children, look after them (et non « look them after »). Autres : get over, run into, come across, look for, deal with."
+  },
+  "three_part": {
+   "en": "Three-part verbs keep all three words together, object at the end: get on with, put up with, come up with, run out of, look forward to, catch up with. I can't put up with the noise.",
+   "fr": "Les verbes en trois parties gardent les trois mots ensemble, complément à la fin : get on with, put up with, come up with, run out of, look forward to, catch up with. I can't put up with the noise."
+  },
+  "forward_to_ing": {
+   "en": "In look forward to, to is a preposition: follow it with a noun or -ing, not the base verb. I look forward to hearing from you (not 'to hear').",
+   "fr": "Dans look forward to, to est une préposition : on le fait suivre d'un nom ou de -ing, pas de la base verbale. I look forward to hearing from you (et non « to hear »)."
+  },
+  "particle_up": {
+   "en": "Up often means completely or more: use up, eat up, fill up, tidy up, speed up. It can also mean appear or start: come up, set up, turn up (arrive).",
+   "fr": "Up signifie souvent complètement ou davantage : use up, eat up, fill up, tidy up, speed up. Il peut aussi signifier apparaître ou commencer : come up, set up, turn up (arriver)."
+  },
+  "particle_out": {
+   "en": "Out often means to the end, gone, or discovered: run out (none left), sell out, find out (discover), work out (solve), point out (show), fill out (a form).",
+   "fr": "Out signifie souvent jusqu'au bout, épuisé, ou découvert : run out (ne plus en avoir), sell out, find out (découvrir), work out (résoudre), point out (signaler), fill out (un formulaire)."
+  },
+  "particle_off": {
+   "en": "Off often means leaving, stopping or cancelling: set off (leave), take off (leave the ground), switch off, call off (cancel), put off (postpone), lay off (dismiss).",
+   "fr": "Off signifie souvent partir, arrêter ou annuler : set off (partir), take off (décoller), switch off, call off (annuler), put off (reporter), lay off (licencier)."
+  },
+  "put_off": {
+   "en": "Put off = postpone (reporter): They put off the meeting until Friday. Call off = cancel (annuler). Put off + -ing: Stop putting off calling her.",
+   "fr": "Put off = reporter : They put off the meeting until Friday. Call off = annuler. Put off + -ing : Stop putting off calling her."
+  },
+  "turn_down": {
+   "en": "Turn down = refuse an offer or reduce the volume: She turned down the job. Turn the music down. Turn up = increase, or arrive. Turn off = switch off.",
+   "fr": "Turn down = refuser une offre ou baisser le volume : She turned down the job. Turn the music down. Turn up = augmenter, ou arriver. Turn off = éteindre."
+  },
+  "find_out": {
+   "en": "Find out = discover information you didn't know (apprendre, découvrir): I found out that the meeting was cancelled. Not 'I knew that' for a new discovery.",
+   "fr": "Find out = découvrir, apprendre une information : I found out that the meeting was cancelled. Pas « I knew that » pour une information nouvelle."
+  },
+  "give_up": {
+   "en": "Give up = stop doing something, or stop trying (abandonner, arrêter): I gave up smoking. Don't give up! Followed by a noun or -ing.",
+   "fr": "Give up = arrêter, abandonner : I gave up smoking. Don't give up! Suivi d'un nom ou de -ing."
+  },
+  "people_verbs": {
+   "en": "Get on (well) with = have a good relationship. Fall out (with) = argue and stop being friends. Make up = become friends again. Bring up = raise a child, or mention a topic. Look up to = admire.",
+   "fr": "Get on (well) with = bien s'entendre avec. Fall out (with) = se brouiller. Make up = se réconcilier. Bring up = élever un enfant, ou aborder un sujet. Look up to = admirer."
+  },
+  "carry_on": {
+   "en": "Carry on / go on = continue, followed by -ing or with + noun: Carry on working. Go on with your story. Go on to + verb = do something next.",
+   "fr": "Carry on / go on = continuer, suivis de -ing ou de with + nom : Carry on working. Go on with your story. Go on to + verbe = passer à autre chose ensuite."
+  },
+  "register": {
+   "en": "Phrasal verbs are more informal than one-word verbs. In formal writing, prefer: postpone (put off), cancel (call off), discover (find out), continue (carry on), tolerate (put up with), investigate (look into).",
+   "fr": "Les verbes à particule sont plus familiers que leurs équivalents en un mot. À l'écrit soutenu, préférez : postpone (put off), cancel (call off), discover (find out), continue (carry on), tolerate (put up with), investigate (look into)."
+  },
+  "multiple_meanings": {
+   "en": "Many phrasal verbs have several meanings: take off (a plane leaves / remove clothes / become successful), pick up (lift / collect someone / learn informally), make up (invent / become friends again).",
+   "fr": "Beaucoup de verbes à particule ont plusieurs sens : take off (décoller / enlever un vêtement / décoller, réussir), pick up (ramasser / aller chercher quelqu'un / apprendre sur le tas), make up (inventer / se réconcilier)."
+  },
+  "french_literal": {
+   "en": "Don't translate word by word from French. Monter dans le bus = get on the bus; descendre = get off; essayer un vêtement = try on; mettre = put on; enlever = take off; chercher un mot = look up.",
+   "fr": "Ne traduisez pas mot à mot depuis le français. Monter dans le bus = get on the bus ; descendre = get off ; essayer un vêtement = try on ; mettre = put on ; enlever = take off ; chercher un mot = look up."
+  }
+ },
+ "units": [
+  {
+   "id": "separable_verbs",
+   "name": {
+    "en": "Turn it off: separable verbs",
+    "fr": "Turn it off : les verbes séparables"
+   },
+   "group": "form",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Many phrasal verbs can be split. A noun can go before or after the particle, but a pronoun must go in the middle: turn the light off, turn off the light, turn it off.",
+    "fr": "Beaucoup de verbes à particule sont séparables. Un nom peut se placer avant ou après la particule, mais un pronom se place obligatoirement au milieu : turn the light off, turn off the light, turn it off."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Noun: either side",
+      "fr": "Nom : des deux côtés"
+     },
+     "pattern": {
+      "en": "verb + particle + noun · verb + noun + particle",
+      "fr": "verbe + particule + nom · verbe + nom + particule"
+     },
+     "examples": [
+      "Turn off the light. / Turn the light off.",
+      "Can you pick up the kids?"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Pronoun: in the middle",
+      "fr": "Pronom : au milieu"
+     },
+     "pattern": {
+      "en": "verb + it / them / him / her + particle",
+      "fr": "verbe + it / them / him / her + particule"
+     },
+     "examples": [
+      "Turn it off.",
+      "I'll pick them up at five."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Long object: after",
+      "fr": "Complément long : après"
+     },
+     "pattern": {
+      "en": "verb + particle + long noun phrase",
+      "fr": "verbe + particule + groupe nominal long"
+     },
+     "examples": [
+      "Please fill in the form on the second page."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Common separable verbs: turn on / off, put on, take off, pick up, fill in, write down, give back, throw away, switch off, try on.",
+    "fr": "Verbes séparables courants : turn on / off, put on, take off, pick up, fill in, write down, give back, throw away, switch off, try on."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Instructions",
+      "fr": "Consignes"
+     },
+     "example": "Write it down."
+    },
+    {
+     "label": {
+      "en": "Clothes",
+      "fr": "Vêtements"
+     },
+     "example": "Try it on before you buy it."
+    },
+    {
+     "label": {
+      "en": "Devices",
+      "fr": "Appareils"
+     },
+     "example": "Switch your phone off, please."
+    },
+    {
+     "label": {
+      "en": "Giving things back",
+      "fr": "Rendre"
+     },
+     "example": "I'll give it back tomorrow."
+    }
+   ],
+   "signalWords": [
+    "turn on",
+    "turn off",
+    "put on",
+    "pick up",
+    "fill in",
+    "write down",
+    "give back"
+   ],
+   "frenchTip": {
+    "en": "Éteins-le = turn it off (it in the middle). Mets-le = put it on. Remplis-le = fill it in. Note: one particle, not two words to translate separately.",
+    "fr": "Éteins-le = turn it off (it au milieu). Mets-le = put it on. Remplis-le = fill it in. La particule fait partie du verbe : on ne traduit pas mot à mot."
+   },
+   "commonMistakes": [
+    "pronoun_position",
+    "french_literal"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Éteins-la (la lumière).'",
+       "fr": "« Éteins-la (la lumière). »"
+      },
+      "back": "Turn it off."
+     },
+     {
+      "front": {
+       "en": "'Note-le.'",
+       "fr": "« Note-le. »"
+      },
+      "back": "Write it down."
+     },
+     {
+      "front": {
+       "en": "'Essaie-le.'",
+       "fr": "« Essaie-le. »"
+      },
+      "back": "Try it on."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write five instructions for a new colleague with separable verbs, once with a noun and once with it.",
+      "fr": "Écrivez cinq consignes pour un nouveau collègue avec des verbes séparables, une fois avec un nom et une fois avec it."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "sp01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "It's dark in here. Can you turn ___?",
+     "options": [
+      {
+       "text": "the light on",
+       "correct": true
+      },
+      {
+       "text": "on it",
+       "correct": false,
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "the light",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "it the light on",
+       "correct": false,
+       "mistake": "pronoun_position"
+      }
+     ],
+     "explanation": {
+      "en": "Noun before or after on: the light on.",
+      "fr": "Nom avant ou après on : the light on."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp02",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "The music is too loud. Turn down it, please.",
+     "answers": [
+      "The music is too loud. Turn it down, please."
+     ],
+     "mistake": "pronoun_position",
+     "explanation": {
+      "en": "Pronoun in the middle: turn it down.",
+      "fr": "Pronom au milieu : turn it down."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp03",
+     "type": "gap",
+     "level": "A2",
+     "context": "work",
+     "prompt": "This is your password. Write ___ (it / down) somewhere safe.",
+     "answers": [
+      "it down"
+     ],
+     "commonWrong": [
+      {
+       "text": "down it",
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "it",
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "down",
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "write + it + down.",
+      "fr": "write + it + down."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Those jeans look nice. Why don't you ___?",
+     "options": [
+      {
+       "text": "try them on",
+       "correct": true
+      },
+      {
+       "text": "try on them",
+       "correct": false,
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "try them",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "test them on",
+       "correct": false,
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "try on (essayer), pronoun in the middle.",
+      "fr": "try on (essayer), pronom au milieu."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp05",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Please ___ (fill / in) the form and send it back.",
+     "answers": [
+      "fill in",
+      "fill out"
+     ],
+     "commonWrong": [
+      {
+       "text": "fill",
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "complete in",
+       "mistake": "french_literal"
+      },
+      {
+       "text": "fill up",
+       "mistake": "particle_up"
+      }
+     ],
+     "explanation": {
+      "en": "fill in / fill out a form.",
+      "fr": "fill in / fill out un formulaire."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp06",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I borrowed your book. I'll give back it tomorrow.",
+     "answers": [
+      "I borrowed your book. I'll give it back tomorrow."
+     ],
+     "mistake": "pronoun_position",
+     "explanation": {
+      "en": "give + it + back.",
+      "fr": "give + it + back."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "It's cold. ___ your coat.",
+     "options": [
+      {
+       "text": "Put on",
+       "correct": true
+      },
+      {
+       "text": "Put",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "Put it on your coat",
+       "correct": false,
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "Wear on",
+       "correct": false,
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "mettre un vêtement = put on.",
+      "fr": "mettre un vêtement = put on."
+     },
+     "unit": "separable_verbs"
+    },
+    {
+     "id": "sp08",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Replace 'the kids' with a pronoun.",
+      "fr": "Remplacez « the kids » par un pronom."
+     },
+     "prompt": "Can you pick up the kids after school?",
+     "answers": [
+      "Can you pick them up after school?"
+     ],
+     "commonWrong": [
+      {
+       "text": "Can you pick up them after school?",
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "Can you pick up they after school?",
+       "mistake": "pronoun_position"
+      }
+     ],
+     "explanation": {
+      "en": "Pronoun in the middle: pick them up.",
+      "fr": "Pronom au milieu : pick them up."
+     },
+     "unit": "separable_verbs"
+    }
+   ]
+  },
+  {
+   "id": "inseparable_verbs",
+   "name": {
+    "en": "Look after, look forward to: inseparable verbs",
+    "fr": "Look after, look forward to : les verbes inséparables"
+   },
+   "group": "form",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Some phrasal verbs can't be split: the object, even a pronoun, goes after the particle (look after them). Three-part verbs keep all three words together (put up with it).",
+    "fr": "Certains verbes à particule sont inséparables : le complément, même un pronom, se place après la particule (look after them). Les verbes en trois parties gardent leurs trois mots ensemble (put up with it)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Two parts, not split",
+      "fr": "Deux parties, inséparables"
+     },
+     "pattern": {
+      "en": "verb + particle + object (also pronouns)",
+      "fr": "verbe + particule + complément (pronoms compris)"
+     },
+     "examples": [
+      "Who looks after the children?",
+      "I ran into her at the station."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Three parts",
+      "fr": "Trois parties"
+     },
+     "pattern": {
+      "en": "verb + particle + preposition + object",
+      "fr": "verbe + particule + préposition + complément"
+     },
+     "examples": [
+      "I can't put up with this noise.",
+      "We've run out of paper."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "look forward to + -ing",
+      "fr": "look forward to + -ing"
+     },
+     "pattern": {
+      "en": "look forward to + noun / -ing",
+      "fr": "look forward to + nom / -ing"
+     },
+     "examples": [
+      "I look forward to hearing from you."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Inseparable: look after, look for, get over, run into, come across, deal with. Three-part: get on with, put up with, come up with, run out of, catch up with, look forward to.",
+    "fr": "Inséparables : look after, look for, get over, run into, come across, deal with. En trois parties : get on with, put up with, come up with, run out of, catch up with, look forward to."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Taking care",
+      "fr": "Prendre soin"
+     },
+     "example": "My mum looks after the kids on Wednesdays."
+    },
+    {
+     "label": {
+      "en": "Problems",
+      "fr": "Problèmes"
+     },
+     "example": "I'll deal with it tomorrow."
+    },
+    {
+     "label": {
+      "en": "Running short",
+      "fr": "Manquer"
+     },
+     "example": "We've run out of milk."
+    },
+    {
+     "label": {
+      "en": "Formal emails",
+      "fr": "E-mails soutenus"
+     },
+     "example": "I look forward to meeting you."
+    }
+   ],
+   "signalWords": [
+    "look after",
+    "deal with",
+    "run into",
+    "put up with",
+    "run out of",
+    "look forward to"
+   ],
+   "frenchTip": {
+    "en": "S'occuper de = look after (not 'occupy'). Supporter quelque chose = put up with (support = soutenir). J'ai hâte de vous voir = I look forward to seeing you.",
+    "fr": "S'occuper de = look after (et non « occupy »). Supporter quelque chose = put up with (support = soutenir). J'ai hâte de vous voir = I look forward to seeing you."
+   },
+   "commonMistakes": [
+    "inseparable_split",
+    "three_part",
+    "forward_to_ing"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je m'occupe des enfants.'",
+       "fr": "« Je m'occupe des enfants. »"
+      },
+      "back": "I look after the children."
+     },
+     {
+      "front": {
+       "en": "'On n'a plus de lait.'",
+       "fr": "« On n'a plus de lait. »"
+      },
+      "back": "We've run out of milk."
+     },
+     {
+      "front": {
+       "en": "'Au plaisir de vous lire.'",
+       "fr": "« Au plaisir de vous lire. »"
+      },
+      "back": "I look forward to hearing from you."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write an email ending with look forward to, and two sentences about problems with deal with and put up with.",
+      "fr": "Écrivez la fin d'un e-mail avec look forward to, et deux phrases sur des problèmes avec deal with et put up with."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "in01",
+     "type": "fix",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "My grandmother looks the kids after on Wednesdays.",
+     "answers": [
+      "My grandmother looks after the kids on Wednesdays."
+     ],
+     "mistake": "inseparable_split",
+     "explanation": {
+      "en": "look after cannot be split.",
+      "fr": "look after est inséparable."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I look forward to ___ from you.",
+     "options": [
+      {
+       "text": "hearing",
+       "correct": true
+      },
+      {
+       "text": "hear",
+       "correct": false,
+       "mistake": "forward_to_ing"
+      },
+      {
+       "text": "to hear",
+       "correct": false,
+       "mistake": "forward_to_ing"
+      },
+      {
+       "text": "heard",
+       "correct": false,
+       "mistake": "forward_to_ing"
+      }
+     ],
+     "explanation": {
+      "en": "look forward to + -ing.",
+      "fr": "look forward to + -ing."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in03",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We've run ___ (out / of) milk. Can you buy some?",
+     "answers": [
+      "out of"
+     ],
+     "commonWrong": [
+      {
+       "text": "out",
+       "mistake": "three_part"
+      },
+      {
+       "text": "of",
+       "mistake": "three_part"
+      },
+      {
+       "text": "off",
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "run out of + noun.",
+      "fr": "run out of + nom."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Don't worry about the complaint. I'll deal ___.",
+     "options": [
+      {
+       "text": "with it",
+       "correct": true
+      },
+      {
+       "text": "it with",
+       "correct": false,
+       "mistake": "inseparable_split"
+      },
+      {
+       "text": "it",
+       "correct": false,
+       "mistake": "inseparable_split"
+      },
+      {
+       "text": "with",
+       "correct": false,
+       "mistake": "inseparable_split"
+      }
+     ],
+     "explanation": {
+      "en": "deal with + it, never split.",
+      "fr": "deal with + it, jamais séparé."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "I can't put ___ (up / with) this noise any longer!",
+     "answers": [
+      "up with"
+     ],
+     "commonWrong": [
+      {
+       "text": "up",
+       "mistake": "three_part"
+      },
+      {
+       "text": "with",
+       "mistake": "three_part"
+      },
+      {
+       "text": "up this noise with",
+       "mistake": "three_part"
+      }
+     ],
+     "explanation": {
+      "en": "put up with = tolerate.",
+      "fr": "put up with = supporter, tolérer."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in06",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "It took her months to get it over.",
+     "answers": [
+      "It took her months to get over it."
+     ],
+     "mistake": "inseparable_split",
+     "explanation": {
+      "en": "get over + it.",
+      "fr": "get over + it."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We need someone who can come ___ new ideas.",
+     "options": [
+      {
+       "text": "up with",
+       "correct": true
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "three_part"
+      },
+      {
+       "text": "with",
+       "correct": false,
+       "mistake": "three_part"
+      },
+      {
+       "text": "out with",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "come up with = think of an idea.",
+      "fr": "come up with = trouver une idée."
+     },
+     "unit": "inseparable_verbs"
+    },
+    {
+     "id": "in08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'look forward to'.",
+      "fr": "Réécrivez avec « look forward to »."
+     },
+     "prompt": "I'm excited that I will meet the team next week.",
+     "answers": [
+      "I look forward to meeting the team next week.",
+      "I'm looking forward to meeting the team next week.",
+      "I am looking forward to meeting the team next week."
+     ],
+     "commonWrong": [
+      {
+       "text": "I look forward to meet the team next week.",
+       "mistake": "forward_to_ing"
+      },
+      {
+       "text": "I look forward meeting the team next week.",
+       "mistake": "forward_to_ing"
+      }
+     ],
+     "explanation": {
+      "en": "look forward to + -ing.",
+      "fr": "look forward to + -ing."
+     },
+     "unit": "inseparable_verbs"
+    }
+   ]
+  },
+  {
+   "id": "particle_meanings",
+   "name": {
+    "en": "What up, out and off add",
+    "fr": "Le sens de up, out et off"
+   },
+   "group": "form",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Particles often carry a meaning you can learn: up = completely or more, out = to the end, gone or discovered, off = leaving, stopping or cancelling.",
+    "fr": "Les particules ont souvent un sens qu'on peut apprendre : up = complètement ou davantage, out = jusqu'au bout, épuisé ou découvert, off = partir, arrêter ou annuler."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "up",
+      "fr": "up"
+     },
+     "pattern": {
+      "en": "completely / more: use up, fill up, tidy up, speed up",
+      "fr": "complètement / davantage : use up, fill up, tidy up, speed up"
+     },
+     "examples": [
+      "We've used up all the paper.",
+      "Can you speed up a bit?"
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "out",
+      "fr": "out"
+     },
+     "pattern": {
+      "en": "to the end / gone / discovered: run out, sell out, find out, work out",
+      "fr": "jusqu'au bout / épuisé / découvert : run out, sell out, find out, work out"
+     },
+     "examples": [
+      "The tickets sold out in an hour.",
+      "I found out the truth."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "off",
+      "fr": "off"
+     },
+     "pattern": {
+      "en": "leave / stop / cancel: set off, take off, switch off, call off",
+      "fr": "partir / arrêter / annuler : set off, take off, switch off, call off"
+     },
+     "examples": [
+      "We set off at six.",
+      "The match was called off."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "These are tendencies, not rules: learn each verb with an example. Other useful particles: down = less (cut down, slow down), on = continue (carry on, go on).",
+    "fr": "Ce sont des tendances, pas des règles : apprenez chaque verbe avec un exemple. Autres particules utiles : down = moins (cut down, slow down), on = continuer (carry on, go on)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Finishing something",
+      "fr": "Terminer quelque chose"
+     },
+     "example": "Eat up your vegetables!"
+    },
+    {
+     "label": {
+      "en": "Discovering",
+      "fr": "Découvrir"
+     },
+     "example": "Did you find out why?"
+    },
+    {
+     "label": {
+      "en": "Starting a journey",
+      "fr": "Partir en voyage"
+     },
+     "example": "The plane took off late."
+    },
+    {
+     "label": {
+      "en": "Cancelling",
+      "fr": "Annuler"
+     },
+     "example": "They called off the strike."
+    }
+   ],
+   "signalWords": [
+    "up",
+    "out",
+    "off",
+    "down",
+    "on"
+   ],
+   "frenchTip": {
+    "en": "Annuler = call off; reporter = put off; partir (en voyage) = set off; découvrir = find out; résoudre = work out; épuisé (billets) = sold out.",
+    "fr": "Annuler = call off ; reporter = put off ; partir (en voyage) = set off ; découvrir = find out ; résoudre = work out ; épuisé (billets) = sold out."
+   },
+   "commonMistakes": [
+    "particle_up",
+    "particle_out",
+    "particle_off",
+    "carry_on"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Les billets sont épuisés.'",
+       "fr": "« Les billets sont épuisés. »"
+      },
+      "back": "The tickets have sold out."
+     },
+     {
+      "front": {
+       "en": "'Ils ont annulé le match.'",
+       "fr": "« Ils ont annulé le match. »"
+      },
+      "back": "They called off the match."
+     },
+     {
+      "front": {
+       "en": "'Continue de travailler.'",
+       "fr": "« Continue de travailler. »"
+      },
+      "back": "Carry on working."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Pick one particle (up, out or off) and write four sentences about your week with four different verbs.",
+      "fr": "Choisissez une particule (up, out ou off) et écrivez quatre phrases sur votre semaine avec quatre verbes différents."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pm01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "We need to leave early. Let's set ___ at six.",
+     "options": [
+      {
+       "text": "off",
+       "correct": true
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "out on",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "down",
+       "correct": false,
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "Starting a journey: set off.",
+      "fr": "Partir en voyage : set off."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "The concert tickets sold ___ (out / off) in an hour.",
+     "answers": [
+      "out"
+     ],
+     "commonWrong": [
+      {
+       "text": "off",
+       "mistake": "particle_out"
+      },
+      {
+       "text": "up",
+       "mistake": "particle_out"
+      },
+      {
+       "text": "away",
+       "mistake": "particle_out"
+      }
+     ],
+     "explanation": {
+      "en": "None left: sold out.",
+      "fr": "Plus rien : sold out."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "We've used ___ all the printer paper.",
+     "options": [
+      {
+       "text": "up",
+       "correct": true
+      },
+      {
+       "text": "out",
+       "correct": false,
+       "mistake": "particle_up"
+      },
+      {
+       "text": "off",
+       "correct": false,
+       "mistake": "particle_up"
+      },
+      {
+       "text": "on",
+       "correct": false,
+       "mistake": "particle_up"
+      }
+     ],
+     "explanation": {
+      "en": "Completely: use up.",
+      "fr": "Complètement : use up."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm04",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Don't stop. Carry ___ (on) working, I'll be back soon.",
+     "answers": [
+      "on"
+     ],
+     "commonWrong": [
+      {
+       "text": "out",
+       "mistake": "carry_on"
+      },
+      {
+       "text": "up",
+       "mistake": "carry_on"
+      },
+      {
+       "text": "off",
+       "mistake": "carry_on"
+      }
+     ],
+     "explanation": {
+      "en": "Continue: carry on + -ing.",
+      "fr": "Continuer : carry on + -ing."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Because of the storm, the match was called ___.",
+     "options": [
+      {
+       "text": "off",
+       "correct": true
+      },
+      {
+       "text": "out",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "down",
+       "correct": false,
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "Cancelled: called off.",
+      "fr": "Annulé : called off."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm06",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We still haven't worked off why the server crashed.",
+     "answers": [
+      "We still haven't worked out why the server crashed."
+     ],
+     "mistake": "particle_out",
+     "explanation": {
+      "en": "Solve or understand: work out.",
+      "fr": "Résoudre, comprendre : work out."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "The company had to lay ___ 200 workers.",
+     "options": [
+      {
+       "text": "off",
+       "correct": true
+      },
+      {
+       "text": "out",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "down",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "Dismiss: lay off.",
+      "fr": "Licencier : lay off."
+     },
+     "unit": "particle_meanings"
+    },
+    {
+     "id": "pm08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'cut down on'.",
+      "fr": "Réécrivez avec « cut down on »."
+     },
+     "prompt": "I'm trying to eat less sugar.",
+     "answers": [
+      "I'm trying to cut down on sugar.",
+      "I am trying to cut down on sugar."
+     ],
+     "commonWrong": [
+      {
+       "text": "I'm trying to cut down sugar on.",
+       "mistake": "three_part"
+      },
+      {
+       "text": "I'm trying to cut off sugar.",
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "cut down on = reduce.",
+      "fr": "cut down on = réduire."
+     },
+     "unit": "particle_meanings"
+    }
+   ]
+  },
+  {
+   "id": "everyday_phrasal",
+   "name": {
+    "en": "Get up, put on, look up: everyday verbs",
+    "fr": "Get up, put on, look up : verbes du quotidien"
+   },
+   "group": "use",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "The most frequent phrasal verbs describe daily routines, clothes, travel and simple actions. Learn them as single words: get up = se lever, put on = mettre, get on = monter dans.",
+    "fr": "Les verbes à particule les plus fréquents décrivent la routine, les vêtements, les déplacements et les gestes simples. Apprenez-les comme un seul mot : get up = se lever, put on = mettre, get on = monter dans."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Routine",
+      "fr": "Routine"
+     },
+     "pattern": {
+      "en": "wake up · get up · go out · stay in · sit down",
+      "fr": "wake up · get up · go out · stay in · sit down"
+     },
+     "examples": [
+      "I get up at seven.",
+      "Let's stay in tonight."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Clothes and things",
+      "fr": "Vêtements et objets"
+     },
+     "pattern": {
+      "en": "put on · take off · try on · pick up · look up · give up",
+      "fr": "put on · take off · try on · pick up · look up · give up"
+     },
+     "examples": [
+      "Take off your shoes, please.",
+      "Look it up in the dictionary."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Transport",
+      "fr": "Transports"
+     },
+     "pattern": {
+      "en": "get on / off (bus, train, plane) · get in / out of (car, taxi)",
+      "fr": "get on / off (bus, train, avion) · get in / out of (voiture, taxi)"
+     },
+     "examples": [
+      "Get off at the next stop.",
+      "She got into the taxi."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "get on / off for public transport, get in / out of for cars and taxis. Give up + -ing = stop a habit.",
+    "fr": "get on / off pour les transports en commun, get in / out of pour les voitures et taxis. Give up + -ing = arrêter une habitude."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Daily routine",
+      "fr": "Routine quotidienne"
+     },
+     "example": "I wake up at 6 but get up at 6.30."
+    },
+    {
+     "label": {
+      "en": "Clothes",
+      "fr": "Vêtements"
+     },
+     "example": "Put your coat on."
+    },
+    {
+     "label": {
+      "en": "Travel",
+      "fr": "Déplacements"
+     },
+     "example": "We got off the train in Lyon."
+    },
+    {
+     "label": {
+      "en": "Habits",
+      "fr": "Habitudes"
+     },
+     "example": "He gave up smoking last year."
+    }
+   ],
+   "signalWords": [
+    "get up",
+    "wake up",
+    "put on",
+    "take off",
+    "get on",
+    "get off",
+    "give up",
+    "look up"
+   ],
+   "frenchTip": {
+    "en": "Monter dans le bus = get on the bus; descendre = get off. Se lever = get up (no myself). Chercher un mot = look up a word. Arrêter de fumer = give up smoking.",
+    "fr": "Monter dans le bus = get on the bus ; descendre = get off. Se lever = get up (sans myself). Chercher un mot = look up a word. Arrêter de fumer = give up smoking."
+   },
+   "commonMistakes": [
+    "french_literal",
+    "give_up",
+    "pronoun_position"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je me lève à 7 h.'",
+       "fr": "« Je me lève à 7 h. »"
+      },
+      "back": "I get up at 7."
+     },
+     {
+      "front": {
+       "en": "'Descends au prochain arrêt.'",
+       "fr": "« Descends au prochain arrêt. »"
+      },
+      "back": "Get off at the next stop."
+     },
+     {
+      "front": {
+       "en": "'J'ai arrêté de fumer.'",
+       "fr": "« J'ai arrêté de fumer. »"
+      },
+      "back": "I gave up smoking."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Describe your morning, from waking up to arriving at work, using at least five phrasal verbs.",
+      "fr": "Décrivez votre matinée, du réveil à l'arrivée au travail, avec au moins cinq verbes à particule."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "ev01",
+     "type": "mcq",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "I usually ___ at seven o'clock.",
+     "options": [
+      {
+       "text": "get up",
+       "correct": true
+      },
+      {
+       "text": "get myself up",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "raise",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "get on",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "se lever = get up.",
+      "fr": "se lever = get up."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev02",
+     "type": "gap",
+     "level": "A1",
+     "context": "daily",
+     "prompt": "It's cold outside. ___ (put) your coat on.",
+     "answers": [
+      "Put"
+     ],
+     "commonWrong": [
+      {
+       "text": "Wear",
+       "mistake": "french_literal"
+      },
+      {
+       "text": "Take",
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "Get",
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "put your coat on = mets ton manteau.",
+      "fr": "put your coat on = mets ton manteau."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev03",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "We need to ___ the bus at the next stop.",
+     "options": [
+      {
+       "text": "get off",
+       "correct": true
+      },
+      {
+       "text": "get down",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "descend",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "get out",
+       "correct": false,
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "Leave a bus: get off.",
+      "fr": "Descendre d'un bus : get off."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev04",
+     "type": "fix",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "Please take out your shoes before you come in.",
+     "answers": [
+      "Please take off your shoes before you come in.",
+      "Please take your shoes off before you come in."
+     ],
+     "mistake": "french_literal",
+     "explanation": {
+      "en": "Remove clothes: take off.",
+      "fr": "Enlever un vêtement : take off."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev05",
+     "type": "gap",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "My father gave ___ (up) smoking ten years ago.",
+     "answers": [
+      "up"
+     ],
+     "commonWrong": [
+      {
+       "text": "out",
+       "mistake": "give_up"
+      },
+      {
+       "text": "off",
+       "mistake": "give_up"
+      },
+      {
+       "text": "away",
+       "mistake": "give_up"
+      }
+     ],
+     "explanation": {
+      "en": "Stop a habit: give up.",
+      "fr": "Arrêter une habitude : give up."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev06",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "If you don't know the word, ___ in the dictionary.",
+     "options": [
+      {
+       "text": "look it up",
+       "correct": true
+      },
+      {
+       "text": "look up it",
+       "correct": false,
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "search it",
+       "correct": false,
+       "mistake": "french_literal"
+      },
+      {
+       "text": "look for it up",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "look it up, pronoun in the middle.",
+      "fr": "look it up, pronom au milieu."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev07",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "She got ___ (in / on) the taxi and left.",
+     "answers": [
+      "into",
+      "in"
+     ],
+     "commonWrong": [
+      {
+       "text": "on",
+       "mistake": "french_literal"
+      },
+      {
+       "text": "up",
+       "mistake": "french_literal"
+      },
+      {
+       "text": "onto",
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "Cars and taxis: get in / into.",
+      "fr": "Voitures et taxis : get in / into."
+     },
+     "unit": "everyday_phrasal"
+    },
+    {
+     "id": "ev08",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Rewrite with 'give up'.",
+      "fr": "Réécrivez avec « give up »."
+     },
+     "prompt": "I stopped eating meat last year.",
+     "answers": [
+      "I gave up eating meat last year.",
+      "I gave up meat last year.",
+      "Last year I gave up eating meat.",
+      "Last year I gave up meat."
+     ],
+     "commonWrong": [
+      {
+       "text": "I gave up to eat meat last year.",
+       "mistake": "give_up"
+      },
+      {
+       "text": "I gave eating meat up last year.",
+       "mistake": "inseparable_split"
+      }
+     ],
+     "explanation": {
+      "en": "give up + -ing or a noun.",
+      "fr": "give up + -ing ou un nom."
+     },
+     "unit": "everyday_phrasal"
+    }
+   ]
+  },
+  {
+   "id": "work_phrasal",
+   "name": {
+    "en": "Set up, put off, follow up: verbs at work",
+    "fr": "Set up, put off, follow up : verbes au travail"
+   },
+   "group": "use",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "At work, phrasal verbs are everywhere in emails and meetings: set up (organise), put off (postpone), call off (cancel), follow up (check later), hand in (submit), carry out (do).",
+    "fr": "Au travail, les verbes à particule sont partout dans les e-mails et les réunions : set up (organiser), put off (reporter), call off (annuler), follow up (relancer), hand in (rendre), carry out (réaliser)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Planning",
+      "fr": "Organiser"
+     },
+     "pattern": {
+      "en": "set up · put off · call off · bring forward",
+      "fr": "set up · put off · call off · bring forward"
+     },
+     "examples": [
+      "Can you set up a meeting?",
+      "We've put off the launch until May."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Doing the work",
+      "fr": "Faire le travail"
+     },
+     "pattern": {
+      "en": "carry out · deal with · sort out · hand in · fill in",
+      "fr": "carry out · deal with · sort out · hand in · fill in"
+     },
+     "examples": [
+      "We carried out a survey.",
+      "Please hand in your report by Friday."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Communication",
+      "fr": "Communication"
+     },
+     "pattern": {
+      "en": "follow up (on) · get back to · point out · bring up",
+      "fr": "follow up (on) · get back to · point out · bring up"
+     },
+     "examples": [
+      "I'll get back to you tomorrow.",
+      "She pointed out a mistake."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "put off = postpone (reporter); call off = cancel (annuler); bring forward = move to an earlier date (avancer).",
+    "fr": "put off = reporter ; call off = annuler ; bring forward = avancer une date."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Meetings",
+      "fr": "Réunions"
+     },
+     "example": "Let's set up a call for Tuesday."
+    },
+    {
+     "label": {
+      "en": "Delays",
+      "fr": "Retards"
+     },
+     "example": "The client put off the decision."
+    },
+    {
+     "label": {
+      "en": "Emails",
+      "fr": "E-mails"
+     },
+     "example": "I'll get back to you by Friday."
+    },
+    {
+     "label": {
+      "en": "Projects",
+      "fr": "Projets"
+     },
+     "example": "We need to sort out the budget."
+    }
+   ],
+   "signalWords": [
+    "set up",
+    "put off",
+    "call off",
+    "carry out",
+    "hand in",
+    "follow up",
+    "get back to"
+   ],
+   "frenchTip": {
+    "en": "Reporter une réunion = put off / postpone a meeting. Annuler = call off. Je reviens vers vous = I'll get back to you. Réaliser une étude = carry out a study (not 'realise').",
+    "fr": "Reporter une réunion = put off / postpone a meeting. Annuler = call off. Je reviens vers vous = I'll get back to you. Réaliser une étude = carry out a study (et non « realise »)."
+   },
+   "commonMistakes": [
+    "put_off",
+    "particle_off",
+    "inseparable_split",
+    "french_literal"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je reviens vers vous.'",
+       "fr": "« Je reviens vers vous. »"
+      },
+      "back": "I'll get back to you."
+     },
+     {
+      "front": {
+       "en": "'Ils ont reporté la réunion.'",
+       "fr": "« Ils ont reporté la réunion. »"
+      },
+      "back": "They put off the meeting."
+     },
+     {
+      "front": {
+       "en": "'réaliser une enquête'",
+       "fr": "« réaliser une enquête »"
+      },
+      "back": "carry out a survey"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write a short email to a colleague about a meeting that changes date, with set up, put off and get back to.",
+      "fr": "Écrivez un court e-mail à un collègue au sujet d'une réunion qui change de date, avec set up, put off et get back to."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "wk01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Could you ___ a meeting with the client for Tuesday?",
+     "options": [
+      {
+       "text": "set up",
+       "correct": true
+      },
+      {
+       "text": "set on",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "put up",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "make up",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      }
+     ],
+     "explanation": {
+      "en": "Organise: set up.",
+      "fr": "Organiser : set up."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The client is ill, so we've put ___ (off) the meeting until next week.",
+     "answers": [
+      "off"
+     ],
+     "commonWrong": [
+      {
+       "text": "out",
+       "mistake": "put_off"
+      },
+      {
+       "text": "down",
+       "mistake": "put_off"
+      },
+      {
+       "text": "away",
+       "mistake": "put_off"
+      }
+     ],
+     "explanation": {
+      "en": "Postpone: put off.",
+      "fr": "Reporter : put off."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I don't know yet, but I'll come back to you tomorrow.",
+     "answers": [
+      "I don't know yet, but I'll get back to you tomorrow."
+     ],
+     "mistake": "french_literal",
+     "explanation": {
+      "en": "Je reviens vers vous = I'll get back to you.",
+      "fr": "Je reviens vers vous = I'll get back to you."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "Please ___ your expense report by Friday.",
+     "options": [
+      {
+       "text": "hand in",
+       "correct": true
+      },
+      {
+       "text": "give out",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "hand out",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      },
+      {
+       "text": "put in off",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "Submit: hand in.",
+      "fr": "Rendre, remettre : hand in."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We carried ___ (out) a customer survey last month.",
+     "answers": [
+      "out"
+     ],
+     "commonWrong": [
+      {
+       "text": "on",
+       "mistake": "particle_out"
+      },
+      {
+       "text": "off",
+       "mistake": "particle_out"
+      },
+      {
+       "text": "up",
+       "mistake": "particle_out"
+      }
+     ],
+     "explanation": {
+      "en": "Do a study: carry out.",
+      "fr": "Réaliser une étude : carry out."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "The strike was ___, so the trains are running normally.",
+     "options": [
+      {
+       "text": "called off",
+       "correct": true
+      },
+      {
+       "text": "put off",
+       "correct": false,
+       "mistake": "put_off"
+      },
+      {
+       "text": "called out",
+       "correct": false,
+       "mistake": "particle_off"
+      },
+      {
+       "text": "set off",
+       "correct": false,
+       "mistake": "particle_off"
+      }
+     ],
+     "explanation": {
+      "en": "Cancelled completely: called off.",
+      "fr": "Annulé : called off."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She pointed a serious mistake out in the contract that we had all missed.",
+     "answers": [
+      "She pointed out a serious mistake in the contract that we had all missed."
+     ],
+     "mistake": "pronoun_position",
+     "explanation": {
+      "en": "Long object after the particle: pointed out a serious mistake...",
+      "fr": "Complément long après la particule : pointed out a serious mistake..."
+     },
+     "unit": "work_phrasal"
+    },
+    {
+     "id": "wk08",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'bring forward'.",
+      "fr": "Réécrivez avec « bring forward »."
+     },
+     "prompt": "We've moved the deadline to an earlier date.",
+     "answers": [
+      "We've brought the deadline forward.",
+      "We've brought forward the deadline.",
+      "We have brought the deadline forward.",
+      "We have brought forward the deadline."
+     ],
+     "commonWrong": [
+      {
+       "text": "We've put off the deadline.",
+       "mistake": "put_off"
+      },
+      {
+       "text": "We've brought the deadline before.",
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "Move earlier: bring forward.",
+      "fr": "Avancer : bring forward."
+     },
+     "unit": "work_phrasal"
+    }
+   ]
+  },
+  {
+   "id": "people_phrasal",
+   "name": {
+    "en": "Get on with, fall out, turn down: people",
+    "fr": "Get on with, fall out, turn down : les relations"
+   },
+   "group": "use",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Many phrasal verbs describe relationships and reactions: get on with (s'entendre), fall out (se brouiller), make up (se réconcilier), turn down (refuser), bring up (élever, aborder), look up to (admirer).",
+    "fr": "Beaucoup de verbes à particule décrivent les relations et les réactions : get on with (s'entendre), fall out (se brouiller), make up (se réconcilier), turn down (refuser), bring up (élever, aborder), look up to (admirer)."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Relationships",
+      "fr": "Relations"
+     },
+     "pattern": {
+      "en": "get on (well) with · fall out (with) · make up · split up",
+      "fr": "get on (well) with · fall out (with) · make up · split up"
+     },
+     "examples": [
+      "I get on well with my boss.",
+      "They fell out over money."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "Reacting",
+      "fr": "Réagir"
+     },
+     "pattern": {
+      "en": "turn down · put up with · stand up for · let down",
+      "fr": "turn down · put up with · stand up for · let down"
+     },
+     "examples": [
+      "She turned down the offer.",
+      "Don't let me down."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Family and admiration",
+      "fr": "Famille et admiration"
+     },
+     "pattern": {
+      "en": "bring up · grow up · take after · look up to",
+      "fr": "bring up · grow up · take after · look up to"
+     },
+     "examples": [
+      "I grew up in Brittany.",
+      "She takes after her mother."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "bring up has two meanings: raise a child (She brought up three kids) and mention a topic (He brought up the budget). take after = look or act like a parent.",
+    "fr": "bring up a deux sens : élever un enfant (She brought up three kids) et aborder un sujet (He brought up the budget). take after = ressembler à un parent."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Colleagues",
+      "fr": "Collègues"
+     },
+     "example": "Do you get on with your team?"
+    },
+    {
+     "label": {
+      "en": "Offers",
+      "fr": "Offres"
+     },
+     "example": "He turned the job down."
+    },
+    {
+     "label": {
+      "en": "Family",
+      "fr": "Famille"
+     },
+     "example": "I was brought up by my grandparents."
+    },
+    {
+     "label": {
+      "en": "Disappointment",
+      "fr": "Déception"
+     },
+     "example": "I feel really let down."
+    }
+   ],
+   "signalWords": [
+    "get on with",
+    "fall out",
+    "make up",
+    "turn down",
+    "bring up",
+    "grow up",
+    "let down"
+   ],
+   "frenchTip": {
+    "en": "S'entendre avec = get on with. Se brouiller = fall out. Refuser une offre = turn down. Élever = bring up; grandir = grow up. Ressembler à sa mère = take after your mother.",
+    "fr": "S'entendre avec = get on with. Se brouiller = fall out. Refuser une offre = turn down. Élever = bring up ; grandir = grow up. Ressembler à sa mère = take after your mother."
+   },
+   "commonMistakes": [
+    "people_verbs",
+    "turn_down",
+    "multiple_meanings",
+    "three_part"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Je m'entends bien avec lui.'",
+       "fr": "« Je m'entends bien avec lui. »"
+      },
+      "back": "I get on well with him."
+     },
+     {
+      "front": {
+       "en": "'Elle a refusé le poste.'",
+       "fr": "« Elle a refusé le poste. »"
+      },
+      "back": "She turned down the job."
+     },
+     {
+      "front": {
+       "en": "'J'ai grandi à Lyon.'",
+       "fr": "« J'ai grandi à Lyon. »"
+      },
+      "back": "I grew up in Lyon."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write about someone you admire and someone you fell out with, using four of these verbs.",
+      "fr": "Parlez de quelqu'un que vous admirez et de quelqu'un avec qui vous vous êtes brouillé, avec quatre de ces verbes."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "pp01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "I get ___ really well with my colleagues.",
+     "options": [
+      {
+       "text": "on",
+       "correct": true
+      },
+      {
+       "text": "along to",
+       "correct": false,
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "up",
+       "correct": false,
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "in",
+       "correct": false,
+       "mistake": "people_verbs"
+      }
+     ],
+     "explanation": {
+      "en": "Have a good relationship: get on with.",
+      "fr": "Bien s'entendre : get on with."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "I grew ___ (up) in a small village.",
+     "answers": [
+      "up"
+     ],
+     "commonWrong": [
+      {
+       "text": "out",
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "on",
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "down",
+       "mistake": "people_verbs"
+      }
+     ],
+     "explanation": {
+      "en": "grandir = grow up.",
+      "fr": "grandir = grow up."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "They offered her the job, but she ___.",
+     "options": [
+      {
+       "text": "turned it down",
+       "correct": true
+      },
+      {
+       "text": "turned down it",
+       "correct": false,
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "turned it off",
+       "correct": false,
+       "mistake": "turn_down"
+      },
+      {
+       "text": "refused it down",
+       "correct": false,
+       "mistake": "turn_down"
+      }
+     ],
+     "explanation": {
+      "en": "Refuse an offer: turn it down.",
+      "fr": "Refuser une offre : turn it down."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp04",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Tom and his brother felt out last year and haven't spoken since.",
+     "answers": [
+      "Tom and his brother fell out last year and haven't spoken since."
+     ],
+     "mistake": "people_verbs",
+     "explanation": {
+      "en": "fall out, past fell out.",
+      "fr": "fall out, passé fell out."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp05",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "She really takes ___ (after) her mother. They're so alike.",
+     "answers": [
+      "after"
+     ],
+     "commonWrong": [
+      {
+       "text": "from",
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "like",
+       "mistake": "people_verbs"
+      },
+      {
+       "text": "on",
+       "mistake": "people_verbs"
+      }
+     ],
+     "explanation": {
+      "en": "Resemble a parent: take after.",
+      "fr": "Ressembler à un parent : take after."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "In the meeting, nobody wanted to ___ the problem of the budget.",
+     "options": [
+      {
+       "text": "bring up",
+       "correct": true
+      },
+      {
+       "text": "grow up",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "bring out",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "take up on",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "Mention a topic: bring up.",
+      "fr": "Aborder un sujet : bring up."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "After the argument, they made out and became friends again.",
+     "answers": [
+      "After the argument, they made up and became friends again."
+     ],
+     "mistake": "people_verbs",
+     "explanation": {
+      "en": "Become friends again: make up.",
+      "fr": "Se réconcilier : make up."
+     },
+     "unit": "people_phrasal"
+    },
+    {
+     "id": "pp08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite with 'let down'.",
+      "fr": "Réécrivez avec « let down »."
+     },
+     "prompt": "I trusted my team, but they disappointed me.",
+     "answers": [
+      "I trusted my team, but they let me down."
+     ],
+     "commonWrong": [
+      {
+       "text": "I trusted my team, but they let down me.",
+       "mistake": "pronoun_position"
+      },
+      {
+       "text": "I trusted my team, but they put me down.",
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "let someone down = disappoint.",
+      "fr": "let someone down = décevoir."
+     },
+     "unit": "people_phrasal"
+    }
+   ]
+  },
+  {
+   "id": "register_meaning",
+   "name": {
+    "en": "Formal equivalents and several meanings",
+    "fr": "Équivalents soutenus et sens multiples"
+   },
+   "group": "use",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Phrasal verbs are natural in speech and emails, but formal writing often uses a one-word verb: postpone, cancel, discover, tolerate. Many phrasal verbs also have several meanings: use the context.",
+    "fr": "Les verbes à particule sont naturels à l'oral et dans les e-mails, mais l'écrit soutenu préfère souvent un verbe simple : postpone, cancel, discover, tolerate. Beaucoup ont aussi plusieurs sens : fiez-vous au contexte."
+   },
+   "form": {
+    "affirmative": {
+     "label": {
+      "en": "Informal → formal",
+      "fr": "Familier → soutenu"
+     },
+     "pattern": {
+      "en": "put off → postpone · call off → cancel · find out → discover · look into → investigate",
+      "fr": "put off → postpone · call off → cancel · find out → discover · look into → investigate"
+     },
+     "examples": [
+      "The board postponed the decision.",
+      "We will investigate the complaint."
+     ]
+    },
+    "negative": {
+     "label": {
+      "en": "More pairs",
+      "fr": "Autres paires"
+     },
+     "pattern": {
+      "en": "carry on → continue · put up with → tolerate · go up → increase · set up → establish",
+      "fr": "carry on → continue · put up with → tolerate · go up → increase · set up → establish"
+     },
+     "examples": [
+      "Prices increased by 5%.",
+      "The company was established in 1990."
+     ]
+    },
+    "question": {
+     "label": {
+      "en": "Several meanings",
+      "fr": "Plusieurs sens"
+     },
+     "pattern": {
+      "en": "take off · pick up · make up · run (out / into)",
+      "fr": "take off · pick up · make up · run (out / into)"
+     },
+     "examples": [
+      "The plane took off. / Her career took off.",
+      "I picked up some Spanish in Madrid."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Use phrasal verbs when you speak; switch to the one-word verb in reports, formal letters and academic writing.",
+    "fr": "Employez les verbes à particule à l'oral ; passez au verbe simple dans les rapports, les lettres officielles et les écrits universitaires."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Reports",
+      "fr": "Rapports"
+     },
+     "example": "The meeting has been postponed."
+    },
+    {
+     "label": {
+      "en": "Speaking",
+      "fr": "À l'oral"
+     },
+     "example": "They've put the meeting off."
+    },
+    {
+     "label": {
+      "en": "Success",
+      "fr": "Réussite"
+     },
+     "example": "Her business really took off."
+    },
+    {
+     "label": {
+      "en": "Learning informally",
+      "fr": "Apprendre sur le tas"
+     },
+     "example": "He picked up French at work."
+    }
+   ],
+   "signalWords": [
+    "postpone",
+    "cancel",
+    "discover",
+    "investigate",
+    "tolerate",
+    "take off",
+    "pick up"
+   ],
+   "frenchTip": {
+    "en": "French formal verbs often match the one-word English verb: reporter = postpone, enquêter = investigate. But in conversation English speakers prefer put off and look into.",
+    "fr": "Les verbes soutenus français correspondent souvent au verbe simple anglais : reporter = postpone, enquêter = investigate. Mais à l'oral, les anglophones préfèrent put off et look into."
+   },
+   "commonMistakes": [
+    "register",
+    "multiple_meanings",
+    "find_out"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Nous allons enquêter.' (rapport)",
+       "fr": "« Nous allons enquêter. » (rapport)"
+      },
+      "back": "We will investigate."
+     },
+     {
+      "front": {
+       "en": "'Son entreprise a décollé.'",
+       "fr": "« Son entreprise a décollé. »"
+      },
+      "back": "Her business took off."
+     },
+     {
+      "front": {
+       "en": "'J'ai appris l'espagnol sur le tas.'",
+       "fr": "« J'ai appris l'espagnol sur le tas. »"
+      },
+      "back": "I picked up Spanish."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Take an informal email you've written and rewrite three phrasal verbs with their formal one-word equivalents.",
+      "fr": "Reprenez un e-mail informel que vous avez écrit et remplacez trois verbes à particule par leur équivalent soutenu."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rg01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "(formal report) The board decided to ___ the decision until March.",
+     "options": [
+      {
+       "text": "postpone",
+       "correct": true
+      },
+      {
+       "text": "put on",
+       "correct": false,
+       "mistake": "register"
+      },
+      {
+       "text": "call off",
+       "correct": false,
+       "mistake": "put_off"
+      },
+      {
+       "text": "put down",
+       "correct": false,
+       "mistake": "wrong_phrasal"
+      }
+     ],
+     "explanation": {
+      "en": "Formal for put off: postpone.",
+      "fr": "Équivalent soutenu de put off : postpone."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg02",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "(formal) We will ___ (look into) the complaint immediately.",
+     "answers": [
+      "investigate"
+     ],
+     "commonWrong": [
+      {
+       "text": "look",
+       "mistake": "register"
+      },
+      {
+       "text": "look into it",
+       "mistake": "register"
+      },
+      {
+       "text": "search",
+       "mistake": "register"
+      }
+     ],
+     "explanation": {
+      "en": "Formal for look into: investigate.",
+      "fr": "Équivalent soutenu de look into : investigate."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg03",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Her business started slowly, but now it has really ___.",
+     "options": [
+      {
+       "text": "taken off",
+       "correct": true
+      },
+      {
+       "text": "taken out",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "put off",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "taken up",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      }
+     ],
+     "explanation": {
+      "en": "Become successful: take off.",
+      "fr": "Réussir, décoller : take off."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg04",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "We only knew yesterday that the project had been cancelled.",
+     "answers": [
+      "We only found out yesterday that the project had been cancelled."
+     ],
+     "mistake": "find_out",
+     "explanation": {
+      "en": "New information: found out.",
+      "fr": "Information nouvelle : found out."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "I never studied Italian. I just ___ it ___ while living in Rome.",
+     "options": [
+      {
+       "text": "picked / up",
+       "correct": true
+      },
+      {
+       "text": "took / off",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "made / up",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      },
+      {
+       "text": "looked / up",
+       "correct": false,
+       "mistake": "multiple_meanings"
+      }
+     ],
+     "explanation": {
+      "en": "Learn informally: pick up.",
+      "fr": "Apprendre sur le tas : pick up."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg06",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "(formal) The company was ___ (set up) in 1990.",
+     "answers": [
+      "established",
+      "founded"
+     ],
+     "commonWrong": [
+      {
+       "text": "set",
+       "mistake": "register"
+      },
+      {
+       "text": "made up",
+       "mistake": "register"
+      },
+      {
+       "text": "put up",
+       "mistake": "register"
+      }
+     ],
+     "explanation": {
+      "en": "Formal for set up: established / founded.",
+      "fr": "Équivalent soutenu de set up : established / founded."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg07",
+     "type": "fix",
+     "level": "C1",
+     "context": "work",
+     "prompt": "Dear Sir, we can no longer put up the delays in delivery.",
+     "answers": [
+      "Dear Sir, we can no longer tolerate the delays in delivery.",
+      "Dear Sir, we can no longer put up with the delays in delivery."
+     ],
+     "mistake": "register",
+     "explanation": {
+      "en": "put up WITH, or formally: tolerate.",
+      "fr": "put up WITH, ou en soutenu : tolerate."
+     },
+     "unit": "register_meaning"
+    },
+    {
+     "id": "rg08",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Rewrite formally, without a phrasal verb.",
+      "fr": "Réécrivez en registre soutenu, sans verbe à particule."
+     },
+     "prompt": "Prices went up by 10% last year.",
+     "answers": [
+      "Prices increased by 10% last year.",
+      "Prices rose by 10% last year.",
+      "Last year prices increased by 10%.",
+      "Last year, prices increased by 10%."
+     ],
+     "commonWrong": [
+      {
+       "text": "Prices went up of 10% last year.",
+       "mistake": "register"
+      },
+      {
+       "text": "Prices augmented by 10% last year.",
+       "mistake": "french_literal"
+      }
+     ],
+     "explanation": {
+      "en": "go up → increase / rise.",
+      "fr": "go up → increase / rise."
+     },
+     "unit": "register_meaning"
+    }
+   ]
+  }
+ ]
+}

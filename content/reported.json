@@ -1,0 +1,2290 @@
+{
+ "meta": {
+  "topic": "reported",
+  "title": {
+   "en": "English reported speech: content bank",
+   "fr": "Le discours rapporté en anglais : banque de contenus"
+  },
+  "version": "1.0.0",
+  "updated": "2026-12-13",
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "levels": [
+   "A2",
+   "B1",
+   "B2",
+   "C1"
+  ],
+  "groups": {
+   "statements": {
+    "en": "Reporting statements",
+    "fr": "Rapporter des affirmations"
+   },
+   "questions": {
+    "en": "Questions, orders and reporting verbs",
+    "fr": "Questions, ordres et verbes introducteurs"
+   }
+  },
+  "contexts": {
+   "work": {
+    "en": "Work",
+    "fr": "Travail"
+   },
+   "daily": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+   }
+  },
+  "itemTypes": {
+   "gap": {
+    "en": "Fill the gap using the words in brackets.",
+    "fr": "Complétez avec les mots entre parenthèses."
+   },
+   "mcq": {
+    "en": "Choose the right answer.",
+    "fr": "Choisissez la bonne réponse."
+   },
+   "fix": {
+    "en": "Find and correct the mistake.",
+    "fr": "Trouvez et corrigez l'erreur."
+   },
+   "transform": {
+    "en": "Rewrite the sentence.",
+    "fr": "Réécrivez la phrase."
+   }
+  },
+  "answerMatching": "Same rules as tenses.json: lower-case, trim, collapse spaces, drop final punctuation, treat ' and ’ the same, expand contractions on both sides ('ll, 're, 's, 've, 'm, 'd → would/had, n't → not). Also treat cannot = can not = can't, won't = will not, shan't = shall not. Two-gap items use ' / ' between gaps. A wrong answer not in commonWrong shows the item explanation plus the generic 'wrong_report' note.",
+  "schemaNote": "Same unit shape as tenses.json, with 'units' in place of 'tenses' and 'unit' in place of 'tense' on items. timeline is null; 'scale' (kind + points 0-100) can be drawn instead.",
+  "counts": {
+   "units": 6,
+   "items": 47,
+   "mistakes": 15,
+   "byLevel": {
+    "A1": 0,
+    "A2": 3,
+    "B1": 16,
+    "B2": 20,
+    "C1": 8
+   },
+   "byType": {
+    "gap": 8,
+    "mcq": 22,
+    "transform": 9,
+    "fix": 8
+   }
+  }
+ },
+ "mistakes": {
+  "wrong_report": {
+   "en": "Check three things when you report: the tense (usually one step back into the past), the pronouns and time words (from the reporter's point of view), and the word order (no question order in reported questions).",
+   "fr": "Vérifiez trois choses quand vous rapportez des paroles : le temps (en général un cran plus loin dans le passé), les pronoms et les marqueurs de temps (du point de vue de celui qui rapporte), et l'ordre des mots (pas d'ordre interrogatif dans une question rapportée)."
+  },
+  "no_backshift": {
+   "en": "After a past reporting verb (said, told, asked), the tense usually moves one step back: am → was, will → would, can → could, did → had done, have done → had done. 'I'm tired' → She said she was tired.",
+   "fr": "Après un verbe introducteur au passé (said, told, asked), le temps recule en général d'un cran : am → was, will → would, can → could, did → had done, have done → had done. « I'm tired » → She said she was tired."
+  },
+  "backshift_form": {
+   "en": "Use the right backshifted form: present simple → past simple, present continuous → past continuous, past simple / present perfect → past perfect (had + past participle), will → would, can → could, may → might, must → had to (or must).",
+   "fr": "Utilisez la bonne forme : présent simple → prétérit, présent continu → past continuous, prétérit / present perfect → past perfect (had + participe passé), will → would, can → could, may → might, must → had to (ou must)."
+  },
+  "unneeded_backshift": {
+   "en": "You don't have to change the tense when the reporting verb is in the present (She says she's busy) or when the statement is still true now (He told me he lives in Lyon).",
+   "fr": "On n'est pas obligé de changer le temps quand le verbe introducteur est au présent (She says she's busy) ou quand l'information est toujours vraie (He told me he lives in Lyon)."
+  },
+  "pronoun_shift": {
+   "en": "Change the pronouns and possessives to fit who is reporting: 'I love my job,' Anna said → Anna said (that) she loved her job.",
+   "fr": "Adaptez les pronoms et les possessifs à la personne qui rapporte : « I love my job », Anna said → Anna said (that) she loved her job."
+  },
+  "time_words": {
+   "en": "Time and place words change when the moment has passed: today → that day, tomorrow → the next day / the following day, yesterday → the day before / the previous day, next week → the following week, ago → before, here → there, this → that.",
+   "fr": "Les marqueurs de temps et de lieu changent quand le moment est passé : today → that day, tomorrow → the next day / the following day, yesterday → the day before / the previous day, next week → the following week, ago → before, here → there, this → that."
+  },
+  "say_tell": {
+   "en": "Tell needs a person after it: She told me / told the team that... Say doesn't take a person directly: She said (that)..., or She said to me... Not 'She said me' or 'She told that'.",
+   "fr": "Tell est suivi d'une personne : She told me / told the team that... Say ne prend pas de personne directement : She said (that)..., ou She said to me... Et non « She said me » ou « She told that »."
+  },
+  "question_order": {
+   "en": "Reported questions use normal statement order, with no do/does/did and no question mark: 'Where do you live?' → He asked where I lived (not 'where did I live').",
+   "fr": "Les questions rapportées gardent l'ordre de la phrase affirmative, sans do/does/did ni point d'interrogation : « Where do you live? » → He asked where I lived (et non « where did I live »)."
+  },
+  "if_whether": {
+   "en": "Yes/no questions are reported with if or whether: 'Are you coming?' → She asked if / whether I was coming. Don't leave it out and don't use 'that'.",
+   "fr": "Les questions fermées (oui/non) se rapportent avec if ou whether : « Are you coming? » → She asked if / whether I was coming. Ne l'omettez pas et n'utilisez pas « that »."
+  },
+  "command_to": {
+   "en": "Report orders and requests with tell / ask + person + to + base verb: 'Please wait' → She asked me to wait. Negative: not to: 'Don't be late' → He told us not to be late.",
+   "fr": "On rapporte les ordres et les demandes avec tell / ask + personne + to + base verbale : « Please wait » → She asked me to wait. Négation : not to : « Don't be late » → He told us not to be late."
+  },
+  "command_that": {
+   "en": "Don't report a command with 'that' + imperative or with 'say': not 'He said me to wait' or 'He told that I wait'. Use He told me to wait.",
+   "fr": "On ne rapporte pas un ordre avec « that » + impératif ni avec « say » : pas de « He said me to wait » ni « He told that I wait ». On dit He told me to wait."
+  },
+  "reporting_verb_pattern": {
+   "en": "Each reporting verb has its own pattern. + to-infinitive: agree, offer, promise, refuse, threaten. + person + to: advise, ask, invite, remind, warn, persuade. + -ing: deny, admit, recommend, suggest. + preposition + -ing: apologise for, insist on, accuse someone of, blame someone for.",
+   "fr": "Chaque verbe introducteur a sa construction. + infinitif : agree, offer, promise, refuse, threaten. + personne + to : advise, ask, invite, remind, warn, persuade. + -ing : deny, admit, recommend, suggest. + préposition + -ing : apologise for, insist on, accuse someone of, blame someone for."
+  },
+  "suggest_pattern": {
+   "en": "Suggest is never followed by a person + to: not 'He suggested me to go'. Use suggest + -ing (He suggested going), or suggest (that) + subject + base verb / should (He suggested that I go / should go).",
+   "fr": "Suggest n'est jamais suivi de personne + to : pas de « He suggested me to go ». On dit suggest + -ing (He suggested going), ou suggest (that) + sujet + base verbale / should (He suggested that I go / should go)."
+  },
+  "dire_transfer": {
+   "en": "French 'dire à quelqu'un de faire' = tell someone to do (not 'say to someone to do'). 'Demander à quelqu'un de faire' = ask someone to do. 'Il m'a demandé si...' = He asked me if...",
+   "fr": "« Dire à quelqu'un de faire » = tell someone to do (et non « say to someone to do »). « Demander à quelqu'un de faire » = ask someone to do. « Il m'a demandé si... » = He asked me if..."
+  },
+  "concordance_transfer": {
+   "en": "French has the same tense sequence (Il a dit qu'il était fatigué / qu'il viendrait / qu'il avait fini). Copy it: He said he was tired / he would come / he had finished. Il a dit qu'il viendrait = would, not will.",
+   "fr": "Le français connaît la même concordance des temps (Il a dit qu'il était fatigué / qu'il viendrait / qu'il avait fini). Reproduisez-la : He said he was tired / he would come / he had finished. Il a dit qu'il viendrait = would, et non will."
+  }
+ },
+ "units": [
+  {
+   "id": "reported_statements",
+   "name": {
+    "en": "Reported statements: tense changes",
+    "fr": "Discours rapporté : la concordance des temps"
+   },
+   "group": "statements",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "When the reporting verb is in the past (said, told), the tense of what was said usually moves one step back into the past, and pronouns change to fit the reporter.",
+    "fr": "Quand le verbe introducteur est au passé (said, told), le temps des paroles rapportées recule en général d'un cran dans le passé, et les pronoms s'adaptent à la personne qui rapporte."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "subject + said (that) + subject + backshifted verb",
+      "fr": "sujet + said (that) + sujet + verbe décalé dans le passé"
+     },
+     "examples": [
+      "'I'm busy.' → She said (that) she was busy.",
+      "'We'll call you.' → They said they would call me."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "subject + said (that) + subject + backshifted negative",
+      "fr": "sujet + said (that) + sujet + négation décalée dans le passé"
+     },
+     "examples": [
+      "'I don't know.' → He said he didn't know.",
+      "'I haven't seen it.' → She said she hadn't seen it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "(see reported questions)",
+      "fr": "(voir les questions rapportées)"
+     },
+     "examples": [
+      "What did she say? She said she was busy."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "am/is → was · do → did · am doing → was doing · did / have done → had done · will → would · can → could · may → might · must → had to. Could, would, should, might and had done don't change. 'That' is optional.",
+    "fr": "am/is → was · do → did · am doing → was doing · did / have done → had done · will → would · can → could · may → might · must → had to. Could, would, should, might et had done ne changent pas. « That » est facultatif."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Present → past",
+      "fr": "Présent → passé"
+     },
+     "example": "'I work in sales.' → He said he worked in sales."
+    },
+    {
+     "label": {
+      "en": "Past / present perfect → past perfect",
+      "fr": "Prétérit / present perfect → past perfect"
+     },
+     "example": "'I sent it.' → She said she had sent it."
+    },
+    {
+     "label": {
+      "en": "will / can → would / could",
+      "fr": "will / can → would / could"
+     },
+     "example": "'I'll help.' → He said he would help."
+    },
+    {
+     "label": {
+      "en": "No change after a present reporting verb",
+      "fr": "Pas de changement après un verbe introducteur au présent"
+     },
+     "example": "She says she's running late."
+    }
+   ],
+   "signalWords": [
+    "said",
+    "told",
+    "explained",
+    "replied",
+    "mentioned",
+    "says"
+   ],
+   "frenchTip": {
+    "en": "French follows the same logic (concordance des temps): Il a dit qu'il était fatigué = He said he was tired. Il a dit qu'il viendrait = He said he would come. Il a dit qu'il avait fini = He said he had finished.",
+    "fr": "Le français suit la même logique (concordance des temps) : Il a dit qu'il était fatigué = He said he was tired. Il a dit qu'il viendrait = He said he would come. Il a dit qu'il avait fini = He said he had finished."
+   },
+   "commonMistakes": [
+    "no_backshift",
+    "backshift_form",
+    "pronoun_shift",
+    "unneeded_backshift",
+    "concordance_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'I will call you' → She said...",
+       "fr": "« I will call you » → She said..."
+      },
+      "back": "She said she would call me."
+     },
+     {
+      "front": {
+       "en": "'I have finished' → He said...",
+       "fr": "« I have finished » → He said..."
+      },
+      "back": "He said he had finished."
+     },
+     {
+      "front": {
+       "en": "will / can / may in reported speech?",
+       "fr": "will / can / may au discours rapporté ?"
+      },
+      "back": "would / could / might"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Report two things a colleague or friend told you this week.",
+      "fr": "Rapportez deux choses qu'un collègue ou un ami vous a dites cette semaine."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rs01",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'I'm tired.' → Sarah said she ___ (be) tired.",
+     "answers": [
+      "was"
+     ],
+     "commonWrong": [
+      {
+       "text": "is",
+       "mistake": "no_backshift"
+      },
+      {
+       "text": "were",
+       "mistake": "backshift_form"
+      },
+      {
+       "text": "has been",
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "am → was.",
+      "fr": "am → was."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs02",
+     "type": "gap",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'I'll send it tomorrow.' → He said he ___ (send) it the next day.",
+     "answers": [
+      "would send",
+      "'d send"
+     ],
+     "commonWrong": [
+      {
+       "text": "will send",
+       "mistake": "no_backshift"
+      },
+      {
+       "text": "sent",
+       "mistake": "backshift_form"
+      },
+      {
+       "text": "would sent",
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "will → would.",
+      "fr": "will → would."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs03",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'I can't come to the meeting.' → Tom said he ___ come to the meeting.",
+     "options": [
+      {
+       "text": "couldn't",
+       "correct": true
+      },
+      {
+       "text": "can't",
+       "correct": false,
+       "mistake": "no_backshift"
+      },
+      {
+       "text": "doesn't can",
+       "correct": false,
+       "mistake": "backshift_form"
+      },
+      {
+       "text": "wouldn't can",
+       "correct": false,
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "can't → couldn't.",
+      "fr": "can't → couldn't."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs04",
+     "type": "transform",
+     "level": "B1",
+     "context": "daily",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'I love my new flat,' Anna said.",
+     "answers": [
+      "Anna said that she loved her new flat.",
+      "Anna said she loved her new flat."
+     ],
+     "commonWrong": [
+      {
+       "text": "Anna said that I loved my new flat.",
+       "mistake": "pronoun_shift"
+      },
+      {
+       "text": "Anna said that she loves her new flat.",
+       "mistake": "no_backshift"
+      }
+     ],
+     "explanation": {
+      "en": "Present → past, and I/my → she/her.",
+      "fr": "Présent → passé, et I/my → she/her."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs05",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'I've already signed the contract.' → She said she ___ already ___ (sign) the contract.",
+     "answers": [
+      "had / signed",
+      "had signed"
+     ],
+     "commonWrong": [
+      {
+       "text": "has / signed",
+       "mistake": "no_backshift"
+      },
+      {
+       "text": "had / sign",
+       "mistake": "backshift_form"
+      },
+      {
+       "text": "was / signed",
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "Present perfect → past perfect: had signed.",
+      "fr": "Present perfect → past perfect : had signed."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs06",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'We didn't receive the invoice,' the client said.",
+     "answers": [
+      "The client said that they hadn't received the invoice.",
+      "The client said they hadn't received the invoice.",
+      "The client said that they had not received the invoice.",
+      "The client said they had not received the invoice.",
+      "The client said that they didn't receive the invoice.",
+      "The client said they didn't receive the invoice.",
+      "The client said that he hadn't received the invoice.",
+      "The client said he hadn't received the invoice.",
+      "The client said that she hadn't received the invoice.",
+      "The client said she hadn't received the invoice."
+     ],
+     "commonWrong": [
+      {
+       "text": "The client said that we hadn't received the invoice.",
+       "mistake": "pronoun_shift"
+      },
+      {
+       "text": "The client said that they haven't received the invoice.",
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "Past simple → past perfect (or stays past simple): hadn't received. We → they.",
+      "fr": "Prétérit → past perfect (ou reste au prétérit) : hadn't received. We → they."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs07",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Il a dit qu'il viendrait.' In English: He said he ___ come.",
+     "options": [
+      {
+       "text": "would",
+       "correct": true
+      },
+      {
+       "text": "will",
+       "correct": false,
+       "mistake": "concordance_transfer"
+      },
+      {
+       "text": "comes",
+       "correct": false,
+       "mistake": "no_backshift"
+      },
+      {
+       "text": "would to",
+       "correct": false,
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "Il viendrait = would come.",
+      "fr": "Il viendrait = would come."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "Text from Marc just now: 'Running late!' → Marc ___ he's running late.",
+     "options": [
+      {
+       "text": "says",
+       "correct": true
+      },
+      {
+       "text": "said",
+       "correct": false,
+       "mistake": "unneeded_backshift"
+      },
+      {
+       "text": "tells",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "is saying that",
+       "correct": false,
+       "mistake": "unneeded_backshift"
+      }
+     ],
+     "explanation": {
+      "en": "A message you're passing on now: says + present, no backshift.",
+      "fr": "Un message que l'on transmet tout de suite : says + présent, sans changement de temps."
+     },
+     "unit": "reported_statements"
+    },
+    {
+     "id": "rs09",
+     "type": "fix",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "She told me that she is working when I called.",
+     "answers": [
+      "She told me that she was working when I called.",
+      "She told me she was working when I called."
+     ],
+     "mistake": "no_backshift",
+     "explanation": {
+      "en": "Past report about a past moment: was working.",
+      "fr": "Paroles rapportées au passé sur un moment passé : was working."
+     },
+     "unit": "reported_statements"
+    }
+   ]
+  },
+  {
+   "id": "reported_time_place",
+   "name": {
+    "en": "Time words, place words and things still true",
+    "fr": "Marqueurs de temps, de lieu et vérités toujours valables"
+   },
+   "group": "statements",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "When you report later or somewhere else, words like today, tomorrow, here and this change. When what was said is still true, you can keep the original tense.",
+    "fr": "Quand on rapporte plus tard ou ailleurs, des mots comme today, tomorrow, here et this changent. Quand l'information est toujours vraie, on peut garder le temps d'origine."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": "today → that day · tomorrow → the next day · yesterday → the day before · next week → the following week · ago → before · here → there",
+     "examples": [
+      "'I'll see you tomorrow.' → He said he would see me the next day."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "(same changes)",
+      "fr": "(mêmes changements)"
+     },
+     "examples": [
+      "'I didn't work yesterday.' → She said she hadn't worked the day before."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "(same changes)",
+      "fr": "(mêmes changements)"
+     },
+     "examples": [
+      "'Are you free next week?' → He asked if I was free the following week."
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Only change time words if the time has changed: if you report on the same day, 'today' stays 'today'. Facts and things still true can keep their tense: He told me he lives in Lyon (he still does).",
+    "fr": "On ne change les marqueurs de temps que si le moment a changé : si l'on rapporte le jour même, « today » reste « today ». Les faits et ce qui est toujours vrai peuvent garder leur temps : He told me he lives in Lyon (il y habite toujours)."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Reporting days later",
+      "fr": "Rapporter quelques jours plus tard"
+     },
+     "example": "'I'm leaving tomorrow.' → She said she was leaving the next day."
+    },
+    {
+     "label": {
+      "en": "Reporting from another place",
+      "fr": "Rapporter depuis un autre lieu"
+     },
+     "example": "'I like it here.' → He said he liked it there."
+    },
+    {
+     "label": {
+      "en": "Still true now",
+      "fr": "Toujours vrai"
+     },
+     "example": "The teacher said the Earth goes round the Sun."
+    }
+   ],
+   "signalWords": [
+    "that day",
+    "the next day",
+    "the following week",
+    "the day before",
+    "the previous month",
+    "before",
+    "there"
+   ],
+   "frenchTip": {
+    "en": "Same as French: demain → le lendemain (the next day), hier → la veille (the day before), la semaine prochaine → la semaine suivante (the following week), il y a deux jours → deux jours plus tôt (two days before).",
+    "fr": "Comme en français : demain → le lendemain (the next day), hier → la veille (the day before), la semaine prochaine → la semaine suivante (the following week), il y a deux jours → deux jours plus tôt (two days before)."
+   },
+   "commonMistakes": [
+    "time_words",
+    "unneeded_backshift",
+    "pronoun_shift"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "tomorrow / yesterday in reported speech?",
+       "fr": "tomorrow / yesterday au discours rapporté ?"
+      },
+      "back": "the next day / the day before"
+     },
+     {
+      "front": {
+       "en": "'two days ago' in reported speech?",
+       "fr": "« two days ago » au discours rapporté ?"
+      },
+      "back": "two days before"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Report a plan someone told you about last week, with 'the following...'.",
+      "fr": "Rapportez un projet dont quelqu'un vous a parlé la semaine dernière, avec « the following... »."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rt01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "(Last month) 'I'll finish it tomorrow.' → She said she would finish it ___.",
+     "options": [
+      {
+       "text": "the next day",
+       "correct": true
+      },
+      {
+       "text": "tomorrow",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "the day before",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "yesterday",
+       "correct": false,
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "Reported a month later: tomorrow → the next day.",
+      "fr": "Rapporté un mois plus tard : tomorrow → the next day."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt02",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "(Last year) 'I moved here two years ago.' → He said he had moved there two years ___.",
+     "options": [
+      {
+       "text": "before",
+       "correct": true
+      },
+      {
+       "text": "ago",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "after",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "later",
+       "correct": false,
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "ago → before.",
+      "fr": "ago → before."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt03",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "(In June) 'We're launching the product next week.' → They said they were launching it ___.",
+     "answers": [
+      "the following week",
+      "the week after",
+      "the next week"
+     ],
+     "commonWrong": [
+      {
+       "text": "next week",
+       "mistake": "time_words"
+      },
+      {
+       "text": "last week",
+       "mistake": "time_words"
+      },
+      {
+       "text": "the previous week",
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "next week → the following week.",
+      "fr": "next week → the following week."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt04",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "(Two weeks later) 'I saw the report yesterday,' my manager said.",
+     "answers": [
+      "My manager said that she had seen the report the day before.",
+      "My manager said she had seen the report the day before.",
+      "My manager said that he had seen the report the day before.",
+      "My manager said he had seen the report the day before.",
+      "My manager said that she had seen the report the previous day.",
+      "My manager said she had seen the report the previous day.",
+      "My manager said that he had seen the report the previous day.",
+      "My manager said he had seen the report the previous day."
+     ],
+     "commonWrong": [
+      {
+       "text": "My manager said that he had seen the report yesterday.",
+       "mistake": "time_words"
+      },
+      {
+       "text": "My manager said that she had seen the report yesterday.",
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "Past simple → past perfect; yesterday → the day before.",
+      "fr": "Prétérit → past perfect ; yesterday → the day before."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt05",
+     "type": "mcq",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "'Water boils at 100°C,' the teacher said. → The teacher said water ___ at 100°C.",
+     "options": [
+      {
+       "text": "boils",
+       "correct": true
+      },
+      {
+       "text": "is boiling",
+       "correct": false,
+       "mistake": "wrong_report"
+      },
+      {
+       "text": "will boil",
+       "correct": false,
+       "mistake": "wrong_report"
+      },
+      {
+       "text": "would boil",
+       "correct": false,
+       "mistake": "backshift_form"
+      }
+     ],
+     "explanation": {
+      "en": "A fact that is still true: you can keep the present (boiled is also possible).",
+      "fr": "Un fait toujours vrai : on peut garder le présent (boiled est aussi possible)."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt06",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "(Same day, an hour later) 'I'll call the client today.' → She said she would call the client ___.",
+     "options": [
+      {
+       "text": "today",
+       "correct": true
+      },
+      {
+       "text": "that day",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "the next day",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "yesterday",
+       "correct": false,
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "Same day, so 'today' doesn't change.",
+      "fr": "C'est le même jour : « today » ne change pas."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt07",
+     "type": "fix",
+     "level": "C1",
+     "context": "daily",
+     "prompt": "(A week later) He said he would come here the following day.",
+     "answers": [
+      "He said he would come there the following day.",
+      "He said he would go there the following day."
+     ],
+     "mistake": "time_words",
+     "explanation": {
+      "en": "Reported from another place: here → there.",
+      "fr": "Rapporté depuis un autre lieu : here → there."
+     },
+     "unit": "reported_time_place"
+    },
+    {
+     "id": "rt08",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Je pars demain', m'a-t-elle dit la semaine dernière. → She told me she was leaving ___.",
+     "options": [
+      {
+       "text": "the next day",
+       "correct": true
+      },
+      {
+       "text": "tomorrow",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "the day after tomorrow",
+       "correct": false,
+       "mistake": "time_words"
+      },
+      {
+       "text": "the following week",
+       "correct": false,
+       "mistake": "time_words"
+      }
+     ],
+     "explanation": {
+      "en": "Demain → le lendemain = the next day.",
+      "fr": "Demain → le lendemain = the next day."
+     },
+     "unit": "reported_time_place"
+    }
+   ]
+  },
+  {
+   "id": "say_tell",
+   "name": {
+    "en": "Say or tell?",
+    "fr": "Say ou tell ?"
+   },
+   "group": "statements",
+   "levels": [
+    "A2",
+    "B1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Tell is followed by the person you speak to (tell someone something); say is followed by the words or 'that' (say something, say to someone).",
+    "fr": "Tell est suivi de la personne à qui l'on parle (tell someone something) ; say est suivi des paroles ou de « that » (say something, say to someone)."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": "say (that)... / say something to someone · tell someone (that)... / tell someone something",
+     "examples": [
+      "She said she was busy.",
+      "She told me she was busy.",
+      "He said hello to everyone."
+     ]
+    },
+    "negative": {
+     "pattern": "didn't say... / didn't tell someone...",
+     "examples": [
+      "He didn't tell anyone.",
+      "She didn't say why."
+     ]
+    },
+    "question": {
+     "pattern": "What did she say? / What did she tell you?",
+     "examples": [
+      "What did the doctor tell you?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Fixed expressions with tell (no person needed): tell the truth, tell a lie, tell a story, tell a joke, tell the time, tell the difference. With say: say hello, say goodbye, say sorry, say yes/no, say a word.",
+    "fr": "Expressions figées avec tell (sans personne) : tell the truth, tell a lie, tell a story, tell a joke, tell the time, tell the difference. Avec say : say hello, say goodbye, say sorry, say yes/no, say a word."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "tell + person",
+      "fr": "tell + personne"
+     },
+     "example": "Can you tell Paul the meeting's moved?"
+    },
+    {
+     "label": {
+      "en": "say (that)",
+      "fr": "say (that)"
+     },
+     "example": "The forecast says it'll rain."
+    },
+    {
+     "label": {
+      "en": "say to + person",
+      "fr": "say to + personne"
+     },
+     "example": "What did he say to you?"
+    },
+    {
+     "label": {
+      "en": "Fixed expressions",
+      "fr": "Expressions figées"
+     },
+     "example": "Tell me the truth. Say thank you."
+    }
+   ],
+   "signalWords": [
+    "me",
+    "him",
+    "her",
+    "us",
+    "them",
+    "the team",
+    "that"
+   ],
+   "frenchTip": {
+    "en": "French 'dire' covers both. Ask yourself: is there a person right after the verb? Then use tell: Il m'a dit = He told me. Without a person: Il a dit que = He said that.",
+    "fr": "« Dire » couvre les deux. Demandez-vous s'il y a une personne juste après le verbe : si oui, tell. Il m'a dit = He told me. Sans personne : Il a dit que = He said that."
+   },
+   "commonMistakes": [
+    "say_tell",
+    "dire_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Il m'a dit que...' in English?",
+       "fr": "« Il m'a dit que... » en anglais ?"
+      },
+      "back": "He told me that... (not 'He said me')"
+     },
+     {
+      "front": {
+       "en": "say or tell: ___ the truth / ___ hello?",
+       "fr": "say ou tell : ___ the truth / ___ hello ?"
+      },
+      "back": "tell the truth / say hello"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Write one sentence with 'told me' and one with 'said' about your day.",
+      "fr": "Écrivez une phrase avec « told me » et une avec « said » sur votre journée."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "st01",
+     "type": "mcq",
+     "level": "A2",
+     "context": "work",
+     "prompt": "My manager ___ me that the meeting was cancelled.",
+     "options": [
+      {
+       "text": "told",
+       "correct": true
+      },
+      {
+       "text": "said",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "spoke",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "talked",
+       "correct": false,
+       "mistake": "say_tell"
+      }
+     ],
+     "explanation": {
+      "en": "A person right after the verb (me): told.",
+      "fr": "Une personne juste après le verbe (me) : told."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st02",
+     "type": "mcq",
+     "level": "A2",
+     "context": "daily",
+     "prompt": "She ___ she was hungry.",
+     "options": [
+      {
+       "text": "said",
+       "correct": true
+      },
+      {
+       "text": "told",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "said me",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "told that",
+       "correct": false,
+       "mistake": "say_tell"
+      }
+     ],
+     "explanation": {
+      "en": "No person after the verb: said.",
+      "fr": "Pas de personne après le verbe : said."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st03",
+     "type": "fix",
+     "level": "A2",
+     "context": "work",
+     "prompt": "He said me that he was leaving the company.",
+     "answers": [
+      "He told me that he was leaving the company.",
+      "He told me he was leaving the company.",
+      "He said that he was leaving the company.",
+      "He said he was leaving the company."
+     ],
+     "mistake": "say_tell",
+     "explanation": {
+      "en": "Say doesn't take a person directly: told me, or just said.",
+      "fr": "Say ne prend pas de personne directement : told me, ou simplement said."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st04",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Children, always ___ the truth.",
+     "options": [
+      {
+       "text": "tell",
+       "correct": true
+      },
+      {
+       "text": "say",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "speak",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "talk",
+       "correct": false,
+       "mistake": "say_tell"
+      }
+     ],
+     "explanation": {
+      "en": "Fixed expression: tell the truth.",
+      "fr": "Expression figée : tell the truth."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st05",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "Don't forget to ___ goodbye to your grandmother.",
+     "options": [
+      {
+       "text": "say",
+       "correct": true
+      },
+      {
+       "text": "tell",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "tell to",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "speak",
+       "correct": false,
+       "mistake": "say_tell"
+      }
+     ],
+     "explanation": {
+      "en": "Fixed expression: say goodbye.",
+      "fr": "Expression figée : say goodbye."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st06",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She told that the figures were wrong.",
+     "answers": [
+      "She said that the figures were wrong.",
+      "She said the figures were wrong.",
+      "She told us that the figures were wrong.",
+      "She told me that the figures were wrong.",
+      "She told us the figures were wrong.",
+      "She told me the figures were wrong."
+     ],
+     "mistake": "say_tell",
+     "explanation": {
+      "en": "Tell needs a person: She told us that..., or She said that...",
+      "fr": "Tell demande une personne : She told us that..., ou She said that..."
+     },
+     "unit": "say_tell"
+    },
+    {
+     "id": "st07",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Qu'est-ce qu'il t'a dit ?' In English: What did he ___?",
+     "options": [
+      {
+       "text": "tell you",
+       "correct": true
+      },
+      {
+       "text": "say you",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "tell",
+       "correct": false,
+       "mistake": "say_tell"
+      },
+      {
+       "text": "say to",
+       "correct": false,
+       "mistake": "say_tell"
+      }
+     ],
+     "explanation": {
+      "en": "Person after the verb: tell you (or 'say to you').",
+      "fr": "Personne après le verbe : tell you (ou « say to you »)."
+     },
+     "unit": "say_tell"
+    }
+   ]
+  },
+  {
+   "id": "reported_questions",
+   "name": {
+    "en": "Reported questions: asked if, asked where",
+    "fr": "Questions rapportées : asked if, asked where"
+   },
+   "group": "questions",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Reported questions use statement word order with no do/does/did and no question mark. Yes/no questions take if or whether; wh- questions keep their question word.",
+    "fr": "Les questions rapportées gardent l'ordre de la phrase affirmative, sans do/does/did ni point d'interrogation. Les questions fermées prennent if ou whether ; les questions ouvertes gardent leur mot interrogatif."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "asked (+ person) + if / whether / wh-word + subject + verb",
+      "fr": "asked (+ personne) + if / whether / mot interrogatif + sujet + verbe"
+     },
+     "examples": [
+      "'Are you free?' → She asked if I was free.",
+      "'Where do you work?' → He asked me where I worked."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "asked if + subject + negative verb",
+      "fr": "asked if + sujet + verbe à la forme négative"
+     },
+     "examples": [
+      "'Don't you like it?' → She asked if I didn't like it."
+     ]
+    },
+    "question": {
+     "pattern": {
+      "en": "Indirect questions: Could you tell me where + subject + verb?",
+      "fr": "Questions indirectes : Could you tell me where + sujet + verbe ?"
+     },
+     "examples": [
+      "Could you tell me where the station is?",
+      "Do you know if he's in today?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "The same order is used in polite indirect questions in the present: Do you know what time it starts? (not 'what time does it start'). Backshift applies after asked/wanted to know.",
+    "fr": "Le même ordre s'emploie dans les questions indirectes polies au présent : Do you know what time it starts? (et non « what time does it start »). Après asked/wanted to know, on applique la concordance des temps."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Yes/no questions: if / whether",
+      "fr": "Questions fermées : if / whether"
+     },
+     "example": "He asked whether the price included VAT."
+    },
+    {
+     "label": {
+      "en": "Wh- questions",
+      "fr": "Questions ouvertes"
+     },
+     "example": "She wanted to know why we had changed suppliers."
+    },
+    {
+     "label": {
+      "en": "Polite indirect questions",
+      "fr": "Questions indirectes polies"
+     },
+     "example": "Could you tell me how much it costs?"
+    }
+   ],
+   "signalWords": [
+    "asked",
+    "wanted to know",
+    "wondered",
+    "enquired",
+    "Could you tell me",
+    "Do you know"
+   ],
+   "frenchTip": {
+    "en": "Like French: Il m'a demandé où j'habitais (not 'où habitais-je'). Si = if/whether: Elle m'a demandé si j'étais libre = She asked me if I was free.",
+    "fr": "Comme en français : Il m'a demandé où j'habitais (et non « où habitais-je »). Si = if/whether : Elle m'a demandé si j'étais libre = She asked me if I was free."
+   },
+   "commonMistakes": [
+    "question_order",
+    "if_whether",
+    "no_backshift",
+    "dire_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Where do you live?' → He asked...",
+       "fr": "« Where do you live? » → He asked..."
+      },
+      "back": "He asked where I lived."
+     },
+     {
+      "front": {
+       "en": "'Are you coming?' → She asked...",
+       "fr": "« Are you coming? » → She asked..."
+      },
+      "back": "She asked if / whether I was coming."
+     },
+     {
+      "front": {
+       "en": "Polite: where / the station / is?",
+       "fr": "Poli : where / the station / is ?"
+      },
+      "back": "Could you tell me where the station is?"
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Report two questions you were asked in a job interview or at the doctor's.",
+      "fr": "Rapportez deux questions qu'on vous a posées lors d'un entretien ou chez le médecin."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rq01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Where do you work?' → She asked me where ___.",
+     "options": [
+      {
+       "text": "I worked",
+       "correct": true
+      },
+      {
+       "text": "did I work",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "do I work",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "I work?",
+       "correct": false,
+       "mistake": "no_backshift"
+      }
+     ],
+     "explanation": {
+      "en": "Statement order, no 'did': where I worked.",
+      "fr": "Ordre affirmatif, sans « did » : where I worked."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq02",
+     "type": "mcq",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Are you hungry?' → My mum asked ___ I was hungry.",
+     "options": [
+      {
+       "text": "if",
+       "correct": true
+      },
+      {
+       "text": "that",
+       "correct": false,
+       "mistake": "if_whether"
+      },
+      {
+       "text": "was",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "what",
+       "correct": false,
+       "mistake": "if_whether"
+      }
+     ],
+     "explanation": {
+      "en": "Yes/no question: if (or whether).",
+      "fr": "Question fermée : if (ou whether)."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq03",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'What time does the train leave?' he asked.",
+     "answers": [
+      "He asked what time the train left.",
+      "He asked what time the train leaves."
+     ],
+     "commonWrong": [
+      {
+       "text": "He asked what time did the train leave.",
+       "mistake": "question_order"
+      },
+      {
+       "text": "He asked what time does the train leave.",
+       "mistake": "question_order"
+      }
+     ],
+     "explanation": {
+      "en": "Statement order, no 'does': what time the train left.",
+      "fr": "Ordre affirmatif, sans « does » : what time the train left."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq04",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "She asked me where was the meeting room.",
+     "answers": [
+      "She asked me where the meeting room was."
+     ],
+     "mistake": "question_order",
+     "explanation": {
+      "en": "Subject before verb: where the meeting room was.",
+      "fr": "Sujet avant le verbe : where the meeting room was."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq05",
+     "type": "transform",
+     "level": "B2",
+     "context": "work",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'Have you finished the report?' my boss asked me.",
+     "answers": [
+      "My boss asked me if I had finished the report.",
+      "My boss asked me whether I had finished the report."
+     ],
+     "commonWrong": [
+      {
+       "text": "My boss asked me had I finished the report.",
+       "mistake": "if_whether"
+      },
+      {
+       "text": "My boss asked me that I had finished the report.",
+       "mistake": "if_whether"
+      }
+     ],
+     "explanation": {
+      "en": "if / whether + statement order + past perfect.",
+      "fr": "if / whether + ordre affirmatif + past perfect."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq06",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "Could you tell me how much ___?",
+     "options": [
+      {
+       "text": "this costs",
+       "correct": true
+      },
+      {
+       "text": "does this cost",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "costs this",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "this cost",
+       "correct": false,
+       "mistake": "question_order"
+      }
+     ],
+     "explanation": {
+      "en": "Polite indirect question: statement order, this costs.",
+      "fr": "Question indirecte polie : ordre affirmatif, this costs."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq07",
+     "type": "gap",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Why did you change suppliers?' → The auditor wanted to know why we ___ (change) suppliers.",
+     "answers": [
+      "had changed",
+      "changed"
+     ],
+     "commonWrong": [
+      {
+       "text": "did change",
+       "mistake": "question_order"
+      },
+      {
+       "text": "did we change",
+       "mistake": "question_order"
+      },
+      {
+       "text": "have changed",
+       "mistake": "no_backshift"
+      }
+     ],
+     "explanation": {
+      "en": "Statement order and past → past perfect: had changed (changed is also heard).",
+      "fr": "Ordre affirmatif et prétérit → past perfect : had changed (changed s'entend aussi)."
+     },
+     "unit": "reported_questions"
+    },
+    {
+     "id": "rq08",
+     "type": "mcq",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'Il m'a demandé si je parlais allemand.' In English: He asked me ___ German.",
+     "options": [
+      {
+       "text": "if I spoke",
+       "correct": true
+      },
+      {
+       "text": "did I speak",
+       "correct": false,
+       "mistake": "question_order"
+      },
+      {
+       "text": "that I spoke",
+       "correct": false,
+       "mistake": "if_whether"
+      },
+      {
+       "text": "if I speak?",
+       "correct": false,
+       "mistake": "question_order"
+      }
+     ],
+     "explanation": {
+      "en": "Si = if, statement order.",
+      "fr": "Si = if, ordre affirmatif."
+     },
+     "unit": "reported_questions"
+    }
+   ]
+  },
+  {
+   "id": "reported_commands",
+   "name": {
+    "en": "Reported orders and requests: told me to, asked me not to",
+    "fr": "Ordres et demandes rapportés : told me to, asked me not to"
+   },
+   "group": "questions",
+   "levels": [
+    "B1",
+    "B2"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Report imperatives and requests with tell / ask + person + (not) to + base verb.",
+    "fr": "On rapporte les impératifs et les demandes avec tell / ask + personne + (not) to + base verbale."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "told / asked + person + to + base verb",
+      "fr": "told / asked + personne + to + base verbale"
+     },
+     "examples": [
+      "'Wait here.' → He told me to wait there.",
+      "'Could you help me?' → She asked me to help her."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "told / asked + person + not to + base verb",
+      "fr": "told / asked + personne + not to + base verbale"
+     },
+     "examples": [
+      "'Don't touch it!' → She told us not to touch it."
+     ]
+    },
+    "question": {
+     "pattern": "What did he tell you to do?",
+     "examples": [
+      "What did they ask you to bring?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "No tense change here: the to-infinitive does the job. 'Not' goes before 'to'. Say can't be used this way: not 'He said me to wait'.",
+    "fr": "Pas de changement de temps ici : l'infinitif suffit. « Not » se place avant « to ». On ne peut pas employer say ainsi : pas de « He said me to wait »."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Orders (tell)",
+      "fr": "Ordres (tell)"
+     },
+     "example": "The doctor told me to rest."
+    },
+    {
+     "label": {
+      "en": "Requests (ask)",
+      "fr": "Demandes (ask)"
+     },
+     "example": "The client asked us to send a quote."
+    },
+    {
+     "label": {
+      "en": "Negative orders",
+      "fr": "Ordres négatifs"
+     },
+     "example": "They told us not to park there."
+    }
+   ],
+   "signalWords": [
+    "told",
+    "asked",
+    "ordered",
+    "begged",
+    "not to"
+   ],
+   "frenchTip": {
+    "en": "Dire à quelqu'un de faire = tell someone to do. Demander à quelqu'un de faire = ask someone to do. Il m'a dit de ne pas venir = He told me not to come.",
+    "fr": "Dire à quelqu'un de faire = tell someone to do. Demander à quelqu'un de faire = ask someone to do. Il m'a dit de ne pas venir = He told me not to come."
+   },
+   "commonMistakes": [
+    "command_to",
+    "command_that",
+    "say_tell",
+    "dire_transfer"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Don't be late!' → He told us...",
+       "fr": "« Don't be late! » → He told us..."
+      },
+      "back": "He told us not to be late."
+     },
+     {
+      "front": {
+       "en": "'Il m'a dit d'attendre' in English?",
+       "fr": "« Il m'a dit d'attendre » en anglais ?"
+      },
+      "back": "He told me to wait."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Report two instructions you were given at work or school this week.",
+      "fr": "Rapportez deux consignes que vous avez reçues au travail ou en cours cette semaine."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rc01",
+     "type": "mcq",
+     "level": "B1",
+     "context": "work",
+     "prompt": "'Please close the door.' → She asked me ___ the door.",
+     "options": [
+      {
+       "text": "to close",
+       "correct": true
+      },
+      {
+       "text": "close",
+       "correct": false,
+       "mistake": "command_to"
+      },
+      {
+       "text": "closing",
+       "correct": false,
+       "mistake": "command_to"
+      },
+      {
+       "text": "that I close",
+       "correct": false,
+       "mistake": "command_that"
+      }
+     ],
+     "explanation": {
+      "en": "ask + person + to + base verb.",
+      "fr": "ask + personne + to + base verbale."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc02",
+     "type": "gap",
+     "level": "B1",
+     "context": "daily",
+     "prompt": "'Don't touch the oven!' → My dad told me ___ (touch) the oven.",
+     "answers": [
+      "not to touch"
+     ],
+     "commonWrong": [
+      {
+       "text": "to not touch",
+       "mistake": "command_to"
+      },
+      {
+       "text": "don't touch",
+       "mistake": "command_that"
+      },
+      {
+       "text": "not touch",
+       "mistake": "command_to"
+      }
+     ],
+     "explanation": {
+      "en": "Negative: not to + base verb.",
+      "fr": "Négation : not to + base verbale."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc03",
+     "type": "fix",
+     "level": "B1",
+     "context": "work",
+     "prompt": "The manager said me to wait outside.",
+     "answers": [
+      "The manager told me to wait outside.",
+      "The manager asked me to wait outside."
+     ],
+     "mistake": "command_that",
+     "explanation": {
+      "en": "Orders: told me to (not 'said me to').",
+      "fr": "Ordres : told me to (et non « said me to »)."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc04",
+     "type": "transform",
+     "level": "B1",
+     "context": "work",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'Send me the file, please,' Paul said to me.",
+     "answers": [
+      "Paul asked me to send him the file.",
+      "Paul told me to send him the file."
+     ],
+     "commonWrong": [
+      {
+       "text": "Paul asked me to send me the file.",
+       "mistake": "pronoun_shift"
+      },
+      {
+       "text": "Paul said me to send him the file.",
+       "mistake": "command_that"
+      }
+     ],
+     "explanation": {
+      "en": "asked me to + base verb; me → him.",
+      "fr": "asked me to + base verbale ; me → him."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc05",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'Il nous a demandé de ne pas utiliser nos téléphones.' In English: He asked us ___ our phones.",
+     "options": [
+      {
+       "text": "not to use",
+       "correct": true
+      },
+      {
+       "text": "to don't use",
+       "correct": false,
+       "mistake": "command_to"
+      },
+      {
+       "text": "that we don't use",
+       "correct": false,
+       "mistake": "command_that"
+      },
+      {
+       "text": "to not using",
+       "correct": false,
+       "mistake": "command_to"
+      }
+     ],
+     "explanation": {
+      "en": "Demander de ne pas = ask + not to.",
+      "fr": "Demander de ne pas = ask + not to."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc06",
+     "type": "transform",
+     "level": "B2",
+     "context": "daily",
+     "instruction": {
+      "en": "Report what was said.",
+      "fr": "Rapportez les paroles."
+     },
+     "prompt": "'Don't forget your passport,' my wife said to me.",
+     "answers": [
+      "My wife told me not to forget my passport.",
+      "My wife reminded me not to forget my passport.",
+      "My wife reminded me to take my passport."
+     ],
+     "commonWrong": [
+      {
+       "text": "My wife told me don't forget my passport.",
+       "mistake": "command_that"
+      },
+      {
+       "text": "My wife told me to not forget your passport.",
+       "mistake": "pronoun_shift"
+      }
+     ],
+     "explanation": {
+      "en": "told me not to + base verb; your → my.",
+      "fr": "told me not to + base verbale ; your → my."
+     },
+     "unit": "reported_commands"
+    },
+    {
+     "id": "rc07",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "She asked me don't call her after 8 pm.",
+     "answers": [
+      "She asked me not to call her after 8 pm.",
+      "She told me not to call her after 8 pm."
+     ],
+     "mistake": "command_that",
+     "explanation": {
+      "en": "Reported negative request: asked me not to call.",
+      "fr": "Demande négative rapportée : asked me not to call."
+     },
+     "unit": "reported_commands"
+    }
+   ]
+  },
+  {
+   "id": "reporting_verbs",
+   "name": {
+    "en": "Reporting verbs: suggest, advise, deny, apologise for...",
+    "fr": "Verbes introducteurs : suggest, advise, deny, apologise for..."
+   },
+   "group": "questions",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "timeline": null,
+   "scale": null,
+   "summary": {
+    "en": "Instead of said, use a verb that shows the speaker's intention, with its own pattern: to-infinitive, person + to, -ing, or preposition + -ing.",
+    "fr": "Au lieu de said, on emploie un verbe qui exprime l'intention de celui qui parle, avec sa propre construction : infinitif, personne + to, -ing, ou préposition + -ing."
+   },
+   "form": {
+    "affirmative": {
+     "pattern": {
+      "en": "agree/offer/promise/refuse + to · advise/remind/warn/invite + person + to · deny/admit/suggest/recommend + -ing · apologise for / insist on + -ing",
+      "fr": "agree/offer/promise/refuse + to · advise/remind/warn/invite + personne + to · deny/admit/suggest/recommend + -ing · apologise for / insist on + -ing"
+     },
+     "examples": [
+      "He offered to drive me.",
+      "She advised me to wait.",
+      "He denied taking the money.",
+      "She apologised for being late."
+     ]
+    },
+    "negative": {
+     "pattern": {
+      "en": "refuse to · warn + person + not to · deny + -ing",
+      "fr": "refuse to · warn + personne + not to · deny + -ing"
+     },
+     "examples": [
+      "They refused to pay.",
+      "She warned us not to sign."
+     ]
+    },
+    "question": {
+     "pattern": "What did he suggest / recommend doing?",
+     "examples": [
+      "What did the lawyer advise you to do?"
+     ]
+    }
+   },
+   "formNote": {
+    "en": "Suggest never takes person + to: He suggested going / that we go / that we should go. Accuse someone OF -ing, blame someone FOR -ing, congratulate someone ON -ing.",
+    "fr": "Suggest ne prend jamais personne + to : He suggested going / that we go / that we should go. Accuse someone OF -ing, blame someone FOR -ing, congratulate someone ON -ing."
+   },
+   "uses": [
+    {
+     "label": {
+      "en": "Offers and promises",
+      "fr": "Offres et promesses"
+     },
+     "example": "'I'll help.' → He offered to help."
+    },
+    {
+     "label": {
+      "en": "Advice and warnings",
+      "fr": "Conseils et avertissements"
+     },
+     "example": "'Don't sign it.' → She warned me not to sign it."
+    },
+    {
+     "label": {
+      "en": "Suggestions",
+      "fr": "Suggestions"
+     },
+     "example": "'Let's take a break.' → He suggested taking a break."
+    },
+    {
+     "label": {
+      "en": "Denials and admissions",
+      "fr": "Dénégations et aveux"
+     },
+     "example": "'I didn't do it.' → She denied doing it."
+    },
+    {
+     "label": {
+      "en": "Apologies and accusations",
+      "fr": "Excuses et accusations"
+     },
+     "example": "'Sorry I'm late.' → He apologised for being late."
+    }
+   ],
+   "signalWords": [
+    "offered",
+    "promised",
+    "refused",
+    "advised",
+    "warned",
+    "reminded",
+    "suggested",
+    "denied",
+    "admitted",
+    "apologised",
+    "insisted"
+   ],
+   "frenchTip": {
+    "en": "Careful with suggérer: Il m'a suggéré de partir = He suggested (that) I leave / should leave, never 'suggested me to leave'. Nier avoir fait = deny doing. S'excuser d'être en retard = apologise for being late.",
+    "fr": "Attention à suggérer : Il m'a suggéré de partir = He suggested (that) I leave / should leave, jamais « suggested me to leave ». Nier avoir fait = deny doing. S'excuser d'être en retard = apologise for being late."
+   },
+   "commonMistakes": [
+    "reporting_verb_pattern",
+    "suggest_pattern",
+    "command_to"
+   ],
+   "flashcards": {
+    "starter": [
+     {
+      "front": {
+       "en": "'Let's go!' → She suggested...",
+       "fr": "« Let's go! » → She suggested..."
+      },
+      "back": "She suggested going. / She suggested that we go."
+     },
+     {
+      "front": {
+       "en": "deny / admit + ?",
+       "fr": "deny / admit + ?"
+      },
+      "back": "-ing: He denied taking it."
+     },
+     {
+      "front": {
+       "en": "advise / warn + ?",
+       "fr": "advise / warn + ?"
+      },
+      "back": "person + to: She advised me to wait."
+     }
+    ],
+    "makeYourOwn": [
+     {
+      "en": "Report a meeting in three sentences using three different reporting verbs.",
+      "fr": "Rapportez une réunion en trois phrases avec trois verbes introducteurs différents."
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "rv01",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'I'll drive you to the station.' → He offered ___ me to the station.",
+     "options": [
+      {
+       "text": "to drive",
+       "correct": true
+      },
+      {
+       "text": "driving",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "me to drive",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "that he drive",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "offer + to-infinitive.",
+      "fr": "offer + infinitif."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv02",
+     "type": "fix",
+     "level": "B2",
+     "context": "work",
+     "prompt": "My colleague suggested me to take a day off.",
+     "answers": [
+      "My colleague suggested that I take a day off.",
+      "My colleague suggested that I should take a day off.",
+      "My colleague suggested taking a day off.",
+      "My colleague suggested I take a day off.",
+      "My colleague suggested I should take a day off."
+     ],
+     "mistake": "suggest_pattern",
+     "explanation": {
+      "en": "Suggest + that + subject + (should) base verb, or suggest + -ing.",
+      "fr": "Suggest + that + sujet + (should) base verbale, ou suggest + -ing."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv03",
+     "type": "gap",
+     "level": "B2",
+     "context": "daily",
+     "prompt": "'I didn't break the window!' → The boy denied ___ (break) the window.",
+     "answers": [
+      "breaking",
+      "having broken"
+     ],
+     "commonWrong": [
+      {
+       "text": "to break",
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "that he broke",
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "break",
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "deny + -ing.",
+      "fr": "deny + -ing."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv04",
+     "type": "mcq",
+     "level": "B2",
+     "context": "work",
+     "prompt": "'You should get a lawyer.' → She ___ me to get a lawyer.",
+     "options": [
+      {
+       "text": "advised",
+       "correct": true
+      },
+      {
+       "text": "suggested",
+       "correct": false,
+       "mistake": "suggest_pattern"
+      },
+      {
+       "text": "said",
+       "correct": false,
+       "mistake": "command_that"
+      },
+      {
+       "text": "recommended",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "advise + person + to.",
+      "fr": "advise + personne + to."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv05",
+     "type": "gap",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'Sorry I didn't call back.' → He apologised ___ (not / call) back.",
+     "answers": [
+      "for not calling",
+      "for not having called"
+     ],
+     "commonWrong": [
+      {
+       "text": "to not call",
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "for not call",
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "not to call",
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "apologise for + -ing (negative: for not -ing).",
+      "fr": "apologise for + -ing (négation : for not -ing)."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv06",
+     "type": "transform",
+     "level": "C1",
+     "context": "work",
+     "instruction": {
+      "en": "Report with 'refused'.",
+      "fr": "Rapportez avec « refused »."
+     },
+     "prompt": "'I won't sign this contract,' the supplier said.",
+     "answers": [
+      "The supplier refused to sign the contract.",
+      "The supplier refused to sign that contract."
+     ],
+     "commonWrong": [
+      {
+       "text": "The supplier refused signing the contract.",
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "The supplier refused that he would sign the contract.",
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "refuse + to-infinitive.",
+      "fr": "refuse + infinitif."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv07",
+     "type": "mcq",
+     "level": "C1",
+     "context": "work",
+     "prompt": "'You stole my idea!' → She accused him ___ her idea.",
+     "options": [
+      {
+       "text": "of stealing",
+       "correct": true
+      },
+      {
+       "text": "for stealing",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "to steal",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      },
+      {
+       "text": "that he stole",
+       "correct": false,
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "accuse someone of + -ing.",
+      "fr": "accuse someone of + -ing."
+     },
+     "unit": "reporting_verbs"
+    },
+    {
+     "id": "rv08",
+     "type": "transform",
+     "level": "C1",
+     "context": "daily",
+     "instruction": {
+      "en": "Report with 'warned'.",
+      "fr": "Rapportez avec « warned »."
+     },
+     "prompt": "'Don't walk home alone,' my friend said to me.",
+     "answers": [
+      "My friend warned me not to walk home alone."
+     ],
+     "commonWrong": [
+      {
+       "text": "My friend warned me to not walk home alone.",
+       "mistake": "command_to"
+      },
+      {
+       "text": "My friend warned me not walking home alone.",
+       "mistake": "reporting_verb_pattern"
+      }
+     ],
+     "explanation": {
+      "en": "warn + person + not to.",
+      "fr": "warn + personne + not to."
+     },
+     "unit": "reporting_verbs"
+    }
+   ]
+  }
+ ]
+}
