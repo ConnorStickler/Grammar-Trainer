@@ -16,6 +16,12 @@ The home screen is an orbit map. "Grammar trainer" sits in the centre, with five
 | Real and unreal | Conditionals and wishes, Unreal past and subjunctive |
 | Reporting and style | Reported speech, Participle clauses and ellipsis, Inversion and emphasis |
 
+## Android app
+
+The `app/` folder wraps the trainer in an Android app. The app bundles `index.html`, so it works fully offline. Every push to `main` that changes `index.html` or `app/` builds the app with GitHub Actions (`.github/workflows/build.yml`). The build publishes `GrammarTrainer.apk` as the `latest` release, ready to download on a phone.
+
+The build signs the app when the repository has these secrets: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS` and `KEY_PASSWORD`. These are the same four that Orbit Maps uses. Without them, it publishes a test build signed with a debug key.
+
 ## Layout
 
 - `index.html` is the built trainer, ready to publish.

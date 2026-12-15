@@ -1,0 +1,86 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'app/**', 'build.gradle', 'settings.gradle', 'gradle.properties', '.github/workflows/build.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.14.3
+
+      - name: Launch test (Robolectric)
+        run: gradle :app:testDebugUnitTest --stacktrace
+
+      - name: Restore signing keystore
+        id: sign
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::warning::No KEYSTORE_BASE64 secret (Settings > Secrets and variables > Actions): building a debug-signed test APK instead. Add the signing secrets for installable updates."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/release.keystore"
+          echo "KEYSTORE_FILE=$RUNNER_TEMP/release.keystore" >> "$GITHUB_ENV"
+          echo "signed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Build release APK
+        if: steps.sign.outputs.signed == 'true'
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          gradle :app:assembleRelease --stacktrace
+          cp app/build/outputs/apk/release/app-release.apk GrammarTrainer.apk
+
+      - name: Build test APK (debug key)
+        if: steps.sign.outputs.signed != 'true'
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: |
+          gradle :app:assembleDebug --stacktrace
+          cp app/build/outputs/apk/debug/app-debug.apk GrammarTrainer.apk
+
+      - name: Remove signing keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.keystore"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GrammarTrainer-apk
+          path: GrammarTrainer.apk
+          retention-days: 3
+
+      - name: Publish "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NOTE="Latest build from main. Download GrammarTrainer.apk on your phone and open it to install or update."
+          if [ "${{ steps.sign.outputs.signed }}" != "true" ]; then NOTE="Test build (debug key): uninstall it before installing a signed build. $NOTE"; fi
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest GrammarTrainer.apk \
+            --title "Grammar Trainer (build ${{ github.run_number }})" \
+            --notes "$NOTE"

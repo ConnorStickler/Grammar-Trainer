@@ -1,0 +1,66 @@
+plugins {
+    id 'com.android.application'
+}
+
+// The app bundles the built trainer (../index.html) so it works fully offline.
+def webDir = layout.buildDirectory.dir('generated/web')
+tasks.register('copyWeb', Copy) {
+    from(rootProject.file('index.html'))
+    into(webDir)
+}
+
+android {
+    namespace 'com.nonnorounet.grammartrainer'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.nonnorounet.grammartrainer'
+        minSdk 26
+        targetSdk 35
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName "1.0." + (System.getenv('VERSION_CODE') ?: '1')
+    }
+
+    sourceSets {
+        main { assets.srcDir(webDir) }
+    }
+
+    // Release signing comes only from GitHub Actions secrets (KEYSTORE_BASE64 etc.), never from the repo.
+    def keystorePath = System.getenv('KEYSTORE_FILE')
+    signingConfigs {
+        if (keystorePath) {
+            release {
+                storeFile file(keystorePath)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias System.getenv('KEY_ALIAS')
+                keyPassword System.getenv('KEY_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (keystorePath) signingConfig signingConfigs.release
+        }
+    }
+
+    testOptions {
+        unitTests.includeAndroidResources = true
+        unitTests.all { testLogging { events 'failed'; exceptionFormat 'full'; showStackTraces true } }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+tasks.named('preBuild') { dependsOn 'copyWeb' }
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
